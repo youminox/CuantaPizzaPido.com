@@ -1,0 +1,217 @@
+{
+  "id": 41,
+  "slug": "porcentaje-de-panadero-aplicado-masa-pizza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utensilios-masa-y-corte",
+  "title": "Porcentaje de Panadero en Pizza: Fórmula Exacta paso a paso",
+  "metaDescription": "Aprende a escalar cualquier receta para 2, 10 o 40 pizzas usando porcentajes sobre el peso total de harina sin equivocarte jamás.",
+  "primaryKeyword": "porcentaje de panadero para masa de pizza",
+  "secondaryKeywords": [
+    "porcentaje de panadero para masa de pizza guia",
+    "porcentaje de panadero para masa de pizza tabla",
+    "consejos utensilios masa y corte"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"porcentaje de panadero para masa de pizza\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Ooni Dual Platform Scales",
+    "Ooni Pizza Dough Proofing Trays"
+  ],
+  "specsBadge": {
+    "tempSpec": "Harina total = siempre 100 % (base de cálculo)",
+    "sizeSpec": "Agua: 60–75 % | Sal: 2,5–3 % | Levadura seca: 0,1–0,5 %",
+    "fuelOrMaterialSpec": "Fórmula: Gramos ingrediente = (Harina × %) / 100",
+    "keyAlert": "Para escalar desde bollos: Harina = Masa total / (1 + suma %)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1280,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El <strong>porcentaje de panadero</strong> expresa cada ingrediente como un porcentaje respecto al peso total de la harina, que siempre equivale al <strong>100 %</strong>. Por ejemplo, en una masa al 65 % de hidratación y 2,8 % de sal para 1.000 g de harina usarás 650 g de agua y 28 g de sal. Esto permite escalar recetas de 2 a 50 pizzas manteniendo exactamente la misma textura.",
+  "products": [
+    {
+      "name": "Ooni Dual Platform Scales",
+      "badge": "Imprescindible para porcentajes",
+      "bestFor": "Pesar tanto el 100 % de harina como el 0,15 % de levadura seca con precisión real",
+      "tempSpec": "Plataforma 10 kg (pasos de 1 g) + microplataforma 200 g (0,1 g)",
+      "sizeSpec": "Diseño compacto de acero inoxidable",
+      "fuelOrMaterialSpec": "Báscula electrónica de doble sensor",
+      "priceRange": "45–59 €",
+      "keySpecs": [
+        "Mide décimas de gramo para porcentajes bajos de levadura (0,1 %–0,3 %)",
+        "Plataforma principal amplia para boles de hasta 10 kg",
+        "Conversión rápida entre gramos y onzas"
+      ],
+      "pros": [
+        "Un error de 1 g de levadura en fermentaciones largas arruina la masa; aquí no ocurre.",
+        "Agiliza el escalado de recetas con porcentajes exactos."
+      ],
+      "cons": [
+        "Requiere superficie completamente plana para la lectura de 0,1 g."
+      ],
+      "analysis": "Trabajar con porcentaje de panadero exige medir cantidades muy pequeñas de levadura (por ejemplo, 1,4 g para 700 g de harina). Las básculas convencionales saltan de gramo en gramo y no detectan menos de 2 g. La <strong>Ooni Dual Platform Scales</strong> resuelve este cuello de botella con su microbandeja de 0,1 g.",
+      "queryES": "Ooni Dual Platform Scales bascula pizza",
+      "queryUS": "Ooni Dual Platform Digital Scales"
+    },
+    {
+      "name": "Ooni Pizza Dough Proofing Trays",
+      "badge": "Fermentación en serie",
+      "bestFor": "Fermentar 6 o 12 bolas escaladas mediante porcentaje de panadero en un espacio ordenado",
+      "tempSpec": "Plástico alimentario libre de BPA apilable",
+      "sizeSpec": "Pack de 2 cajas + 2 tapas (capacidad 6 bolas por bandeja)",
+      "fuelOrMaterialSpec": "Polipropileno rígido con sellado perimetral",
+      "priceRange": "45–60 €",
+      "keySpecs": [
+        "Cada caja aloja 6 bolas de 250–280 g cómodamente",
+        "Diseño apilable que ahorra sitio en la nevera o encimera",
+        "Paredes rectas que facilitan sacar las bolas con rasqueta"
+      ],
+      "pros": [
+        "Mantiene la humedad constante para que no se forme corteza seca.",
+        "Permite fermentar lotes grandes calculados para fiestas."
+      ],
+      "cons": [
+        "Mide sus dimensiones antes si tu nevera es estrecha."
+      ],
+      "analysis": "Cuando dominas el porcentaje de panadero empiezas a preparar tandas de 6, 12 o 18 bolas para reuniones. Las bandejas <strong>Ooni Pizza Dough Proofing Trays</strong> sustituyen a una docena de táperes sueltos y mantienen todas las bolas bajo las mismas condiciones de temperatura y humedad.",
+      "queryES": "Ooni cajas fermentacion masa pizza",
+      "queryUS": "Ooni Pizza Dough Proofing Trays"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-porcentaje-de-panadero",
+      "heading": "Cómo funciona el porcentaje de panadero (y por qué suma más de 100 %)",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los porcentajes escolares, aquí los ingredientes no suman 100 %. En el porcentaje de panadero la <strong>harina total siempre es el 100 %</strong> y el resto se calcula en proporción a ella. Si una receta indica 65 % de agua, 2,8 % de sal y 0,2 % de levadura, la suma total de porcentajes es <strong>168 %</strong>.",
+        "Esta lógica resulta comodísima en pizzería porque te permite comparar recetas de un vistazo: sabes al instante si una masa es más húmeda (70 % frente a 58 %) o más salada (3 % frente a 2 %) sin importar si la receta original era para 2 pizzas o para 40."
+      ],
+      "table": {
+        "caption": "Porcentajes de panadero estándar según el estilo de pizza",
+        "headers": [
+          "Ingrediente",
+          "Napolitana clásica",
+          "Napolitana contemporánea",
+          "New York Style",
+          "Romana en bandeja"
+        ],
+        "rows": [
+          [
+            "Harina total (Base)",
+            "100 %",
+            "100 %",
+            "100 %",
+            "100 %"
+          ],
+          [
+            "Agua (Hidratación)",
+            "60–62 %",
+            "68–72 %",
+            "60–64 %",
+            "75–80 %"
+          ],
+          [
+            "Sal fina",
+            "2,8–3,0 %",
+            "2,5–2,8 %",
+            "2,2–2,5 %",
+            "2,5 %"
+          ],
+          [
+            "Aceite de oliva (AOVE)",
+            "0 %",
+            "0 %",
+            "2,5–3,5 %",
+            "2,5–3,0 %"
+          ],
+          [
+            "Azúcar / Malta",
+            "0 %",
+            "0 %",
+            "1,0–1,5 %",
+            "0–0,5 %"
+          ],
+          [
+            "Levadura seca (24 h nevera)",
+            "0,15–0,2 %",
+            "0,2 %",
+            "0,25–0,3 %",
+            "0,3–0,4 %"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "formula-inversa-desde-numero-pizzas",
+      "heading": "La fórmula inversa: cómo calcular la harina desde el número de pizzas",
+      "level": 2,
+      "paragraphs": [
+        "En la práctica diaria casi nunca empiezas diciendo «tengo 834 g de harina», sino «quiero hacer <strong>5 pizzas de 260 gramos</strong>». Para saber cuánta harina exacta necesitas, multiplica primero el número de pizzas por el peso del bollo: 5 × 260 g = <strong>1.300 gramos de masa total</strong>.",
+        "Ahora aplica la fórmula inversa dividiendo la masa total entre la suma de porcentajes expresada en decimal. Con 62 % agua, 2,8 % sal y 0,2 % levadura, el total es 165 % (1,65). Divide 1.300 / 1,65 = <strong>788 gramos de harina</strong>. A partir de ahí multiplicas 788 g por cada porcentaje: 788 × 0,62 = 489 g de agua; 788 × 0,028 = 22 g de sal; y 788 × 0,002 = 1,6 g de levadura seca."
+      ],
+      "callout": {
+        "label": "Atajo mental rápido",
+        "text": "Para una masa napolitana al 62–65 % de hidratación, divide el peso total de masa que quieres obtener entre 1,65. Obtendrás al instante los gramos de harina exactos con un margen de error menor al 1 %."
+      }
+    },
+    {
+      "id": "porcentaje-con-prefermentos-biga-poolish",
+      "heading": "Cómo aplicar el porcentaje cuando usas biga o poolish",
+      "level": 2,
+      "paragraphs": [
+        "Si preparas prefermentos como poolish o biga, la regla de oro no cambia: la suma de la harina del prefermento más la harina del amasado final sigue siendo el <strong>100 %</strong>. Si haces 1.000 g de harina total con un poolish al 30 %, simplemente pones 300 g de harina + 300 g de agua el día anterior, y al día siguiente añades los 700 g de harina restantes junto con el resto del agua, la sal y la levadura.",
+        "Para organizar tus fermentaciones por lotes sin errores, consulta nuestra comparativa de <a href=\"/mejores-cajas-fermentacion-masa-pizza/\">mejores cajas de fermentación para masa de pizza</a>."
+      ]
+    },
+    {
+      "id": "errores-tipicos-al-escalar",
+      "heading": "Errores comunes al escalar recetas de masa",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con la fórmula perfecta, hay tres detalles prácticos que conviene vigilar al multiplicar una receta para eventos o cenas grandes:",
+        "Primero, no escales el tiempo de fermentación: 4 kg de masa en bloque fermentan más rápido en el centro que 500 g porque retienen más calor interno; divídela en bolas antes o enfríala rápido. Segundo, nunca midas la sal en cucharadas al escalar (la sal fina pesa el doble que la sal en escamas por volumen). Y tercero, usa la misma báscula para todo el proceso."
+      ],
+      "bullets": [
+        "<strong>Levadura fresca vs. seca:</strong> la levadura fresca equivale a 3 veces el peso de la seca (si es 0,2 % seca, usa 0,6 % fresca).",
+        "<strong>Mezcla de harinas:</strong> si combinas 80 % harina 00 y 20 % sémola o integral, ambas suman el 100 % de harina.",
+        "<strong>Herramientas clave:</strong> visita el hub de <a href=\"/utensilios-masa-y-corte/\">utensilios de masa y corte</a> o calcula tus invitados primero en la <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ]
+    },
+    {
+      "id": "ejemplo-practico-paso-a-paso",
+      "heading": "Ejemplo completo: escalar para una fiesta de 10 pizzas de 270 g",
+      "level": 2,
+      "paragraphs": [
+        "Necesitas 10 × 270 g = 2.700 g de masa. Con fórmula al 64 % de agua (0,64), 2,8 % de sal (0,028), 2 % de aceite (0,02) y 0,2 % de levadura seca (0,002), el divisor total es 1,69. Divides 2.700 / 1,69 = <strong>1.598 g de harina</strong> (redondea a 1.600 g). Luego aplicas los porcentajes: 1.024 g de agua, 45 g de sal, 32 g de aceite y 3,2 g de levadura. El resultado son 2.704 g exactos para 10 pizzas perfectas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué la suma de los porcentajes de panadero supera el 100 %?",
+      "answer": "Porque el 100 % representa únicamente el peso total de la harina, no el peso final de la masa. Todos los demás ingredientes (agua, sal, levadura, aceite) se expresan en relación a esa harina base."
+    },
+    {
+      "question": "¿Qué porcentaje de sal es ideal para la masa de pizza?",
+      "answer": "El rango óptimo está entre el 2,5 % y el 3 % sobre el peso de la harina (25 a 30 gramos por cada kilo). Menos del 2 % deja la masa sosa y débil; más del 3,2 % frena la levadura y resulta demasiado salada."
+    },
+    {
+      "question": "¿Cuánta levadura seca usar en porcentaje de panadero para 24 horas en nevera?",
+      "answer": "Para una fermentación de 24 horas a 4 °C suele bastar entre un 0,15 % y un 0,25 % de levadura seca instantánea (1,5 a 2,5 gramos por cada kilo de harina), ajustando ligeramente si tu cocina supera los 25 °C durante el formado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cortadores-de-pizza-profesionales",
+    "mejores-cajas-fermentacion-masa-pizza",
+    "oxo-good-grips-cortador-pizza-4-pulgadas",
+    "dreamfarm-scizza-tijeras-pizza-analisis"
+  ]
+}

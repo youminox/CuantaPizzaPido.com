@@ -1,0 +1,198 @@
+{
+  "id": 230,
+  "slug": "cuanto-tiempo-dura-pizza-fuera-y-en-nevera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eventos-y-servicio-pizza",
+  "title": "Cuánto Aguanta la Pizza Fuera de la Nevera y en Frigorífico",
+  "metaDescription": "Regla de seguridad alimentaria de las 2 horas en fiestas, almacenamiento hermético en frío (3–4 días) y cómo congelar porciones.",
+  "primaryKeyword": "cuanto tiempo dura la pizza fuera de la nevera",
+  "secondaryKeywords": [
+    "cuanto tiempo dura la pizza fuera de la nevera guia",
+    "cuanto tiempo dura la pizza fuera de la nevera tabla",
+    "consejos eventos y servicio pizza"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"cuanto tiempo dura la pizza fuera de la nevera\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Winco BGPZ-18",
+    "Tapete Calentador Silicona"
+  ],
+  "specsBadge": {
+    "tempSpec": "Zona de peligro bacteriano: 4 °C a 60 °C",
+    "sizeSpec": "Máx. 2 horas fuera de nevera (1 h si hace >32 °C)",
+    "fuelOrMaterialSpec": "Envase hermético / papel aluminio + refrigeración ≤4 °C",
+    "keyAlert": "No dejes sobras en la caja de cartón toda la noche: reseca la masa y multiplica bacterias"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1205,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La pizza cocinada aguanta un máximo seguro de <strong>2 horas a temperatura ambiente</strong> (1 hora si la sala supera los 32 °C). Pasado ese tiempo debe refrigerarse por debajo de 4 °C en un recipiente hermético, donde se conserva en buen estado durante <strong>3 a 4 días</strong>, o congelarse en porciones separadas hasta 2 meses.",
+  "products": [
+    {
+      "name": "Winco BGPZ-18",
+      "badge": "Transporte térmico seguro",
+      "bestFor": "Mantener las pizzas por encima de 60 °C durante traslados o mientras llegan todos los invitados",
+      "tempSpec": "Aislamiento térmico de alta densidad",
+      "sizeSpec": "Capacidad para 2–3 cajas de hasta 45 cm (18\")",
+      "fuelOrMaterialSpec": "Nylon balístico exterior con forro aislante y ventilación",
+      "priceRange": "24–32 €",
+      "keySpecs": [
+        "Retiene el calor por encima de la zona de peligro durante trayectos de 30–45 minutos",
+        "Ventilación lateral que evita que el vapor reblandezca el cartón",
+        "Correas reforzadas para transportar en horizontal sin volcar"
+      ],
+      "pros": [
+        "Imprescindible si recoges pizzas en pizzería o las llevas a casa de amigos.",
+        "Evita que la comida entre en la franja templada antes de empezar la fiesta."
+      ],
+      "cons": [
+        "No es una fuente de calor activa: si la pizza ya está fría, no la calienta."
+      ],
+      "analysis": "Cuando compras pizza para una reunión, el reloj de las 2 horas empieza en cuanto sale del horno. Usar una de las <a href=\"/mejores-bolsas-termicas-transporte-pizza/\">mejores bolsas térmicas de transporte</a> como la <strong>Winco BGPZ-18</strong> mantiene las porciones calientes hasta que todos se sienten a la mesa.",
+      "queryES": "Winco bolsa termica pizza 18 pulgadas",
+      "queryUS": "Winco BGPZ-18 Insulated Pizza Delivery Bag"
+    },
+    {
+      "name": "Tapete Calentador Silicona",
+      "badge": "Ideal para buffets y fiestas",
+      "bestFor": "Mantener las pizzas calientes (60–80 °C) en una mesa de servicio durante reuniones largas sin resecarlas en el horno",
+      "tempSpec": "Regulable entre 60 °C y 100 °C",
+      "sizeSpec": "Superficie plegable de 60 × 40 cm",
+      "fuelOrMaterialSpec": "Silicona alimentaria flexible con resistencia eléctrica rápida",
+      "priceRange": "35–48 €",
+      "keySpecs": [
+        "Mantiene la comida por encima de los 60 °C seguros en eventos largos",
+        "Se enrolla fácilmente para guardarlo en un cajón tras la fiesta",
+        "Calentamiento uniforme en 10 segundos sobre cualquier mesa"
+      ],
+      "pros": [
+        "Prolonga el servicio seguro en fiestas donde la gente pica poco a poco durante 2–3 horas.",
+        "Mantiene la base crujiente sin seguir cocinando el queso."
+      ],
+      "cons": [
+        "Necesita un enchufe cercano a la mesa de servicio."
+      ],
+      "analysis": "En fiestas largas, el mayor problema es que la pizza se queda tibia sobre la mesa durante horas. Un <strong>tapete calentador de silicona</strong> colocado a 70 °C mantiene las porciones fuera de la zona de peligro bacteriano sin quemar el borde.",
+      "queryES": "tapete calentador alimentos silicona electrico",
+      "queryUS": "silicone electric warming tray food"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-de-las-2-horas-seguridad-alimentaria",
+      "heading": "La regla de las 2 horas fuera de la nevera: por qué no conviene arriesgarse",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la pizza parece un alimento seco por la masa horneada, combina queso fundido (alta humedad y proteína), salsa de tomate y a menudo carnes curadas o pollo. Entre los <strong>4 °C y los 60 °C</strong> (lo que seguridad alimentaria denomina la zona de peligro), bacterias como <em>Staphylococcus aureus</em> o <em>Bacillus cereus</em> se multiplican rápidamente.",
+        "Según las guías internacionales de seguridad alimentaria, cualquier pizza cocinada que lleve más de <strong>2 horas a temperatura ambiente</strong> —o más de 1 hora en verano por encima de 32 °C— debe desecharse. Recalentarla al día siguiente no elimina las toxinas que algunas bacterias ya hayan producido durante la noche."
+      ],
+      "table": {
+        "caption": "Tiempos máximos seguros de conservación de pizza cocinada",
+        "headers": [
+          "Entorno de conservación",
+          "Temperatura",
+          "Tiempo máximo seguro",
+          "Recomendación clave"
+        ],
+        "rows": [
+          [
+            "Temperatura ambiente (interior)",
+            "18–25 °C",
+            "Máximo 2 horas",
+            "No dejar en la caja toda la noche."
+          ],
+          [
+            "Exterior caluroso / verano",
+            "> 32 °C",
+            "Máximo 1 hora",
+            "Servir tandas pequeñas y guardar el resto."
+          ],
+          [
+            "Nevera en recipiente hermético",
+            "≤ 4 °C",
+            "3 a 4 días",
+            "Separar porciones con papel vegetal."
+          ],
+          [
+            "Congelador bien envuelta",
+            "-18 °C",
+            "1 a 2 meses",
+            "Envolver en film + papel aluminio o bolsa zip."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencias-segun-ingredientes",
+      "heading": "Importa lo que lleva encima: pizza margarita vs carne, marisco o huevo",
+      "level": 2,
+      "paragraphs": [
+        "No todas las pizzas envejecen igual fuera ni dentro del frigorífico. Una pizza sencilla de tomate y mozzarella horneada a alta temperatura tiene menos humedad libre y menor carga bacteriana inicial que una pizza con pollo, marisco, nata fresca o huevo poco cuajado.",
+        "Si en tu reunión hay pizzas con ingredientes sensibles (jamón cocido, champiñones frescos, atún o quesos blandos añadidos tras el horneado como burrata o rúcula), sé especialmente estricto con el límite de las 2 horas y dales prioridad al guardar en frío."
+      ]
+    },
+    {
+      "id": "como-guardar-sobras-en-nevera-sin-que-se-resequen",
+      "heading": "Cómo guardar las sobras en la nevera sin usar la caja de cartón",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno es meter la caja entera de cartón en el frigorífico. El cartón no es hermético: absorbe la humedad de la masa dejándola dura como una suela y transmite olores del frigorífico al queso.",
+        "Espera a que las porciones pierdan el calor fuerte (unos 20–30 minutos tras hornear para no generar condensación excesiva) y guárdalas en un <strong>tupper hermético o bolsa con cierre zip</strong>. Si apilas varias porciones, coloca un trozo de papel de horno o servilleta seca entre capas para que el queso de una no se pegue a la base de la otra."
+      ],
+      "callout": {
+        "label": "Calcula mejor para evitar sobras eternas",
+        "text": "Si sueles pedir o hacer comida de más en reuniones, usa nuestra calculadora de pizzas antes del evento para clavar el número exacto de unidades según edad y apetito de tus invitados."
+      }
+    },
+    {
+      "id": "congelar-y-recalentar-crujiente",
+      "heading": "Cómo congelar porciones y recalentarlas para que vuelvan a estar crujientes",
+      "level": 2,
+      "paragraphs": [
+        "Si ves que han sobrado muchas porciones y no las vas a comer en 3 días, congélalas el mismo día. Envuelve cada triángulo individualmente en film transparente apretado y luego en papel de aluminio (o dentro de una bolsa de congelación sacando todo el aire) para evitar quemaduras por frío. Así aguantan perfectas hasta 2 meses.",
+        "Para recalentar desde nevera o congelador, olvídate del microondas (deja la masa gomosa). Usa una <strong>sartén con tapa a fuego medio-bajo durante 4–5 minutos</strong> —la base recupera el crujiente al instante y el vapor atrapado bajo la tapa vuelve a fundir la mozzarella— o métela 4 minutos en freidora de aire a 180 °C."
+      ],
+      "bullets": [
+        "<strong>Sartén antiadherente + tapa:</strong> el mejor método rápido para 1 o 2 porciones.",
+        "<strong>Airfryer (180 °C, 3–4 min):</strong> ideal si quieres borde tostado y queso burbujeante.",
+        "<strong>Horno de casa (220 °C sobre bandeja precalentada):</strong> perfecto si recalientas una pizza entera."
+      ]
+    },
+    {
+      "id": "organizacion-en-eventos-y-fiestas",
+      "heading": "Logística en fiestas para no desperdiciar comida ni correr riesgos",
+      "level": 2,
+      "paragraphs": [
+        "En cumpleaños o eventos corporativos donde las pizzas llegan escalonadas o la gente come de pie, prepara una estación ordenada con ayuda de una <a href=\"/mejores-mesas-exteriores-hornos-pizza/\">mesa exterior para servicio de pizza</a> y calcula bien las raciones en la <a href=\"/calculadora/\">calculadora de pizzas</a>. Es mucho más seguro hornear o sacar las cajas en dos tandas separadas por 45 minutos que dejar 10 pizzas abiertas en una mesa durante tres horas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo comerme una pizza que se quedó en la caja encima de la mesa toda la noche?",
+      "answer": "No es recomendable desde el punto de vista de seguridad alimentaria. Aunque a simple vista huela bien, tras 8 o 10 horas entre 18 °C y 25 °C las bacterias presentes en queso, tomate o embutidos se han multiplicado a niveles que pueden provocar intoxicación alimentaria."
+    },
+    {
+      "question": "¿Cuánto dura la pizza casera en la nevera frente a la de pizzería?",
+      "answer": "Exactamente lo mismo: entre 3 y 4 días bien cerrada en recipiente hermético a 4 °C o menos. La diferencia es que la pizza casera sin conservantes industriales tiende a endurecerse un poco antes si no la envuelves bien."
+    },
+    {
+      "question": "¿Se puede congelar masa cruda o solo pizza ya horneada?",
+      "answer": "Se pueden congelar ambas. La pizza ya horneada aguanta 2 meses en porciones; y los bollos de masa cruda ligeramente engrasados aguantan hasta 3 meses congelados si los descongelas lentamente en nevera 12 horas antes de usar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-exteriores-hornos-pizza",
+    "mejores-bolsas-termicas-transporte-pizza",
+    "keter-unity-xl-mesa-exterior-horno-pizza",
+    "ooni-pizza-topping-station-analisis"
+  ]
+}

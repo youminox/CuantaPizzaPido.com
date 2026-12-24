@@ -1,0 +1,199 @@
+{
+  "id": 189,
+  "slug": "masa-pizza-con-masa-madre-natural-sourdough",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utensilios-masa-y-corte",
+  "title": "Pizza con Masa Madre Natural (Sourdough): Guía Completa",
+  "metaDescription": "Refresco activo, porcentaje de inoculación (15–20%), control de acidez y calendario para hornear pizza con levadura natural.",
+  "primaryKeyword": "masa de pizza con masa madre natural",
+  "secondaryKeywords": [
+    "masa de pizza con masa madre natural guia",
+    "masa de pizza con masa madre natural tabla",
+    "consejos utensilios masa y corte"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"masa de pizza con masa madre natural\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Ooni Pizza Dough Proofing Trays",
+    "Caputo Pizzeria 00"
+  ],
+  "specsBadge": {
+    "tempSpec": "Fermentación en bloque a 22–24 °C (4 h) + frío 4 °C (16–24 h)",
+    "sizeSpec": "Inoculación 15–20 % de masa madre líquida al 100 % hidratación",
+    "fuelOrMaterialSpec": "Harina 00 W 270–300 + 63–65 % agua + 2,5 % sal",
+    "keyAlert": "Usa la masa madre en su pico de crecimiento (antes de que empiece a colapsar) para evitar acidez excesiva y roturas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1171,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer <strong>masa de pizza con masa madre natural (sourdough)</strong>, refresca tu fermento al 100 % de hidratación y úsalo en su pico de actividad inoculando un <strong>15–20 % respecto al peso de la harina</strong> (W 270–300). Combina 4 horas de fermentación a temperatura ambiente con 16–24 horas en nevera para lograr bordes muy aireados sin sabor ácido.",
+  "products": [
+    {
+      "name": "Ooni Pizza Dough Proofing Trays",
+      "badge": "Fermentación en frío sin costra",
+      "bestFor": "Fermentar 6 a 12 bollos de masa madre durante 24 horas en nevera manteniendo la humedad exacta",
+      "tempSpec": "Apto para nevera y temperatura ambiente",
+      "sizeSpec": "Cajas apilables con tapa hermética",
+      "fuelOrMaterialSpec": "Polipropileno alimentario sin BPA",
+      "priceRange": "39–49 €",
+      "keySpecs": [
+        "Sellado perimetral que evita que los bollos formen costra seca en 24 h",
+        "Diseño apilable que cabe en baldas estándar de frigorífico doméstico",
+        "Fácil extracción con rasqueta sin deformar los alveolos"
+      ],
+      "pros": [
+        "Mucho más limpio y ordenado que cubrir seis boles con film plástico.",
+        "Mantiene la temperatura estable durante el atemperado final."
+      ],
+      "cons": [
+        "Ocupa un estante entero de la nevera si metes dos bandejas."
+      ],
+      "analysis": "Trabajar con masa madre requiere fermentaciones largas donde la superficie del bollo no puede resecarse ni perder elasticidad. Las bandejas <strong>Ooni Pizza Dough Proofing Trays</strong> mantienen la humedad perfecta durante las 18–24 horas de maduración y permiten sacar los bollos intactos. Puedes comparar otras opciones en nuestra guía de <a href=\"/mejores-cajas-fermentacion-masa-pizza/\">mejores cajas de fermentación para masa de pizza</a>.",
+      "queryES": "Ooni cajas fermentacion masa pizza",
+      "queryUS": "Ooni Pizza Dough Proofing Boxes"
+    },
+    {
+      "name": "Caputo Pizzeria 00",
+      "badge": "Harina W 260–280 ideal para sourdough",
+      "bestFor": "Soportar la acidez y actividad proteolítica de la masa madre sin que el gluten se degrade",
+      "tempSpec": "Ideal 24–36 h de maduración",
+      "sizeSpec": "Saco de 1 kg o 5 kg",
+      "fuelOrMaterialSpec": "Harina de trigo blando tipo 00 (12,5 % proteína)",
+      "priceRange": "3–6 € / kg",
+      "keySpecs": [
+        "Fuerza W 260–280 equilibrada para extensibilidad sin roturas",
+        "Molienda extrafina para cornicione ligero y crujiente"
+      ],
+      "pros": [
+        "Tolera fermentaciones largas con masa madre sin volverse pegajosa.",
+        "Fácil de estirar a mano sin encogimiento excesivo."
+      ],
+      "cons": [
+        "Para hornos domésticos a 250 °C conviene añadir 1 % de aceite o malta."
+      ],
+      "analysis": "La masa madre produce ácidos orgánicos que ablandan el gluten mucho más rápido que la levadura comercial. Usar una harina débil de supermercado provoca masas que se rompen al estirar; la <strong>Caputo Pizzeria 00</strong> aporta la estructura elástica justa para que el borde suba con fuerza en el horno.",
+      "queryES": "harina Caputo Pizzeria 00",
+      "queryUS": "Caputo 00 Pizzeria Flour"
+    }
+  ],
+  "sections": [
+    {
+      "id": "refresco-y-punto-optimo-masa-madre",
+      "heading": "El refresco perfecto: cómo evitar una pizza agria o gomosa",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al hacer pizza con masa madre es utilizar un fermento recién sacado de la nevera o que ya lleva horas bajando tras su pico máximo. Cuando la masa madre colapsa, las bacterias lácticas y acéticas han generado demasiada acidez, lo que degrada la red de gluten y da lugar a discos que se rompen al estirarlos.",
+        "Para conseguir una pizza dulce, aromática y ligera, realiza un refresco de mantenimiento el día anterior y otro refresco final <strong>4 a 5 horas antes de amasar</strong> en proporción 1:2:2 (por ejemplo: 30 g de masa madre madre + 60 g de agua a 26 °C + 60 g de harina de fuerza). Úsala justo cuando haya duplicado o triplicado su volumen y forme una cúpula abombada en el tarro."
+      ],
+      "callout": {
+        "label": "Prueba rápida de flotación",
+        "text": "Si dejas caer una cucharadita de tu masa madre refrescada en un vaso de agua templada y flota en la superficie, tiene el gas y la actividad óptimos para iniciar el amasado."
+      }
+    },
+    {
+      "id": "formula-porcentaje-panadero-sourdough",
+      "heading": "Fórmula exacta en porcentaje de panadero (para 4 pizzas de 260 g)",
+      "level": 2,
+      "paragraphs": [
+        "Esta receta está calibrada para una masa madre líquida al <strong>100 % de hidratación</strong> (mismo peso de agua que de harina). Si tu masa madre es sólida (pasta madre al 50 %), ajusta ligeramente el agua."
+      ],
+      "table": {
+        "caption": "Fórmula de pizza con masa madre natural (4 bollos de ~260 g, 64 % hidratación real)",
+        "headers": [
+          "Ingrediente",
+          "% Panadero",
+          "Cantidad exacta",
+          "Notas técnicas"
+        ],
+        "rows": [
+          [
+            "Harina tipo 00 (W 270–290)",
+            "100 %",
+            "585 g",
+            "Aporta estructura frente a la acidez"
+          ],
+          [
+            "Agua fría / templada",
+            "60 %",
+            "351 g",
+            "Subirá al 64 % contando el agua del fermento"
+          ],
+          [
+            "Masa madre activa (100 % hidr.)",
+            "20 %",
+            "117 g",
+            "58,5 g harina + 58,5 g agua"
+          ],
+          [
+            "Sal marina fina",
+            "2,5 %",
+            "15 g",
+            "Añadir tras los primeros pliegues"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "calendario-de-fermentacion-paso-a-paso",
+      "heading": "Calendario de 24–28 horas paso a paso sin estrés",
+      "level": 2,
+      "paragraphs": [
+        "La masa madre trabaja a un ritmo más pausado que la levadura seca o fresca. Organiza los tiempos siguiendo este esquema probado:"
+      ],
+      "bullets": [
+        "<strong>09:00 – Refresco del fermento:</strong> mezcla tu masa madre 1:2:2 en un tarro limpio y déjala a 24–26 °C.",
+        "<strong>13:30 – Autólisis corta:</strong> mezcla toda la harina (585 g) con 330 g de agua y deja reposar 30 minutos tapado.",
+        "<strong>14:00 – Amasado e inoculación:</strong> integra los 117 g de masa madre activa. Tras 10 minutos, añade la sal con los últimos 21 g de agua y haz 3 rondas de pliegues cada 30 minutos.",
+        "<strong>15:30 a 18:30 – Fermentación en bloque:</strong> deja reposar en recipiente tapado a 23–24 °C hasta que aumente un 50 % su volumen y se vea aireada.",
+        "<strong>18:30 – Boleado y nevera:</strong> divide en 4 bollos de ~260 g, forma bolas tensas, guárdalas en cajas de fermentación y lleva a nevera a 4 °C durante 16–20 horas.",
+        "<strong>Día siguiente (4 horas antes de cenar):</strong> saca las cajas de la nevera para que los bollos atemperen a 20–22 °C y dupliquen su tamaño antes de estirar."
+      ]
+    },
+    {
+      "id": "diferencias-temperatura-y-estirado",
+      "heading": "Trucos al estirar y hornear una masa de sourdough",
+      "level": 2,
+      "paragraphs": [
+        "Una masa fermentada con masa madre es más extensible y delicada que una masa joven con levadura de panadero. Al estirarla con los dedos sobre sémola, no presiones el anillo exterior para conservar las burbujas naturales.",
+        "En hornos de alta temperatura (400–450 °C) sube espectacularmente en 90 segundos. Si horneas en horno doméstico a 250 °C, añade un <strong>1,5 % de aceite de oliva</strong> (9 g) en el amasado para mantener la miga tierna."
+      ]
+    },
+    {
+      "id": "corte-limpio-y-planificacion",
+      "heading": "Corte limpio del cornicione aireado y cálculo de bollos",
+      "level": 2,
+      "paragraphs": [
+        "El borde de una pizza con masa madre tiene paredes finas y muy crujientes por fuera, pero elásticas por dentro. Para no aplastar ese alvéolo al servir, evita las ruletas pequeñas desafiladas y utiliza herramientas de corte limpias como las de nuestra comparativa de <a href=\"/mejores-cortadores-de-pizza-profesionales/\">mejores cortadores de pizza profesionales</a>, el <a href=\"/oxo-good-grips-cortador-pizza-4-pulgadas/\">OXO Good Grips de 4 pulgadas</a> o unas tijeras específicas como las <a href=\"/dreamfarm-scizza-tijeras-pizza-analisis/\">Dreamfarm Scizza</a>.",
+        "Calcula siempre cuántos bollos preparar según los comensales con nuestra <a href=\"/calculadora/\">calculadora de pizzas</a> y explora más accesorios en <a href=\"/utensilios-masa-y-corte/\">utensilios de masa y corte</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo reducir la masa madre al 10 % si hace mucho calor en verano?",
+      "answer": "Sí. Por encima de 27 °C en la cocina, bajar la inoculación al 10–12 % evita que la masa sobrefermente en bloque y te da mucho más margen antes de meterla en la nevera."
+    },
+    {
+      "question": "¿Qué hago si quiero hacer pizza hoy mismo con masa madre sin esperar 24 horas?",
+      "answer": "Sube la inoculación al 25–30 %, realiza una fermentación en bloque de 4–5 horas a 26 °C, bolea y deja fermentar los bollos otras 3–4 horas a temperatura ambiente antes de hornear. Tendrá menos complejidad aromática pero saldrá muy bien."
+    },
+    {
+      "question": "¿Por qué mi masa de pizza con masa madre no se estira y se encoge?",
+      "answer": "O bien está demasiado fría (sácala antes de la nevera para que alcance 20 °C en el centro del bollo) o le faltó tiempo de fermentación en los bollos tras el boleado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cortadores-de-pizza-profesionales",
+    "mejores-cajas-fermentacion-masa-pizza",
+    "oxo-good-grips-cortador-pizza-4-pulgadas",
+    "dreamfarm-scizza-tijeras-pizza-analisis"
+  ]
+}

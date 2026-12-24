@@ -1,0 +1,230 @@
+{
+  "id": 105,
+  "slug": "estaciones-ingredientes-topping-station-pizza",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "eventos-y-servicio-pizza",
+  "title": "Mejores Estaciones de Ingredientes para Noches Pizza Party",
+  "metaDescription": "Bandejas refrigeradas y barras con cubetas Gastronorm en Amazon para que cada invitado monte su propia pizza sin desorden en la cocina.",
+  "primaryKeyword": "estacion ingredientes pizza topping station",
+  "secondaryKeywords": [
+    "estacion ingredientes pizza topping station amazon",
+    "estacion ingredientes pizza topping station espana",
+    "ooni pizza topping station opiniones",
+    "bandeja refrigerada condimentos 6 cubetas"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar \"estacion ingredientes pizza topping station\" con análisis técnico real en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Ooni Pizza Topping Station",
+    "Bandeja Refrigerada Condimentos 6 Cubetas",
+    "Cubetas Gastronorm 1/6"
+  ],
+  "specsBadge": {
+    "tempSpec": "Cubetas extraíbles + tapa · Opciones con base de hielo",
+    "sizeSpec": "Formatos Gastronorm 1/6 y 1/3 (4 a 6 compartimentos)",
+    "fuelOrMaterialSpec": "Acero inoxidable, polipropileno o policarbonato alimentario",
+    "keyAlert": "Mantén la mozzarella por debajo de 7 °C en fiestas al aire libre"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "8 min de lectura",
+  "wordCount": 1510,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una <strong>estación de ingredientes (topping station)</strong> transforma una cena caótica de diez boles sueltos en una línea de montaje limpia y rápida. Para uso exterior junto al horno, la <strong>Ooni Pizza Topping Station</strong> destaca por su chasis metálico con cubetas Gastronorm intercambiables; si buscas mantener queso y fiambres fríos al sol con presupuesto contenido, una <strong>bandeja refrigerada de 6 cubetas con base de hielo</strong> ofrece mejor relación calidad-precio.",
+  "comparisonTable": {
+    "caption": "Comparativa de estaciones de ingredientes para noches de pizza party",
+    "headers": [
+      "Modelo / Sistema",
+      "Cubetas",
+      "Refrigeración",
+      "Material principal",
+      "Uso ideal",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Ooni Pizza Topping Station",
+        "2× GN 1/3 + 4× GN 1/6",
+        "No (cubetas apilables para nevera)",
+        "Acero inoxidable + aluminio con recubrimiento",
+        "Junto a mesas modulares exteriores",
+        "120–149 €"
+      ],
+      [
+        "Bandeja Refrigerada Condimentos 6 Cubetas",
+        "6 compartimentos extraíbles",
+        "Sí (compartimento inferior para hielo)",
+        "Policarbonato / acrílico sin BPA",
+        "Terrazas calurosas y fiestas infantiles",
+        "25–42 €"
+      ],
+      [
+        "Set Cubetas Gastronorm 1/6 con tapa",
+        "4 o 6 cubetas GN 1/6",
+        "Compatible con barra de hielo casera",
+        "Acero inoxidable 304 o policarbonato",
+        "Cocinas pequeñas y montaje modular",
+        "30–50 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ooni Pizza Topping Station",
+      "badge": "Estación premium para exterior",
+      "bestFor": "Quienes tienen horno exterior y mesa de preparación y quieren un flujo de trabajo estilo pizzería",
+      "tempSpec": "Soporta exterior · Tapas individuales herméticas",
+      "sizeSpec": "77,6 × 24 × 16 cm",
+      "fuelOrMaterialSpec": "Estructura de acero con recubrimiento en polvo y cubetas de acero inoxidable",
+      "priceRange": "120–149 €",
+      "keySpecs": [
+        "Incluye 2 cubetas Gastronorm 1/3 (para tomate y mozzarella) y 4 cubetas 1/6 (toppings)",
+        "Cada cubeta lleva su propia tapa transparente ajustada para guardar en nevera",
+        "Se acopla perfectamente a las mesas modulares Ooni",
+        "Fácil transporte de la cocina al jardín gracias al chasis con asas"
+      ],
+      "pros": [
+        "Distribución lógica: dos cubetas grandes para los básicos que más se gastan y cuatro pequeñas para extras.",
+        "Las tapas individuales permiten preparar todo por la mañana y meterlo directo al frigorífico."
+      ],
+      "cons": [
+        "Precio elevado frente a soluciones genéricas de hostelería.",
+        "No tiene depósito inferior para hielo picado."
+      ],
+      "analysis": "La <strong>Ooni Pizza Topping Station</strong> está diseñada para resolver el principal defecto de los organizadores baratos: el tamaño desigual de los ingredientes. En una noche de pizzas gastas cinco veces más salsa de tomate y mozzarella que albahaca, aceitunas o cebolla roja. Al combinar dos cubetas <strong>GN 1/3</strong> con cuatro <strong>GN 1/6</strong>, todo encaja con proporción real de servicio. Además, el acero inoxidable aguanta golpes, humedad y lavavajillas año tras año.",
+      "queryES": "Ooni Pizza Topping Station",
+      "queryUS": "Ooni Pizza Topping Station"
+    },
+    {
+      "name": "Bandeja Refrigerada Condimentos 6 Cubetas",
+      "badge": "Mejor relación calidad-precio",
+      "bestFor": "Cenas de verano en jardín o terraza donde el queso y los embutidos necesitan frío constante",
+      "tempSpec": "Depósito inferior para cubitos de hielo o acumuladores",
+      "sizeSpec": "50 × 16 × 10 cm (aprox.)",
+      "fuelOrMaterialSpec": "Plástico alimentario transparente sin BPA con tapa abatible",
+      "priceRange": "25–42 €",
+      "keySpecs": [
+        "6 cubetas independientes de unos 450–500 ml cada una",
+        "Cámara inferior estanca para rellenar con hielo picado",
+        "Tapa superior abatible contra insectos y polvo",
+        "Ligera y apta para lavavajillas en la bandeja superior"
+      ],
+      "pros": [
+        "Mantiene la mozzarella fresca, el jamón cocido o el salami fríos durante 3–4 horas al aire libre.",
+        "La tapa abatible protege los ingredientes de moscas y avispas entre tanda y tanda."
+      ],
+      "cons": [
+        "Las 6 cubetas suelen ser del mismo tamaño: el tomate y la mozzarella se quedan cortos si hay más de 8 personas.",
+        "El plástico se raya con el tiempo si usas cucharas metálicas."
+      ],
+      "analysis": "Las <strong>bandejas refrigeradas de 6 cubetas</strong> nacieron para barras de coctelería y buffets, pero en una pizza party de verano son oro puro. Cuando hace 28 °C en la terraza, dejar la mozzarella fresca o el pepperoni fuera de la nevera durante dos horas los vuelve sudorosos y difíciles de repartir. Por menos de 40 €, tienes hielo debajo y tapa arriba para evitar insectos.",
+      "queryES": "bandeja refrigerada condimentos 6 cubetas hielo",
+      "queryUS": "chilled condiment server 6 compartments ice"
+    },
+    {
+      "name": "Cubetas Gastronorm 1/6",
+      "badge": "Solución modular de hostelería",
+      "bestFor": "Quienes buscan durabilidad profesional sin pagar marca y quieren configurar su propio número de recipientes",
+      "tempSpec": "Resisten desde -40 °C hasta +99 °C (policarbonato) o +300 °C (acero)",
+      "sizeSpec": "17,6 × 16,2 cm cada cubeta (profundidad 65 o 100 mm)",
+      "fuelOrMaterialSpec": "Acero inoxidable 304 o policarbonato transparente",
+      "priceRange": "30–50 € (pack de 4 a 6 con tapas)",
+      "keySpecs": [
+        "Medidas estandarizadas GN 1/6 compatibles con cualquier bandeja o carro de cocina",
+        "Disponibles en profundidad de 65 mm (baja) o 100 mm (alta)",
+        "Apilables en vacío para ocupar mínimo espacio",
+        "Tapas con muesca opcional para dejar dentro el cucharón de salsa"
+      ],
+      "pros": [
+        "Son el estándar real de las pizzerías: indestructibles y fáciles de ampliar.",
+        "Las tapas con ranura permiten dejar la cuchara dentro del tomate sin manchar la mesa."
+      ],
+      "cons": [
+        "Vienen sueltas sin marco soporte si no compras una barra o bandeja GN aparte."
+      ],
+      "analysis": "Comprar un juego de <strong>cubetas Gastronorm 1/6</strong> directamente en Amazon es el atajo favorito de quienes ya tienen una encimera amplia o una de las <a href=\"/mejores-mesas-exteriores-hornos-pizza/\">mejores mesas exteriores para hornos de pizza</a>. Puedes elegir 100 mm de profundidad para la salsa y la mozzarella, y 65 mm para champiñones, maíz, pepperoni o rúcula.",
+      "queryES": "cubetas gastronorm 1/6 con tapa acero inoxidable",
+      "queryUS": "1/6 size stainless steel hotel pans with lids"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-usar-topping-station",
+      "heading": "El caos de los diez platos sueltos frente a una línea de montaje",
+      "level": 2,
+      "paragraphs": [
+        "Cualquiera que haya organizado una noche de pizzas caseras para seis o diez invitados conoce la escena: botes de tomate abiertos, bolsas de mozzarella rayada sobre la tabla, cinco platillos de postre ocupando toda la encimera y alguien preguntando dónde está la cuchara del orégano mientras la masa estirada se pega a la pala.",
+        "Una <strong>estación de ingredientes</strong> concentra todo en un rectángulo ordenado de 50 a 75 cm. Si además colocas cada cubeta en el orden lógico de montaje —primero salsa, luego queso, después carnes o verduras y al final hierbas— cada invitado monta su pizza en menos de un minuto sin bloquear al pizzero."
+      ]
+    },
+    {
+      "id": "tamano-cubetas-y-cantidades",
+      "heading": "Qué capacidad de cubeta necesitas según el número de invitados",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al comprar una estación de toppings es elegir compartimentos diminutos de 250 ml pensados para aceitunas de cóctel. Para una pizza mediana de 30 cm necesitas unos 75 g de tomate triturado y 95 g de mozzarella: si haces 10 pizzas, gastarás casi un kilo de cada básico.",
+        "Para calcular con exactitud cuántas pizzas preparar antes de llenar las cubetas, revisa nuestra guía sobre <a href=\"/cuanta-pizza-pedir-por-persona/\">cuánta pizza calcular por persona</a> o adapta la planificación si organizas un <a href=\"/cuantas-pizzas-pedir-cumpleanos-infantil/\">cumpleaños infantil</a>."
+      ],
+      "bullets": [
+        "<strong>Salsa de tomate y mozzarella:</strong> mínimo cubetas de 1 a 1,5 litros (formato GN 1/3 o GN 1/6 de 100 mm de fondo).",
+        "<strong>Toppings principales (pepperoni, jamón, champiñón):</strong> cubetas de 500 a 750 ml (GN 1/6 de 65 mm).",
+        "<strong>Aromáticos y extras (albahaca, aceitunas, guindillas, cebolla):</strong> compartimentos pequeños de 300 a 450 ml."
+      ]
+    },
+    {
+      "id": "seguridad-alimentaria-y-frio",
+      "heading": "Control de temperatura en verano: el detalle que evita intoxicaciones",
+      "level": 2,
+      "paragraphs": [
+        "La mozzarella fresca, la burrata, el pollo cocinado o los embutidos son alimentos sensibles. A más de 25 °C ambiente, no deberían pasar más de dos horas fuera del frigorífico.",
+        "Si tu estación no tiene depósito inferior para hielo (como ocurre con la Ooni o con cubetas GN sueltas), aplica la regla de los dos turnos: llena las cubetas solo a la mitad y deja el resto en la nevera dentro de una segunda tanda de cubetas tapadas, o coloca acumuladores de frío planos debajo del marco."
+      ],
+      "callout": {
+        "label": "Escurre siempre la mozzarella fresca",
+        "text": "Si usas fior di latte o bolas de mozzarella en suero, córtalas y déjalas escurrir en un colador dentro de la nevera al menos 2 horas antes de pasarlas a la topping station. Así evitarás charcos de agua en el fondo de la cubeta y pizzas aguadas."
+      }
+    },
+    {
+      "id": "flujo-de-mesa-y-utensilios",
+      "heading": "Cómo organizar la mesa de pizza party paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Separa siempre la <strong>zona de estirado</strong> de la <strong>zona de toppings</strong>. Si los invitados espolvorean harina o sémola cerca de las cubetas abiertas, acabarás teniendo harina cruda dentro de las aceitunas y el queso.",
+        "Lo ideal es estirar las bases en un extremo de la mesa, pasarlas a una tabla o pala enharinada frente a la estación de ingredientes y llevarlas directo al horno. Cuando salgan, mantenlas calientes o llévalas a la mesa en <a href=\"/mejores-bolsas-termicas-transporte-pizza/\">bolsas térmicas para transporte de pizza</a> si cocinas en el patio y sirves en el salón. Puedes usar nuestra <a href=\"/calculadora/\">calculadora de pizzas</a> para definir el número exacto de bolas antes de empezar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Qué estación de ingredientes elegir según tu presupuesto?",
+    "paragraphs": [
+      "Si cocinas con frecuencia en terraza o jardín, tienes espacio en tu mesa exterior y buscas un equipo duradero que pase directo de la nevera al chasis de acero, la <strong>Ooni Pizza Topping Station</strong> es la compra más redonda y ordenada del catálogo.",
+      "Si haces pizza parties esporádicas en verano, prefieres gastar poco y priorizas mantener el queso frío con hielo picado y tapa abatible contra insectos, elige una <strong>bandeja refrigerada de 6 cubetas</strong>. Y si prefieres personalizar medidas, arma tu propio set con <strong>cubetas Gastronorm 1/6</strong> de acero inoxidable. Explora más accesorios de servicio en <a href=\"/eventos-y-servicio-pizza/\">eventos y servicio de pizza</a>."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las cubetas Gastronorm de Ooni se pueden meter en el lavavajillas?",
+      "answer": "Sí, las cubetas de acero inoxidable de la Ooni Pizza Topping Station son aptas para lavavajillas. Sus tapas transparentes de plástico conviene lavarlas en la bandeja superior o a mano para evitar deformaciones con el calor intenso."
+    },
+    {
+      "question": "¿Cuántas pizzas salen con una carga completa de una bandeja de 6 cubetas?",
+      "answer": "En una bandeja estándar de 6 cubetas de 450 ml tendrás capacidad aproximada para montar entre 6 y 8 pizzas medianas antes de tener que reponer el tomate y la mozzarella desde la nevera."
+    },
+    {
+      "question": "¿Es mejor acero inoxidable o plástico transparente para las cubetas?",
+      "answer": "El acero inoxidable transmite mejor el frío si usas hielo debajo, no absorbe olores de ajo o cebolla y resiste décadas. El policarbonato o acrílico transparente es más ligero, económico y permite ver el nivel de ingrediente desde fuera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-exteriores-hornos-pizza",
+    "mejores-bolsas-termicas-transporte-pizza",
+    "cuanta-pizza-pedir-por-persona",
+    "cuantas-pizzas-pedir-cumpleanos-infantil"
+  ]
+}

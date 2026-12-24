@@ -1,0 +1,209 @@
+{
+  "id": 251,
+  "slug": "pizza-para-invitados-veganos-sin-lactosa-aplv",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eventos-y-servicio-pizza",
+  "title": "Pizzas para Invitados Veganos o Sin Lactosa en Reuniones",
+  "metaDescription": "Opciones infalibles (Marinara DOP, verduras asadas, quesos vegetales que sí funden) y cómo evitar errores de alérgenos en pedidos de grupo.",
+  "primaryKeyword": "pizza para veganos e intolerantes a la lactosa eventos",
+  "secondaryKeywords": [
+    "pizza para veganos e intolerantes a la lactosa eventos guia",
+    "pizza para veganos e intolerantes a la lactosa eventos tabla",
+    "consejos eventos y servicio pizza"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"pizza para veganos e intolerantes a la lactosa eventos\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Caputo Fioreglut Sin Gluten",
+    "Ooni Pizza Topping Station"
+  ],
+  "specsBadge": {
+    "tempSpec": "Sin lácteos por tradición: Marinara DOP y Cosacca vegetal",
+    "sizeSpec": "Diferencia clave: sin lactosa ≠ APLV (alergia proteína leche)",
+    "fuelOrMaterialSpec": "Control alérgenos: tabla y cortador separados obligatorios",
+    "keyAlert": "Nunca pidas «sin queso» en masa que lleva leche o suero en la receta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1216,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La pizza más segura y deliciosa para veganos, intolerantes a la lactosa y alérgicos a la proteína de leche (APLV) es la <strong>Marinara clásica</strong> (tomate, ajo, orégano, albahaca y AOVE), ya que no lleva queso ni imitaciones gomosas. Si prefieres queso, distingue primero entre <strong>mozzarella sin lactosa</strong> (no apta para veganos ni APLV) y <strong>queso vegetal fundente</strong>.",
+  "products": [
+    {
+      "name": "Caputo Fioreglut Sin Gluten",
+      "badge": "Estándar profesional sin gluten ni lactosa",
+      "bestFor": "Reuniones donde además de intolerantes a la lactosa o veganos hay algún invitado celíaco",
+      "tempSpec": "Almidón de trigo sin gluten certificado",
+      "sizeSpec": "Paquete de 1 kg (rinde 4–5 pizzas)",
+      "fuelOrMaterialSpec": "Mezcla sin gluten ni lácteos de Mulino Caputo",
+      "priceRange": "5,50–8,00 €/kg",
+      "keySpecs": [
+        "Textura crujiente y aireada casi idéntica a una masa tradicional",
+        "Libre de lactosa y apta para recetas 100 % veganas",
+        "Fácil de hidratar y estirar en molde o sobre papel vegetal"
+      ],
+      "pros": [
+        "Permite cubrir varias restricciones alimentarias (celiaquía + veganismo) con una sola masa.",
+        "Sabe mucho mejor que las bases ultracongeladas de supermercado."
+      ],
+      "cons": [
+        "Al llevar almidón de trigo deglutenizado, no es apta para alérgicos al trigo (aunque sí para celíacos)."
+      ],
+      "analysis": "Cuando organizas una noche de pizza para un grupo variado, es muy habitual que coincidan un invitado vegano y otro celíaco. La harina <strong>Caputo Fioreglut</strong> no contiene lácteos ni huevo y permite hornear bases artesanales elásticas que no parecen galletas secas.",
+      "queryES": "harina Caputo Fioreglut sin gluten",
+      "queryUS": "Caputo Fioreglut Gluten Free Flour"
+    },
+    {
+      "name": "Ooni Pizza Topping Station",
+      "badge": "Cero contaminación cruzada",
+      "bestFor": "Separar ingredientes veganos o sin alérgenos del queso lácteo y los embutidos durante el montaje",
+      "tempSpec": "6 cubetas independientes de acero inoxidable",
+      "sizeSpec": "60 × 20 cm",
+      "fuelOrMaterialSpec": "Acero inoxidable apto para lavavajillas",
+      "priceRange": "75–95 €",
+      "keySpecs": [
+        "Recipientes separados con tapas individuales para evitar salpicaduras",
+        "Fácil de asignar dos cubetas exclusivas a queso vegano y verduras",
+        "Acero higiénico fácil de desinfectar entre sesiones"
+      ],
+      "pros": [
+        "Evita que caiga mozzarella normal dentro del bol de verduras o aceitunas.",
+        "Mantiene todo ordenado en fiestas con muchos invitados montando su propia pizza."
+      ],
+      "cons": [
+        "Pensada para quien hace pizza casera con cierta frecuencia."
+      ],
+      "analysis": "Un grano de mozzarella de vaca que cae por accidente en la pizza de un invitado con <strong>APLV (alergia a la proteína de la leche)</strong> puede provocar una reacción seria. Tener los ingredientes separados en cubetas individuales como la <strong>Ooni Pizza Topping Station</strong> reduce al mínimo los descuidos.",
+      "queryES": "Ooni Pizza Topping Station recipientes",
+      "queryUS": "Ooni Pizza Topping Station"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-vegano-sin-lactosa-aplv",
+      "heading": "Sin lactosa, vegano y APLV no son lo mismo: el error que debes evitar",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pedir o cocinar, aclara exactamente qué necesita tu invitado porque confundir estos tres perfiles es un problema grave. Un <strong>intolerante a la lactosa</strong> no digiere el azúcar de la leche, pero puede comer mozzarella sin lactosa o quesos muy curados (como parmesano real, que tiene lactosa residual mínima).",
+        "En cambio, un invitado <strong>vegano</strong> o un niño con <strong>APLV (alergia a la proteína de la leche de vaca)</strong> NO puede probar la mozzarella sin lactosa porque sigue teniendo caseína y proteínas lácteas. Para ellos, toda la pizza —incluida la masa, que a veces lleva leche o mantequilla en cadenas americanas— debe ser 100 % libre de derivados animales."
+      ]
+    },
+    {
+      "id": "tabla-pizzas-seguras-por-perfil",
+      "heading": "Qué pizza pedir o preparar según cada restricción alimentaria",
+      "level": 2,
+      "paragraphs": [
+        "Usa esta tabla para elegir opciones seguras sin complicar el pedido del resto del grupo."
+      ],
+      "table": {
+        "caption": "Guía rápida de compatibilidad de pizzas para invitados con restricciones lácteas o veganas",
+        "headers": [
+          "Opción de pizza",
+          "¿Apta para veganos?",
+          "¿Apta sin lactosa?",
+          "¿Apta APLV?",
+          "Nota práctica"
+        ],
+        "rows": [
+          [
+            "Marinara DOP (tomate, ajo, orégano, AOVE)",
+            "Sí",
+            "Sí",
+            "Sí",
+            "Sabrosa y tradicional sin queso artificial"
+          ],
+          [
+            "Verduras asadas sin queso + aceitunas",
+            "Sí",
+            "Sí",
+            "Sí",
+            "Pide extra de albahaca o rúcula fresca"
+          ],
+          [
+            "Pizza con queso vegano (base coco/anacardo)",
+            "Sí",
+            "Sí",
+            "Sí",
+            "Comprobar que la masa no lleve leche ni huevo"
+          ],
+          [
+            "Pizza con mozzarella sin lactosa",
+            "No",
+            "Sí",
+            "No",
+            "Contiene proteína de leche (caseína)"
+          ],
+          [
+            "Pizza normal «solo quitando el queso»",
+            "Depende masa",
+            "Depende masa",
+            "Riesgo alto",
+            "Cuidado con bordes rellenos o pincelados con mantequilla"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-del-queso-vegano-y-marinara",
+      "heading": "Por qué la Marinara suele gustar más que un queso vegano barato",
+      "level": 2,
+      "paragraphs": [
+        "Muchos quesos veganos industriales a base de aceite de coco y almidón quedan pastosos o se pegan al paladar si se hornean demasiado fuerte. Si estás haciendo pizza en casa o pidiendo a una pizzería artesanal napolitana, la <strong>Marinara auténtica</strong> (buen tomate, láminas finas de ajo, orégano de monte y un chorro generoso de aceite de oliva virgen extra) suele conquistar incluso a quienes sí comen queso.",
+        "Si el invitado prefiere textura de queso, busca alternativas fermentadas de anacardo o bloques vegetales específicos para fundir y añade un chorrito de agua o aceite encima antes de hornear para que no se resequen. Para calcular cuántas pizzas de cada tipo necesitas sin pasarte, introduce el total de invitados en nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ],
+      "bullets": [
+        "<strong>Topping estrella vegano:</strong> alcachofas en aceite, aceitunas negras taggiasche, champiñones laminados finos y cebolla morada.",
+        "<strong>Toque umami sin queso:</strong> levadura nutricional en copos o alcaparras escurridas tras salir del horno."
+      ]
+    },
+    {
+      "id": "contaminacion-cruzada-al-cortar",
+      "heading": "El fallo silencioso: cortar la pizza vegana con la misma rueda llena de queso",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve cuidar cada ingrediente si al sacar las pizzas usas el mismo cortapizzas impregnado de mozzarella fundida o las apoyas sobre la misma tabla. En personas con alergia APLV severa, los restos en la pala o en el cortador bastan para causar síntomas.",
+        "Cuando hornees en casa, <strong>hornea primero las pizzas sin lácteos</strong> sobre una piedra limpia y córtalas con un cuchillo limpio aparte. Si pides a domicilio, avisa en las notas del pedido si es por alergia médica y pide que entreguen la pizza sin cortar para trocearla tú en casa. Puedes ampliar consejos de logística en nuestro hub de <a href=\"/eventos-y-servicio-pizza/\">eventos y servicio de pizza</a> y revisar cómo conservar la temperatura en <a href=\"/mejores-bolsas-termicas-transporte-pizza/\">mejores bolsas térmicas para pizza</a>."
+      ],
+      "callout": {
+        "label": "Cuidado con las masas de cadenas comerciales",
+        "text": "La masa tradicional italiana (harina, agua, sal y levadura) es 100 % vegana por naturaleza, pero algunas cadenas americanas añaden suero de leche, miel o mantequilla en la masa o en el borde de ajo. Consulta siempre la tabla de alérgenos oficial."
+      }
+    },
+    {
+      "id": "como-repartir-en-la-mesa",
+      "heading": "Cómo etiquetar y servir para que no se las coman los demás invitados",
+      "level": 2,
+      "paragraphs": [
+        "Es un clásico de cualquier fiesta: pides una pizza especial vegana o sin lactosa para dos invitados y, cuando van a coger su trozo, el resto del grupo ya se ha comido la mitad por curiosidad. Reserva esa caja aparte o marca claramente su bandeja con un cartelito o palillo identificador.",
+        "Si el grupo es grande y estás organizando mesas de apoyo en jardín o terraza, ten en cuenta también las recomendaciones de <a href=\"/mejores-mesas-exteriores-hornos-pizza/\">mesas exteriores para hornos de pizza</a> para mantener separada la zona de montaje con alérgenos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La masa de pizza tradicional lleva leche o huevo?",
+      "answer": "No. La masa de pizza italiana (tanto napolitana como romana) lleva únicamente harina de trigo, agua, sal y levadura (y a veces un poco de aceite de oliva). No obstante, en pizzas congeladas o cadenas de comida rápida conviene revisar la etiqueta porque algunas masas sí incluyen leche en polvo o suero lácteo."
+    },
+    {
+      "question": "¿El queso parmesano curado tiene lactosa?",
+      "answer": "El Parmigiano Reggiano y el Grana Padano auténticos curados más de 12–24 meses tienen niveles prácticamente indetectables de lactosa debido a la fermentación bacteriana, por lo que la mayoría de intolerantes a la lactosa los toleran bien. Sin embargo, NO son aptos para veganos ni para alérgicos APLV porque contienen proteína de leche."
+    },
+    {
+      "question": "¿Qué hago si en una pizzería no tienen queso vegano?",
+      "answer": "Pide una pizza Marinara o una base de tomate con verduras asadas (champiñones, pimiento, cebolla, alcachofas, rúcula y aceitunas) sin queso, y pide que añadan un buen chorro de aceite de oliva y orégano al salir del horno."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-exteriores-hornos-pizza",
+    "mejores-bolsas-termicas-transporte-pizza",
+    "keter-unity-xl-mesa-exterior-horno-pizza",
+    "ooni-pizza-topping-station-analisis"
+  ]
+}

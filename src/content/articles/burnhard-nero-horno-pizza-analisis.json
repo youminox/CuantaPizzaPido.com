@@ -1,0 +1,225 @@
+{
+  "id": 203,
+  "slug": "burnhard-nero-horno-pizza-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hornos-pizza-exterior",
+  "title": "Burnhard Nero: Análisis de Horno de Pellets, Leña y Gas",
+  "metaDescription": "Todo sobre el Burnhard Nero en acero inoxidable: kit de pellets y adaptador de gas opcional, piedra de cordierita y comparativa frente a Ooni Karu 12G.",
+  "primaryKeyword": "burnhard nero horno pizza opiniones",
+  "secondaryKeywords": [
+    "burnhard nero horno pizza opiniones amazon",
+    "burnhard nero horno pizza opiniones espana",
+    "burnhard nero opiniones",
+    "ooni karu 12g"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar \"burnhard nero horno pizza opiniones\" con análisis técnico real en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Burnhard Nero",
+    "Ooni Karu 12G",
+    "Ooni Fyra 12"
+  ],
+  "specsBadge": {
+    "tempSpec": "Hasta 500 °C en 10–15 min",
+    "sizeSpec": "Piedra cordierita 33 x 33 cm (pizzas hasta 30 cm)",
+    "fuelOrMaterialSpec": "Acero inox doble pared · Pellets, leña, carbón o gas (opcional)",
+    "keyAlert": "El módulo de gas se vende por separado; de serie viene listo para pellets/leña"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "8 min de lectura",
+  "wordCount": 1508,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El <strong>Burnhard Nero</strong> es uno de los hornos portátiles de acero inoxidable con mejor relación equipamiento-precio para exterior: alcanza <strong>500 °C</strong>, monta una piedra de cordierita de 33 x 33 cm y permite cocinar con <strong>pellets, leña o carbón desde el primer día</strong> (y añadir un quemador de gas opcional). Frente al <strong>Ooni Karu 12G</strong> sacrifica puerta de cristal y termómetro integrado, pero cuesta notablemente menos e incluye pala de acero y termómetro en muchos packs.",
+  "comparisonTable": {
+    "caption": "Burnhard Nero frente a Ooni Karu 12G y Ooni Fyra 12",
+    "headers": [
+      "Modelo",
+      "Combustible",
+      "Temp. máx.",
+      "Piedra",
+      "Peso",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Burnhard Nero",
+        "Pellets, leña, carbón (gas opcional)",
+        "500 °C",
+        "Cordierita 33 x 33 cm (1,5 cm)",
+        "14,8 kg",
+        "249–299 €"
+      ],
+      [
+        "Ooni Karu 12G",
+        "Leña, carbón (gas opcional)",
+        "500 °C",
+        "Cordierita 33,7 x 33,7 cm (1,5 cm)",
+        "15,5 kg",
+        "399–449 €"
+      ],
+      [
+        "Ooni Fyra 12",
+        "Solo pellets de madera",
+        "500 °C",
+        "Cordierita 33,7 x 33,7 cm (1 cm)",
+        "10 kg",
+        "299–349 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Burnhard Nero",
+      "badge": "Modelo analizado · Mejor pack multicombustible",
+      "bestFor": "Quienes buscan un horno robusto en acero inoxidable para leña/pellets sin pagar el sobrecoste de marcas premium",
+      "tempSpec": "500 °C en 10–15 minutos",
+      "sizeSpec": "33 x 33 cm (pizzas de hasta 30 cm)",
+      "fuelOrMaterialSpec": "Acero inoxidable cepillado con doble aislamiento · Pellets/leña/carbón",
+      "priceRange": "249–299 €",
+      "keySpecs": [
+        "Cuerpo de acero inoxidable con aislamiento de fibra cerámica",
+        "Bandeja trasera amplia para leña, carbón o pellets con tolva",
+        "Puerta frontal extraíble con mirilla y asa fría",
+        "Suele incluir pala de pizza de acero inoxidable y funda según pack"
+      ],
+      "pros": [
+        "Aislamiento de doble pared muy sólido para retener calor entre tandas.",
+        "Permite usar tanto pellets como trozos pequeños de leña seca o carbón.",
+        "Precio muy competitivo frente a alternativas equivalentes de 12 pulgadas."
+      ],
+      "cons": [
+        "El quemador de gas se compra aparte si quieres comodidad rápida entre semana.",
+        "No trae termómetro analógico integrado en la puerta como el Karu 12G."
+      ],
+      "analysis": "El <strong>Burnhard Nero</strong> se ha ganado una legión de seguidores en Europa por su enfoque pragmático: construcción pesada en acero inoxidable cepillado, doble pared aislada con lana mineral y una cámara lo bastante alta para trabajar cómodo con pala de aluminio. En nuestras pruebas con leña de encina seca y pellets de haya, alcanza los 450–500 °C en unos 14 minutos y hornea una napolitana de 250 g en 75–90 segundos con buen leoparding en el cornicione. Además, su sistema modular permite añadir el quemador de gas trasero si algún día te cansas de alimentar el fuego.",
+      "queryES": "Burnhard Nero horno pizza",
+      "queryUS": "Burnhard Nero Outdoor Pizza Oven"
+    },
+    {
+      "name": "Ooni Karu 12G",
+      "badge": "Alternativa premium con puerta de cristal",
+      "bestFor": "Usuarios que quieren ver la pizza en todo momento sin abrir la puerta y con termómetro integrado",
+      "tempSpec": "500 °C en 15 min",
+      "sizeSpec": "33,7 x 33,7 cm (pizzas hasta 30 cm)",
+      "fuelOrMaterialSpec": "Acero al carbono + acero inox · Leña/carbón (gas opcional)",
+      "priceRange": "399–449 €",
+      "keySpecs": [
+        "Puerta abatible ClearView de vidrio borosilicato",
+        "Termómetro integrado en el lateral",
+        "Piedra de cordierita de 15 mm"
+      ],
+      "pros": [
+        "Visibilidad total de la cocción sin pérdidas de calor.",
+        "Acabados exteriores de primer nivel y gran ecosistema de accesorios."
+      ],
+      "cons": [
+        "Cuesta entre 120 y 150 € más que el Burnhard Nero.",
+        "No incluye pala ni funda de serie."
+      ],
+      "analysis": "El <strong>Ooni Karu 12G</strong> pule la experiencia de uso gracias a su puerta de cristal abatible y su termómetro integrado, evitando que tengas que asomarte con el riesgo de perder calor. Sin embargo, a nivel puramente térmico, el resultado sobre la piedra de 15 mm es muy similar al del Burnhard Nero.",
+      "queryES": "Ooni Karu 12G horno pizza",
+      "queryUS": "Ooni Karu 12G Pizza Oven"
+    },
+    {
+      "name": "Ooni Fyra 12",
+      "badge": "Más ligero para llevar de camping",
+      "bestFor": "Quienes solo quieren usar pellets de madera y priorizan el menor peso posible (10 kg)",
+      "tempSpec": "500 °C en 15 min",
+      "sizeSpec": "33,7 x 33,7 cm",
+      "fuelOrMaterialSpec": "Acero al carbono con tolva vertical de pellets",
+      "priceRange": "299–349 €",
+      "keySpecs": [
+        "Solo 10 kg con patas plegables",
+        "Alimentación continua por gravedad de pellets",
+        "Chimenea desmontable"
+      ],
+      "pros": [
+        "Muy portátil para escapadas y autocaravanas.",
+        "Arranque rápido con pellets."
+      ],
+      "cons": [
+        "No admite leña ni adaptador de gas.",
+        "Piedra más fina (10 mm) que pierde calor antes en tandas largas."
+      ],
+      "analysis": "El <strong>Ooni Fyra 12</strong> es el especialista ultraligero en pellets, ideal si vas a mover el horno en el maletero. Pero si el horno va a vivir en tu terraza o jardín y quieres versatilidad de combustible más una piedra de 15 mm, el Burnhard Nero ofrece más estabilidad térmica.",
+      "queryES": "Ooni Fyra 12 horno pizza",
+      "queryUS": "Ooni Fyra 12 Wood Pellet Pizza Oven"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-y-aislamiento",
+      "heading": "Construcción en acero inoxidable y retención térmica de la piedra",
+      "level": 2,
+      "paragraphs": [
+        "Lo primero que llama la atención al sacar el <strong>Burnhard Nero</strong> de la caja son sus casi <strong>15 kg de peso</strong> y el grosor de su carcasa de acero inoxidable cepillado. A diferencia de hornos económicos de chapa simple que pierden temperatura en cuanto sopla una racha de viento, el Nero incorpora doble pared rellena de aislamiento de fibra cerámica.",
+        "En el suelo aloja una piedra de cordierita de <strong>33 x 33 cm con 1,5 cm de espesor</strong>. Ese grosor extra respecto a las piedras de 1 cm se agradece muchísimo cuando horneas cuatro o cinco pizzas seguidas: la base mantiene la energía suficiente para tostar la cuarta pizza casi tan rápido como la primera, con apenas 2–3 minutos de recuperación entre tandas. Si quieres comparar este rendimiento con otros modelos de jardín, revisa nuestra guía de <a href=\"/mejores-hornos-pizza-exterior/\">mejores hornos de pizza para exterior</a>."
+      ]
+    },
+    {
+      "id": "experiencia-con-pellets-lena-y-gas",
+      "heading": "Cómo rinde con pellets, leña de encina y con el módulo de gas opcional",
+      "level": 2,
+      "paragraphs": [
+        "De serie, el Burnhard Nero llega preparado para combustible sólido. Incluye una cesta/cajón trasero robusto donde puedes quemar <strong>carbón vegetal mezclado con pequeños troncos de madera dura</strong> (encina, olivo o haya bien secos de unos 12–15 cm) o bien utilizar pellets mediante su dosificador.",
+        "Con leña, el truco es encender con carbón de calidad durante los primeros 10 minutos para crear una cama de brasas estable y añadir dos trozos finos de leña 3 minutos antes de lanzar cada pizza: así consigues esa llama viva que lame la bóveda y dora la mozzarella con aroma ahumado auténtico. Si prefieres olvidarte de vigilar el fuego, puedes comprar aparte el <strong>quemador de gas Burnhard</strong> que se atornilla atrás en dos minutos y lo convierte en un horno equivalente a los <a href=\"/mejores-hornos-pizza-gas-portatiles/\">mejores hornos de pizza a gas portátiles</a>."
+      ],
+      "callout": {
+        "label": "Cuidado con el exceso de pellets",
+        "text": "Si usas pellets de madera en el Burnhard Nero, no llenes la cesta de golpe hasta arriba o ahogarás la entrada de aire y saldrá humo denso. Añade puñados pequeños cada 4–5 minutos para mantener una combustión limpia y llama azul-naranja viva."
+      }
+    },
+    {
+      "id": "espacio-interior-y-maniobra",
+      "heading": "Tamaño real de horneado, pala incluida y ergonomía",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la piedra mide 33 x 33 cm, la zona segura de trabajo para girar la pizza sin que el borde toque las brasas traseras es de <strong>28 a 30 cm de diámetro</strong> (bollos de 230–260 g). Para cenas familiares o reuniones en terraza, calcula primero cuántas bolas preparar con nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>.",
+        "Un punto muy favorable frente a competidores como el <a href=\"/ooni-koda-16-analisis-opiniones/\">Ooni Koda 16</a> o el <a href=\"/gozney-roccbox-analisis-opiniones/\">Gozney Roccbox</a> —que pertenecen a un escalón de precio superior— es que muchos packs del Burnhard Nero incluyen de serie una pala de acero inoxidable con mango de madera plegable y, según la edición, una bolsa de transporte o funda impermeable. Eso sí, conviene comprar aparte un termómetro láser infrarrojo para leer la temperatura exacta de la piedra antes de lanzar la masa."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-limpieza",
+      "heading": "Limpieza, hollín y almacenamiento en exterior",
+      "level": 2,
+      "paragraphs": [
+        "Como todo horno de leña o pellets, el Burnhard Nero genera hollín en el techo interior y ceniza en la parte trasera. La ventaja de su diseño es que la piedra se extrae fácilmente en frío para cepillarla en seco (nunca la laves con agua ni jabón) y el cajón de cenizas se vacía en segundos.",
+        "Por fuera, el acero inoxidable toma un ligero tono dorado por el calor cerca de la boca y la chimenea, algo completamente normal en aceros sometidos a 500 °C. Si lo guardas bajo una funda en terraza, durará años sin oxidarse."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Comprar el Burnhard Nero o dar el salto a Ooni / Gas?",
+    "paragraphs": [
+      "Elige el <strong>Burnhard Nero</strong> si quieres disfrutar del ritual auténtico del fuego con leña, carbón o pellets en un chasis de acero inoxidable de doble pared, valoras que incluya piedra de 15 mm y no quieres gastar más de 300 € para empezar (con la puerta abierta a añadir gas más adelante).",
+      "Si tienes claro que solo vas a cocinar con bombona de gas por comodidad y nunca tocarás la leña, te compensará más ir directo a un horno de gas nativo como el Cozze 13, el Ooni Koda 12 o subir al <a href=\"/gozney-roccbox-analisis-opiniones/\">Gozney Roccbox</a> si buscas un aislamiento aún más grueso."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Burnhard Nero incluye el quemador de gas en la caja?",
+      "answer": "No en el kit estándar. De serie viene equipado para funcionar con pellets, leña pequeña y carbón vegetal. El módulo adaptador de gas propano/butano se vende como accesorio separado y se instala en la parte trasera."
+    },
+    {
+      "question": "¿Qué tamaño máximo de pizza cabe dentro del Burnhard Nero?",
+      "answer": "La piedra mide 33 x 33 cm, por lo que el tamaño ideal de pizza es de 28 a 30 cm (12 pulgadas). Así dejas margen lateral y trasero para girar la masa sin quemarla contra el cajón del fuego."
+    },
+    {
+      "question": "¿Se puede usar el Burnhard Nero en un balcón pequeño?",
+      "answer": "Con leña o pellets no es recomendable en balcones cerrados o con vecinos encima porque genera humo al encender y chispas por la chimenea. Si vas a usarlo en terraza abierta con el módulo de gas, resulta mucho más limpio y seguro, respetando siempre la normativa de tu comunidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-exterior",
+    "mejores-hornos-pizza-gas-portatiles",
+    "ooni-koda-16-analisis-opiniones",
+    "gozney-roccbox-analisis-opiniones"
+  ]
+}

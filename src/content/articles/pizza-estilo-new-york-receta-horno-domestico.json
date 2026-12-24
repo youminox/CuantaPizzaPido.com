@@ -1,0 +1,210 @@
+{
+  "id": 44,
+  "slug": "pizza-estilo-new-york-receta-horno-domestico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "piedras-y-aceros-pizza",
+  "title": "Pizza Estilo New York (NY Style): Receta para Horno de Casa",
+  "metaDescription": "Masa con toque de aceite de oliva y malta/azúcar, mozzarella de baja humedad y horneado sobre acero a 250 °C para porciones flexibles.",
+  "primaryKeyword": "receta pizza estilo new york horno casero",
+  "secondaryKeywords": [
+    "receta pizza estilo new york horno casero guia",
+    "receta pizza estilo new york horno casero tabla",
+    "consejos piedras y aceros pizza"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"receta pizza estilo new york horno casero\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Baking Steel Original",
+    "OXO Good Grips 4 Pizza Wheel"
+  ],
+  "specsBadge": {
+    "tempSpec": "Horno doméstico: 250–275 °C durante 6–8 minutos",
+    "sizeSpec": "Bollo: 340–380 g | Diámetro: 36–40 cm (14–16\")",
+    "fuelOrMaterialSpec": "60–63% agua + 2–3% aceite de oliva + 1–1,5% azúcar/malta",
+    "keyAlert": "Usa mozzarella de baja humedad (barra firme) para evitar charcos de suero"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1446,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La <strong>pizza estilo New York</strong> es ideal para el horno doméstico porque se hornea a <strong>250–275 °C durante 6–8 minutos</strong> sobre acero o piedra precalentada. Su fórmula combina 60–63% de agua, harina de fuerza (12,5–13,5% proteína), 2,5% de aceite de oliva y 1,5% de azúcar o malta para dorar la base y lograr porciones finas y doblables.",
+  "products": [
+    {
+      "name": "Baking Steel Original",
+      "badge": "Máxima conductividad a 250 °C",
+      "bestFor": "Lograr una base crujiente de estilo neoyorquino en hornos domésticos limitados a 250–275 °C",
+      "tempSpec": "Acero al carbono A36 de 6 mm de grosor",
+      "sizeSpec": "40 x 35 cm (16\" x 14\")",
+      "fuelOrMaterialSpec": "Acero de alta conductividad térmica (18x superior a la piedra)",
+      "priceRange": "95–125 €",
+      "keySpecs": [
+        "Transfiere calor hasta 18 veces más rápido que la cerámica",
+        "Acabado precurado listo para usar",
+        "Irrompible frente a choques térmicos o caídas"
+      ],
+      "pros": [
+        "Dora la base de la NY Style en 6 minutos sin secar el queso.",
+        "Recupera temperatura entre pizza y pizza en solo 5 minutos."
+      ],
+      "cons": [
+        "Pesa alrededor de 7–8 kg, por lo que conviene dejarlo fijo en la rejilla."
+      ],
+      "analysis": "A diferencia de la napolitana, la NY Style brilla sobre un <strong>Baking Steel</strong> en el horno de casa: el acero compensa que tu horno solo llegue a 250 °C inyectando calor inmediato al fondo de la masa para que la punta de la porción no cuelgue blanda (sin <em>flop</em>). Puedes compararlo con otras planchas en nuestra guía de <a href=\"/mejores-aceros-para-pizza-baking-steel/\">mejores aceros para pizza</a>.",
+      "queryES": "Baking Steel plancha acero pizza horno",
+      "queryUS": "Baking Steel Original 16x14"
+    },
+    {
+      "name": "OXO Good Grips 4 Pizza Wheel",
+      "badge": "Corte limpio en porciones grandes",
+      "bestFor": "Dividir pizzas NY de 36–40 cm en 6 u 8 triángulos sin arrastrar el queso",
+      "tempSpec": "Hoja de acero inoxidable de 10 cm (4\")",
+      "sizeSpec": "Diámetro de rueda de 10 cm con protector de pulgar",
+      "fuelOrMaterialSpec": "Acero inoxidable y mango antideslizante",
+      "priceRange": "16–22 €",
+      "keySpecs": [
+        "Rueda grande de 4 pulgadas que atraviesa bordes crujientes de una pasada",
+        "Protector integrado para los dedos",
+        "Apta para lavavajillas"
+      ],
+      "pros": [
+        "No desplaza el pepperoni ni el queso fundido al cortar.",
+        "Mango cómodo incluso al aplicar presión sobre bases muy tostadas."
+      ],
+      "cons": [
+        "Ocupa más espacio en el cajón que un cortapizzas pequeño."
+      ],
+      "analysis": "Una rueda pequeña de 6 cm suele atascarse en el borde tostado de una pizza neoyorquina y arrastra la mozzarella caliente. El diámetro de 10 cm de la <strong>OXO Good Grips 4\"</strong> corta de un solo trazo limpio.",
+      "queryES": "OXO Good Grips cortador pizza 10 cm",
+      "queryUS": "OXO Good Grips 4 Inch Pizza Wheel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-ny-style-funciona-en-casa",
+      "heading": "Por qué la pizza estilo New York es la reina del horno doméstico",
+      "level": 2,
+      "paragraphs": [
+        "Intentar replicar una pizza napolitana en un horno eléctrico convencional de 250 °C suele terminar en frustración: tras 10 minutos, el borde queda pálido y duro como una galleta. En cambio, las pizzerías clásicas de Nueva York hornean en hornos de solera a 280–315 °C durante 6 a 8 minutos, una franja térmica que un horno doméstico sí puede igualar con la ayuda de un acero para pizza o una buena piedra refractaria.",
+        "El secreto está en la formulación de la masa. Al añadir <strong>aceite de oliva</strong> (para mantener la miga tierna durante una cocción más larga) y <strong>azúcar o malta diastásica</strong> (para acelerar la caramelización de Maillard a menor temperatura), la corteza adquiere ese color dorado uniforme y el equilibrio justo entre base crujiente y flexibilidad para doblar la porción por la mitad."
+      ]
+    },
+    {
+      "id": "formula-panadera-ny-style",
+      "heading": "Fórmula exacta en porcentajes panaderos (2 pizzas de 36 cm)",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los bollos de 250 g de la napolitana, una pizza NY mediana-grande para horno casero (36–38 cm, limitada por el tamaño de tu bandeja o acero) necesita bollos de <strong>350 gramos</strong>. Si quieres escalar la receta para una reunión de amigos, calcula las cantidades exactas en nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>.",
+        "La receta equilibrada para 2 bollos de 350 g usa: <strong>418 g de harina de fuerza</strong> (100%, idealmente 12,5–13,5% de proteína), <strong>259 g de agua fría</strong> (62%), <strong>10,5 g de aceite de oliva virgen extra</strong> (2,5%), <strong>9 g de sal fina</strong> (2,2%), <strong>6 g de azúcar blanco o miel</strong> (1,5%) y <strong>1,5 g de levadura seca instantánea</strong> (0,35%) o 4,5 g de levadura fresca."
+      ],
+      "table": {
+        "caption": "Tabla de ingredientes y tiempos para masa estilo New York (24–48 h en frío)",
+        "headers": [
+          "Ingrediente / Parámetro",
+          "Porcentaje panadero",
+          "Cantidad para 2 bollos (350 g)",
+          "Función técnica en el horno de casa"
+        ],
+        "rows": [
+          [
+            "Harina de fuerza (12,5–13,5% prot.)",
+            "100%",
+            "418 g",
+            "Aporta masticabilidad firme y soporta estirado fino sin romperse."
+          ],
+          [
+            "Agua (15–18 °C)",
+            "62%",
+            "259 g",
+            "Hidratación media-baja: fácil de manejar y base sin humedad."
+          ],
+          [
+            "Sal fina",
+            "2,2%",
+            "9 g",
+            "Sabor y refuerzo de la red de gluten en fermentación fría."
+          ],
+          [
+            "Aceite de oliva virgen extra",
+            "2,5%",
+            "10,5 g",
+            "Evita que la masa se seque durante 7 minutos a 250 °C."
+          ],
+          [
+            "Azúcar / Malta diastásica",
+            "1,5% (0,5% si es malta)",
+            "6 g (o 2 g malta)",
+            "Garantiza dorado intenso sin subir de 275 °C."
+          ],
+          [
+            "Levadura seca instantánea",
+            "0,35%",
+            "1,5 g",
+            "Fermentación lenta en nevera (4 °C) de 24 a 72 horas."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "amasado-fermentacion-en-frio",
+      "heading": "Amasado, fermentación en frío y estirado fino",
+      "level": 2,
+      "paragraphs": [
+        "Disuelve la levadura y el azúcar en el agua, añade la harina y mezcla hasta integrar. Incorpora la sal y amasa durante 5 minutos; solo entonces agrega el aceite de oliva poco a poco hasta que la masa quede lisa y no se pegue a la encimera. Deja reposar el bloque 20 minutos, divide en 2 bollos tensos de 350 g, úntalos con una gota de aceite y guárdalos en recipientes herméticos en la nevera entre <strong>24 y 48 horas a 4 °C</strong>.",
+        "El día del horneado, saca los bollos de la nevera <strong>90 minutos antes</strong> para que atemperen a 20–22 °C. Estira sobre harina común o semolina fina empezando por aplastar el centro y dejando un borde muy estrecho (apenas 1 cm, mucho menor que en la napolitana). Levanta la masa sobre los nudillos y deja que la gravedad la estire hasta alcanzar los 36–38 cm de diámetro, buscando un centro fino de 2–3 mm."
+      ],
+      "callout": {
+        "label": "Truco de pizzería neoyorquina: salsa fría y especiada",
+        "text": "En la NY Style la salsa de tomate triturado lleva ajo rallado, orégano seco, una pizca de albahaca, sal y un hilo de aceite de oliva, pero NO se cocina antes en sartén. Así conserva su frescura y no se reduce en exceso durante los 7 minutos de horno."
+      }
+    },
+    {
+      "id": "queso-mozzarella-baja-humedad",
+      "heading": "El secreto del queso y el pepperoni: cero charcos de agua",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al hacer pizza estilo New York en casa es usar bolas de mozzarella fresca en suero. Al hornearse durante 7 minutos, la mozzarella fresca libera tanta agua que empapa la salsa y ablanda la base. En Nueva York se utiliza <strong>mozzarella de baja humedad (low-moisture, whole milk)</strong>, un queso firme en bloque que se ralla grueso justo antes de hornear.",
+        "Si en tu supermercado no encuentras mozzarella en bloque de baja humedad, puedes mezclar un 70% de mozzarella rallada firme (sin exceso de antiaglomerantes) con un 30% de provolone suave o gouda tierno rallado, más un toque de parmesano o pecorino rallado fino sobre la salsa antes de poner la mozzarella."
+      ],
+      "bullets": [
+        "<strong>Proporción equilibrada:</strong> 110–130 g de tomate triturado + 140–160 g de mozzarella rallada para una pizza de 36 cm.",
+        "<strong>Acabado con pepperoni:</strong> corta rodajas de 2 mm de pepperoni curado (o chorizo tipo salami fino) y colócalas encima del queso para que sus bordes se rizen y tuesten."
+      ]
+    },
+    {
+      "id": "horneado-acero-vs-piedra",
+      "heading": "Cómo configurar tu horno eléctrico (acero vs piedra refractaria)",
+      "level": 2,
+      "paragraphs": [
+        "Coloca tu <a href=\"/mejores-piedras-refractarias-pizza-cordierita/\">piedra refractaria de cordierita</a> o tu acero en el segundo estante empezando por arriba (a unos 15–18 cm del grill superior). Precalienta el horno al máximo real (250–275 °C, calor arriba y abajo sin ventilador si tienes acero, o con aire si tu horno distribuye mejor así) durante <strong>45 minutos completos</strong>.",
+        "Desliza la pizza sobre el acero o piedra con una pala ligeramente enharinada. Hornea 4 minutos a máxima potencia y, si tu horno no pasa de 250 °C, enciende el <strong>grill superior los últimos 2–3 minutos</strong> para dorar los bordes y burbujear la mozzarella. Si usas piedra de cordierita (como la <a href=\"/unicook-piedra-cordierita-38x30-analisis/\">Unicook 38x30</a> o la <a href=\"/hans-grill-piedra-pizza-pala-analisis/\">Hans Grill</a>), espera 10–15 minutos entre pizza y pizza para que recupere calor; con acero de 6 mm bastan 5 minutos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar harina normal de todo uso (W 150) para pizza estilo New York?",
+      "answer": "No es recomendable. Una harina floja de repostería se rompe al estirarla fina hasta 36–38 cm y pierde elasticidad tras 24 horas en nevera. Busca harina de fuerza con al menos un 12% o 13% de proteína en la tabla nutricional."
+    },
+    {
+      "question": "¿Qué hago si no encuentro malta diastásica en polvo?",
+      "answer": "Sustitúyela sin problema por un 1,5% de azúcar blanco, azúcar moreno o miel sobre el peso de la harina (unos 6 g para 418 g de harina). Cumplirá la misma función de aportar color dorado a 250 °C."
+    },
+    {
+      "question": "¿Se puede congelar la masa de pizza NY Style?",
+      "answer": "Sí, funciona muy bien. Tras el boleado y 2 horas en nevera, congela cada bollo untado en aceite dentro de una bolsa hermética hasta 2 meses. Descongela en nevera 24 horas antes de usar y atempera 90 minutos fuera antes de estirar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-piedras-refractarias-pizza-cordierita",
+    "mejores-aceros-para-pizza-baking-steel",
+    "unicook-piedra-cordierita-38x30-analisis",
+    "hans-grill-piedra-pizza-pala-analisis"
+  ]
+}

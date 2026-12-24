@@ -1,0 +1,229 @@
+{
+  "id": 141,
+  "slug": "gozney-arc-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hornos-pizza-exterior",
+  "title": "Gozney Arc (14 Pulgadas): Análisis y Diferencias vs XL",
+  "metaDescription": "Análisis detallado del Gozney Arc compacto de 14 pulgadas: espacio interior real, retención de piedra y cuándo elegirlo frente al Roccbox o Arc XL.",
+  "primaryKeyword": "gozney arc 14 analisis",
+  "secondaryKeywords": [
+    "gozney arc 14 analisis amazon",
+    "gozney arc 14 analisis espana",
+    "gozney arc opiniones",
+    "gozney roccbox"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar \"gozney arc 14 analisis\" con análisis técnico real en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Gozney Arc",
+    "Gozney Roccbox",
+    "Gozney Arc XL"
+  ],
+  "specsBadge": {
+    "tempSpec": "Hasta 500 °C (950 °F) · Quemador lateral envolvente",
+    "sizeSpec": "Pizzas de hasta 35 cm (14 pulgadas) · Piedra de 20 mm",
+    "fuelOrMaterialSpec": "Gas propano/butano · Piedra de cordierita extraíble",
+    "keyAlert": "La boca mide 36 cm; cómodo para 32–34 cm, justo para 36 cm exactos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "8 min de lectura",
+  "wordCount": 1631,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El <strong>Gozney Arc (14 pulgadas)</strong> traslada el quemador lateral de llama amarilla del Dome a un formato compacto de terraza con piedra de cordierita de 20 mm y termómetro digital integrado. Permite hornear pizzas napolitanas de hasta 35 cm en 60–90 segundos con una recuperación térmica excelente; frente al <strong>Gozney Roccbox</strong> ofrece mucha más amplitud interior y piedra reemplazable, mientras que frente al <strong>Gozney Arc XL</strong> ahorra espacio y peso si no necesitas hacer pizzas de 40 cm.",
+  "comparisonTable": {
+    "caption": "Gozney Arc (14\") frente a Gozney Roccbox y Gozney Arc XL (16\")",
+    "headers": [
+      "Modelo",
+      "Tamaño máx. pizza",
+      "Tipo de quemador",
+      "Grosor de piedra",
+      "Peso",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Gozney Arc (14\")",
+        "Hasta 35 cm (14\")",
+        "Lateral curvo (llama envolvente)",
+        "20 mm (extraíble)",
+        "21,5 kg",
+        "699–749 €"
+      ],
+      [
+        "Gozney Roccbox",
+        "Hasta 30 cm (12\")",
+        "Trasero directo",
+        "19 mm (fija)",
+        "20 kg",
+        "449–499 €"
+      ],
+      [
+        "Gozney Arc XL (16\")",
+        "Hasta 40 cm (16\")",
+        "Lateral curvo (llama envolvente)",
+        "20 mm (extraíble)",
+        "26,5 kg",
+        "799–849 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gozney Arc",
+      "badge": "Modelo analizado · Compacto 14 pulgadas",
+      "bestFor": "Quienes buscan la experiencia y llama lateral de Gozney en terrazas medianas para pizzas de 30–34 cm",
+      "tempSpec": "Hasta 500 °C (950 °F) con termómetro digital frontal",
+      "sizeSpec": "Pizzas de 14 pulgadas (35 cm) · Boca de 36 cm",
+      "fuelOrMaterialSpec": "Gas · Piedra de cordierita de 20 mm reemplazable",
+      "priceRange": "699–749 €",
+      "keySpecs": [
+        "Quemador lateral con efecto llama rodante igual que un horno de leña",
+        "Piedra de cordierita de 20 mm de grosor con gran inercia térmica",
+        "Termómetro digital integrado en el marco frontal (lectura bajo la piedra)",
+        "Carcasa compacta más fácil de mover que el Arc XL"
+      ],
+      "pros": [
+        "La llama lateral calienta la cúpula de forma muy uniforme y evita quemar un lado antes que otro.",
+        "La piedra de 20 mm recupera temperatura rápido entre pizzas seguidas.",
+        "La piedra se puede extraer si algún día se parte o quieres cambiarla."
+      ],
+      "cons": [
+        "Pesa 21,5 kg: es transportable, pero no un horno ligero de camping.",
+        "Solo funciona con gas (no admite leña como el Dome o el Karu)."
+      ],
+      "analysis": "El <strong>Gozney Arc</strong> de 14 pulgadas ocupa un hueco muy inteligente en el mercado: es mucho más espacioso y cómodo para girar con palín que un horno de 12 pulgadas como el Roccbox, pero no ocupa ni pesa tanto como los monstruos de 16 pulgadas. Su quemador lateral libera todo el fondo de la piedra y genera una llama amarilla envolvente que lame el techo de la cúpula, cocinando el cornicione de manera muy homogénea.",
+      "queryES": "Gozney Arc 14 horno pizza gas",
+      "queryUS": "Gozney Arc 14 Inch Gas Pizza Oven"
+    },
+    {
+      "name": "Gozney Roccbox",
+      "badge": "Alternativa más portátil y económica",
+      "bestFor": "Campings, balcones pequeños o presupuestos por debajo de 500 €",
+      "tempSpec": "Hasta 500 °C con termómetro analógico lateral",
+      "sizeSpec": "Pizzas de 12 pulgadas (30 cm)",
+      "fuelOrMaterialSpec": "Gas (y leña opcional con quemador aparte) · Carcasa de silicona",
+      "priceRange": "449–499 €",
+      "keySpecs": [
+        "Funda exterior de silicona segura al tacto",
+        "Patas plegables y correa de transporte incluida",
+        "Quemador trasero muy potente para su tamaño"
+      ],
+      "pros": [
+        "Unos 250 € más barato que el Arc.",
+        "Más fácil de guardar en el maletero del coche o en un trastero pequeño."
+      ],
+      "cons": [
+        "La boca más estrecha y el quemador trasero dejan menos margen para girar pizzas grandes.",
+        "La piedra viene sellada dentro del cuerpo y no es reemplazable por el usuario."
+      ],
+      "analysis": "Si dudas entre ambos, nuestro <a href=\"/gozney-roccbox-analisis-opiniones/\">análisis del Gozney Roccbox</a> detalla por qué sigue siendo el rey de la portabilidad pura. Sin embargo, en cuanto pruebas la amplitud visual y el quemador lateral del Arc de 14 pulgadas en casa, girar una pizza de 33 cm resulta notablemente más relajado.",
+      "queryES": "Gozney Roccbox horno pizza",
+      "queryUS": "Gozney Roccbox Portable Pizza Oven"
+    },
+    {
+      "name": "Gozney Arc XL",
+      "badge": "Hermano mayor de 16 pulgadas",
+      "bestFor": "Anfitriones que hacen pizzas New York de 38–40 cm o cocinan para grupos grandes",
+      "tempSpec": "Hasta 500 °C",
+      "sizeSpec": "Pizzas de 16 pulgadas (40 cm)",
+      "fuelOrMaterialSpec": "Gas · Piedra de 20 mm extraíble",
+      "priceRange": "799–849 €",
+      "keySpecs": [
+        "Misma tecnología de quemador lateral y termómetro digital que el Arc",
+        "Cámara amplia que permite asar en sartenes de hierro grandes",
+        "Espacio holgado para palines de giro en pizzas de 35 cm"
+      ],
+      "pros": [
+        "Solo cuesta unos 100 € más que el Arc estándar y da acceso a formato familiar de 40 cm.",
+        "Manipular una pizza de 32–34 cm dentro del XL es comodísimo."
+      ],
+      "cons": [
+        "Pesa 26,5 kg y exige una mesa exterior robusta y profunda."
+      ],
+      "analysis": "La diferencia de precio entre el Arc y el <strong>Gozney Arc XL</strong> suele rondar los 100 €. Si tienes una terraza amplia donde el horno va a quedarse fijo sobre una mesa, el XL te da margen extra para pizzas New York de 40 cm y sartenes grandes; si tienes una mesa más justa o quieres moverlo con cierta frecuencia, el Arc de 14 pulgadas es más racional. También puedes compararlo con el <a href=\"/ooni-koda-16-analisis-opiniones/\">análisis del Ooni Koda 16</a>.",
+      "queryES": "Gozney Arc XL horno pizza",
+      "queryUS": "Gozney Arc XL 16 Inch Pizza Oven"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quemador-lateral-y-piedra-20mm",
+      "heading": "El secreto del Gozney Arc: quemador lateral y piedra de 20 mm",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de hornos portátiles de gas colocan el quemador en la parte trasera o en forma de L. El Gozney Arc sitúa un quemador lateral curvo que proyecta una llama amarilla suave hacia arriba y cruza la cúpula hasta el lado opuesto. Eso tiene dos efectos prácticos inmediatos: ves exactamente dónde está el fuego mientras giras la pizza y evitas tener que empujar la masa hacia el fondo oscuro.",
+        "Debajo de esa llama hay una piedra de cordierita de 20 mm de grosor. Es prácticamente el doble de gruesa que las piedras de 10–12 mm de muchos hornos económicos. Aunque tarda unos 25–30 minutos en alcanzar los 430–450 °C en el centro, una vez cargada de calor soporta tandas de 6 o 7 pizzas seguidas con apenas 3 minutos de recuperación entre cada una."
+      ],
+      "callout": {
+        "label": "Interpreta bien el termómetro digital",
+        "text": "La pantalla digital del marco frontal mide la temperatura debajo de la piedra, no en la superficie superior. Cuando marque 400 °C, es probable que la cara superior expuesta a la llama esté ya a 440–450 °C. Un termómetro infrarrojo de mano sigue siendo útil en las primeras sesiones."
+      }
+    },
+    {
+      "id": "espacio-interior-14-pulgadas",
+      "heading": "Espacio interior real: ¿cuánto mide una pizza cómoda en el Arc 14?",
+      "level": 2,
+      "paragraphs": [
+        "Aunque se anuncia como horno de 14 pulgadas (35,5 cm), la boca útil mide alrededor de 36 cm y la llama ocupa uno de los laterales de la cámara. En la práctica, el punto dulce del Gozney Arc son pizzas de 30 a 33 cm (unos 250–280 gramos de masa): tienes margen para lanzar sin rozar el marco y espacio de sobra para girar con el palín sin acercar el borde al quemador.",
+        "Si intentas meter una pizza de 35–36 cm exactos, tendrás que girarla cada 15 segundos para que el lateral junto al quemador no se arrebate. Por eso, si tu objetivo principal son pizzas familiares de 38–40 cm estilo New York, conviene dar el salto al Arc XL o mirar nuestra guía de <a href=\"/mejores-hornos-pizza-gas-portatiles/\">mejores hornos de pizza de gas portátiles</a>."
+      ],
+      "bullets": [
+        "<strong>Napolitana de 30–32 cm (450 °C):</strong> 75–90 segundos con dos o tres giros suaves.",
+        "<strong>New York de 33–34 cm (370 °C):</strong> baja la llama al mínimo tras lanzar y hornea en 3,5–4 minutos para lograr base crujiente.",
+        "<strong>Asados en sartén de hierro:</strong> admite sartenes tipo skillet de hasta 25–26 cm de diámetro."
+      ]
+    },
+    {
+      "id": "diferencias-practicas-arc-vs-xl",
+      "heading": "Gozney Arc vs Arc XL: cuándo elegir cada uno",
+      "level": 2,
+      "paragraphs": [
+        "Esta es la duda número uno de cualquier comprador de Gozney. Ambos comparten estética cerámica minimalista, termómetro digital frontal, piedra extraíble de 20 mm y quemador lateral. La diferencia real está en el tamaño, el peso y el consumo.",
+        "El Arc (14\") pesa 21,5 kg y mide unos 48 cm de ancho, por lo que cabe en mesas auxiliares estándar de balcón o terraza y consume algo menos de gas al calentar una cámara más recogida. El Arc XL (16\") sube a 26,5 kg y 53 cm de ancho. Si cocinas normalmente para 2 a 6 personas haciendo pizzas individuales de 30 cm, el Arc de 14 pulgadas es más ágil y proporcional; si sueles hacer fiestas de 10 o más invitados, el XL te dará un respiro en cada giro. Puedes ver otras alternativas de jardín en <a href=\"/mejores-hornos-pizza-exterior/\">mejores hornos de pizza exterior</a> y en la sección <a href=\"/hornos-pizza-exterior/\">hornos de pizza exterior</a>."
+      ]
+    },
+    {
+      "id": "instalacion-gas-y-mesa",
+      "heading": "Instalación de gas, mesa recomendada y consumo",
+      "level": 2,
+      "paragraphs": [
+        "Recuerda que el Gozney Arc funciona exclusivamente con gas (propano o butano con el regulador adecuado según país) y no incluye opción de leña. La base alcanza temperaturas moderadas gracias a sus patas con aislamiento, pero requiere una mesa estable capaz de soportar más de 25 kg sin balancearse al manipular la pala.",
+        "Antes de organizar una tanda grande, calcula cuántos bollos de 260–280 g necesitas en la <a href=\"/calculadora/\">calculadora de pizzas</a> para no quedarte corto de masa ni de gas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: veredicto sobre el Gozney Arc (14 pulgadas)",
+    "paragraphs": [
+      "El <strong>Gozney Arc</strong> es probablemente el horno de gas compacto más refinado del mercado si buscas acabados de gama alta, llama lateral realista y una piedra de 20 mm que no pierde fuerza tras la tercera pizza. Es la evolución natural para quien siente que los hornos de 12 pulgadas se le quedan pequeños pero no quiere un horno enorme de casi 30 kg.",
+      "Solo te recomendaría mirar otra opción en dos casos: si necesitas máxima portabilidad y gastar menos de 500 € (elige el <strong>Roccbox</strong>), o si tienes sitio fijo en el jardín y quieres hacer pizzas de 40 cm (paga la diferencia hacia el <strong>Arc XL</strong> o el Ooni Koda 16)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Gozney Arc sirve también para leña o pellets?",
+      "answer": "No. Tanto el Gozney Arc como el Arc XL están diseñados exclusivamente para funcionar con gas (propano o butano mediante regulador). Si buscas combustible mixto gas/leña en Gozney tendrías que ir al Dome o añadir el accesorio de leña en el Roccbox."
+    },
+    {
+      "question": "¿Qué tamaño de pala necesito para el Gozney Arc de 14 pulgadas?",
+      "answer": "La pala ideal para lanzar en el Gozney Arc es una pala perforada de 12 a 13 pulgadas (30 a 33 cm de ancho), acompañada de un palín de giro redondo de 17–20 cm para rotar la pizza dentro de la cámara sin rozar el quemador."
+    },
+    {
+      "question": "¿Se puede dejar el Gozney Arc a la intemperie todo el año?",
+      "answer": "Aunque su carcasa de acero pintado resiste bien el exterior, la lluvia directa y la humedad pueden afectar a la electrónica del termómetro digital y a la piedra de cordierita. Es imprescindible usar su funda impermeable oficial o guardarlo bajo techo cuando esté frío."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-exterior",
+    "mejores-hornos-pizza-gas-portatiles",
+    "ooni-koda-16-analisis-opiniones",
+    "gozney-roccbox-analisis-opiniones"
+  ]
+}

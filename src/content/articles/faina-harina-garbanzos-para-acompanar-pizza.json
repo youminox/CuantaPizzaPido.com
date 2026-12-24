@@ -1,0 +1,201 @@
+{
+  "id": 152,
+  "slug": "faina-harina-garbanzos-para-acompanar-pizza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bandejas-y-moldes-pizza",
+  "title": "Fainá de Harina de Garbanzos: El Acompañamiento Clásico",
+  "metaDescription": "Proporción 1:3 de harina y agua, hidratación de 2 horas y molde bien caliente con aceite para servir sobre la pizza de mozzarella.",
+  "primaryKeyword": "faina de garbanzos receta proporciones horno",
+  "secondaryKeywords": [
+    "faina de garbanzos receta proporciones horno guia",
+    "faina de garbanzos receta proporciones horno tabla",
+    "consejos bandejas y moldes pizza"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"faina de garbanzos receta proporciones horno\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Lodge P14P3",
+    "De Buyer Acero Azul"
+  ],
+  "specsBadge": {
+    "tempSpec": "250 °C (precalentado con aceite)",
+    "sizeSpec": "Molde 30–35 cm · Grosor 4–6 mm",
+    "fuelOrMaterialSpec": "Proporción 1:3 (harina garbanzos : agua)",
+    "keyAlert": "Hidratar la mezcla 2–4 horas y quitar la espuma garantiza un interior cremoso y bordes crujientes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1166,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La proporción exacta para hacer <strong>fainá de harina de garbanzos</strong> en horno casero es <strong>1 parte de harina por 3 de agua</strong> en peso (250 g de harina y 750 ml de agua), con 60 ml de aceite de oliva, 8 g de sal y reposo de 2–4 horas antes de hornear a 250 °C.",
+  "products": [
+    {
+      "name": "Lodge P14P3",
+      "badge": "Máxima inercia térmica en hierro fundido",
+      "bestFor": "Conseguir una base de fainá ultracrujiente y dorada sin que se pegue al molde",
+      "tempSpec": "Apta hasta 500 °C",
+      "sizeSpec": "35,5 cm (14 pulgadas)",
+      "fuelOrMaterialSpec": "Hierro fundido precurado con asas",
+      "priceRange": "48–62 €",
+      "keySpecs": [
+        "Retención térmica extrema para sellar el aceite al instante",
+        "Superficie precurada con aceite vegetal",
+        "Sirve tanto para fainá como para pizzas de sartén y pan"
+      ],
+      "pros": [
+        "El borde sale tostado y crujiente como en pizzería rioplatense.",
+        "Dura toda la vida y mejora con cada uso."
+      ],
+      "cons": [
+        "Pesa cerca de 4 kg."
+      ],
+      "analysis": "La plancha de hierro fundido <strong>Lodge P14P3</strong> retiene tanto calor al precalentarse que, al verter la mezcla líquida de garbanzo sobre el aceite humeante, forma inmediatamente una costra crujiente sin pegarse.",
+      "queryES": "Lodge P14P3 hierro fundido pizza",
+      "queryUS": "Lodge 14 Inch Cast Iron Baking Pan P14P3"
+    },
+    {
+      "name": "De Buyer Acero Azul",
+      "badge": "Ligera y tradicional para fainá",
+      "bestFor": "Hornear fainá fina genovesa o porteña en horno doméstico con calentamiento rápido",
+      "tempSpec": "Acero al carbono azulado",
+      "sizeSpec": "30–32 cm de diámetro",
+      "fuelOrMaterialSpec": "Chapa de acero azul (sin teflón)",
+      "priceRange": "22–34 €",
+      "keySpecs": [
+        "Borde inclinado clásico de pizzería",
+        "Transmisión térmica muy rápida",
+        "Muy ligera y fácil de maniobrar"
+      ],
+      "pros": [
+        "Pesa mucho menos que el hierro fundido.",
+        "Alcanza alta temperatura en pocos minutos."
+      ],
+      "cons": [
+        "Requiere secarla bien tras el uso para evitar óxido."
+      ],
+      "analysis": "La bandeja <strong>De Buyer Acero Azul</strong> es prácticamente idéntica a las pizzeras metálicas usadas en Génova, Buenos Aires y Montevideo para hornear fainá y fugazza. Su borde bajo permite cortar las porciones con comodidad.",
+      "queryES": "De Buyer bandeja acero azul 32 cm",
+      "queryUS": "De Buyer Blue Steel Pizza Pan"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-proporciones-faina-segun-molde",
+      "heading": "Proporciones exactas 1:3 según el diámetro de tu molde",
+      "level": 2,
+      "paragraphs": [
+        "La fainá —heredera directa de la <em>farinata</em> ligur y compañera inseparable de la pizza de mozzarella en Argentina y Uruguay— solo lleva cuatro ingredientes: harina de garbanzos, agua, aceite y sal. Sin embargo, el éxito depende del espesor líquido en el molde: si echas demasiada mezcla queda pastosa; si pones muy poca se seca como una galleta.",
+        "La regla de oro es mantener la proporción <strong>1:3 en peso</strong> (harina : agua) y ajustar el volumen al diámetro de tu bandeja para lograr unos 4–6 mm de grosor antes de hornear."
+      ],
+      "table": {
+        "caption": "Cantidades exactas de fainá según el tamaño del molde (grosor óptimo 5 mm)",
+        "headers": [
+          "Diámetro del molde",
+          "Harina de garbanzos",
+          "Agua (proporción 1:3)",
+          "Aceite (mezcla + molde)",
+          "Sal fina",
+          "Porciones"
+        ],
+        "rows": [
+          [
+            "26–28 cm (pequeño)",
+            "160 g",
+            "480 ml",
+            "25 ml + 20 ml",
+            "5 g",
+            "4–6 triángulos"
+          ],
+          [
+            "30–32 cm (estándar)",
+            "220 g",
+            "660 ml",
+            "30 ml + 25 ml",
+            "7 g",
+            "6–8 triángulos"
+          ],
+          [
+            "35–36 cm (familiar)",
+            "280 g",
+            "840 ml",
+            "40 ml + 30 ml",
+            "9 g",
+            "8–10 triángulos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hidratacion-y-espumado-sin-grumos",
+      "heading": "Hidratación de 2 a 4 horas: el paso que elimina el sabor crudo",
+      "level": 2,
+      "paragraphs": [
+        "Si mezclas harina de garbanzos con agua y la metes al horno al instante, el almidón no termina de hidratarse y la fainá tendrá un regusto terroso. Tamiza la harina sobre un bol, ve añadiendo el agua a temperatura ambiente poco a poco mientras bates con varillas para evitar grumos, y deja reposar la preparación tapada entre <strong>2 y 4 horas</strong> (incluso hasta 8 horas en nevera).",
+        "Durante ese reposo subirá a la superficie una espuma blanca ligera procedente de las proteínas de la legumbre. Retírala con una espumadera o cuchara antes de añadir la sal y el aceite: ese gesto marca la diferencia entre una superficie limpia y dorada o una costra irregular."
+      ],
+      "bullets": [
+        "Tamizar la harina evita los grumos persistentes al batir.",
+        "Añade la sal y la mitad del aceite justo después de retirar la espuma.",
+        "Remueve suavemente el fondo del bol antes de volcar al molde, ya que la harina tiende a decantar."
+      ]
+    },
+    {
+      "id": "molde-precalentado-y-horneado-a-250-grados",
+      "heading": "El secreto del molde hirviendo y qué bandeja elegir",
+      "level": 2,
+      "paragraphs": [
+        "La fainá nunca se mete en un molde frío. Coloca la otra mitad del aceite en tu molde metálico o de hierro fundido y mételo en el horno precalentado a <strong>250 °C</strong> (calor arriba y abajo, en la parte baja del horno) durante 8–10 minutos hasta que el aceite esté bien caliente sin llegar a humear en exceso.",
+        "Saca el molde con cuidado, vierte la mezcla líquida despacio desde un borde para que el aceite flote parcialmente hacia las orillas y hornea entre <strong>18 y 24 minutos</strong> hasta que los bordes estén bien tostados y el centro firme pero cremoso. Puedes elegir el recipiente ideal revisando nuestras <a href=\"/mejores-bandejas-para-pizza-horno/\">mejores bandejas para pizza de horno</a>, o probar moldes más profundos de la guía de <a href=\"/mejores-moldes-pizza-detroit-chicago/\">mejores moldes para pizza Detroit y Chicago</a> como el <a href=\"/lloydpans-molde-pizza-detroit-10x14-analisis/\">Lloydpans 10x14</a> o el <a href=\"/chicago-metallic-deep-dish-14-analisis/\">Chicago Metallic Deep Dish 14</a> para versiones más altas y esponjosas."
+      ],
+      "callout": {
+        "label": "Pimienta negra recién molida",
+        "text": "En la tradición genovesa y rioplatense, la fainá se espolvorea generosamente con pimienta negra molida justo al salir del horno (o a mitad de cocción) para potenciar su aroma tostado."
+      }
+    },
+    {
+      "id": "como-servir-faina-a-caballo-sobre-pizza",
+      "heading": "Cómo servirla «a caballo» sobre la pizza de mozzarella",
+      "level": 2,
+      "paragraphs": [
+        "El ritual clásico consiste en pedir o hornear una pizza de mozzarella tradicional y colocar encima una porción triangular de fainá caliente (a esto se le llama servirla «a caballo»). El contraste entre la base crujiente de la fainá, su interior suave de garbanzo, el queso fundido y la acidez del tomate crea una combinación adictiva.",
+        "También funciona como entrante sin gluten apto para invitados celíacos (siempre que la harina de garbanzos tenga certificación sin contaminación cruzada y uses un molde limpio aparte). Descubre más ideas de moldes y técnicas en nuestro hub de <a href=\"/bandejas-y-moldes-pizza/\">bandejas y moldes de pizza</a>."
+      ]
+    },
+    {
+      "id": "planificacion-para-cenas-con-pizza-y-faina",
+      "heading": "Cuánta fainá preparar cuando también hay pizza en la mesa",
+      "level": 2,
+      "paragraphs": [
+        "Como la fainá es rica en proteína y fibra de garbanzo, sacia bastante más que una porción equivalente de harina de trigo. En una cena con pizza, calcula <strong>1 o 2 triángulos de fainá por persona</strong> (una pizzera de 32 cm suele rendir para 4–6 comensales como acompañamiento).",
+        "Si vas a combinar pizzas y fainá para un grupo grande, ajusta primero la cantidad total de pizzas que necesitas con nuestra <a href=\"/calculadora/\">calculadora de pizzas</a> y reduce aproximadamente un 15 % el volumen de pizza si la fainá va a estar presente desde el primer momento."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se me pega la fainá al molde?",
+      "answer": "Casi siempre ocurre por dos motivos: el molde no estaba lo bastante caliente al verter la mezcla o usaste muy poco aceite en la base. Precalentar el molde con aceite a 250 °C durante 8–10 minutos sella la capa inferior al contacto y permite desmoldar limpio."
+    },
+    {
+      "question": "¿Puedo hacer fainá sin esperar las 2 horas de hidratación?",
+      "answer": "En un apuro puedes dejarla reposar 30 minutos, pero la textura quedará algo más granulosa y con sabor más marcado a garbanzo crudo. Si tienes prisa, bate muy bien con agua templada y no te saltes el desespumado."
+    },
+    {
+      "question": "¿Se puede recalentar la fainá que sobra al día siguiente?",
+      "answer": "Sí, y queda estupenda. Caliéntala 4–5 minutos en sartén seca, freidora de aire o sobre una bandeja en el horno a 200 °C para que recupere el crujiente de los bordes; evita el microondas porque la ablanda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bandejas-para-pizza-horno",
+    "mejores-moldes-pizza-detroit-chicago",
+    "lloydpans-molde-pizza-detroit-10x14-analisis",
+    "chicago-metallic-deep-dish-14-analisis"
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": 93,
+  "slug": "pizza-carbonara-autentica-guanciale-vs-nata",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hornos-pizza-electricos",
+  "title": "Pizza Carbonara Auténtica: Crema de Huevo Pasteurizada vs Nata",
+  "metaDescription": "Cómo lograr la crema sedosa de pecorino y yema al salir del horno sin que el huevo se cuaje como tortilla a 400 °C.",
+  "primaryKeyword": "pizza carbonara autentica guanciale pecorino receta",
+  "secondaryKeywords": [
+    "pizza carbonara autentica guanciale pecorino receta guia",
+    "pizza carbonara autentica guanciale pecorino receta tabla",
+    "consejos hornos pizza electricos"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"pizza carbonara autentica guanciale pecorino receta\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Ariete 909",
+    "Ooni Dual Platform Scales"
+  ],
+  "specsBadge": {
+    "tempSpec": "Horno a 400–450 °C · Crema añadida fuera",
+    "sizeSpec": "Bola de 250 g (30–32 cm) · 3 yemas por pizza",
+    "fuelOrMaterialSpec": "Guanciale curado, Pecorino Romano DOP y yema",
+    "keyAlert": "Nunca hornees la crema de huevo cruda a 400 °C o se convertirá en tortilla"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1147,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La <strong>pizza carbonara auténtica</strong> prescinde de la nata: se hornea primero la base con mozzarella fior di latte y guanciale dorado (o crudo en láminas finas), y al salir del horno se extiende una <strong>crema emulsionada de yemas pasteurizadas, Pecorino Romano DOP y pimienta negra</strong> que se atempera a 65 °C con el calor residual.",
+  "products": [
+    {
+      "name": "Ariete 909",
+      "badge": "Ideal para pizza blanca en casa",
+      "bestFor": "Hornear bases blancas con mozzarella y guanciale crujiente en 4 minutos dentro de la cocina",
+      "tempSpec": "400 °C en 10 minutos",
+      "sizeSpec": "Piedra antiadherente de 32 cm",
+      "fuelOrMaterialSpec": "Eléctrico 1200 W · 5 niveles de temperatura",
+      "priceRange": "89–110 €",
+      "keySpecs": [
+        "Piedra antiadherente fácil de limpiar tras grasas del guanciale",
+        "Termostato de 5 posiciones",
+        "Incluye 2 palas de madera"
+      ],
+      "pros": [
+        "Permite dorar la base blanca en 4 minutos sin resecar la mozzarella.",
+        "La grasa que suelta el guanciale se limpia fácilmente en frío."
+      ],
+      "cons": [
+        "Carece de temporizador acústico integrado."
+      ],
+      "analysis": "En pizzas blancas ricas en grasa como la carbonara, mantener la piedra limpia es clave. El <a href=\"/ariete-909-horno-pizza-analisis/\">Ariete 909</a> destaca por su superficie antiadherente que evita que las gotas de grasa o queso se incrusten para siempre.",
+      "queryES": "Ariete 909 horno pizza",
+      "queryUS": "Ariete 909 Pizza Oven"
+    },
+    {
+      "name": "Ooni Dual Platform Scales",
+      "badge": "Precisión de pizzería",
+      "bestFor": "Pesar con exactitud gramos de yema, Pecorino, pimienta, levadura y harina",
+      "tempSpec": "Precisión de 0,1 g en plataforma pequeña",
+      "sizeSpec": "Doble plataforma acero inoxidable",
+      "fuelOrMaterialSpec": "Acero cepillado · Pilas AAA",
+      "priceRange": "49–65 €",
+      "keySpecs": [
+        "Plataforma grande hasta 10 kg (harina y agua)",
+        "Plataforma micro hasta 200 g con 0,1 g de precisión",
+        "Pantalla LCD retroiluminada dual"
+      ],
+      "pros": [
+        "Exactitud total para equilibrar la proporción yema/Pecorino y la sal de la masa.",
+        "Muy fácil de limpiar tras manipular ingredientes grasos."
+      ],
+      "cons": [
+        "Más cara que una báscula de cocina convencional."
+      ],
+      "analysis": "La emulsión carbonara falla casi siempre por exceso de queso respecto a las yemas o por pasarse de sal. Con la <strong>Ooni Dual Platform Scales</strong> mides tanto los 250 g de cada bola como los 5 g de pimienta recién molida sin cambiar de báscula.",
+      "queryES": "Ooni Dual Platform Scales bascula",
+      "queryUS": "Ooni Dual Platform Digital Scales"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-nata-en-carbonara",
+      "heading": "Por qué la carbonara auténtica no lleva nata ni cebolla",
+      "level": 2,
+      "paragraphs": [
+        "En la tradición romana, la salsa carbonara nace de una emulsión técnica entre tres elementos: <strong>yema de huevo, queso Pecorino Romano DOP curado y la grasa fundida del guanciale</strong>, ligada con un toque de agua templada y abundante pimienta negra tostada. Añadir nata líquida es un atajo comercial que enmascara el sabor intenso del queso de oveja y vuelve la pizza pesada.",
+        "En una pizza, la nata sometida a 400 °C hierve, se separa en suero acuoso y deja la parte central de la masa empapada y blanda. En cambio, una crema de yema bien estabilizada aporta brillo satinado, textura untuosa y un contraste limpio con la base crujiente."
+      ]
+    },
+    {
+      "id": "problema-termico-huevo-400c",
+      "heading": "El reto térmico: cómo evitar que el huevo cuaje como tortilla",
+      "level": 2,
+      "paragraphs": [
+        "La yema de huevo empieza a coagular alrededor de los <strong>65–70 °C</strong>. Si extiendes huevo batido sobre la masa cruda y la metes en un horno eléctrico de sobremesa a 400 °C durante 3 o 4 minutos, el huevo se cocinará por completo formando una capa granulosa y seca.",
+        "La solución profesional consiste en dividir el proceso en dos fases: hornear la pizza blanca con mozzarella escurrida y guanciale, y añadir la crema templada justo al sacarla sobre la tabla de corte. El calor que desprende el queso fundido (~75 °C en superficie) pasteuriza y espesa ligeramente la crema sin cortarla."
+      ],
+      "table": {
+        "caption": "Comparativa de métodos para hacer pizza carbonara en casa",
+        "headers": [
+          "Método",
+          "Textura final",
+          "Seguridad alimentaria",
+          "Valoración gastronómica"
+        ],
+        "rows": [
+          [
+            "Huevo crudo directo al horno",
+            "Seco / tortilla cuajada",
+            "Alta (supera 85 °C)",
+            "Baja: pierde cremosidad"
+          ],
+          [
+            "Base con nata líquida y bacon",
+            "Aguada y pesada",
+            "Alta",
+            "Media-baja (no es carbonara)"
+          ],
+          [
+            "Crema de yema al baño María (63 °C) tras hornear",
+            "Sedosa, brillante y estable",
+            "Alta (pasteurizada)",
+            "Excelente (nivel pizzería romana)"
+          ],
+          [
+            "Yema cruda en crudo al salir (sin pasteurizar)",
+            "Sedosa",
+            "Requiere huevo muy fresco",
+            "Alta, pero no apta para grupos sensibles"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "receta-crema-pasteurizada",
+      "heading": "Receta paso a paso de la crema de Pecorino pasteurizada (para 2 pizzas)",
+      "level": 2,
+      "paragraphs": [
+        "Para cubrir dos pizzas de 30 cm necesitarás <strong>4 yemas de huevo L</strong>, 60 g de Pecorino Romano DOP rallado muy fino (puedes mezclar 40 g de Pecorino y 20 g de Parmigiano Reggiano si buscas menos salinidad), 2 cucharadas de agua templada o grasa líquida del guanciale y 1 cucharadita de pimienta negra recién molida.",
+        "Bate todos los ingredientes en un bol metálico hasta obtener una pasta densa. Coloca el bol sobre un cazo con agua hirviendo suave (sin que el fondo toque el agua) y remueve sin parar con varillas durante 2–3 minutos hasta que espese y alcance unos <strong>63–65 °C</strong>. Retira del vapor y reserva en una manga pastelera o biberón de cocina."
+      ],
+      "callout": {
+        "label": "No te pases de 68 °C al baño María",
+        "text": "Si ves que la crema empieza a agarrarse a las paredes del bol, retíralo del fuego al instante y añade una cucharadita de agua fría mientras bates enérgicamente para frenar la coagulación."
+      }
+    },
+    {
+      "id": "horneado-guanciale-y-mozzarella",
+      "heading": "Preparación del guanciale, mozzarella y horneado perfecto",
+      "level": 2,
+      "paragraphs": [
+        "Corta <strong>80–100 g de guanciale</strong> por pizza en tiras o dados pequeños (lardons). Tienes dos opciones: saltearlo previamente 3 minutos en sartén fría a fuego medio para desglasar parte de su grasa y que quede crujiente antes de hornear, o colocar láminas muy finas en crudo sobre la mozzarella si tu horno alcanza los 430–450 °C.",
+        "Escurre la mozzarella fior di latte en un colador durante al menos 2 horas en la nevera para que no suelte agua. Hornea la base estirada con la mozzarella y el guanciale; si buscas un equipo fiable en casa, consulta nuestra guía de <a href=\"/mejores-hornos-pizza-electricos-casa/\">mejores hornos de pizza eléctricos para casa</a> o compara gamas en <a href=\"/mejores-hornos-pizza-sobremesa-calidad-precio/\">hornos de sobremesa calidad-precio</a>."
+      ]
+    },
+    {
+      "id": "montaje-final-y-raciones",
+      "heading": "Montaje al salir del horno y cálculo de pizzas por cena",
+      "level": 2,
+      "paragraphs": [
+        "En cuanto saques la pizza del horno eléctrico (también puedes inspirarte en el <a href=\"/g3-ferrari-delizia-g10006-analisis/\">G3 Ferrari Delizia G10006</a>), colócala sobre una tabla de madera, dibuja espirales generosas con la crema de Pecorino y yema tibia, añade un golpe extra de pimienta negra recién molida y sirve de inmediato.",
+        "Como la carbonara es una pizza saciante por su perfil graso y proteico, suele equilibrarse muy bien en cenas compartidas alternándola con una Margherita clásica. Ajusta el número exacto de bolas de masa para tus invitados con nuestra <a href=\"/calculadora/\">calculadora de pizzas</a> y explora más trucos en la sección de <a href=\"/hornos-pizza-electricos/\">hornos de pizza eléctricos</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar panceta curada o bacon si no encuentro guanciale?",
+      "answer": "La panceta curada italiana sin ahumar es el sustituto más cercano. Evita el bacon ahumado comercial porque su sabor a humo tapa por completo el matiz dulce de la yema y el Pecorino."
+    },
+    {
+      "question": "¿Se puede preparar la crema carbonara con antelación?",
+      "answer": "Sí, una vez pasteurizada al baño María aguanta hasta 24 horas en nevera en un biberón cerrado. Sácala 20 minutos antes de hornear para que pierda el frío excesivo."
+    },
+    {
+      "question": "¿Qué porcentaje de hidratación de masa funciona mejor para una pizza blanca?",
+      "answer": "Entre un 62 % y un 65 % de hidratación funciona ideal en hornos eléctricos de 400–450 °C, logrando un borde aireado y una base firme que soporta bien la crema."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-electricos-casa",
+    "mejores-hornos-pizza-sobremesa-calidad-precio",
+    "g3-ferrari-delizia-g10006-analisis",
+    "ariete-909-horno-pizza-analisis"
+  ]
+}

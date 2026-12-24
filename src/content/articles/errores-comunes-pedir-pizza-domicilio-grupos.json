@@ -1,0 +1,204 @@
+{
+  "id": 245,
+  "slug": "errores-comunes-pedir-pizza-domicilio-grupos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eventos-y-servicio-pizza",
+  "title": "7 Errores Caros al Pedir Pizza a Domicilio para Grupos",
+  "metaDescription": "Cupones trampa 2×1 sobre tarifa inflada, recargos ocultos por ingrediente, horas pico de viernes y cómo ahorrar usando nuestra calculadora.",
+  "primaryKeyword": "errores al pedir pizza a domicilio para grupos",
+  "secondaryKeywords": [
+    "errores al pedir pizza a domicilio para grupos guia",
+    "errores al pedir pizza a domicilio para grupos tabla",
+    "consejos eventos y servicio pizza"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"errores al pedir pizza a domicilio para grupos\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Tabla Bambú Ranurada",
+    "Winco BGPZ-18"
+  ],
+  "specsBadge": {
+    "tempSpec": "Hora crítica: viernes y sábados de 20:30 a 22:15",
+    "sizeSpec": "Error típico: pedir demasiadas medianas en vez de familiares",
+    "fuelOrMaterialSpec": "Ahorro medio evitando trampas: 20–35 % de la cuenta",
+    "keyAlert": "Los 2×1 suelen aplicar sobre carta inflada, no sobre oferta web"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1275,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mayor error al pedir pizza para grupos es caer en <strong>ofertas 2×1 sobre precio de carta inflado</strong>, pedir pizzas medianas en vez de familiares (pagando más por menos cm²), encargar justo a las 21:00 un viernes sin reserva y multiplicar ingredientes extra en apps de delivery. Calcular antes y agrupar sabores ahorra hasta un 30 %.",
+  "products": [
+    {
+      "name": "Tabla Bambú Ranurada",
+      "badge": "Reparto justo de porciones",
+      "bestFor": "Dividir pizzas familiares o artesanales que llegan sin cortar o mal cortadas del reparto",
+      "tempSpec": "Resistente a pizzas recién llegadas",
+      "sizeSpec": "35–40 cm de diámetro",
+      "fuelOrMaterialSpec": "Bambú natural con surcos guía para 8 porciones",
+      "priceRange": "18–26 €",
+      "keySpecs": [
+        "Guías grabadas para cortar porciones idénticas al instante",
+        "Asa cómoda para pasar por la mesa entre invitados",
+        "Evita cortar dentro de la caja de cartón empapada"
+      ],
+      "pros": [
+        "Asegura que todos coman la misma cantidad sin trozos diminutos ni gigantes.",
+        "Mejora la presentación frente a dejar cartones abiertos por todo el salón."
+      ],
+      "cons": [
+        "Requiere lavado a mano con agua tibia y secado al aire."
+      ],
+      "analysis": "Muchas pizzerías artesanales entregan la pizza entera o mal pre-cortada para que no pierda calor ni empape el cartón. Tener una <strong>tabla de bambú ranurada</strong> en casa te permite sacar la pizza de la caja nada más llegar y dividirla en 8 triángulos perfectos en diez segundos.",
+      "queryES": "tabla pizza bambu ranurada 35 cm",
+      "queryUS": "grooved bamboo pizza cutting board"
+    },
+    {
+      "name": "Winco BGPZ-18",
+      "badge": "Mantiene caliente el pedido",
+      "bestFor": "Recoger el pedido tú mismo en coche para ahorrar gastos de envío y comisiones de app",
+      "tempSpec": "Aislamiento térmico multicapa con cierre de velcro",
+      "sizeSpec": "Capacidad para 3–4 cajas grandes de hasta 45 cm",
+      "fuelOrMaterialSpec": "Nylon balístico resistente con ventilación de vapor",
+      "priceRange": "25–36 €",
+      "keySpecs": [
+        "Espacio interior amplio para cajas de 18 pulgadas (45 cm)",
+        "Orificios de salida de vapor para que la masa no quede chiclosa",
+        "Asas reforzadas para transportar varias pizzas niveladas"
+      ],
+      "pros": [
+        "Ahorra entre 6 y 15 € en recargos de plataforma si recoges en local.",
+        "La pizza llega ardiendo a casa aunque el trayecto sea de 15 minutos."
+      ],
+      "cons": [
+        "Es voluminosa si solo pides pizza una vez cada varios meses."
+      ],
+      "analysis": "En pedidos de grupo (5 o más pizzas), recoger en local suele tener descuentos mucho mejores que el envío a domicilio por app. Con una bolsa profesional como la <strong>Winco BGPZ-18</strong> transportas hasta 4 cajas familiares en horizontal sin que pierdan temperatura ni se aplasten.",
+      "queryES": "bolsa termica pizza 45 cm profesional",
+      "queryUS": "Winco BGPZ-18 insulated pizza bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "trampa-2x1-y-apps",
+      "heading": "1. Caer en el 2×1 sobre tarifa inflada y las comisiones de las apps",
+      "level": 2,
+      "paragraphs": [
+        "El clásico gancho «2×1 en todas las pizzas» suele aplicarse sobre el <strong>precio oficial de carta</strong> (a menudo 24–28 € por pizza), cuando en la propia web de la pizzería o recogiendo en tienda la misma pizza cuesta 12–14 € sin cupón. Al final pagas prácticamente lo mismo creyendo que has encontrado una ganga.",
+        "El segundo sobrecoste silencioso está en las aplicaciones de reparto externas: muchas pizzerías suben el precio de cada pizza entre un <strong>15 % y un 25 %</strong> dentro de la app respecto a su web propia, y además la app suma tarifa de servicio y envío. En un pedido de 8 pizzas, pedir directamente por la web del restaurante o por teléfono ahorra fácilmente 20–30 €."
+      ]
+    },
+    {
+      "id": "pedir-medianas-en-vez-de-familiares",
+      "heading": "2. Pedir muchas medianas en lugar de familiares (el error del área)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un grupo discute los sabores, es habitual acabar pidiendo 8 pizzas medianas para que cada uno tenga la suya. Es la forma más cara de comprar masa: una pizza mediana de 30 cm tiene 707 cm² de superficie, mientras que una familiar de 40 cm tiene <strong>1.257 cm²</strong> (un 78 % más de comida) por solo un 25–35 % más de dinero.",
+        "Si hay desacuerdo de sabores, pide familiares «mitad y mitad» en lugar de bajar de tamaño. Antes de hacer clic en pagar, introduce el número exacto de adultos y niños en nuestra <a href=\"/calculadora/\">calculadora de pizzas</a> para saber exactamente cuántas familiares necesitas."
+      ]
+    },
+    {
+      "id": "tabla-errores-y-soluciones",
+      "heading": "Resumen de los 7 errores y cuánto dinero o tiempo te cuestan",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla recoge los fallos más habituales que vemos en cenas de grupo, cumpleaños y oficinas, junto a la alternativa que funciona de verdad."
+      ],
+      "table": {
+        "caption": "Los 7 errores frecuentes al pedir pizza para grupos y su solución práctica",
+        "headers": [
+          "Error habitual",
+          "Impacto real",
+          "Qué hacer en su lugar"
+        ],
+        "rows": [
+          [
+            "1. Usar 2×1 sobre precio de carta",
+            "Pagas casi el precio normal creyendo ahorrar",
+            "Comparar con menú web o packs familiares de recogida"
+          ],
+          [
+            "2. Pedir por app de terceros",
+            "+15–25 % de sobreprecio + gastos de gestión",
+            "Pedir en la web oficial de la pizzería o recoger en local"
+          ],
+          [
+            "3. Comprar solo pizzas medianas",
+            "Hasta un 30 % menos de pizza por euro gastado",
+            "Pedir tamaño familiar/XL con opción mitad y mitad"
+          ],
+          [
+            "4. Añadir 3–4 ingredientes extra por pizza",
+            "+4 a +8 € por caja en extras minúsculos",
+            "Elegir especialidades cerradas de la carta"
+          ],
+          [
+            "5. Pedir a las 21:00 un viernes sin reserva",
+            "60–90 minutos de espera y pizzas templadas",
+            "Programar el pedido 3–4 horas antes para la hora exacta"
+          ],
+          [
+            "6. Pedir demasiados sabores raros",
+            "Sobran pizzas exóticas mientras faltan clásicas",
+            "Regla 40 % clásicas, 40 % cárnicas, 20 % especiales"
+          ],
+          [
+            "7. Olvidar alérgenos o dietas hasta el final",
+            "Un invitado sin cenar o pedido separado carísimo",
+            "Confirmar intolerancias antes y sumar 1 pizza específica"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "horas-pico-y-programacion",
+      "heading": "3. Pedir en plena hora punta de viernes o sábado sin programar",
+      "level": 2,
+      "paragraphs": [
+        "Entre las <strong>20:45 y las 22:15 de viernes y sábados</strong> (y durante partidos de fútbol importantes), los hornos y repartidores de cualquier pizzería van saturados. Un pedido grande de 6 o más pizzas pasa a la cola detrás de decenas de pedidos pequeños y puede tardar más de una hora.",
+        "La solución no cuesta dinero: casi todas las cadenas y muchas pizzerías locales permiten <strong>programar la entrega</strong> por la tarde para recibirla a las 21:00 en punto. Si además alguien del grupo vive cerca y va a recogerlo con una buena <a href=\"/mejores-bolsas-termicas-transporte-pizza/\">bolsa térmica para pizza</a>, te saltas la espera del repartidor."
+      ],
+      "bullets": [
+        "<strong>Pedidos grandes (+6 cajas):</strong> llama o programa con al menos 3 horas de antelación.",
+        "<strong>Recogida en local:</strong> suele incluir descuentos directos del 20–40 % frente a domicilio.",
+        "<strong>Revisa el pedido al llegar:</strong> comprueba las cajas delante del repartidor antes de que se marche si falta alguna salsa o bebida."
+      ]
+    },
+    {
+      "id": "ingredientes-extra-y-sabores",
+      "heading": "4. Multiplicar ingredientes extra y elegir sabores que nadie pide",
+      "level": 2,
+      "paragraphs": [
+        "Personalizar una pizza base añadiendo cuatro ingredientes extra a 1,80 € cada uno dispara la cuenta muchísimo más que elegir una pizza especialidad de la carta que ya los incluye. Además, en grupos grandes suele pasar lo mismo: todo el mundo vota «una con trufa, anchoas y gorgonzola» en la encuesta del grupo, pero cuando llegan las cajas todos se lanzan primero a por la de jamón y queso o pepperoni.",
+        "Aplica una distribución segura: <strong>40 % clásicas</strong> (Margarita, jamón y queso), <strong>40 % populares con carne</strong> (pepperoni, barbacoa) y <strong>20 % vegetales o especiales</strong>. Si quieres montar un servicio ordenado en casa cuando llegan muchas cajas a la vez, revisa también las ideas de nuestro hub de <a href=\"/eventos-y-servicio-pizza/\">eventos y servicio de pizza</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánta propina o margen conviene dejar al repartidor en pedidos grandes?",
+      "answer": "Cuando un repartidor carga 8 o 10 cajas de pizza y varias botellas de refresco en un solo viaje (especialmente si llueve o no hay ascensor), dejar entre 3 y 5 € de propina es un gesto justo por el volumen transportado."
+    },
+    {
+      "question": "¿Sale más barato hacer pizza casera que pedir a domicilio para 12 personas?",
+      "answer": "Muchísimo más barato. Hacer 10–12 pizzas caseras con harina 00, tomate triturado, mozzarella y albahaca cuesta entre 18 y 28 € en ingredientes totales, frente a los 110–160 € que suele costar pedirlas a domicilio."
+    },
+    {
+      "question": "¿Cómo evitar que las pizzas lleguen frías cuando son muchas cajas?",
+      "answer": "Apila las cajas cerradas una encima de otra al recibirlas (mantienen el calor entre sí), enciende el horno de casa al mínimo (70–80 °C) solo para mantener calientes las que no caben en la mesa y abre únicamente las dos o tres que se estén comiendo en ese momento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-exteriores-hornos-pizza",
+    "mejores-bolsas-termicas-transporte-pizza",
+    "keter-unity-xl-mesa-exterior-horno-pizza",
+    "ooni-pizza-topping-station-analisis"
+  ]
+}

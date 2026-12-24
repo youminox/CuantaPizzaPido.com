@@ -1,0 +1,203 @@
+{
+  "id": 56,
+  "slug": "consumo-electrico-kwh-y-gas-hacer-pizza-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hornos-pizza-electricos",
+  "title": "Consumo Real en kWh y Gas: Horno Eléctrico vs Empotrado",
+  "metaDescription": "Cálculo real de céntimos por sesión de 4 pizzas comparando un horno empotrado de 3000 W, un G3 Ferrari de 1200 W y una bombona de propano.",
+  "primaryKeyword": "cuanta luz gasta un horno de pizza electrico kwh",
+  "secondaryKeywords": [
+    "cuanta luz gasta un horno de pizza electrico kwh guia",
+    "cuanta luz gasta un horno de pizza electrico kwh tabla",
+    "consejos hornos pizza electricos"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"cuanta luz gasta un horno de pizza electrico kwh\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "G3 Ferrari Delizia G10006",
+    "Ooni Volt 12"
+  ],
+  "specsBadge": {
+    "tempSpec": "G3 Ferrari (1200 W): ~0,65 kWh / sesión 4 pizzas",
+    "sizeSpec": "Horno empotrado (3000 W): ~2,7 kWh / sesión 4 pizzas",
+    "fuelOrMaterialSpec": "Coste luz ref. 0,16 €/kWh | Propano ref. 18 €/11 kg",
+    "keyAlert": "Un horno pizzero eléctrico gasta entre un 60 % y un 75 % menos luz que el horno grande"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1326,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una sesión de <strong>4 pizzas caseras</strong> consume alrededor de <strong>0,65 kWh (unos 0,10 €)</strong> en un horno eléctrico de sobremesa de 1200 W como el G3 Ferrari, frente a <strong>2,7 kWh (unos 0,43 €)</strong> en un horno doméstico empotrado de 3000 W con 45 minutos de precalentamiento, y unos <strong>0,32 kg de propano (0,52 €)</strong> en un horno portátil de gas.",
+  "products": [
+    {
+      "name": "G3 Ferrari Delizia G10006",
+      "badge": "Campeón en eficiencia energética",
+      "bestFor": "Hacer pizzas a 400 °C gastando menos electricidad que un secador de pelo",
+      "tempSpec": "400 °C con 1200 W de potencia nominal",
+      "sizeSpec": "Piedra refractaria de 31 cm",
+      "fuelOrMaterialSpec": "Eléctrico 230 V (enchufe doméstico estándar)",
+      "priceRange": "95–119 €",
+      "keySpecs": [
+        "Precalentamiento rápido en apenas 10–12 minutos",
+        "Cámara ultracompacta que no desperdicia energía calentando aire vacío",
+        "Consumo total inferior a 0,7 kWh en una cena de 4 pizzas"
+      ],
+      "pros": [
+        "Consume hasta cuatro veces menos electricidad que un horno empotrado con piedra.",
+        "No salta el diferencial ni satura instalaciones domésticas antiguas."
+      ],
+      "cons": [
+        "Requiere controlar la apertura de la tapa entre pizzas para no perder calor."
+      ],
+      "analysis": "Gracias a su cámara diminuta pegada a la piedra de 31 cm, el <strong>G3 Ferrari Delizia G10006</strong> solo necesita 1200 W y 10 minutos de precalentamiento para alcanzar 400 °C. Frente a calentar 70 litros de aire de un horno convencional durante una hora, el ahorro en factura eléctrica es inmediato.",
+      "queryES": "G3 Ferrari Delizia G10006",
+      "queryUS": "G3 Ferrari Delizia Pizza Oven"
+    },
+    {
+      "name": "Ooni Volt 12",
+      "badge": "450 °C eléctricos con aislamiento",
+      "bestFor": "Hornear pizza napolitana en interior a 450 °C con alta eficiencia térmica",
+      "tempSpec": "450 °C con 1600 W",
+      "sizeSpec": "Piedra de cordierita de 33 cm",
+      "fuelOrMaterialSpec": "Eléctrico aislado de doble resistencia (1600 W)",
+      "priceRange": "799–899 €",
+      "keySpecs": [
+        "Chasis térmico aislado que reduce los ciclos de encendido del termostato",
+        "Precalentamiento a 450 °C en 20 minutos",
+        "Selector de balance entre resistencia superior e inferior"
+      ],
+      "pros": [
+        "Mantiene la temperatura estable en tandas largas sin disparar el consumo.",
+        "Apto para interior y exterior cubierto."
+      ],
+      "cons": [
+        "Inversión inicial alta, pensada para aficionados muy frecuentes."
+      ],
+      "analysis": "Aunque el <strong>Ooni Volt 12</strong> declara 1600 W, su chasis aislado retiene muy bien el calor dentro de la cámara: una vez alcanza los 450 °C en 20 minutos, el termostato modula las resistencias y el consumo real en una sesión de 4 pizzas se sitúa en torno a 1,1 kWh (~0,18 €).",
+      "queryES": "Ooni Volt 12 horno pizza electrico",
+      "queryUS": "Ooni Volt 12 Electric Pizza Oven"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-el-tiempo-de-precalentamiento",
+      "heading": "Por qué la potencia en vatios (W) engaña al calcular la factura",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente mira la etiqueta de 1200 W o 1600 W de un horno de pizza y asume que gasta muchísimo más que una tostadora, o lo compara mal con un horno empotrado. En realidad, el consumo eléctrico se mide en <strong>kilovatios-hora (kWh)</strong>: potencia multiplicada por el tiempo real que la resistencia está encendida.",
+        "Un horno doméstico empotrado tiene entre 65 y 75 litros de volumen y una resistencia de 2800 a 3200 W. Si metes una piedra refractaria o un acero baking steel dentro, necesitas <strong>45 minutos de precalentamiento</strong> al máximo antes de hornear la primera pizza, más otros 25–30 minutos para cocer 4 pizzas de una en una. Un horno de pizza de sobremesa calienta un espacio diez veces menor y está listo en 10 a 20 minutos."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-consumo-4-pizzas",
+      "heading": "Tabla comparativa: consumo y coste real por sesión de 4 pizzas",
+      "level": 2,
+      "paragraphs": [
+        "Para calcular esta tabla hemos tomado como referencia una cena estándar de 4 pizzas individuales (30 cm) usando una tarifa eléctrica media en España de <strong>0,16 €/kWh</strong> y una bombona de propano de 11 kg a <strong>18 €</strong> (equivalente a ~1,64 €/kg). Si vives en Latinoamérica o tienes tarifa nocturna, simplemente multiplica los kWh por tu precio local."
+      ],
+      "table": {
+        "caption": "Gasto real de energía y céntimos por tanda de 4 pizzas caseras",
+        "headers": [
+          "Equipo de cocción",
+          "Precalentamiento + cocción",
+          "Consumo real estimado",
+          "Coste sesión (4 pizzas)",
+          "Coste por pizza"
+        ],
+        "rows": [
+          [
+            "Horno eléctrico sobremesa 1200 W (G3 Ferrari)",
+            "12 min precalent. + 20 min (4 × 5 min)",
+            "~0,65 kWh",
+            "0,10 €",
+            "0,025 €"
+          ],
+          [
+            "Horno eléctrico 450 °C aislado 1600 W (Ooni Volt)",
+            "20 min precalent. + 10 min (4 × 2,5 min)",
+            "~1,10 kWh",
+            "0,18 €",
+            "0,045 €"
+          ],
+          [
+            "Horno empotrado cocina 3000 W + piedra",
+            "45 min precalent. + 28 min (4 × 7 min)",
+            "~2,70 kWh",
+            "0,43 €",
+            "0,108 €"
+          ],
+          [
+            "Horno gas propano portátil ~8 kW (Ooni / Cozze)",
+            "20 min precalent. + 10 min (4 × 2,5 min)",
+            "~0,32 kg propano",
+            "0,52 €",
+            "0,130 €"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "calculo-paso-a-paso-electricidad-y-propano",
+      "heading": "Cómo calcular el gasto exacto con tu propia tarifa de luz o gas",
+      "level": 2,
+      "paragraphs": [
+        "Ten en cuenta que ningún horno mantiene sus resistencias al 100 % durante toda la hora: en cuanto la cámara alcanza la temperatura objetivo, el termostato corta y vuelve a conectar en ciclos (factor de carga aproximado del 65–75 % tras el precalentamiento).",
+        "En el caso del <strong>gas propano</strong>, un quemador de 8 kW a máxima potencia consume aproximadamente 580–620 gramos de gas por hora. Una sesión rápida de 30 minutos totales (20 de calentamiento y 10 de horneado) consume alrededor de 0,30–0,35 kg, lo que significa que una sola bombona de 11 kg te da para unas <strong>30 a 35 sesiones familiares de pizza</strong> (más de 120 pizzas)."
+      ],
+      "callout": {
+        "label": "El coste energético es mínimo frente a los ingredientes",
+        "text": "Incluso en el horno empotrado menos eficiente, gastarás menos de 0,50 € en electricidad para hacer 4 pizzas enteras. La diferencia real en tu bolsillo no está en la luz, sino en hornear en casa frente a pedir a domicilio (donde 4 pizzas cuestan 45–60 €)."
+      }
+    },
+    {
+      "id": "trucos-para-ahorrar-energia-en-cada-tanda",
+      "heading": "4 hábitos para reducir todavía más el consumo en cada sesión",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el gasto por pizza sea de pocos céntimos, optimizar el ritmo de trabajo evita pérdidas tontas de calor y acorta la cena:"
+      ],
+      "bullets": [
+        "<strong>Estira y prepara antes de alcanzar el pico térmico:</strong> no tengas el horno esperando vacío 20 minutos a 400 °C mientras cortas ingredientes o buscas la sémola.",
+        "<strong>Hornea de forma continua sin pausas largas:</strong> cada vez que abres la puerta del horno empotrado pierdes entre 40 y 60 °C de golpe; mete las pizzas seguidas o de dos en dos si usas dos piedras.",
+        "<strong>Aprovecha el calor residual:</strong> si usas el horno de cocina grande, apágalo 3 minutos antes de sacar la última pizza: la piedra refractaria conserva calor suficiente para terminar la cocción.",
+        "<strong>Calcula los bollos exactos antes de empezar:</strong> así no precalientas de más ni haces masa sobrante. Usa nuestra <a href=\"/calculadora/\">calculadora de pizzas</a> para clavar la cantidad según tus invitados."
+      ]
+    },
+    {
+      "id": "amortizacion-horno-pizza-vs-domestico",
+      "heading": "El verdadero motivo para elegir un horno eléctrico específico",
+      "level": 2,
+      "paragraphs": [
+        "Si haces pizza cada semana, un horno eléctrico de sobremesa ahorra unos 2 kWh por sesión frente al horno empotrado, lo que supone apenas 15–20 € al año en electricidad. Por lo tanto, no se compra solo para ahorrar luz, sino para pasar de 250 °C a 400–450 °C reales, cocer en 2–4 minutos y no calentar toda la cocina en verano.",
+        "Si quieres comparar modelos eficientes que se enchufan en cualquier toma doméstica sin obras, revisa nuestra selección de <a href=\"/mejores-hornos-pizza-electricos-casa/\">mejores hornos de pizza eléctricos para casa</a>, los <a href=\"/mejores-hornos-pizza-sobremesa-calidad-precio/\">mejores hornos de sobremesa calidad-precio</a>, o nuestros análisis del <a href=\"/g3-ferrari-delizia-g10006-analisis/\">G3 Ferrari Delizia G10006</a> y el <a href=\"/ariete-909-horno-pizza-analisis/\">Ariete 909</a> dentro de la categoría de <a href=\"/hornos-pizza-electricos/\">hornos de pizza eléctricos</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un horno de pizza eléctrico de 1200 W o 1600 W hace saltar el automático de casa?",
+      "answer": "No en condiciones normales. Un horno de 1200 W consume unos 5,2 amperios y uno de 1600 W unos 7 amperios, muy por debajo de los 16 A que soporta un enchufe estándar de cocina en España o Europa (y similar a un microondas o hervidor). Solo evita conectarlo a la misma regleta que un horno grande o lavavajillas funcionando a la vez."
+    },
+    {
+      "question": "¿Cuántas pizzas salen con una bombona de propano de 11 kg?",
+      "answer": "En un horno portátil de 7 a 8 kW, una bombona de propano de 11 kg rinde entre 120 y 140 pizzas, repartidas en unas 30–35 sesiones de 4 pizzas cada una (incluyendo los 20 minutos de precalentamiento de cada jornada)."
+    },
+    {
+      "question": "¿Qué gasta menos electricidad: un horno empotrado o una freidora de aire?",
+      "answer": "La freidora de aire gasta muchísimo menos para 1 o 2 pizzas individuales porque calienta una cubeta pequeña de 5 litros durante 8 minutos (~0,20 kWh en total), mientras que el horno empotrado requiere 45 minutos previos de calentamiento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-electricos-casa",
+    "mejores-hornos-pizza-sobremesa-calidad-precio",
+    "g3-ferrari-delizia-g10006-analisis",
+    "ariete-909-horno-pizza-analisis"
+  ]
+}

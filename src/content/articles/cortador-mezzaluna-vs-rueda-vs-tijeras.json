@@ -1,0 +1,233 @@
+{
+  "id": 238,
+  "slug": "cortador-mezzaluna-vs-rueda-vs-tijeras",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "utensilios-masa-y-corte",
+  "title": "Mezzaluna vs Rueda OXO vs Tijeras Scizza: ¿Qué Corta Mejor?",
+  "metaDescription": "Enfrentamos los tres sistemas de corte de pizza en masas finas napolitanas, bordes altos y estilo Detroit para saber cuál rinde más en fiestas.",
+  "primaryKeyword": "mezzaluna vs rueda cortador vs tijeras pizza",
+  "secondaryKeywords": [
+    "mezzaluna vs rueda cortador vs tijeras pizza amazon",
+    "mezzaluna vs rueda cortador vs tijeras pizza espana",
+    "checkered chef mezzaluna opiniones",
+    "oxo good grips 4 pizza wheel"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) para posicionar \"mezzaluna vs rueda cortador vs tijeras pizza\" con análisis técnico real en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Checkered Chef Mezzaluna",
+    "OXO Good Grips 4 Pizza Wheel",
+    "Dreamfarm Scizza"
+  ],
+  "specsBadge": {
+    "tempSpec": "Aptos para lavavajillas (acero inox / nylon)",
+    "sizeSpec": "35 cm (Mezzaluna) · 10 cm disco (OXO) · 12 cm hoja (Scizza)",
+    "fuelOrMaterialSpec": "Acero inoxidable de alto filo + mangos ergonómicos",
+    "keyAlert": "Nunca uses una mezzaluna o rueda de acero directamente sobre bandejas antiadherentes; usa tijeras Scizza o tabla de madera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1412,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No existe un único cortador perfecto para todas las pizzas: la <strong>mezzaluna (Checkered Chef)</strong> gana en velocidad y simetría cuando sirves muchas pizzas sobre tabla de madera; la <strong>rueda de 4 pulgadas (OXO Good Grips)</strong> es la mejor opción versátil y compacta para bordes altos sin arrastrar el queso; y las <strong>tijeras (Dreamfarm Scizza)</strong> son imbatibles para pizza napolitana blanda o bandejas antiadherentes porque no aplastan el borde aireado ni rayan los moldes.",
+  "comparisonTable": {
+    "caption": "Duelo técnico: Mezzaluna Checkered Chef vs Rueda OXO 4\" vs Tijeras Dreamfarm Scizza",
+    "headers": [
+      "Sistema / Modelo",
+      "Velocidad de corte",
+      "Respeta borde napolitano",
+      "Seguro en bandejas",
+      "Espacio en cajón",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Checkered Chef Mezzaluna",
+        "Máxima (1 golpe)",
+        "Bueno",
+        "No (requiere tabla)",
+        "Grande (35 cm)",
+        "20–26 €"
+      ],
+      [
+        "OXO Good Grips 4\" Wheel",
+        "Alta (pasada firme)",
+        "Muy bueno (rueda 10 cm)",
+        "No (raya metal)",
+        "Muy compacto",
+        "16–22 €"
+      ],
+      [
+        "Dreamfarm Scizza",
+        "Media (por tijeretazo)",
+        "Excelente (cero aplastado)",
+        "Sí (base nylon 205 °C)",
+        "Medio",
+        "28–36 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Checkered Chef Mezzaluna",
+      "badge": "Ganadora en fiestas y cortes rectos",
+      "bestFor": "Cortar 6, 8 o 10 pizzas seguidas en porciones simétricas sobre tabla de madera",
+      "tempSpec": "Acero inoxidable apto para lavavajillas",
+      "sizeSpec": "Hoja curva de 35,5 cm (14 pulgadas)",
+      "fuelOrMaterialSpec": "Acero inoxidable con funda protectora de filo",
+      "priceRange": "20–26 €",
+      "keySpecs": [
+        "Cuchilla balancín de 35 cm que cruza una pizza entera de un solo movimiento",
+        "Mango ancho superior para presionar con ambas manos con fuerza vertical",
+        "No arrastra la mozzarella ni los toppings porque no gira ni desliza lateralmente",
+        "Incluye funda de plástico rígido para guardarla sin peligro"
+      ],
+      "pros": [
+        "Corta una pizza en 8 porciones iguales en menos de 4 segundos.",
+        "Las líneas salen perfectamente rectas, ideal para pizza estilo New York o romana.",
+        "Al cortar por presión vertical, deja los ingredientes exactamente en su sitio."
+      ],
+      "cons": [
+        "Necesita una tabla de madera o bambú grande (al menos 35–40 cm).",
+        "Ocupa bastante sitio en el cajón y requiere cuidado al lavar por su filo ancho."
+      ],
+      "analysis": "La <strong>Checkered Chef Mezzaluna</strong> es el arma secreta de las pizzerías cuando hay cola de invitados esperando. A diferencia de una rueda pequeña que empuja el queso derretido delante del disco, la hoja curva de 35 cm se apoya en el centro y corta por balanceo de extremo a extremo. Si organizas noches de pizza frecuentes para 6 o más personas, es la herramienta más satisfactoria.",
+      "queryES": "Checkered Chef cortador pizza mezzaluna",
+      "queryUS": "Checkered Chef Pizza Cutter Rocker"
+    },
+    {
+      "name": "OXO Good Grips 4\" Pizza Wheel",
+      "badge": "Mejor rueda todo-terreno",
+      "bestFor": "Uso diario en casa, bordes gruesos estilo Detroit o pizzas con mucho queso sin ocupar espacio",
+      "tempSpec": "Apta para lavavajillas",
+      "sizeSpec": "Disco grande de 10 cm (4 pulgadas)",
+      "fuelOrMaterialSpec": "Acero inoxidable + mango antideslizante + protector de pulgar",
+      "priceRange": "16–22 €",
+      "keySpecs": [
+        "Rueda sobredimensionada de 4 pulgadas que supera bordes altos sin atascarse",
+        "Protector integrado para mantener los dedos lejos de la hoja y del queso hirviendo",
+        "Mango ergonómico blando que no resbala con aceite de oliva",
+        "Eje robusto sin holguras laterales"
+      ],
+      "pros": [
+        "Al tener 10 cm de diámetro (el doble que ruedas baratas), corta masas gruesas de una sola pasada.",
+        "Cabe en cualquier cubertero normal.",
+        "Excelente relación durabilidad-precio."
+      ],
+      "cons": [
+        "Si el queso está muy elástico y la base blanda, puede arrastrar ligeramente algún topping si la rueda pierde filo.",
+        "No sirve para cortar directamente dentro de moldes antiadherentes."
+      ],
+      "analysis": "La mayoría de la gente odia los cortadores de rueda porque probó modelos de supermercado con discos diminutos de 5 cm que se atascan en el borde. La <strong>OXO Good Grips de 4 pulgadas</strong> cambia las reglas: su gran disco de 10 cm trepa por encima del cornicione más inflado y corta limpio hasta la base con muy poca presión.",
+      "queryES": "OXO Good Grips cortador pizza 4 pulgadas",
+      "queryUS": "OXO Good Grips 4 inch Pizza Wheel"
+    },
+    {
+      "name": "Dreamfarm Scizza",
+      "badge": "Mejor para napolitana y moldes antiadherentes",
+      "bestFor": "Pizzas napolitanas muy aireadas, masas sin gluten delicadas y bandejas de teflón o acero",
+      "tempSpec": "Base de nylon resistente hasta 205 °C",
+      "sizeSpec": "Hojas de acero inoxidable de 12 cm con patín plano",
+      "fuelOrMaterialSpec": "Acero inoxidable endurecido + nylon libre de BPA",
+      "priceRange": "28–36 €",
+      "keySpecs": [
+        "Patín inferior plano de nylon que se desliza bajo la pizza sin rayar bandejas ni mesas",
+        "Hojas curvas elevadas para mantener los nudillos fuera de la salsa caliente",
+        "Bloqueo de seguridad con una mano y hojas desmontables para limpieza profunda",
+        "Corta con precisión quirúrgica bordes muy altos sin aplastarlos"
+      ],
+      "pros": [
+        "Cero aplastamiento: ves la estructura alveolar del borde napolitano intacta tras el corte.",
+        "Única herramienta segura para cortar directamente sobre sartenes, piedra o bandejas antiadherentes.",
+        "Muy segura si participan niños mayores sirviendo su propia porción."
+      ],
+      "cons": [
+        "Más lenta que una mezzaluna si tienes que cortar 8 pizzas seguidas.",
+        "Precio superior al de una rueda convencional."
+      ],
+      "analysis": "Las tijeras <strong>Dreamfarm Scizza</strong> resuelven un problema que la rueda y la mezzaluna no pueden evitar: cuando presionas desde arriba una pizza napolitana recién salida del horno a 450 °C, aplastas las burbujas de aire del borde. Con las tijeras cortas desde abajo hacia arriba sin ejercer peso, dejando un corte limpio incluso sobre bandejas delicadas.",
+      "queryES": "Dreamfarm Scizza tijeras pizza",
+      "queryUS": "Dreamfarm Scizza Pizza Scissors"
+    }
+  ],
+  "sections": [
+    {
+      "id": "prueba-en-tres-estilos-de-masa",
+      "heading": "Cuál gana según el estilo de pizza que hornees en casa",
+      "level": 2,
+      "paragraphs": [
+        "No todas las masas reaccionan igual ante una cuchilla. Una pizza romana fina y crujiente se parte casi con mirarla, mientras que una napolitana con borde de 3 cm lleno de aire o una estilo Detroit horneada en molde rectangular ponen a prueba cualquier cortador.",
+        "Si horneas principalmente en piedra y sirves sobre tabla de madera para varios amigos, la <strong>mezzaluna</strong> es imbatible en velocidad y limpieza visual. Si horneas en bandejas metálicas o sartenes de hierro fundido, las <strong>tijeras Scizza</strong> te ahorran desmoldar la pizza antes de cortarla y protegen el antiadherente."
+      ],
+      "bullets": [
+        "<strong>Pizza napolitana (borde alto y centro blando):</strong> Tijeras Dreamfarm Scizza o Mezzaluna en corte rápido.",
+        "<strong>Pizza New York / Romana crujiente:</strong> Checkered Chef Mezzaluna sobre tabla grande.",
+        "<strong>Pizza Detroit / Sartén / Masa gruesa:</strong> Rueda OXO Good Grips de 4 pulgadas."
+      ]
+    },
+    {
+      "id": "seguridad-superficies-y-limpieza",
+      "heading": "Superficies de corte, higiene y mantenimiento del filo",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy común es cortar la pizza directamente sobre la piedra de cordierita o sobre una bandeja de aluminio anodizado con una rueda de acero. Además de mellar el filo en dos semanas, estarás ingiriendo micropartículas metálicas o dañando el recubrimiento del molde.",
+        "Usa siempre una tabla de madera dura o bambú para la mezzaluna y la rueda. Si quieres profundizar en técnicas de porcionado exacto, revisa nuestra guía sobre <a href=\"/como-cortar-pizza-porciones-iguales-6-8-10-12-cuadrados/\">cómo cortar la pizza en porciones iguales</a> y compara otros modelos en <a href=\"/mejores-cortadores-de-pizza-profesionales/\">mejores cortadores de pizza profesionales</a>."
+      ],
+      "callout": {
+        "label": "Secado inmediato",
+        "text": "Aunque los tres modelos admiten lavavajillas, lavar la hoja a mano con agua tibia y secarla al momento conserva el filo de fábrica durante años y evita manchas de cal en el acero."
+      }
+    },
+    {
+      "id": "como-cortar-en-fiestas-sin-atascos",
+      "heading": "Flujo de servicio en fiestas: del horno a la mesa en 10 segundos",
+      "level": 2,
+      "paragraphs": [
+        "En una noche de pizza para 8 o 12 personas, el cuello de botella suele estar en la tabla de corte. Mientras una persona atiende el horno, otra debe recibir la pizza en la tabla, esperar 30 segundos a que el queso asiente ligeramente para que no corra al cortar y dividir en 8 triángulos.",
+        "Planifica cuántas pizzas y porciones totales necesitas con nuestra <a href=\"/calculadora/\">calculadora de pizzas</a> y ten listos dos platos de servicio para ir rotando sin frenar el horno."
+      ]
+    },
+    {
+      "id": "complementos-de-masa-y-fermentacion",
+      "heading": "Complementos que completan tu estación de corte y masa",
+      "level": 2,
+      "paragraphs": [
+        "Además del cortador principal, contar con buenas <a href=\"/mejores-cajas-fermentacion-masa-pizza/\">cajas de fermentación para masa</a> y controlar las cantidades de topping (consulta <a href=\"/cuanto-queso-mozzarella-y-salsa-lleva-una-pizza/\">cuánto queso mozzarella y salsa lleva una pizza</a>) evitará que el centro quede acuoso y que el cortador patine sobre el tomate."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿Mezzaluna, Rueda OXO o Tijeras Scizza?",
+    "paragraphs": [
+      "Si quieres una única herramienta compacta, barata y capaz de cortar desde masas finas hasta bordes gruesos de sartén, compra la <strong>rueda OXO Good Grips de 4 pulgadas</strong>. Su disco grande marca una diferencia enorme frente a cualquier cortador básico.",
+      "Si organizas fiestas en casa y sirves sobre tabla de madera grande, la <strong>Checkered Chef Mezzaluna</strong> te dará cortes de pizzería profesional en un segundo. Y si eres purista de la pizza napolitana o horneas en moldes antiadherentes que no quieres rayar jamás, invierte en las <strong>Dreamfarm Scizza</strong>."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede afilar una mezzaluna o una rueda de pizza con el tiempo?",
+      "answer": "La mezzaluna se puede asentar fácilmente con una chaira o piedra de afilar curva como cualquier cuchillo de cocina. En las ruedas de disco, es más difícil afilarlas en casa, pero un acero de calidad como el de OXO mantiene el filo durante años si cortas siempre sobre madera."
+    },
+    {
+      "question": "¿Las tijeras Dreamfarm Scizza se derriten si la pizza acaba de salir del horno?",
+      "answer": "No. Su patín inferior de nylon está certificado para resistir hasta 205 °C de contacto puntual, más que suficiente para una base recién horneada que ronda los 90–110 °C en la superficie de corte."
+    },
+    {
+      "question": "¿Qué diámetro mínimo debe tener la tabla para usar una mezzaluna de 35 cm?",
+      "answer": "Lo ideal es una tabla de al menos 38 × 38 cm (o 40 cm de diámetro) para que las puntas de la cuchilla de 35 cm apoyen siempre sobre la madera al balancear."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cortadores-de-pizza-profesionales",
+    "mejores-cajas-fermentacion-masa-pizza",
+    "como-cortar-pizza-porciones-iguales-6-8-10-12-cuadrados",
+    "cuanto-queso-mozzarella-y-salsa-lleva-una-pizza"
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": 96,
+  "slug": "sicilian-y-grandma-style-pizza-en-bandeja",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bandejas-y-moldes-pizza",
+  "title": "Sicilian y Grandma Style Pizza: Dos Recetas para Grupos",
+  "metaDescription": "Diferencias entre la miga alta siciliana y la base fina aceitada Grandma Style, perfectas para alimentar a 8–10 personas por bandeja.",
+  "primaryKeyword": "sicilian pizza y grandma style receta bandeja",
+  "secondaryKeywords": [
+    "sicilian pizza y grandma style receta bandeja guia",
+    "sicilian pizza y grandma style receta bandeja tabla",
+    "consejos bandejas y moldes pizza"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"sicilian pizza y grandma style receta bandeja\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "LloydPans Sicilian Pan",
+    "De Buyer Acero Azul"
+  ],
+  "specsBadge": {
+    "tempSpec": "Horno doméstico 230–250 °C (sin piedra obligatoria)",
+    "sizeSpec": "Bandeja 30×40 cm o 10×14\" · 12 porciones",
+    "fuelOrMaterialSpec": "Aluminio anodizado (LloydPans) o acero azul",
+    "keyAlert": "La Grandma Style fermenta en frío y se estira fina; la Sicilian leva 2 h en bandeja"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1064,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La <strong>Sicilian pizza</strong> usa entre 800 y 950 g de masa de alta hidratación con doble levado en bandeja para lograr una miga alta y esponjosa tipo focaccia; la <strong>Grandma Style</strong> emplea 550–650 g de masa estirada fina en bandeja generosamente aceitada con oliva, queso debajo y tomate encima, logrando una base ultracrujiente.",
+  "products": [
+    {
+      "name": "LloydPans Sicilian Pan",
+      "badge": "Referencia profesional antiadherente",
+      "bestFor": "Conseguir bordes caramelizados sin que la masa se pegue nunca a la bandeja",
+      "tempSpec": "Hasta 370 °C",
+      "sizeSpec": "30 × 40 cm / 12 × 17 pulgadas",
+      "fuelOrMaterialSpec": "Aluminio anodizado duro PSTK",
+      "priceRange": "45–65 €",
+      "keySpecs": [
+        "Recubrimiento PSTK libre de PTFE que no requiere curado previo",
+        "Color oscuro que absorbe radiación térmica y dora la base",
+        "Paredes rectas o ligeramente inclinadas para apilar"
+      ],
+      "pros": [
+        "Desmolde limpio sin rascar ni romper los bordes crujientes.",
+        "Calentamiento muy uniforme en hornos domésticos."
+      ],
+      "cons": [
+        "Precio superior a una bandeja de chapa fina convencional."
+      ],
+      "analysis": "Quien prepara Sicilian o Grandma Style para grupos acaba enamorado del aluminio anodizado oscuro de <strong>LloydPans</strong>. Transfiere el calor rápido al aceite del fondo y produce esa costra dorada y frita tan característica sin adherencias.",
+      "queryES": "LloydPans bandeja pizza rectangular",
+      "queryUS": "LloydPans Sicilian Pizza Pan"
+    },
+    {
+      "name": "De Buyer Acero Azul",
+      "badge": "Alternativa tradicional europea",
+      "bestFor": "Quienes prefieren acero azul francés tradicional a precio contenido",
+      "tempSpec": "Hasta 300+ °C",
+      "sizeSpec": "40 × 30 cm",
+      "fuelOrMaterialSpec": "Chapa de acero azul al carbono",
+      "priceRange": "22–34 €",
+      "keySpecs": [
+        "Excelente conductividad térmica en la base",
+        "Resistencia mecánica de por vida",
+        "Apta para masas muy aceitadas"
+      ],
+      "pros": [
+        "Muy económica y con bordes crujientes espectaculares tras un buen curado.",
+        "No lleva recubrimientos sintéticos que puedan rayarse."
+      ],
+      "cons": [
+        "Requiere secarla bien y aceitarla ligeramente para evitar óxido."
+      ],
+      "analysis": "La bandeja rectangular <strong>De Buyer de acero azul</strong> es un clásico de panadería en Europa. Con una buena capa de aceite de oliva virgen extra en el fondo, fríe la base de la Grandma Style dejando una textura irresistible.",
+      "queryES": "De Buyer bandeja acero azul 40x30",
+      "queryUS": "De Buyer Blue Steel Baking Sheet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-sicilian-vs-grandma",
+      "heading": "Sicilian vs Grandma Style: diferencias reales en masa, grosor y orden de ingredientes",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas nacen en la tradición italoamericana de Nueva York y se hornean en bandejas rectangulares dentro de un horno convencional, su personalidad en boca es opuesta. La <strong>Sicilian (Sfincione)</strong> busca altura, alveolado esponjoso y suavidad interior; la <strong>Grandma Style</strong> nació en las cocinas familiares de Long Island como una pizza más fina, rústica y crujiente.",
+        "El orden de los ingredientes también cambia: en la Grandma Style clásica se coloca primero la mozzarella en láminas directamente sobre la masa aceitada (protegiéndola de la humedad) y encima cucharadas espaciadas de salsa de tomate con ajo y orégano."
+      ],
+      "table": {
+        "caption": "Comparativa técnica Sicilian Pizza vs Grandma Style (bandeja 30×40 cm)",
+        "headers": [
+          "Parámetro",
+          "Sicilian Pizza",
+          "Grandma Style"
+        ],
+        "rows": [
+          [
+            "Peso de masa (30×40 cm)",
+            "850–950 g",
+            "550–650 g"
+          ],
+          [
+            "Hidratación",
+            "70–75 %",
+            "63–68 %"
+          ],
+          [
+            "Fermentación en bandeja",
+            "2 a 3 horas hasta doblar volumen",
+            "30–45 min (estirado fino directo)"
+          ],
+          [
+            "Orden de ingredientes",
+            "Tomate debajo, queso encima",
+            "Queso debajo, tomate a cucharadas encima"
+          ],
+          [
+            "Raciones por bandeja",
+            "8–10 personas (muy saciante)",
+            "6–8 personas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "receta-sicilian-bandeja",
+      "heading": "Receta de Sicilian Pizza esponjosa para 8–10 personas",
+      "level": 2,
+      "paragraphs": [
+        "Para una bandeja de <strong>30 × 40 cm</strong> mezcla 540 g de harina de fuerza (12–13 % proteína), 390 g de agua (72 % de hidratación), 14 g de sal, 18 g de aceite de oliva virgen extra y 4 g de levadura seca (o 10 g fresca). Amasa haciendo pliegues cada 20 minutos hasta que quede lisa y deja fermentar en bloque 24 horas en nevera.",
+        "Al día siguiente, cubre generosamente el fondo de la bandeja con 45 ml de aceite de oliva, vuelca la masa y estírala suavemente con las yemas de los dedos hasta cubrir las esquinas. Tapa la bandeja y déjala levar entre <strong>2 y 3 horas</strong> a temperatura ambiente hasta que esté llena de burbujas."
+      ],
+      "callout": {
+        "label": "Prehorneado opcional para base perfecta",
+        "text": "Si tu horno doméstico tiende a quemar el queso antes de cocer tanta miga, hornea la masa siciliana sola con una fina capa de tomate durante 10 minutos a 230 °C, saca la bandeja, añade la mozzarella y hornea otros 10–12 minutos."
+      }
+    },
+    {
+      "id": "receta-grandma-style",
+      "heading": "Receta de Grandma Style crujiente y aceitada",
+      "level": 2,
+      "paragraphs": [
+        "Para la Grandma Style en la misma bandeja de 30 × 40 cm usa 380 g de harina, 250 g de agua (65 %), 10 g de sal, 15 g de aceite y 3 g de levadura seca. Tras fermentar en frío, saca la masa 90 minutos antes, aceita bien la bandeja con 40 ml de oliva y presiónala con los dedos hasta formar una capa fina y uniforme de extremo a extremo.",
+        "Coloca láminas de mozzarella de baja humedad cubriendo la masa hasta los bordes —así el queso fundido tocará las paredes calientes creando un encaje dorado—, reparte cucharadas de tomate triturado aliñado con ajo picado, orégano y albahaca, y hornea a <strong>245–250 °C</strong> en la balda inferior durante 15–18 minutos."
+      ]
+    },
+    {
+      "id": "eleccion-bandeja-y-horneado",
+      "heading": "Cómo influye el material de la bandeja en el resultado",
+      "level": 2,
+      "paragraphs": [
+        "Las bandejas finas de aluminio brillante reflejan el calor radiante y suelen dejar la base pálida. Para que el aceite del fondo fría ligeramente la masa, necesitas metal oscuro anodizado o acero al carbono que absorba el calor del horno.",
+        "Si te interesa profundizar en formatos rectangulares, revisa nuestra guía de <a href=\"/mejores-bandejas-para-pizza-horno/\">mejores bandejas para pizza en horno</a>, el análisis del molde <a href=\"/lloydpans-molde-pizza-detroit-10x14-analisis/\">LloydPans Detroit 10×14</a>, la comparativa de <a href=\"/mejores-moldes-pizza-detroit-chicago/\">moldes estilo Detroit y Chicago</a> o el molde <a href=\"/chicago-metallic-deep-dish-14-analisis/\">Chicago Metallic Deep Dish 14</a>."
+      ]
+    },
+    {
+      "id": "organizar-cena-grupos",
+      "heading": "Cómo servir bandejas rectangulares para 8–10 invitados",
+      "level": 2,
+      "paragraphs": [
+        "La gran ventaja de estas dos pizzas frente a la napolitana individual es la logística: horneas una sola bandeja de 12 cuadrados grandes y todos comen caliente a la vez sin que el anfitrión pase la noche pegado al horno.",
+        "Una bandeja Sicilian más una Grandma Style cubren sin problema una cena para 10 adultos con apetito normal. Si quieres ajustar porciones exactas según edades o acompañantes, utiliza nuestra <a href=\"/calculadora/\">calculadora de pizzas</a> y explora más ideas en la categoría de <a href=\"/bandejas-y-moldes-pizza/\">bandejas y moldes para pizza</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto aceite se necesita en el fondo de la bandeja para que no se pegue?",
+      "answer": "Entre 35 y 45 ml (unas 3 cucharadas soperas) de aceite de oliva virgen extra bien repartidos por fondo y esquinas garantizan desmolde limpio y base crujiente."
+    },
+    {
+      "question": "¿Se puede usar sémola en lugar de aceite en la bandeja?",
+      "answer": "No es lo tradicional en Sicilian ni Grandma Style. El aceite es imprescindible para transmitir calor rápido al fondo de la masa y crear la textura frita-crujiente característica."
+    },
+    {
+      "question": "¿Cuál gusta más en fiestas con niños y adultos?",
+      "answer": "La Grandma Style suele triunfar por su textura crujiente más ligera y fácil de morder en porciones cuadradas; la Sicilian es ideal cuando buscas mayor sensación de saciedad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bandejas-para-pizza-horno",
+    "mejores-moldes-pizza-detroit-chicago",
+    "lloydpans-molde-pizza-detroit-10x14-analisis",
+    "chicago-metallic-deep-dish-14-analisis"
+  ]
+}

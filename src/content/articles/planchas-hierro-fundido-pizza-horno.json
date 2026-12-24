@@ -1,0 +1,225 @@
+{
+  "id": 205,
+  "slug": "planchas-hierro-fundido-pizza-horno",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "piedras-y-aceros-pizza",
+  "title": "Mejores Planchas y Sartenes de Hierro Fundido para Pizza",
+  "metaDescription": "Comparativa de superficies de hierro fundido para pizza estilo sartén (Pan Pizza) y base crujiente: Lodge P14P3, Victoria y Camp Chef.",
+  "primaryKeyword": "plancha hierro fundido para pizza al horno",
+  "secondaryKeywords": [
+    "plancha hierro fundido para pizza al horno amazon",
+    "plancha hierro fundido para pizza al horno espana",
+    "lodge p14p3 opiniones",
+    "victoria hierro fundido 13"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar \"plancha hierro fundido para pizza al horno\" con análisis técnico real en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Lodge P14P3",
+    "Victoria Hierro Fundido 13",
+    "Lodge L10SK3"
+  ],
+  "specsBadge": {
+    "tempSpec": "Soporta hasta 500 °C+ en horno, barbacoa o fuego directo",
+    "sizeSpec": "Desde 26 cm (Pan Pizza) hasta 35,5 cm (14\") plancha lisa",
+    "fuelOrMaterialSpec": "Hierro fundido precurado con aceite vegetal",
+    "keyAlert": "Pesa entre 3 y 5 kg; no la metas al lavavajillas ni la dejes húmeda"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1429,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una <strong>plancha o sartén de hierro fundido</strong> transfiere el calor hasta tres veces más rápido que la cerámica y es prácticamente indestructible. La <strong>Lodge P14P3 de 14 pulgadas (35,5 cm)</strong> es la mejor plancha plana para hornear pizzas estilo New York con pala, la <strong>Victoria de 13 pulgadas</strong> destaca por sus asas ergonómicas y precio ajustado, y la sartén <strong>Lodge L10SK3 (26 cm)</strong> es la reina indiscutible para <em>Pan Pizza</em> casera.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores planchas y sartenes de hierro fundido para pizza",
+    "headers": [
+      "Modelo",
+      "Formato",
+      "Diámetro útil",
+      "Peso aprox.",
+      "Mejor uso",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Lodge P14P3",
+        "Plancha plana sin reborde",
+        "35,5 cm (14\")",
+        "4,3 kg",
+        "Pizzas estiradas NY / Romana con pala",
+        "55–75 €"
+      ],
+      [
+        "Victoria Hierro Fundido 13\"",
+        "Plancha con borde bajo",
+        "33 cm (13\")",
+        "3,6 kg",
+        "Pizzas medianas, arepas, barbacoa",
+        "42–58 €"
+      ],
+      [
+        "Lodge L10SK3 (Skillet)",
+        "Sartén honda (5 cm)",
+        "26 cm (10,25\")",
+        "2,4 kg",
+        "Pan Pizza gruesa y bordes caramelizados",
+        "32–45 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lodge P14P3",
+      "badge": "Mejor plancha plana profesional",
+      "bestFor": "Hornear pizzas grandes de hasta 34 cm en horno doméstico o barbacoa de gas",
+      "tempSpec": "Apta hasta 500 °C en horno, parrilla o inducción",
+      "sizeSpec": "35,5 cm (14 pulgadas) sin labio perimetral",
+      "fuelOrMaterialSpec": "Hierro fundido estadounidense precurado",
+      "priceRange": "55–75 €",
+      "keySpecs": [
+        "Superficie completamente plana ideal para deslizar con pala",
+        "Asas laterales integradas que facilitan moverla en frío",
+        "Curado de fábrica con aceite 100 % vegetal",
+        "Apta también como plancha de asar sobre dos fuegos"
+      ],
+      "pros": [
+        "Retiene muchísima energía térmica y tuesta la base en 6–7 minutos a 250 °C.",
+        "Irrompible: a diferencia de una piedra de cordierita, nunca se parte por choque térmico.",
+        "Diámetro generoso de 35,5 cm para pizzas familiares."
+      ],
+      "cons": [
+        "Pesa más de 4 kg; requiere parrilla de horno firme.",
+        "Necesita 35–40 minutos de precalentamiento previo."
+      ],
+      "analysis": "La <strong>Lodge P14P3</strong> es el puente perfecto entre una piedra refractaria y un acero de horneado. Al no tener paredes laterales, puedes lanzar y retirar pizzas con pala de madera o aluminio exactamente igual que en una pizzería. Su masa térmica de 4,3 kg acumula calor suficiente para hornear varias pizzas seguidas en horno doméstico a 250–275 °C logrando un piso crujiente sin manchas blancas.",
+      "queryES": "Lodge P14P3 plancha pizza hierro fundido",
+      "queryUS": "Lodge 14 Inch Cast Iron Baking Pan P14P3"
+    },
+    {
+      "name": "Victoria Hierro Fundido 13",
+      "badge": "Mejor relación calidad-precio",
+      "bestFor": "Quienes buscan una plancha versátil de 33 cm para pizza, tortillas, pan naan y barbacoa",
+      "tempSpec": "Apta para horno, fuego directo e inducción",
+      "sizeSpec": "33 cm (13 pulgadas)",
+      "fuelOrMaterialSpec": "Hierro fundido curado con aceite de linaza",
+      "priceRange": "42–58 €",
+      "keySpecs": [
+        "Asas curvas amplias muy cómodas con guantes de horno",
+        "Acabado liso texturizado que mejora con cada uso",
+        "Ligero labio perimetral de contención"
+      ],
+      "pros": [
+        "Más económica y algo más ligera que la Lodge de 14 pulgadas.",
+        "Asas grandes que facilitan sacarla del horno con manoplas gruesas."
+      ],
+      "cons": [
+        "Su diámetro útil es de unos 31–32 cm por el pequeño borde.",
+        "Ese mismo borde dificulta un poco el uso de pala plana respecto a la Lodge."
+      ],
+      "analysis": "La marca colombiana <strong>Victoria</strong> se ha ganado un hueco enorme en Amazon por ofrecer hierro fundido bien acabado a precio contenido. Su comal o plancha de 13 pulgadas funciona de maravilla para montar la pizza directamente encima en frío si prefieres no usar pala, o para precalentarla en el horno y deslizar pizzas medianas de 30 cm.",
+      "queryES": "Victoria plancha hierro fundido 13 pulgadas",
+      "queryUS": "Victoria Cast Iron Pizza Pan 13 Inch"
+    },
+    {
+      "name": "Lodge L10SK3",
+      "badge": "Imbatible para Pan Pizza",
+      "bestFor": "Hacer pizza estilo sartén (Pan Pizza) con base frita en aceite de oliva y borde de queso crujiente",
+      "tempSpec": "Horno, inducción, gas y brasas",
+      "sizeSpec": "26 cm (10,25 pulgadas)",
+      "fuelOrMaterialSpec": "Hierro fundido profundo de 5 cm de pared",
+      "priceRange": "32–45 €",
+      "keySpecs": [
+        "Paredes altas ideales para masas esponjosas de 300–350 g",
+        "Permite empezar en el fuego de la cocina y terminar bajo el grill",
+        "Boquillas laterales y asa auxiliar"
+      ],
+      "pros": [
+        "No necesitas pala ni destreza lanzando masa: la estiras dentro con aceite.",
+        "Consigue el famoso borde caramelizado de queso quemado estilo Detroit/Pan."
+      ],
+      "cons": [
+        "Solo hace pizzas individuales/medianas de 26 cm cada vez.",
+        "No sirve para pizza fina napolitana estirada."
+      ],
+      "analysis": "Si alguna vez probaste la técnica de <strong>Pan Pizza en sartén de hierro</strong>, sabes por qué la <strong>Lodge L10SK3</strong> es un clásico de culto. Estiras la masa fermentada sobre un chorrito de aceite de oliva dentro de la sartén fría, cubres con salsa y queso hasta el borde, horneas a 250 °C durante 12–14 minutos y rematas 2 minutos en el fogón si la base necesita un punto extra de crujiente.",
+      "queryES": "Lodge L10SK3 sarten hierro fundido 26 cm",
+      "queryUS": "Lodge 10.25 Inch Cast Iron Skillet L10SK3"
+    }
+  ],
+  "sections": [
+    {
+      "id": "hierro-fundido-vs-piedra-y-acero",
+      "heading": "Hierro fundido vs piedra de cordierita y acero de horneado",
+      "level": 2,
+      "paragraphs": [
+        "A la hora de mejorar un horno doméstico que no pasa de 250–275 °C, existen tres caminos principales: piedra refractaria, acero de horneado (<em>baking steel</em>) y hierro fundido. La cordierita es económica y absorbe algo de humedad, pero es frágil ante golpes o cambios bruscos de temperatura y tarda en transferir calor.",
+        "El <strong>hierro fundido</strong> tiene una conductividad térmica muy superior a la cerámica (similar al acero al carbono, aunque algo más poroso) y además es <strong>eterno</strong>. Puedes usarlo dentro del horno en invierno, sacarlo a la barbacoa de carbón en verano o ponerlo directo sobre la inducción para dorar una base pálida. Si quieres comparar estas opciones con las superficies tradicionales, revisa nuestras guías de <a href=\"/mejores-piedras-refractarias-pizza-cordierita/\">mejores piedras refractarias de cordierita</a> y <a href=\"/mejores-aceros-para-pizza-baking-steel/\">mejores aceros para pizza (baking steel)</a>."
+      ]
+    },
+    {
+      "id": "plancha-lisa-vs-sarten-honda",
+      "heading": "Qué formato elegir según tu estilo de pizza favorita",
+      "level": 2,
+      "paragraphs": [
+        "No todas las superficies de hierro sirven para lo mismo. Una <strong>plancha plana</strong> como la Lodge P14P3 actúa igual que un acero o piedra: se precalienta vacía en el horno durante 40 minutos y lanzas la pizza estirada encima con una pala enharinada. Es perfecta si buscas <a href=\"/pizza-estilo-new-york-receta-horno-domestico/\">pizza estilo New York en horno doméstico</a> o una <a href=\"/tonda-romana-scrocchiarella-masa-extrafina/\">tonda romana extrafina y crujiente</a>.",
+        "En cambio, una <strong>sartén honda (skillet)</strong> trabaja en frío: la masa fermenta directamente dentro de la sartén aceitada, se cubre de ingredientes hasta tocar las paredes y se hornea en bloque. El resultado es una masa alta, alveolada por dentro y frita-crujiente por fuera, sin necesidad de pala ni riesgo de que se pegue al lanzar."
+      ],
+      "callout": {
+        "label": "Calcula el peso de masa según el diámetro",
+        "text": "Para una sartén de 26 cm estilo Pan Pizza usa bollos de 300–340 g. Para una plancha de 33–35 cm estilo New York usa bollos de 260–300 g. Ajusta la tanda exacta para tus invitados con nuestra calculadora de pizzas."
+      }
+    },
+    {
+      "id": "como-precalentar-y-evitar-que-se-pegue",
+      "heading": "Cómo precalentar y evitar que la masa se pegue al hierro",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas una plancha plana como la Lodge P14P3 o la Victoria, precaliéntala en el tercio superior o medio del horno a <strong>250–260 °C durante 40 minutos</strong>. Antes de lanzar la pizza, espolvorea sémola fina de trigo duro sobre la pala (nunca sobre la plancha caliente o se quemará antes de que entre la masa).",
+        "En sartenes hondas para Pan Pizza, unta el fondo y las paredes con <strong>1 o 2 cucharadas de aceite de oliva virgen extra</strong> antes de colocar el bollo. Ese aceite no solo impide que se pegue, sino que fríe suavemente la base durante el horneado creando una textura adictiva. Planifica cuántas unidades necesitas por cena usando nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ]
+    },
+    {
+      "id": "limpieza-y-mantenimiento-curado",
+      "heading": "Limpieza y mantenimiento del curado sin óxido",
+      "level": 2,
+      "paragraphs": [
+        "El único requisito del hierro fundido es mantenerlo seco. Tras hornear, deja que la plancha temple hasta poder tocarla con seguridad, retira las migas o restos de queso con un cepillo rígido o espátula plana, pasa un paño húmedo si hiciera falta y <strong>sécala de inmediato al fuego o en el horno residual</strong>.",
+        "Cuando esté completamente seca, aplica dos gotas de aceite neutro o de girasol con papel de cocina formando una película casi invisible. Así mantendrás el antiadherente natural negro intacto generación tras generación."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Qué plancha o sartén de hierro fundido comprar?",
+    "paragraphs": [
+      "Elige la <strong>Lodge P14P3 (14\")</strong> si ya tienes pala de pizza y quieres sustituir una piedra frágil por una superficie plana grande, rápida e irrompible para pizzas estilo New York o romana.",
+      "Elige la <strong>Victoria de 13\"</strong> si buscas gastar menos y quieres una plancha multiusos con asas cómodas para horno y cocina, o ve directo a la <strong>Lodge L10SK3 (26 cm)</strong> si prefieres la comodidad infalible de la Pan Pizza gruesa en sartén."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar una plancha de hierro fundido dentro de un horno Ooni o barbacoa?",
+      "answer": "Sí, el hierro fundido soporta perfectamente temperaturas superiores a 450–500 °C en barbacoas de gas o carbón y en hornos de pizza de 16 pulgadas (comprueba siempre el ancho de boca antes de comprar una plancha de 35,5 cm)."
+    },
+    {
+      "question": "¿Es mejor una plancha de hierro fundido o un baking steel de acero?",
+      "answer": "El baking steel suele ser rectangular (aprovecha mejor las esquinas del horno) y tiene una conductividad algo mayor en grosores de 6–8 mm. El hierro fundido es más económico, trae asas integradas y sirve además para cocinar sobre el fuego de la cocina o la barbacoa."
+    },
+    {
+      "question": "¿Tengo que curar la plancha Lodge o Victoria antes del primer uso?",
+      "answer": "No es obligatorio porque ambas vienen precuradas de fábrica. Basta con lavarlas con agua tibia (sin dejar en remojo), secarlas bien y darles una capa finísima de aceite antes del primer horneado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-piedras-refractarias-pizza-cordierita",
+    "mejores-aceros-para-pizza-baking-steel",
+    "pizza-estilo-new-york-receta-horno-domestico",
+    "tonda-romana-scrocchiarella-masa-extrafina"
+  ]
+}

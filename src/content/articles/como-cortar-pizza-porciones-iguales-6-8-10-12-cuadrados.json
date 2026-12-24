@@ -1,0 +1,204 @@
+{
+  "id": 38,
+  "slug": "como-cortar-pizza-porciones-iguales-6-8-10-12-cuadrados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utensilios-masa-y-corte",
+  "title": "Cómo Cortar una Pizza en Porciones Iguales (6, 8, 10, 12 y Cuadrados)",
+  "metaDescription": "Técnicas geométricas fáciles sin plantillas para dividir pizzas redondas o rectangulares en 6, 8, 10, 12 porciones o en cuadrícula perfecta.",
+  "primaryKeyword": "como cortar una pizza en porciones iguales",
+  "secondaryKeywords": [
+    "como cortar una pizza en porciones iguales guia",
+    "como cortar una pizza en porciones iguales tabla",
+    "consejos utensilios masa y corte"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"como cortar una pizza en porciones iguales\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Checkered Chef Mezzaluna",
+    "Tabla Bambú Ranurada"
+  ],
+  "specsBadge": {
+    "tempSpec": "8 cortes: 4 líneas a 45° (corte en cruz + diagonales)",
+    "sizeSpec": "6 cortes: 1 línea recta + forma de X a 60°",
+    "fuelOrMaterialSpec": "10 cortes: 1 diámetro + 4 cortes a 36° por lado",
+    "keyAlert": "Espera 60–90 segundos tras hornear para que el queso no resbale"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1211,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cortar una pizza en <strong>8 porciones iguales</strong> haz primero una cruz (+) y luego dos diagonales (X). Para <strong>6 porciones</strong> traza una línea vertical por el centro y cruza dos diagonales a 60° formando un asterisco. Para <strong>10 o 12 porciones</strong> divide primero en mitades o cuartos y subdivide cada sector en ángulos iguales. Deja reposar la pizza 1 minuto antes de cortar.",
+  "products": [
+    {
+      "name": "Checkered Chef Mezzaluna",
+      "badge": "Corte recto de un solo paso",
+      "bestFor": "Dividir pizzas redondas en 6, 8 o 10 porciones simétricas sin torcer la línea",
+      "tempSpec": "Acero inoxidable de grado alimentario de 35 cm",
+      "sizeSpec": "35 cm de ancho x 10 cm de alto",
+      "fuelOrMaterialSpec": "Cuchilla basculante con protector plástico incluido",
+      "priceRange": "20–28 €",
+      "keySpecs": [
+        "Cubre todo el diámetro de pizzas de hasta 35 cm de una vez",
+        "Permite alinear visualmente los ángulos antes de presionar",
+        "No arrastra la mozzarella ni rompe el borde crujiente"
+      ],
+      "pros": [
+        "Cortes rectos garantizados incluso en 6 o 10 porciones impares.",
+        "Más rápida y limpia que los cuchillos de chef."
+      ],
+      "cons": [
+        "No cabe en cuberteros pequeños; necesita un cajón ancho."
+      ],
+      "analysis": "Con una rueda pequeña es muy fácil desviarse al cruzar el centro y terminar con triángulos asimétricos. La cuchilla basculante <strong>Checkered Chef Mezzaluna</strong> apoya sus dos extremos sobre los bordes opuestos de la pizza, permitiéndote verificar el ángulo exacto antes de presionar hacia abajo.",
+      "queryES": "Checkered Chef cuchillo balancin pizza mezzaluna",
+      "queryUS": "Checkered Chef Pizza Cutter Rocker Mezzaluna"
+    },
+    {
+      "name": "Tabla Bambú Ranurada",
+      "badge": "Guía física infalible",
+      "bestFor": "Quienes quieren 6 u 8 porciones idénticas al milímetro sin calcular ángulos a ojo",
+      "tempSpec": "Bambú tratado resistente a cortes y humedad",
+      "sizeSpec": "35–40 cm de diámetro",
+      "fuelOrMaterialSpec": "Base de bambú natural con surcos guía para rueda cortapizzas",
+      "priceRange": "18–26 €",
+      "keySpecs": [
+        "Canales tallados que guían la rueda en líneas rectas",
+        "Doble cara (una ranurada y otra lisa para amasar o servir)",
+        "Borde con asa cómoda para llevar a la mesa"
+      ],
+      "pros": [
+        "Cero margen de error: todas las porciones pesan prácticamente lo mismo.",
+        "Protege la encimera de la cocina y no desafila las cuchillas."
+      ],
+      "cons": [
+        "Lavar siempre a mano y secar de pie para conservar la madera."
+      ],
+      "analysis": "Si sueles discutir en casa por el tamaño de los trozos o preparas pizzas para fiestas, una <strong>tabla de bambú ranurada</strong> elimina las conjeturas: colocas la pizza encima y deslizas la rueda siguiendo los surcos grabados.",
+      "queryES": "tabla pizza bambu ranurada 35 cm",
+      "queryUS": "grooved bamboo pizza cutting board"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-angulos-y-cortes",
+      "heading": "Ángulos exactos y número de cortes según las porciones",
+      "level": 2,
+      "paragraphs": [
+        "Cortar bien una pizza no depende del pulso, sino del orden en que trazas las líneas. Si empiezas por cortes aleatorios desde un borde hacia el centro, el último trozo siempre queda deforme. La clave universal es trabajar por diámetros completos (de borde a borde pasando por el centro) o por simetría de reloj.",
+        "En la siguiente tabla tienes la geometría exacta para cada reparto, tanto si usas una rueda tradicional como unas tijeras de cocina o una mezzaluna. Si además quieres saber cuántas porciones necesitas por invitado antes de cortar, consulta nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ],
+      "table": {
+        "caption": "Guía geométrica para cortar una pizza redonda en porciones iguales",
+        "headers": [
+          "Porciones deseadas",
+          "Cortes de diámetro (rectos)",
+          "Ángulo por porción",
+          "Referencia de reloj",
+          "Tamaño de pizza ideal"
+        ],
+        "rows": [
+          [
+            "6 porciones",
+            "3 líneas completas",
+            "60°",
+            "12–6, 2–8, 4–10",
+            "Mediana (28–32 cm)"
+          ],
+          [
+            "8 porciones",
+            "4 líneas completas",
+            "45°",
+            "12–6, 3–9, + diagonales",
+            "Grande (34–38 cm)"
+          ],
+          [
+            "10 porciones",
+            "5 líneas completas",
+            "36°",
+            "12–6 + 2 cortes por mitad",
+            "Familiar (40 cm)"
+          ],
+          [
+            "12 porciones",
+            "6 líneas completas",
+            "30°",
+            "Cruz (4) + trisecar cada cuarto",
+            "Familiar / XXL (40–45 cm)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "metodo-6-y-8-porciones",
+      "heading": "Paso a paso para 6 y 8 porciones sin que falle el ojo",
+      "level": 2,
+      "paragraphs": [
+        "<strong>Para 8 porciones (el más sencillo):</strong> traza una línea vertical de arriba abajo pasando por el centro (12 a 6 en un reloj). Gira 90° y haz una línea horizontal (3 a 9) formando una cruz perfecta. Luego divide cada uno de esos cuatro cuartos por la mitad con dos cortes diagonales en forma de X.",
+        "<strong>Para 6 porciones (el estándar napolitano):</strong> haz un primer corte vertical de 12 a 6. Ahora, en lugar de cortar en horizontal, imagina las agujas del reloj a las 2 y a las 10 y traza dos diagonales que se crucen exactamente en el punto medio de la primera línea. Cada mitad quedará dividida en tres triángulos de 60° idénticos."
+      ]
+    },
+    {
+      "id": "metodo-10-y-12-porciones",
+      "heading": "Cómo dividir en 10 y 12 porciones para fiestas grandes",
+      "level": 2,
+      "paragraphs": [
+        "Dividir en <strong>12 porciones</strong> es más fácil de lo que parece porque parte de una cruz básica. Primero corta la pizza en 4 cuartos grandes (cruz +). Después, cada cuarto de 90° se divide en 3 sectores de 30° haciendo dos cortes radiales por cuarto (igual que hiciste para 6 porciones, pero dentro de cada esquina).",
+        "Para lograr <strong>10 porciones</strong> (número impar de cortes: 5 diámetros), haz un corte vertical central para obtener dos mitades. Toma la mitad derecha y divídela visualmente en 5 abanicos iguales haciendo 4 cortes que salgan desde el centro hacia el borde, prolongando cada línea hasta el lado izquierdo con una cuchilla larga o marcando primero con la punta."
+      ],
+      "callout": {
+        "label": "Por qué esperar 60 segundos antes de cortar",
+        "text": "Recién salida del horno a 300–450 °C, la mozzarella está completamente líquida. Si pasas la rueda al instante, el queso resbala detrás de la cuchilla y deja el centro pelado. Un reposo de 60 a 90 segundos sobre rejilla fija el queso y mantiene la base crujiente."
+      }
+    },
+    {
+      "id": "corte-en-cuadrados-party-cut",
+      "heading": "Corte en cuadrados (Party Cut) y pizza al taglio rectangular",
+      "level": 2,
+      "paragraphs": [
+        "El corte en cuadrícula —muy popular en pizzas estilo Chicago Tavern, cumpleaños infantiles y picoteos de pie— consiste en ignorar el centro radial y hacer cortes paralelos. En una pizza redonda de 40 cm, realiza 3 o 4 cortes verticales equidistantes y luego 3 o 4 horizontales.",
+        "Obtendrás entre 16 y 25 piezas pequeñas fáciles de sujetar con una servilleta, ideales cuando hay niños o gente conversando de pie. En pizzas rectangulares en bandeja (estilo Detroit o romana al taglio), unas tijeras largas como las de <a href=\"/dreamfarm-scizza-tijeras-pizza-analisis/\">Dreamfarm Scizza</a> permiten cortar porciones limpias sin rayar la bandeja antiadherente."
+      ]
+    },
+    {
+      "id": "elegir-herramienta-de-corte",
+      "heading": "Rueda, mezzaluna o tijeras: qué utensilio usar según la masa",
+      "level": 2,
+      "paragraphs": [
+        "La herramienta marca la diferencia entre un corte quirúrgico y una masa aplastada. En pizzas finas y crujientes, una rueda de 10 cm bien afilada como la que analizamos en <a href=\"/oxo-good-grips-cortador-pizza-4-pulgadas/\">OXO Good Grips de 4 pulgadas</a> funciona de maravilla. En masas napolitanas de borde muy alto y aireado (cornicione), las tijeras evitan aplastar los alvéolos del borde.",
+        "Si buscas comparar todas las opciones profesionales para tu cocina, visita nuestra comparativa de <a href=\"/mejores-cortadores-de-pizza-profesionales/\">mejores cortadores de pizza profesionales</a> o explora la sección completa de <a href=\"/utensilios-masa-y-corte/\">utensilios de masa y corte</a>."
+      ],
+      "bullets": [
+        "<strong>Masa fina / New York / Romana:</strong> rueda de 4 pulgadas o cuchilla mezzaluna.",
+        "<strong>Masa napolitana con borde alto:</strong> tijeras de pizza para no desinflar el cornicione.",
+        "<strong>Pizza en bandeja (Detroit / Focaccia):</strong> tijeras o espátula cortadora para proteger el molde."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la forma más rápida de cortar una pizza en 8 trozos iguales?",
+      "answer": "Haz primero una cruz (vertical y horizontal) para dividir en 4 cuartos y luego traza dos cortes diagonales en forma de X pasando por el centro. Son solo 4 pasadas rectas."
+    },
+    {
+      "question": "¿Cómo corto una pizza napolitana sin aplastar el borde?",
+      "answer": "Usa tijeras específicas de pizza (como las Dreamfarm Scizza) o una rueda grande muy afilada con un movimiento firme hacia abajo, nunca presionando en exceso hacia adelante ni usando cuchillos de sierra."
+    },
+    {
+      "question": "¿Por qué se me queda el queso pegado al cortador de pizza?",
+      "answer": "Ocurre por cortar nada más sacar la pizza del horno, cuando la grasa y la mozzarella están hirviendo. Espera 60–90 segundos antes de cortar y limpia la hoja con un papel húmedo si haces varias pizzas seguidas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cortadores-de-pizza-profesionales",
+    "mejores-cajas-fermentacion-masa-pizza",
+    "oxo-good-grips-cortador-pizza-4-pulgadas",
+    "dreamfarm-scizza-tijeras-pizza-analisis"
+  ]
+}

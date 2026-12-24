@@ -1,0 +1,224 @@
+{
+  "id": 257,
+  "slug": "cuanta-harina-queso-tomate-comprar-para-30-pizzas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eventos-y-servicio-pizza",
+  "title": "Lista de Compra al Por Mayor para Hacer 20, 30 o 50 Pizzas",
+  "metaDescription": "Tabla exacta en kilos de harina 00, mozzarella, tomate triturado, levadura y sal para eventos familiares, colegios o asociaciones.",
+  "primaryKeyword": "ingredientes para hacer 20 30 50 pizzas caseras",
+  "secondaryKeywords": [
+    "ingredientes para hacer 20 30 50 pizzas caseras guia",
+    "ingredientes para hacer 20 30 50 pizzas caseras tabla",
+    "consejos eventos y servicio pizza"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"ingredientes para hacer 20 30 50 pizzas caseras\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Caputo Pizzeria 00",
+    "Ooni Dual Platform Scales"
+  ],
+  "specsBadge": {
+    "tempSpec": "Bollo estándar: 250 g (30–32 cm)",
+    "sizeSpec": "30 pizzas = 4,5 kg harina + 2,7 kg queso",
+    "fuelOrMaterialSpec": "Hidratación recomendada para eventos: 60–62 %",
+    "keyAlert": "Añade un 10 % de margen en queso y harina para pruebas y roturas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1324,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer <strong>30 pizzas caseras</strong> de 30–32 cm (bollos de 250 g al 62 % de hidratación) necesitas comprar <strong>4,6 kg de harina 00</strong> (sacos de 5 kg), <strong>2,85 litros de agua</strong>, <strong>135 g de sal</strong>, <strong>2,5 kg de tomate triturado</strong>, <strong>2,7 kg de mozzarella</strong> y <strong>500 g de sémola</strong> para estirar.",
+  "products": [
+    {
+      "name": "Caputo Pizzeria 00",
+      "badge": "Estándar profesional en sacos de 5 kg",
+      "bestFor": "Eventos de 20 a 50 pizzas donde necesitas masa extensible y estable durante horas",
+      "tempSpec": "Fuerza W 260–270 · Proteína 12,5 %",
+      "sizeSpec": "Disponible en paquetes de 1 kg y sacos de 5 kg",
+      "fuelOrMaterialSpec": "Harina de trigo blando tipo 00 italiana",
+      "priceRange": "14–19 € (saco 5 kg)",
+      "keySpecs": [
+        "Soporta fermentaciones de 12 a 24 horas sin perder elasticidad",
+        "Molienda extrafina que se estira rápido en cadena durante fiestas",
+        "Un saco de 5 kg rinde exactamente para 32–33 bollos de 250 g"
+      ],
+      "pros": [
+        "Muy predecible al estirar: reduce el riesgo de agujeros cuando trabajas con prisa.",
+        "El formato de 5 kg sale mucho más económico que comprar 5 paquetes de 1 kg."
+      ],
+      "cons": [
+        "No está pensada para fermentaciones extremas de más de 48–72 horas."
+      ],
+      "analysis": "Cuando escalas una receta de 4 pizzas a 30 o 50, cambiar de marca de harina en mitad del amasado es un error común. Comprar sacos de 5 kg de <strong>Caputo Pizzeria 00</strong> garantiza que toda la masa tenga la misma absorción de agua y se estire con fluidez ante los invitados.",
+      "queryES": "harina Caputo Pizzeria 00 5 kg",
+      "queryUS": "Caputo 00 Pizzeria Flour 5kg"
+    },
+    {
+      "name": "Ooni Dual Platform Scales",
+      "badge": "Imprescindible para medir levadura en lotes",
+      "bestFor": "Pesar 5 kg de harina en la bandeja grande y los pocos gramos de levadura en la pequeña",
+      "tempSpec": "Hasta 10 kg + microbáscula de 0,1 g",
+      "sizeSpec": "Acero inoxidable fácil de limpiar",
+      "fuelOrMaterialSpec": "Báscula digital de doble plataforma",
+      "priceRange": "45–59 €",
+      "keySpecs": [
+        "Plataforma principal de gran capacidad para boles de amasado grandes",
+        "Sensor independiente de 0,1 g para no pasarte con la levadura seca",
+        "Pantalla retroiluminada legible en terrazas o jardines"
+      ],
+      "pros": [
+        "Evita que el lote entero sobrefermente por echar un sobre entero de levadura a ojo.",
+        "Agiliza el porcionado exacto de cada bollo de 250 g."
+      ],
+      "cons": [
+        "Para boles gigantes de 10 kg conviene dividir el amasado en dos tandas."
+      ],
+      "analysis": "En un lote de 30 pizzas, un error de 4 gramos de levadura seca arruina la fermentación de toda la tarde. La <strong>Ooni Dual Platform Scales</strong> resuelve ese punto crítico con su plataforma de décimas de gramo.",
+      "queryES": "Ooni Dual Platform Scales bascula",
+      "queryUS": "Ooni Dual Platform Digital Scales"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-compra-20-30-50-pizzas",
+      "heading": "Tabla exacta de ingredientes para 20, 30 y 50 pizzas caseras",
+      "level": 2,
+      "paragraphs": [
+        "Los cálculos siguientes parten de la medida universal más práctica para eventos: <strong>bollos de 250 gramos</strong> con un <strong>62 % de hidratación</strong> (manejables incluso para principiantes), 80 g de tomate triturado y 90 g de mozzarella por pizza de 30–32 cm. Si primero quieres confirmar cuántas pizzas necesita tu grupo según edad y apetito, usa nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>.",
+        "Todas las cifras incluyen un pequeño margen de seguridad para que no te quedes sin harina al espolvorear ni sin queso en las últimas pizzas de la noche:"
+      ],
+      "table": {
+        "caption": "Lista de compra escalada para 20, 30 y 50 pizzas (bollos de 250 g al 62 %)",
+        "headers": [
+          "Ingrediente",
+          "Para 20 pizzas",
+          "Para 30 pizzas",
+          "Para 50 pizzas"
+        ],
+        "rows": [
+          [
+            "Harina tipo 00 (o fuerza)",
+            "3,1 kg",
+            "4,6 kg (1 saco 5 kg)",
+            "7,7 kg (2 sacos 5 kg)"
+          ],
+          [
+            "Agua fría / templada",
+            "1,90 L",
+            "2,85 L",
+            "4,75 L"
+          ],
+          [
+            "Sal marina fina",
+            "90 g",
+            "135 g",
+            "225 g"
+          ],
+          [
+            "Levadura seca de panadero (24 h)*",
+            "4 g",
+            "6 g",
+            "10 g"
+          ],
+          [
+            "Tomate triturado natural",
+            "1,7 kg (2 latas 800 g + 1 pequeña)",
+            "2,5 kg (3 latas 800 g)",
+            "4,2 kg (5 latas 800 g)"
+          ],
+          [
+            "Queso mozzarella (baja humedad o fior)",
+            "1,8 kg",
+            "2,7 kg",
+            "4,5 kg"
+          ],
+          [
+            "Sémola rimacinata (para estirar)",
+            "400 g",
+            "500 g",
+            "1 kg"
+          ],
+          [
+            "Aceite de oliva virgen extra",
+            "150 ml",
+            "250 ml",
+            "400 ml"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ajuste-levadura-y-tiempos",
+      "heading": "Cuidado con la levadura al multiplicar la receta: regla del porcentaje panadero",
+      "level": 2,
+      "paragraphs": [
+        "El error más destructivo al preparar 30 o 50 pizzas es pensar que «si 1 kg lleva un sobre de 7 g, 5 kg llevan 5 sobres». En fermentaciones largas (18–24 horas en nevera o bodega fresca), usar demasiado fermento acelera la masa de forma incontrolable y cuando llegas a la pizza número 20 los bollos ya están colapsados.",
+        "Calcula la levadura seca en torno al <strong>0,13 % del peso de la harina</strong> para fermentaciones de 24 horas (unos 6 g para 4,6 kg de harina), o sube al 0,4 % (unos 18 g) si vas a hacer una masa rápida en el mismo día a temperatura ambiente. Si usas levadura fresca prensada, multiplica esas cifras por tres."
+      ],
+      "callout": {
+        "label": "Divide el amasado en lotes de 1,5–2 kg",
+        "text": "Una amasadora doméstica estándar se sobrecalienta si intentas amasar 5 kg de harina de una vez, y hacerlo a mano en un único bloque resulta agotador. Prepara tres tandas de ~1,5 kg de harina cada una: tardarás lo mismo y controlarás mejor la temperatura final de la masa."
+      }
+    },
+    {
+      "id": "calculo-toppings-extras-evento",
+      "heading": "Embutidos, verduras y albahaca: cuánto comprar sin que sobre medio frigorífico",
+      "level": 2,
+      "paragraphs": [
+        "A menos que vayas a hacer 30 pizzas iguales, lo habitual en un evento es ofrecer 3 o 4 sabores distintos (por ejemplo: 40 % Margarita, 30 % Pepperoni, 20 % Jamón cocido y champiñones, 10 % Vegetal o cuatro quesos). Para no comprar kilos de más, calcula entre <strong>40 y 60 gramos de ingrediente principal por pizza</strong>.",
+        "En una tanda de 30 pizzas repartidas en esos cuatro sabores, te bastará con:"
+      ],
+      "bullets": [
+        "<strong>Pepperoni o salami (para 9 pizzas):</strong> 450–500 g en lonchas finas.",
+        "<strong>Jamón cocido + champiñones (para 6 pizzas):</strong> 350 g de jamón y 300 g de champiñón laminado muy fino.",
+        "<strong>Albahaca fresca (para todas):</strong> 2–3 macetas o manojos grandes (calcula 4–5 hojas por pizza).",
+        "<strong>Quesos extra (parmesano, gorgonzola, cabra):</strong> 300–400 g totales para repartir en pizzas especiales."
+      ]
+    },
+    {
+      "id": "logistica-horneado-y-espacio-frio",
+      "heading": "Logística en frío y mesa de trabajo: dónde meter 30 o 50 bolas",
+      "level": 2,
+      "paragraphs": [
+        "Antes de amasar 5 kilos de harina, hazte una pregunta práctica: ¿tienes espacio en la nevera para guardar 30 bollos? Cada caja estándar de fermentación (60 × 40 cm) alberga entre 8 y 12 bollos según el tamaño; para 30 pizzas necesitarás 3 cajas apilables, y rara vez caben en un frigorífico doméstico lleno.",
+        "Si no tienes cámara extra, la mejor estrategia es fermentar la masa en bloque en un par de táperes grandes aceitados durante la noche, hacer el boleado por la mañana 4–5 horas antes del evento y dejar los bollos fermentando a temperatura ambiente fresca en cajas apiladas. Para montar la estación de trabajo en el jardín sin agobios, revisa nuestra selección de <a href=\"/mejores-mesas-exteriores-hornos-pizza/\">mejores mesas exteriores para hornos de pizza</a> como la <a href=\"/keter-unity-xl-mesa-exterior-horno-pizza/\">Keter Unity XL</a>, y mantén todos los ingredientes ordenados en frío con la <a href=\"/ooni-pizza-topping-station-analisis/\">Ooni Pizza Topping Station</a>."
+      ]
+    },
+    {
+      "id": "servicio-y-temperatura-para-invitados",
+      "heading": "Cómo servir 30 pizzas seguidas sin que se enfríen las primeras",
+      "level": 2,
+      "paragraphs": [
+        "En un evento grande, el ritmo óptimo es el formato buffet continuo: hornea una pizza cada 2–3 minutos, córtala al instante en 8 porciones sobre una tabla grande y sácala al centro para que la gente coma recién hecha mientras preparas la siguiente.",
+        "Si necesitas trasladar las pizzas calientes desde la cocina hasta otra sala o conservar varias listas a la vez para servirlas juntas (por ejemplo, en una fiesta infantil o reunión de asociación), consulta nuestra guía de <a href=\"/mejores-bolsas-termicas-transporte-pizza/\">bolsas térmicas para transporte de pizza</a> y descubre otros trucos organizativos en el hub de <a href=\"/eventos-y-servicio-pizza/\">eventos y servicio de pizza</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánta harina necesito exactamente para hacer 30 pizzas?",
+      "answer": "Para 30 pizzas medianas de 30–32 cm (bollos de 250 g al 62 % de hidratación), necesitas unos 4,6 kg de harina. Comprar un saco de 5 kg te da el margen justo para espolvorear y ajustar si algún bollo se rompe."
+    },
+    {
+      "question": "¿Cuánto queso mozzarella hace falta para 20 pizzas?",
+      "answer": "Calculando 90 gramos por pizza, necesitarás 1,8 kg de mozzarella para 20 pizzas. Si vas a incluir alguna pizza de cuatro quesos o muy cargada, sube la compra a 2 kg."
+    },
+    {
+      "question": "¿Cuánto tiempo se tarda en hornear 30 pizzas caseras?",
+      "answer": "En un horno de pizza exterior a 450–500 °C (una pizza cada 2–3 minutos contando estirado y recuperación), tardarás entre 75 y 90 minutos. En un horno doméstico convencional tardarías más de 3 horas, por lo que conviene hacerlas en bandejas rectangulares grandes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-exteriores-hornos-pizza",
+    "mejores-bolsas-termicas-transporte-pizza",
+    "keter-unity-xl-mesa-exterior-horno-pizza",
+    "ooni-pizza-topping-station-analisis"
+  ]
+}

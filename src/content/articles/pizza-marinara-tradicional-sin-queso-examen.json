@@ -1,0 +1,196 @@
+{
+  "id": 185,
+  "slug": "pizza-marinara-tradicional-sin-queso-examen",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hornos-pizza-exterior",
+  "title": "Pizza Marinara Tradicional: El Examen Real Sin Queso",
+  "metaDescription": "Cómo equilibrar ajo laminado fino (sin amargar), orégano de montaña, tomate triturado y AOVE en una pizza ligera y vegana.",
+  "primaryKeyword": "pizza marinara tradicional receta autentica",
+  "secondaryKeywords": [
+    "pizza marinara tradicional receta autentica guia",
+    "pizza marinara tradicional receta autentica tabla",
+    "consejos hornos pizza exterior"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"pizza marinara tradicional receta autentica\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Gozney Roccbox",
+    "Caputo Pizzeria 00"
+  ],
+  "specsBadge": {
+    "tempSpec": "Horno exterior: 450–480 °C (60–75 s) | Casa: 250 °C (7 min)",
+    "sizeSpec": "Bollo: 240–250 g | Disco fino de 30 cm",
+    "fuelOrMaterialSpec": "100 % vegana: tomate San Marzano + ajo laminado + orégano + AOVE",
+    "keyAlert": "Lamina el ajo fino y úntalo en tomate para que no se queme y amargue"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1164,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La <strong>pizza marinara tradicional</strong> es la prueba de fuego del pizzero porque no lleva queso para tapar defectos. Su secreto reside en usar <strong>tomate triturado a mano sin cocinar</strong> (80–90 g), <strong>ajo cortado en láminas muy finas</strong> sumergidas parcialmente en el tomate para que no se quemen a 450 °C, <strong>orégano seco de calidad</strong> y un hilo generoso de <strong>aceite de oliva virgen extra</strong>.",
+  "products": [
+    {
+      "name": "Gozney Roccbox",
+      "badge": "Cocción rápida de 60 segundos",
+      "bestFor": "Hornear pizza marinara napolitana a 450–480 °C logrando un borde moteado y centro jugoso",
+      "tempSpec": "Hasta 500 °C con piedra de 19 mm",
+      "sizeSpec": "30–31 cm de diámetro útil",
+      "fuelOrMaterialSpec": "Gas propano/butano con termómetro integrado",
+      "priceRange": "449–499 €",
+      "keySpecs": [
+        "Llama envolvente que dora el borde antes de resecar el tomate",
+        "Piedra gruesa que sella la base en 60 segundos",
+        "Control de llama preciso para el acabado final"
+      ],
+      "pros": [
+        "La marinara conserva toda la frescura del tomate sin hervir en exceso.",
+        "Estabilidad térmica excelente entre pizzas."
+      ],
+      "cons": [
+        "Peso de unos 20 kg si planeas transportarlo a menudo."
+      ],
+      "analysis": "Al no llevar mozzarella que proteja la superficie, una marinara horneada demasiado lento en casa corre el riesgo de secarse. En un horno de alta temperatura como el <a href=\"/gozney-roccbox-analisis-opiniones/\">Gozney Roccbox</a>, la cocción de 65 segundos carameliza el borde mientras el tomate queda brillante y aromático.",
+      "queryES": "Gozney Roccbox horno pizza",
+      "queryUS": "Gozney Roccbox Pizza Oven"
+    },
+    {
+      "name": "Caputo Pizzeria 00",
+      "badge": "Harina estándar napolitana",
+      "bestFor": "Preparar masas tradicionales de 60–63 % de hidratación con 8–24 horas de fermentación",
+      "tempSpec": "Fuerza W 260–270 · Proteína 12,5 %",
+      "sizeSpec": "Saco de 1 kg o 5 kg",
+      "fuelOrMaterialSpec": "Harina italiana tipo 00 sin aditivos",
+      "priceRange": "2,90–4,20 €/kg",
+      "keySpecs": [
+        "Extensibilidad suave perfecta para estirar a mano",
+        "Equilibrio ideal para hornos de 430–480 °C",
+        "Miga ligera y nada chiclosa"
+      ],
+      "pros": [
+        "Fácil de trabajar incluso sin experiencia previa.",
+        "Consigue el clásico alveolado napolitano."
+      ],
+      "cons": [
+        "No está pensada para hidrataciones extremas por encima del 70 %."
+      ],
+      "analysis": "En una pizza sin queso, el sabor y la textura de la propia masa ocupan la mitad del protagonismo. La <strong>Caputo Pizzeria 00</strong> es la harina de referencia para una marinara tradicional de hidratación media que se dobla al estilo libreto sin romperse.",
+      "queryES": "Caputo Pizzeria 00 harina azul",
+      "queryUS": "Caputo 00 Pizzeria Flour Blue"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-es-el-examen-del-pizzero",
+      "heading": "Por qué la Marinara es la pizza más difícil de clavar (y 100 % vegana)",
+      "level": 2,
+      "paragraphs": [
+        "En Nápoles dicen que antes de juzgar a un pizzero por sus pizzas gourmet hay que pedirle una <strong>Marinara</strong>. Nacida en 1734 para alimentar a los marineros del puerto, no lleva absolutamente nada de queso ni ingredientes de origen animal, lo que además la convierte en la receta vegana auténtica por excelencia.",
+        "Sin una capa de mozzarella fundida que oculte una masa apelmazada, un borde quemado o un tomate ácido, cualquier error queda al descubierto. Si el tomate es aguado, la base se empapa; si el ajo se corta grueso o se deja seco arriba, se carboniza en segundos y amarga toda la porción; y si falta aceite, la superficie queda reseca."
+      ]
+    },
+    {
+      "id": "ingredientes-y-proporciones-exactas",
+      "heading": "Los 4 ingredientes exactos y sus proporciones por pizza (30 cm)",
+      "level": 2,
+      "paragraphs": [
+        "Para hacer honor a la receta auténtica, menos es más. Si vas a hornear varias pizzas para invitados y quieres mezclar alguna Marinara ligera en tu pedido o masa casera, calcula el número total de bollos con nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ],
+      "table": {
+        "caption": "Dosificación tradicional para una pizza Marinara de 250 g de masa",
+        "headers": [
+          "Ingrediente",
+          "Cantidad exacta",
+          "Preparación previa",
+          "Error a evitar"
+        ],
+        "rows": [
+          [
+            "Tomate pelado San Marzano (o pera)",
+            "85–95 g",
+            "Escurrir agua sobrante y aplastar a mano con 1 % de sal",
+            "No triturar con batidora ni cocinar en sartén"
+          ],
+          [
+            "Ajo fresco",
+            "1 diente pequeño (3–4 g)",
+            "Cortado en láminas muy finas (1 mm) sin el germen central",
+            "No picarlo en trocitos minúsculos: se queman"
+          ],
+          [
+            "Orégano seco de montaña",
+            "1 pizca generosa (1 g)",
+            "Frotar entre los dedos para liberar aceites esenciales",
+            "No usar orégano viejo sin aroma"
+          ],
+          [
+            "Aceite de oliva virgen extra",
+            "12–15 ml (1 cucharada)",
+            "En espiral desde el centro hacia el borde",
+            "No escatimar: emulsiona con el tomate al hornear"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-secreto-del-ajo-y-el-tomate",
+      "heading": "Cómo colocar el ajo y el tomate para que no amarguen a 450 °C",
+      "level": 2,
+      "paragraphs": [
+        "Este es el detalle técnico que separa una marinara mediocre de una inolvidable. Si picas el ajo muy fino y lo espolvoreas al final sobre el tomate, las partículas sueltas se queman en un horno a 450 °C (o bajo el grill de casa), volviéndose negras y amargas.",
+        "En su lugar, corta el diente de ajo en <strong>láminas finas y regulares de 1 mm</strong> y colócalas sobre el tomate presionando ligeramente con el dorso de la cuchara para que queden <strong>semisumergidas en la salsa</strong>. Así el ajo se confita suavemente en el jugo del tomate y del aceite de oliva, perfumando toda la pizza sin quemarse. Al finalizar, añade unas hojas de albahaca fresca opcionales."
+      ],
+      "callout": {
+        "label": "Por qué nunca se cocina la salsa antes",
+        "text": "En la pizza napolitana, el tomate se aplica crudo (solo triturado a mano o pasado por pasapurés con sal). Si lo fríes antes en sartén y luego lo horneas, queda con sabor a tomate frito concentrado y pierde su frescura ácida natural."
+      }
+    },
+    {
+      "id": "horneado-en-exterior-vs-horno-casa",
+      "heading": "Horneado en horno exterior (450 °C) vs horno doméstico (250 °C)",
+      "level": 2,
+      "paragraphs": [
+        "<strong>En horno de gas o leña exterior (450–480 °C):</strong> precalienta bien la piedra y hornea entre <strong>60 y 75 segundos</strong>. Al no tener el peso ni la humedad del queso, el centro sube muy rápido; si ves que quiere hincharse demasiado, asegúrate de haber extendido bien el tomate hasta 1,5 cm del borde.",
+        "<strong>En horno doméstico (250 °C):</strong> el tomate expuesto durante 8 minutos tiende a evaporar su agua y dejar una costra seca. Para evitarlo, hornea primero la masa <strong>solo con la mitad del tomate durante 4 minutos</strong> sobre piedra o acero, saca un instante, añade el resto del tomate con las láminas de ajo, el orégano y el aceite, y termina <strong>3 minutos</strong> más bajo el grill."
+      ],
+      "bullets": [
+        "<strong>Masa ideal:</strong> hidratación moderada del 60–62 % y bollo de 240–250 g para que el centro no quede demasiado fino.",
+        "<strong>Toque final en mesa:</strong> un chorrito extra de aceite de oliva virgen extra en crudo al salir del horno realza el orégano."
+      ]
+    },
+    {
+      "id": "comparativa-hornos-para-napolitana",
+      "heading": "Qué hornos sacan la mejor Marinara en terraza o jardín",
+      "level": 2,
+      "paragraphs": [
+        "Para disfrutar de una Marinara auténtica con ese contraste entre borde crujiente y corazón jugoso, los hornos portátiles de gas de alta temperatura son los más cómodos. Puedes comparar el <a href=\"/ooni-koda-16-analisis-opiniones/\">Ooni Koda 16</a> frente al Roccbox en nuestra guía de <a href=\"/mejores-hornos-pizza-gas-portatiles/\">mejores hornos de pizza de gas portátiles</a>, o explorar toda la gama en <a href=\"/mejores-hornos-pizza-exterior/\">mejores hornos de pizza exterior</a> y el hub de <a href=\"/hornos-pizza-exterior/\">hornos para exterior</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La pizza marinara tradicional lleva anchoas o alcaparras?",
+      "answer": "No. La Marinara auténtica napolitana solo lleva tomate, ajo, orégano y aceite de oliva virgen extra. Si lleva anchoas, aceitunas y alcaparras, pasa a llamarse pizza Napoletana (o Romana según la región)."
+    },
+    {
+      "question": "¿Por qué se llama marinara si no lleva marisco ni pescado?",
+      "answer": "Porque era la pizza que preparaban las esposas de los pescadores de Nápoles cuando regresaban de faenar al amanecer, usando ingredientes baratos y no perecederos que aguantaban en la despensa."
+    },
+    {
+      "question": "¿Puedo usar ajo en polvo si no tengo ajo fresco?",
+      "answer": "No es recomendable para la receta tradicional porque aporta un sabor plano y se quema con facilidad; el ajo fresco laminado fino confitado en el tomate y el aceite es insustituible."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-exterior",
+    "mejores-hornos-pizza-gas-portatiles",
+    "ooni-koda-16-analisis-opiniones",
+    "gozney-roccbox-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "id": 226,
+  "slug": "basculas-precision-01g-levadura-masa-pizza",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "utensilios-masa-y-corte",
+  "title": "Mejores Básculas de Precisión 0,1 g para Masa y Levadura",
+  "metaDescription": "Cuando fermentas 48 horas necesitas pesar 0,8 g de levadura exacta: comparamos Ooni Dual Platform, KitchenTour 0,1 g y My Weigh KD-8000.",
+  "primaryKeyword": "bascula precision 0.1g levadura pizza",
+  "secondaryKeywords": [
+    "bascula precision 0.1g levadura pizza amazon",
+    "bascula precision 0.1g levadura pizza espana",
+    "ooni dual platform scales opiniones",
+    "my weigh kd-8000"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar \"bascula precision 0.1g levadura pizza\" con análisis técnico real en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Ooni Dual Platform Scales",
+    "My Weigh KD-8000",
+    "KitchenTour 0.1g",
+    "Etekcity Cocina"
+  ],
+  "specsBadge": {
+    "tempSpec": "Resolución real 0,1 g (0,01 g en mini) hasta 3–10 kg",
+    "sizeSpec": "Doble plataforma o báscula joyera + báscula de 5 kg",
+    "fuelOrMaterialSpec": "Acero inoxidable cepillado / plástico ABS",
+    "keyAlert": "Una báscula de cocina normal de 1 g no detecta 0,5–0,8 g de levadura hasta que ya te has pasado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "9 min de lectura",
+  "wordCount": 1745,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para fermentaciones largas de 24 a 72 horas necesitas pesar entre <strong>0,4 y 1,2 g de levadura</strong> con exactitud, algo imposible en una báscula doméstica de 1 en 1 gramo. La <strong>Ooni Dual Platform Scales</strong> resuelve todo en un solo aparato con dos bandejas simultáneas (10 kg al gramo y 200 g al 0,1 g); la <strong>KitchenTour 0,1 g</strong> es la opción compacta más barata; y la <strong>My Weigh KD-8000</strong> es el estándar profesional para panaderos.",
+  "comparisonTable": {
+    "caption": "Comparativa de básculas de precisión para masa de pizza y levadura",
+    "headers": [
+      "Modelo",
+      "Capacidad máx.",
+      "Precisión",
+      "Doble plataforma",
+      "Alimentación",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Ooni Dual Platform Scales",
+        "10 kg + 200 g",
+        "1 g (grande) / 0,1 g (pequeña)",
+        "Sí (simultánea)",
+        "Pilas AAA incluidas",
+        "45–59 €"
+      ],
+      [
+        "KitchenTour 0.1g",
+        "500 g",
+        "0,01 g / 0,1 g",
+        "No (solo micro-pesaje)",
+        "2 pilas AAA",
+        "12–18 €"
+      ],
+      [
+        "My Weigh KD-8000",
+        "8 kg",
+        "1 g (panadero + porcentajes)",
+        "No (alta capacidad)",
+        "Cable AC o 3 pilas AA",
+        "55–69 €"
+      ],
+      [
+        "Etekcity Cocina",
+        "5 kg",
+        "1 g (0,1 g en versión café)",
+        "No",
+        "USB-C recargable o AAA",
+        "16–25 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ooni Dual Platform Scales",
+      "badge": "La más práctica para pizzeros (2 en 1)",
+      "bestFor": "Pesar 1,5 kg de harina en la bandeja grande y 0,7 g de levadura en la pequeña a la vez",
+      "tempSpec": "Doble lectura LCD retroiluminada",
+      "sizeSpec": "31 x 18 cm · Plataformas acero cepillado",
+      "fuelOrMaterialSpec": "Acero inoxidable + ABS",
+      "priceRange": "45–59 €",
+      "keySpecs": [
+        "Plataforma principal de hasta 10 kg (resolución 1 g)",
+        "Plataforma secundaria de hasta 200 g (resolución 0,1 g)",
+        "Incluye cubeta de pesaje encajable para levadura o sal",
+        "Lectura simultánea en pantalla doble sin cambiar de aparato"
+      ],
+      "pros": [
+        "Evita tener dos básculas distintas ocupando cajones en la cocina.",
+        "Los 10 kg de capacidad permiten pesar boles grandes de acero con masa para fiestas."
+      ],
+      "cons": [
+        "Es algo más alargada que una báscula cuadrada convencional."
+      ],
+      "analysis": "La <strong>Ooni Dual Platform Scales</strong> está diseñada pensando exactamente en el flujo de trabajo de quien hace masa casera. En una sola pasada pones el bol con 1 kg de harina y 650 g de agua en el plato grande, mientras pesas <strong>0,8 g de levadura seca</strong> y <strong>25 g de sal</strong> en la mini plataforma de 0,1 g sin tener que sacar una segunda báscula ni perder la tara.",
+      "queryES": "Ooni Dual Platform Scales bascula",
+      "queryUS": "Ooni Dual Platform Digital Scales"
+    },
+    {
+      "name": "KitchenTour 0.1g",
+      "badge": "La más económica si ya tienes báscula de 5 kg",
+      "bestFor": "Pesar exclusivamente levadura seca, fresca o especias al 0,01–0,1 g por menos de 15 €",
+      "tempSpec": "Respuesta instantánea",
+      "sizeSpec": "12 x 7 cm (tamaño bolsillo)",
+      "fuelOrMaterialSpec": "Acero inoxidable + tapas protectoras que sirven de bandeja",
+      "priceRange": "12–18 €",
+      "keySpecs": [
+        "Resolución de 0,01 g hasta 500 g",
+        "Dos cubetas transparentes de pesaje incluidas",
+        "Pantalla retroiluminada azul fácil de leer",
+        "Ocupa el espacio de un teléfono móvil en el cajón"
+      ],
+      "pros": [
+        "Detecta desde el primer grano de levadura seca sin saltos.",
+        "Cuesta menos de 18 € y cabe en cualquier sitio."
+      ],
+      "cons": [
+        "Capacidad máxima de 500 g: necesitas otra báscula normal para harina y agua."
+      ],
+      "analysis": "Si ya tienes una báscula de cocina estándar de 5 kg en casa y no quieres gastar 50 €, la <strong>KitchenTour 0.1g</strong> es la compra más inteligente. Por unos 14 € te da precisión de laboratorio (hasta 0,01 g) para medir levadura seca instantánea en fermentaciones de 48–72 horas, así como café de especialidad o especias.",
+      "queryES": "KitchenTour bascula precision 0.01g",
+      "queryUS": "KitchenTour Digital Pocket Scale 0.01g"
+    },
+    {
+      "name": "My Weigh KD-8000",
+      "badge": "El tanque indestrucible de panadería",
+      "bestFor": "Quienes hacen lotes grandes de masa, pan de masa madre y buscan porcentajes de panadero",
+      "tempSpec": "Incluye adaptador de corriente + pilas",
+      "sizeSpec": "Plataforma extraíble de 20 x 20 cm",
+      "fuelOrMaterialSpec": "Carcasa sellada con protector plástico antisalpicaduras",
+      "priceRange": "55–69 €",
+      "keySpecs": [
+        "Capacidad de 8 kg con resolución de 1 g",
+        "Función exclusiva de cálculo automático de porcentajes de panadero",
+        "No se apaga sola a los 30 segundos mientras buscas ingredientes",
+        "Cubierta protectora transparente lavable"
+      ],
+      "pros": [
+        "El temporizador de autoapagado configurable evita perder la tara a mitad de receta.",
+        "Muy robusta frente a derrames de harina y agua."
+      ],
+      "cons": [
+        "No mide décimas de gramo (resolución de 1 g), por lo que para levadura mínima exige complementarse con una mini báscula."
+      ],
+      "analysis": "La <strong>My Weigh KD-8000</strong> es un mito entre panaderos y pizzeros que amasan grandes cantidades. Aunque su resolución base es de 1 g, su gran baza es la <strong>función de porcentaje de panadero</strong>, su plataforma resistente al agua con protector lavable y el hecho de que puedes desactivar el autoapagado automático. Ideal para lotes de 10 o 15 bollos combinada con una mini báscula de bolsillo para la levadura.",
+      "queryES": "My Weigh KD-8000 bascula",
+      "queryUS": "My Weigh KD-8000 Kitchen Scale"
+    },
+    {
+      "name": "Etekcity Cocina",
+      "badge": "Báscula diaria fiable y compacta",
+      "bestFor": "Uso diario en cocina para harina, agua, mozzarella y porciones",
+      "tempSpec": "Pantalla LED oculta o LCD",
+      "sizeSpec": "Plataforma acero 18 x 14 cm",
+      "fuelOrMaterialSpec": "Acero inoxidable impermeable",
+      "priceRange": "16–25 €",
+      "keySpecs": [
+        "Capacidad de 5 kg con precisión de 1 g",
+        "Conversión rápida g / ml / oz",
+        "Superficie plana fácil de limpiar tras pesar queso o tomate",
+        "Modelos con carga USB-C sin pilas"
+      ],
+      "pros": [
+        "Muy económica, rápida y resistente a salpicaduras.",
+        "Perfecta para pesar queso mozzarella, salsa y bolas de masa de 250 g."
+      ],
+      "cons": [
+        "En masas de menos de 1 kg de harina, le cuesta registrar 0,5 g de levadura con fiabilidad."
+      ],
+      "analysis": "Una báscula generalista como la <strong>Etekcity Cocina</strong> es el caballo de batalla para pesar harina, agua y los 250 g exactos de cada bollo o los 80 g de mozzarella por pizza. Acompañada de una mini báscula de 0,1 g como la KitchenTour, formas un dúo muy económico que cubre todo el proceso.",
+      "queryES": "Etekcity bascula cocina digital 5kg",
+      "queryUS": "Etekcity Food Kitchen Scale 5kg"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importan-las-decimas-en-levadura",
+      "heading": "Por qué 0,5 g vs 1,5 g de levadura arruinan o salvan una fermentación de 48 horas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando pasas de hacer masas rápidas de 2 horas a fermentaciones en frío de <strong>24, 48 o 72 horas</strong>, la cantidad de levadura seca instantánea se desploma: para 1 kg de harina apenas necesitas entre <strong>0,8 y 1,5 gramos</strong> (y para 500 g de harina, solo 0,4–0,7 g). El problema de las básculas de cocina convencionales de 1 en 1 gramo es su umbral mínimo de arranque.",
+        "La mayoría de básculas de 5 kg no reaccionan cuando echas los primeros 0,4 gramos sobre el plato; de repente saltan de 0 g a 2 g de golpe. Si echas 2 g de levadura cuando la receta pedía 0,6 g, habrás triplicado la dosis: la masa sobrefermentará en la nevera, se quedará sin azúcares y saldrá pálida, ácida y sin fuerza en el horno."
+      ]
+    },
+    {
+      "id": "doble-plataforma-vs-dos-basculas",
+      "heading": "Báscula de doble plataforma vs combo de dos básculas separadas",
+      "level": 2,
+      "paragraphs": [
+        "Tienes dos caminos igual de válidos para resolver el pesaje técnico. El primero es comprar una báscula híbrida como la <strong>Ooni Dual Platform Scales</strong>, que integra en un mismo chasis un sensor de 10 kg para el bol de harina y un sensor de alta sensibilidad de 0,1 g para la levadura.",
+        "El segundo camino es combinar tu báscula de cocina normal (como la Etekcity o la My Weigh KD-8000) con una mini báscula de bolsillo de 0,01–0,1 g (como la KitchenTour) que cuesta menos de 15 €. Ocupa poquísimo y te da la misma exactitud. Si quieres completar tu equipo de preparación y servicio, consulta nuestras guías de <a href=\"/mejores-cajas-fermentacion-masa-pizza/\">cajas de fermentación para masa de pizza</a> y <a href=\"/mejores-cortadores-de-pizza-profesionales/\">cortadores de pizza profesionales</a>."
+      ],
+      "callout": {
+        "label": "Truco de la tara acumulativa con ingredientes pequeños",
+        "text": "Si alguna vez te quedas sin pilas en la mini báscula, nunca pongas la levadura directamente sobre un bol de 800 g que ya pesa mucho: pesa primero 100 g de agua aparte y añade ahí la levadura, o usa el método de dilución en 100 ml y quédate con la parte proporcional."
+      }
+    },
+    {
+      "id": "pesar-queso-salsa-y-porciones",
+      "heading": "Más allá de la masa: pesar mozzarella, salsa y dividir bollos exactos",
+      "level": 2,
+      "paragraphs": [
+        "Una buena báscula también evita el error más común en pizzas caseras: sobrecargar el centro con demasiado queso o tomate, lo que encharca la masa y hace que se pegue a la pala. Puedes comprobar las medidas exactas por diámetro en nuestra guía sobre <a href=\"/cuanto-queso-mozzarella-y-salsa-lleva-una-pizza/\">cuánto queso mozzarella y salsa lleva una pizza</a>.",
+        "Además, pesar los bollos uno a uno (por ejemplo 250 g exactos) garantiza que todas las pizzas de la cena tengan el mismo diámetro y tarden exactamente los mismos segundos en cocerse. Y si vas a cortar las pizzas ya horneadas para varios invitados, repasa nuestros trucos para <a href=\"/como-cortar-pizza-porciones-iguales-6-8-10-12-cuadrados/\">cortar pizza en porciones iguales</a> y calcula el total de bolas en nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ]
+    },
+    {
+      "id": "que-mirar-antes-de-comprar",
+      "heading": "Cuatro detalles técnicos que diferencian una buena báscula de una frustrante",
+      "level": 2,
+      "paragraphs": [
+        "No todas las básculas digitales de Amazon responden igual de rápido. Las básculas baratas con retraso de lectura (lag) hacen que sigas vertiendo agua o levadura pensando que aún falta peso y te pases por 15 gramos en cuanto actualiza la pantalla.",
+        "Fíjate también en el tamaño de la plataforma respecto a tus boles: si usas un bol ancho de 28 cm y la pantalla queda tapada debajo del borde, no podrás leer los números mientras añades agua."
+      ],
+      "bullets": [
+        "<strong>Tiempo de autoapagado:</strong> busca al menos 2–3 minutos antes de apagarse (o configurable como en la My Weigh KD-8000).",
+        "<strong>Lectura en tiempo real:</strong> fundamental que actualice cada décima de segundo al verter líquidos o levadura.",
+        "<strong>Superficie impermeable o de acero:</strong> evita botones táctiles en relieve donde se queda incrustada la harina."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Qué báscula elegir para tu cocina pizzera?",
+    "paragraphs": [
+      "Si quieres la solución más limpia y todo-en-uno sobre la encimera, la <strong>Ooni Dual Platform Scales</strong> te permite pesar harina, agua, sal y décimas de gramo de levadura en el mismo aparato sin cambiar de dispositivo.",
+      "Si ya tienes una báscula de cocina fiable (o eliges una económica como la <strong>Etekcity</strong>), añade simplemente una <strong>KitchenTour 0.1g</strong> de bolsillo para la levadura y tendrás precisión total gastando menos de 20 €. Y si amasas lotes grandes de pan y pizza todas las semanas, la <strong>My Weigh KD-8000</strong> te durará años."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo medir 0,5 gramos de levadura con cucharillas medidoras en vez de báscula?",
+      "answer": "Es muy impreciso: una pizca o 1/4 de cucharadita puede variar entre 0,4 g y 1,1 g según lo compactada que esté la levadura seca o si usas levadura fresca desmigada. Con una báscula de 0,1 g eliminas cualquier margen de error."
+    },
+    {
+      "question": "¿Es necesario calibrar las básculas de 0,1 g?",
+      "answer": "Vienen calibradas de fábrica y para uso culinario mantienen la precisión durante años si no reciben golpes fuertes ni superas su peso máximo. Colócala siempre sobre una encimera plana y firme (nunca sobre un mantel o tabla inestable)."
+    },
+    {
+      "question": "¿Por qué conviene pesar también el agua en gramos en lugar de usar jarra medidora?",
+      "answer": "Las marcas de plástico en las jarras medidoras suelen tener errores de hasta 15–25 ml dependiendo del ángulo desde el que mires. Como 1 ml de agua pesa exactamente 1 gramo, pesar el agua en la báscula garantiza el porcentaje real de hidratación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cortadores-de-pizza-profesionales",
+    "mejores-cajas-fermentacion-masa-pizza",
+    "como-cortar-pizza-porciones-iguales-6-8-10-12-cuadrados",
+    "cuanto-queso-mozzarella-y-salsa-lleva-una-pizza"
+  ]
+}

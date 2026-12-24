@@ -1,0 +1,198 @@
+{
+  "id": 53,
+  "slug": "por-que-masa-pizza-se-encoge-al-estirar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "palas-y-accesorios-horno",
+  "title": "Por Qué la Masa de Pizza Se Encoge al Estirarla (Solución)",
+  "metaDescription": "Diagnóstico de masa fría, gluten tenso o falta de reposo final y cómo relajarla en 15 minutos sin usar rodillo ni romper el aire.",
+  "primaryKeyword": "por que la masa de pizza se encoge al estirarla",
+  "secondaryKeywords": [
+    "por que la masa de pizza se encoge al estirarla guia",
+    "por que la masa de pizza se encoge al estirarla tabla",
+    "consejos palas y accesorios horno"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"por que la masa de pizza se encoge al estirarla\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Ooni Pizza Dough Proofing Trays",
+    "Ooni Bamboo Peel"
+  ],
+  "specsBadge": {
+    "tempSpec": "Temperatura ideal del bollo al estirar: 20–24 °C",
+    "sizeSpec": "Reposo de rescate: 15–20 minutos tapado",
+    "fuelOrMaterialSpec": "Nunca uses rodillo (aplasta los alvéolos)",
+    "keyAlert": "Si el bollo vuelve como un elástico, para 15 minutos y deja que el gluten se relaje"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1224,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La masa de pizza se encoge como una goma elástica cuando la red de gluten está <strong>tensa, fría (por debajo de 18 °C) o recién boleada</strong> sin suficiente fermentación final. Para solucionarlo al instante sin usar rodillo, cubre el disco a medio estirar con un paño o tapa hermética <strong>15–20 minutos a temperatura ambiente</strong> para que el gluten se relaje solo.",
+  "products": [
+    {
+      "name": "Ooni Pizza Dough Proofing Trays",
+      "badge": "Fermentación sin costra",
+      "bestFor": "Atmósfera húmeda controlada para que los bollos se relajen sin resecarse",
+      "tempSpec": "Apto para nevera (-10 °C) y atemperado ambiente",
+      "sizeSpec": "Pack de 2 cajas apilables (para 6 bollos cada una)",
+      "fuelOrMaterialSpec": "Polipropileno alimentario libre de BPA con tapas herméticas",
+      "priceRange": "45–55 €",
+      "keySpecs": [
+        "Cierre hermético que evita que los bollos formen piel seca",
+        "Esquinas redondeadas para sacar la masa con espátula sin desgarrar",
+        "Tamaño optimizado para estantes de frigorífico doméstico"
+      ],
+      "pros": [
+        "Mantiene la humedad constante durante las 2–4 horas de atemperado previo al estirado.",
+        "Permite fermentar 12 bolas de 250 g en poco espacio."
+      ],
+      "cons": [
+        "Precio más alto que usar táperes individuales genéricos."
+      ],
+      "analysis": "Uno de los motivos ocultos por los que cuesta estirar un bollo es que se haya resecado por fuera mientras reposa en la encimera. Las cajas <strong>Ooni Pizza Dough Proofing Trays</strong> crean una microcámara húmeda perfecta para que el gluten se relaje por completo antes de tocar la sémola.",
+      "queryES": "Ooni cajas fermentacion masa pizza",
+      "queryUS": "Ooni Pizza Dough Proofing Trays"
+    },
+    {
+      "name": "Ooni Bamboo Peel",
+      "badge": "Mantiene el diámetro al lanzar",
+      "bestFor": "Estirar o montar la pizza sobre una superficie que no enfría ni pega la masa",
+      "tempSpec": "Uso en encimera para montaje y lanzamiento rápido",
+      "sizeSpec": "30 cm (12 pulgadas) de ancho útil",
+      "fuelOrMaterialSpec": "Bambú natural ligero resistente a la humedad",
+      "priceRange": "30–39 €",
+      "keySpecs": [
+        "Superficie porosa que absorbe el exceso de humedad inferior",
+        "Borde biselado fino para deslizar con limpieza",
+        "Evita el encogimiento brusco al transferir desde el mármol"
+      ],
+      "pros": [
+        "Muy ligera y estable para dar la forma final antes de hornear.",
+        "Mucho menos propensa a pegar la masa que una pala metálica fría."
+      ],
+      "cons": [
+        "No sirve para girar la pizza dentro del horno encendido."
+      ],
+      "analysis": "Muchas veces estiras bien la pizza en la mesa, pero al arrastrarla sobre una pala metálica se contrae 4 centímetros. Una pala de bambú como la <strong>Ooni Bamboo Peel</strong> ofrece la fricción justa con un toque de sémola para reajustar el diámetro final justo antes de entrar al horno.",
+      "queryES": "Ooni pala pizza bambu",
+      "queryUS": "Ooni Bamboo Pizza Peel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanica-del-gluten-elasticidad-vs-extensibilidad",
+      "heading": "Elasticidad vs extensibilidad: por qué tu masa pelea contigo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando mezclas harina de trigo con agua se forma la red de gluten a partir de dos proteínas: la <strong>glutenina</strong> (que aporta fuerza y elasticidad, haciendo que la masa quiera volver a su forma de bola) y la <strong>gliadina</strong> (que aporta extensibilidad y permite estirarla en disco fino sin que se rompa).",
+        "Si intentas estirar la masa justo después de darle forma de bola, o cuando acaba de salir del frigorífico a 4 °C, la glutenina domina por completo. Cada vez que empujas con los dedos hacia fuera, las cadenas proteicas actúan como muelles tensos y devuelven el disco a un tamaño pequeño y grueso."
+      ]
+    },
+    {
+      "id": "tabla-diagnostico-masa-se-encoge",
+      "heading": "Tabla de diagnóstico rápido: identifica la causa exacta en tu masa",
+      "level": 2,
+      "paragraphs": [
+        "Antes de aplicar fuerza bruta con las manos, revisa qué factor está bloqueando tu masa en esta tabla de síntomas y soluciones:"
+      ],
+      "table": {
+        "caption": "Causas frecuentes por las que la masa de pizza se encoge y cómo corregirlas",
+        "headers": [
+          "Causa raíz",
+          "Cómo se siente al tacto",
+          "Solución de rescate inmediata",
+          "Cómo evitarlo en el próximo amasado"
+        ],
+        "rows": [
+          [
+            "Masa fría (< 18 °C)",
+            "Dura, rígida, cuesta hundir los dedos en el centro",
+            "Tapar y dejar atemperar 45–60 min en zona cálida",
+            "Sacar de la nevera 2,5–3 horas antes de hornear."
+          ],
+          [
+            "Falta de reposo tras bolear",
+            "Se estira un poco y rebota al instante al centro",
+            "Dejar descansar el disco tapado 15–20 min y seguir",
+            "Dar un apretto mínimo de 3–4 horas a 22 °C."
+          ],
+          [
+            "Harina con demasiada fuerza (W>330)",
+            "Tenaz, gomosa, requiere mucha presión para abrir",
+            "Estirar en dos tandas con 10 min de pausa intermedia",
+            "Para 24 h usar harina W240–280; reservar W320+ para 48–72 h."
+          ],
+          [
+            "Sobreamasado mecánico",
+            "Superficie muy lisa pero tensa y con burbujas rígidas",
+            "Reposo largo tapado de 30 min antes de volver a tocar",
+            "Parar el amasado cuando quede lisa sin calentar la masa."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rescate-en-15-minutos-sin-rodillo",
+      "heading": "Cómo rescatar una masa rebelde en 15 minutos sin usar rodillo",
+      "level": 2,
+      "paragraphs": [
+        "El error instintivo cuando la masa se encoge es sacar el rodillo de madera y aplastarla con fuerza. El rodillo expulsa todo el gas acumulado durante horas de fermentación hacia los bordes o fuera de la masa, dejándote una base densa y plana tipo galleta.",
+        "En su lugar, aplica el protocolo de relajación en dos tiempos: presiona el bollo con las yemas de los dedos desde el centro hacia fuera hasta donde te deje sin forzar (por ejemplo, unos 20 cm). En cuanto notes resistencia elástica, <strong>para</strong>, cubre ese disco con un bol grande boca abajo o un paño húmedo para que no haga costra y espera exactamente 15 minutos. Al volver, el gluten habrá cedido y podrás llevarla a 30–32 cm en diez segundos usando la gravedad sobre el dorso de los nudillos."
+      ],
+      "callout": {
+        "label": "No añadas harina seca para forzar el estirado",
+        "text": "Si ves que se encoge, no sigas espolvoreando harina blanca sobre la mesa: la masa no se encoge por falta de harina, sino por tensión interna. Usa sémola fina (semolina rimacinata) solo para que deslice, nunca para secar el bollo."
+      }
+    },
+    {
+      "id": "prevencion-en-fermentacion-y-boleado",
+      "heading": "Ajustes de fermentación para que la masa se estire sola",
+      "level": 2,
+      "paragraphs": [
+        "Un pizzaiolo experimentado sabe si la masa se va a estirar bien antes incluso de sacarla de la caja de fermentación: el bollo debe verse relajado, ligeramente plano en su base y con textura de nube al tocarlo."
+      ],
+      "bullets": [
+        "<strong>Respeta el atemperado post-nevera:</strong> si fermentas en frío a 4 °C durante 24–48 horas, saca la caja cerrada al menos 2,5 a 3 horas antes de cenar (2 horas en verano cálido).",
+        "<strong>No boleas demasiado apretado al final:</strong> si haces los bollos solo 1 hora antes de hornear y los cierras con mucha tensión, no tendrán tiempo de relajarse.",
+        "<strong>Hidratación equilibrada:</strong> una masa con 60–64 % de hidratación (600–640 ml de agua por kilo de harina) es mucho más dócil que una masa seca al 52 %.",
+        "<strong>Calcula tus bollos con margen:</strong> si estás preparando una reunión y quieres saber exactamente cuántos gramos y pizzas necesitas por invitado, apóyate en nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ]
+    },
+    {
+      "id": "del-estirado-a-la-pala-sin-perder-diametro",
+      "heading": "Cómo pasarla a la pala sin que pierda centímetros",
+      "level": 2,
+      "paragraphs": [
+        "A veces el estirado sale perfecto, pero al transferir la masa cruda a una pala metálica fría o demasiado lisa la pizza se contrae de golpe y queda ovalada. Para evitarlo, monta los ingredientes en la encimera y solo entonces desliza la pala por debajo, o estira directamente sobre madera con una pizca de sémola.",
+        "Una vez cargada, dale un pequeño tirón suave hacia los lados para recuperar los 30 cm antes de entrar al horno. Si buscas mejorar este paso, consulta nuestra comparativa de <a href=\"/mejores-palas-para-pizza-aluminio-madera/\">mejores palas de aluminio y madera</a>, el análisis de la <a href=\"/ooni-bamboo-pizza-peel-analisis/\">Ooni Bamboo Peel</a> o toda la sección de <a href=\"/palas-y-accesorios-horno/\">palas y accesorios de horno</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no debo usar rodillo si la masa de pizza se encoge?",
+      "answer": "El rodillo aplasta las microburbujas de CO₂ creadas durante la fermentación, eliminando la aireación de los bordes (cornicione) y dejando una textura más densa y parecida a una masa quebrada. Es mucho mejor dejar reposar la masa tapada 15 minutos para estirar con los dedos."
+    },
+    {
+      "question": "¿Añadir aceite de oliva a la masa ayuda a que no se encoja?",
+      "answer": "Sí, ligeramente. Incorporar un 2 % a 3 % de aceite de oliva virgen extra en el amasado lubrica la red de gluten y hace la masa más extensible y tierna, aunque por sí solo no sustituye al reposo final ni al atemperado previo al estirado."
+    },
+    {
+      "question": "¿Cuánto tiempo antes de hacer las pizzas debo sacar la masa de la nevera?",
+      "answer": "Entre 2 y 3 horas antes a temperatura ambiente (21–24 °C), siempre dentro de su recipiente cerrado o caja de fermentación para que no forme costra seca en la superficie."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-palas-para-pizza-aluminio-madera",
+    "mejores-palines-giro-turning-peel-pizza",
+    "ooni-perforated-pizza-peel-analisis",
+    "ooni-bamboo-pizza-peel-analisis"
+  ]
+}

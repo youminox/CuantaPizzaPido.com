@@ -1,0 +1,205 @@
+{
+  "id": 83,
+  "slug": "fuerza-harina-w-proteina-pizza-guia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utensilios-masa-y-corte",
+  "title": "Fuerza de la Harina (W) y Proteína para Pizza: Guía Práctica",
+  "metaDescription": "Qué significa W180, W260, W300 y Manitoba W380, cómo calcularla por el porcentaje de proteína y cuántas horas de fermentación soporta cada una.",
+  "primaryKeyword": "fuerza de la harina w para pizza",
+  "secondaryKeywords": [
+    "fuerza de la harina w para pizza guia",
+    "fuerza de la harina w para pizza tabla",
+    "consejos utensilios masa y corte"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"fuerza de la harina w para pizza\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Caputo Pizzeria 00",
+    "Caputo Cuoco Roja"
+  ],
+  "specsBadge": {
+    "tempSpec": "W200–W240: fermentación rápida 4–8 h",
+    "sizeSpec": "W260–W280: napolitana clásica 12–24 h",
+    "fuelOrMaterialSpec": "W300–W380: larga maduración en frío 24–72 h",
+    "keyAlert": "Nunca confundas el 00 (molienda fina) con la fuerza W del gluten"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1133,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La <strong>fuerza de la harina (índice W)</strong> indica cuánta agua y fermentación soporta una masa sin romperse. Para pizzas rápidas en el día (4–8 h) usa <strong>W200–W240</strong> (10–11 % de proteína); para 24 h en frío elige <strong>W260–W290</strong> (12–12,5 %); y para 48–72 h o alta hidratación sube a <strong>W300–W380</strong> (13–14,5 %).",
+  "products": [
+    {
+      "name": "Caputo Pizzeria 00",
+      "badge": "Estándar napolitano (W260–270)",
+      "bestFor": "Masas napolitanas clásicas con maduración de 12 a 24 horas e hidratación del 60–65 %",
+      "tempSpec": "Ideal para hornos a 400–480 °C",
+      "sizeSpec": "Paquete de 1 kg (disponible en packs)",
+      "fuelOrMaterialSpec": "Tipo 00 · 12,5 % de proteína · W260–W270",
+      "priceRange": "3,5–6 €/kg",
+      "keySpecs": [
+        "Gluten elástico y fácil de estirar sin encogimiento",
+        "Molienda extrafina tipo 00 sin salvado",
+        "Equilibrio perfecto para fermentaciones de un día"
+      ],
+      "pros": [
+        "Muy tolerante si estás empezando a trabajar masas en nevera.",
+        "Se estira con facilidad y deja bordes aireados."
+      ],
+      "cons": [
+        "No está pensada para superar las 36 horas de frío o hidrataciones por encima del 70 %."
+      ],
+      "analysis": "La <strong>Caputo Pizzeria azul</strong> es la referencia mundial para entender qué hace una harina W260–W270 en la práctica: absorbe bien un 62–65 % de agua, fermenta de maravilla entre 12 y 24 horas y se abre en disco sin ofrecer resistencia elástica excesiva.",
+      "queryES": "Caputo Pizzeria 00 harina pizza",
+      "queryUS": "Caputo 00 Pizzeria flour"
+    },
+    {
+      "name": "Caputo Cuoco Roja",
+      "badge": "Alta fuerza (W300–320)",
+      "bestFor": "Fermentaciones largas de 36 a 72 horas, bigas, poolish y masas de bandeja al 75–80 %",
+      "tempSpec": "Versátil para horno doméstico (250 °C) y horno de pizza",
+      "sizeSpec": "Paquete de 1 kg",
+      "fuelOrMaterialSpec": "Tipo 00 · 13 % de proteína · W300–W320",
+      "priceRange": "4–6,5 €/kg",
+      "keySpecs": [
+        "Red de gluten muy resistente a largas maduraciones",
+        "Soporta hasta un 78–80 % de hidratación con buen amasado",
+        "Ideal para mezclar o reforzar harinas flojas"
+      ],
+      "pros": [
+        "Permite preparar la masa el viernes para hornear el domingo sin que colapse.",
+        "Mantiene la estructura en pizzas rectangulares muy hidratadas."
+      ],
+      "cons": [
+        "Si la usas para una pizza rápida de 4 horas, la masa quedará tenaz y costará estirarla."
+      ],
+      "analysis": "Cuando quieres organizar una cena sin prisas o buscas una miga ligera en horno eléctrico casero, la <strong>Caputo Cuoco roja</strong> aporta el músculo necesario para aguantar dos o tres días en nevera con total estabilidad.",
+      "queryES": "Caputo Cuoco roja 00 harina",
+      "queryUS": "Caputo Cuoco 00 flour"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-indice-w-y-tipo-00",
+      "heading": "Qué mide exactamente la W y por qué no es lo mismo que el tipo 00",
+      "level": 2,
+      "paragraphs": [
+        "El valor <strong>W</strong> procede del alveógrafo de Chopin, una prueba de laboratorio que infla una lámina de masa hasta que explota y calcula la energía necesaria para romperla. Cuanto mayor es el número (W180, W260, W320, W380), más resistente es el gluten y más tiempo soporta la acción de las levaduras y enzimas sin deshacerse.",
+        "Uno de los malentendidos más habituales es creer que la etiqueta italiana <strong>Tipo 00</strong> indica fuerza. No es así: 00 solo describe el grado de refinado y molienda del grano (una harina sin salvado, blanca y muy fina). Existen harinas 00 de repostería con W150 que se deshacen en la pizza, y harinas 00 de gran fuerza con W320 pensadas para tres días de fermentación."
+      ]
+    },
+    {
+      "id": "tabla-equivalencia-proteina-w-horas",
+      "heading": "Cómo calcular la fuerza W aproximada mirando el porcentaje de proteína",
+      "level": 2,
+      "paragraphs": [
+        "En los supermercados de España y Latinoamérica casi nunca aparece impresa la letra W en el paquete, pero la tabla nutricional siempre indica los <strong>gramos de proteína por cada 100 gramos</strong>. Aunque la calidad proteica varía según el trigo, esta equivalencia orientativa te permite acertar siempre al elegir harina:"
+      ],
+      "table": {
+        "caption": "Equivalencia entre proteína en etiqueta, fuerza W, hidratación y horas de fermentación",
+        "headers": [
+          "Proteína / 100 g",
+          "Fuerza W aprox.",
+          "Hidratación segura",
+          "Fermentación recomendada",
+          "Uso ideal en pizza"
+        ],
+        "rows": [
+          [
+            "9,5–10,5 %",
+            "W160–W200",
+            "55–58 %",
+            "3–6 horas a temp. ambiente",
+            "Pizza fina rápida el mismo día o romana scrocchiarella"
+          ],
+          [
+            "11–11,8 %",
+            "W220–W250",
+            "60–63 %",
+            "8–14 horas (ambiente o nevera corta)",
+            "Pizza casera nocturna de fermentación media"
+          ],
+          [
+            "12–12,6 %",
+            "W260–W290",
+            "62–68 %",
+            "18–30 horas en nevera (4 °C)",
+            "Napolitana tradicional y estilo New York"
+          ],
+          [
+            "13–13,5 %",
+            "W300–W330",
+            "68–78 %",
+            "36–72 horas en nevera (4 °C)",
+            "Pizza in teglia romana, pinsa y prefermentos"
+          ],
+          [
+            "14–15 % (Manitoba)",
+            "W360–W400",
+            "75–85 %",
+            "48–96 h o mezclas con harinas flojas",
+            "Refuerzo de masa madre, biga al 100 % y panettone"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-usar-harina-demasiado-fuerte",
+      "heading": "El error oculto de usar harina Manitoba para pizzas rápidas",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente compra la harina con más proteína que encuentra pensando que siempre saldrá mejor pizza. En realidad, si usas una <strong>Manitoba W380</strong> para una fermentación de solo 4 o 6 horas, el gluten no habrá tenido tiempo de relajarse mediante la proteólisis.",
+        "El resultado es una masa nerviosa que vuelve al centro como un elástico cuando intentas estirarla y que en el horno queda correosa o gomosa. La regla es simple: ajusta la fuerza W al tiempo que vas a dejar fermentar la masa, ni más ni menos."
+      ],
+      "callout": {
+        "label": "Cómo mezclar harinas para ajustar la W en casa",
+        "text": "Si solo tienes harina común de 10 % de proteína (W180) y harina de fuerza Manitoba de 14 % (W380), mézclalas al 50 %: obtendrás una mezcla equilibrada de ~12 % de proteína (~W280) perfecta para una fermentación de 24 horas en nevera."
+      }
+    },
+    {
+      "id": "fermentacion-en-cajas-y-utensilios",
+      "heading": "Control de temperatura y utensilios para fermentar bien",
+      "level": 2,
+      "paragraphs": [
+        "Elegir la fuerza W correcta sirve de poco si las bolas de masa se resecan formando costra en la nevera o si pierden gas al manipularlas. Para maduraciones de 24 a 72 horas, usa recipientes herméticos bajos donde los bollos crezcan sin pegarse entre sí; puedes ver modelos apilables en nuestra guía de <a href=\"/mejores-cajas-fermentacion-masa-pizza/\">mejores cajas de fermentación para masa de pizza</a>.",
+        "Una vez horneada una masa bien madurada, evita aplastar el borde aireado con un cuchillo romo. Utiliza herramientas de corte limpias revisando nuestra selección de <a href=\"/mejores-cortadores-de-pizza-profesionales/\">mejores cortadores de pizza profesionales</a>, como el <a href=\"/oxo-good-grips-cortador-pizza-4-pulgadas/\">cortador OXO Good Grips de 4 pulgadas</a> o las <a href=\"/dreamfarm-scizza-tijeras-pizza-analisis/\">tijeras Dreamfarm Scizza</a>."
+      ]
+    },
+    {
+      "id": "calculo-cantidad-harina-por-evento",
+      "heading": "Cuánta harina comprar según el número de comensales",
+      "level": 2,
+      "paragraphs": [
+        "Para una pizza individual de 250 gramos al 65 % de hidratación necesitas aproximadamente <strong>150 gramos de harina</strong>. Eso significa que con un paquete estándar de 1 kg de harina 00 salen 6 pizzas individuales generosas (y un pequeño resto para espolvorear).",
+        "Si estás planificando una cena con varios amigos o una fiesta familiar, calcula primero cuántas pizzas totales necesitas con nuestra <a href=\"/calculadora/\">calculadora de pizzas</a> y multiplica ese número por 150 g de harina para hacer la compra exacta sin desperdicio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer pizza casera con harina de trigo normal de supermercado?",
+      "answer": "Sí, pero como suele tener entre un 9,5 % y un 10,5 % de proteína (W170–W200), debes limitar la hidratación al 58 % y hornearla en el mismo día tras 4–6 horas de fermentación."
+    },
+    {
+      "question": "¿Qué significa que una harina sea W280 frente a W320?",
+      "answer": "Indica cuánta energía soporta su red de gluten. La W280 es ideal para 24 horas en nevera; la W320 aguanta 48–72 horas o masas mucho más líquidas (75 % de agua) sin perder firmeza."
+    },
+    {
+      "question": "¿La harina de fuerza española de supermercado equivale a la Caputo Roja?",
+      "answer": "Suele acercarse bastante: la mayoría de harinas de fuerza comerciales en España tienen entre un 12,5 % y un 13 % de proteína (unos W280–W310), aunque la molienda de una tipo 00 italiana es algo más fina."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cortadores-de-pizza-profesionales",
+    "mejores-cajas-fermentacion-masa-pizza",
+    "oxo-good-grips-cortador-pizza-4-pulgadas",
+    "dreamfarm-scizza-tijeras-pizza-analisis"
+  ]
+}

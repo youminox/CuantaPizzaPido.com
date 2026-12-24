@@ -1,0 +1,269 @@
+{
+  "id": 237,
+  "slug": "hornos-pizza-multicombustible-lena-gas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "hornos-pizza-exterior",
+  "title": "Mejores Hornos de Pizza Multicombustible (Leña y Gas)",
+  "metaDescription": "Ventajas y mejores modelos híbridos que funcionan con leña, carbón o quemador de gas: Ooni Karu 12G, Ooni Karu 16, Gozney Roccbox y Burnhard Nero.",
+  "primaryKeyword": "hornos de pizza multicombustible lena y gas",
+  "secondaryKeywords": [
+    "hornos de pizza multicombustible lena y gas amazon",
+    "hornos de pizza multicombustible lena y gas espana",
+    "ooni karu 12g opiniones",
+    "ooni karu 16"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar \"hornos de pizza multicombustible lena y gas\" con análisis técnico real en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Ooni Karu 12G",
+    "Ooni Karu 16",
+    "Gozney Roccbox",
+    "Burnhard Nero"
+  ],
+  "specsBadge": {
+    "tempSpec": "500 °C tanto con leña/carbón como con quemador de gas",
+    "sizeSpec": "30–33 cm (12\") hasta 40 cm (16\" en Karu 16)",
+    "fuelOrMaterialSpec": "Leña dura, carbón vegetal y gas GLP (módulo acoplable)",
+    "keyAlert": "Comprueba siempre si el quemador de gas viene incluido en la caja o se vende aparte"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "8 min de lectura",
+  "wordCount": 1624,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un <strong>horno de pizza multicombustible (leña y gas)</strong> te da el placer de encender tronquitos de encina o carbón el fin de semana y la rapidez limpia del gas propano un martes por la noche. El <strong>Ooni Karu 16</strong> es el rey absoluto de gran formato (40 cm), el <strong>Ooni Karu 12G</strong> destaca por su puerta de cristal ClearView, el <strong>Gozney Roccbox</strong> brilla por su aislamiento comercial con gas de serie y el <strong>Burnhard Nero</strong> es el híbrido más económico.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores hornos multicombustible leña y gas en Amazon",
+    "headers": [
+      "Modelo",
+      "Tamaño pizza",
+      "Combustible de serie",
+      "Módulo gas / leña",
+      "Temp. máx.",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Ooni Karu 16",
+        "40 cm (16\")",
+        "Leña y carbón",
+        "Quemador gas opcional",
+        "500 °C",
+        "749–849 €"
+      ],
+      [
+        "Ooni Karu 12G",
+        "33 cm (12\")",
+        "Leña y carbón",
+        "Quemador gas opcional",
+        "500 °C",
+        "399–449 €"
+      ],
+      [
+        "Gozney Roccbox",
+        "30–32 cm (12\")",
+        "Gas GLP incluido",
+        "Quemador leña opcional",
+        "500 °C",
+        "479–499 €"
+      ],
+      [
+        "Burnhard Nero",
+        "33 cm (12\")",
+        "Pellets, leña y carbón",
+        "Módulo gas opcional",
+        "500 °C",
+        "249–299 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ooni Karu 16",
+      "badge": "El mejor multicombustible de 16 pulgadas",
+      "bestFor": "Quienes buscan máxima capacidad familiar (40 cm), puerta abatible con cristal y termómetro digital",
+      "tempSpec": "500 °C en 15 minutos",
+      "sizeSpec": "Piedra de cordierita de 42 × 42 cm (pizzas hasta 40 cm)",
+      "fuelOrMaterialSpec": "Leña, carbón o gas (con quemador acoplable) · Acero al carbono aislado",
+      "priceRange": "749–849 € (quemador gas aparte ~100–120 €)",
+      "keySpecs": [
+        "Primer horno doméstico recomendado oficialmente por la Associazione Verace Pizza Napoletana (AVPN)",
+        "Puerta abatible con vidrio borosilicato y tecnología ClearView contra hollín",
+        "Termómetro digital frontal integrado en el chasis",
+        "Bandeja trasera amplia para troncos de leña seca o carbón de quebracho"
+      ],
+      "pros": [
+        "Cámara enorme de 16 pulgadas que permite hornear pizzas familiares, panes rústicos o asados en hierro fundido.",
+        "El aislamiento de fibra cerámica mantiene 500 °C estables incluso en días ventosos.",
+        "Cambio rápido entre fuego de leña y quemador de gas en menos de 2 minutos."
+      ],
+      "cons": [
+        "El quemador de gas se compra por separado, elevando el presupuesto total cerca de los 900 €.",
+        "Pesa 28,4 kg y requiere una mesa exterior sólida."
+      ],
+      "analysis": "El <strong>Ooni Karu 16</strong> es la cumbre de los hornos híbridos domésticos. Su enorme boca permite trabajar con comodidad tanto pizzas napolitanas de 33 cm como familiares de 40 cm o fuentes de hierro fundido. La puerta abatible acristalada reduce las pérdidas térmicas durante el precalentamiento y te deja ver el tueste en tiempo real sin abrir.",
+      "queryES": "Ooni Karu 16 horno pizza multicombustible",
+      "queryUS": "Ooni Karu 16 Multi-Fuel Pizza Oven"
+    },
+    {
+      "name": "Ooni Karu 12G",
+      "badge": "Mejor compacto con puerta de cristal",
+      "bestFor": "Terrazas medianas que quieren leña, carbón y gas con tecnología moderna ClearView",
+      "tempSpec": "500 °C en 15 minutos",
+      "sizeSpec": "Piedra de 33 × 33 cm (12\")",
+      "fuelOrMaterialSpec": "Leña, carbón o gas (módulo opcional) · Acero recubierto + fibra cerámica",
+      "priceRange": "399–449 €",
+      "keySpecs": [
+        "Puerta de vidrio ClearView abatible que mantiene el calor y evita la acumulación de hollín",
+        "Termómetro integrado en el lateral para lectura rápida",
+        "Peso contenido de 15,5 kg con asa de transporte",
+        "Cesta trasera optimizada para máximo flujo de aire en combustión de madera"
+      ],
+      "pros": [
+        "Evolución enorme respecto al Karu 12 original gracias a la puerta con bisagra y cristal.",
+        "Alcanza 500 °C con poca leña y bajo consumo cuando usas el módulo de gas.",
+        "Fácil de guardar y mover entre el patio y el garaje."
+      ],
+      "cons": [
+        "El módulo de gas y su regulador de 30 mbar se venden aparte.",
+        "Solo admite pizzas individuales de hasta 31–32 cm."
+      ],
+      "analysis": "Si te encanta el diseño del Karu 16 pero te sobra tamaño y peso, el <strong>Ooni Karu 12G</strong> concentra todas sus mejoras (puerta de cristal abatible, termómetro integrado y aislamiento mejorado) en un cuerpo compacto de 15,5 kg. Es ideal para alternar sesiones aromáticas de leña de encina con la comodidad del gas entre semana.",
+      "queryES": "Ooni Karu 12G horno pizza",
+      "queryUS": "Ooni Karu 12G Multi-Fuel Pizza Oven"
+    },
+    {
+      "name": "Gozney Roccbox",
+      "badge": "Aislamiento comercial · Gas de serie",
+      "bestFor": "Quienes usarán gas el 90 % del tiempo pero quieren la opción de poner leña puntual",
+      "tempSpec": "500 °C en 20–25 minutos",
+      "sizeSpec": "Piedra gruesa de 31,5 × 34 cm (12\")",
+      "fuelOrMaterialSpec": "Gas GLP incluido + quemador de leña opcional · Carcasa de silicona Safe-Touch",
+      "priceRange": "479–499 €",
+      "keySpecs": [
+        "Incluye de serie el quemador de gas, manguera y regulador",
+        "Funda exterior de silicona Safe-Touch que reduce quemaduras accidentales con niños cerca",
+        "Piedra de cordierita extragruesa de 19 mm con retención térmica de restaurante",
+        "Patas retráctiles y correa de transporte integrada"
+      ],
+      "pros": [
+        "No necesitas comprar el quemador de gas aparte: viene listo para conectar y hornear.",
+        "La piedra de 19 mm recupera calor rapidísimo entre pizza y pizza.",
+        "Construcción blindada prácticamente indestructible."
+      ],
+      "cons": [
+        "El accesorio de leña es opcional y su cámara trasera admite astillas muy pequeñas.",
+        "Pesa 20 kg para ser un horno de 12 pulgadas."
+      ],
+      "analysis": "El <a href=\"/gozney-roccbox-analisis-opiniones/\">Gozney Roccbox</a> invierte el enfoque de Ooni: te entrega un tanque profesional con quemador de gas incluido desde el primer día y te ofrece la tolva de leña como extra si algún día quieres experimentar con fuego. Su piedra de 19 mm es una de las mejores del mercado para sacar 8 o 10 pizzas seguidas sin caída térmica.",
+      "queryES": "Gozney Roccbox horno pizza",
+      "queryUS": "Gozney Roccbox Pizza Oven"
+    },
+    {
+      "name": "Burnhard Nero",
+      "badge": "Mejor multicombustible económico",
+      "bestFor": "Presupuestos ajustados que quieren probar leña, carbón, pellets y añadir gas más adelante",
+      "tempSpec": "500 °C en 18 minutos",
+      "sizeSpec": "Piedra de 33 × 33 cm",
+      "fuelOrMaterialSpec": "Pellets, leña, carbón (módulo gas opcional) · Acero inoxidable",
+      "priceRange": "249–299 €",
+      "keySpecs": [
+        "Cuerpo en acero inoxidable cepillado con doble aislamiento",
+        "Cajón trasero versátil para pellets, briquetas o astillas de madera",
+        "Compatible con módulo quemador de gas trasero vendido por separado",
+        "Termómetro integrado en el techo"
+      ],
+      "pros": [
+        "El precio base más bajo para un horno híbrido con opción real de gas.",
+        "Acero inoxidable fácil de limpiar y muy resistente."
+      ],
+      "cons": [
+        "No tiene puerta abatible con cristal como el Karu 12G.",
+        "El cajón de leña requiere recargas frecuentes."
+      ],
+      "analysis": "El <strong>Burnhard Nero</strong> es la alternativa alemana más sensata si no quieres gastar más de 300 € de entrada. Empiezas horneando con carbón y leña o pellets desde el primer día, y si ves que en invierno prefieres girar un dial y olvidarte de las cenizas, compras su quemador de gas acoplable.",
+      "queryES": "Burnhard Nero horno pizza acero inoxidable",
+      "queryUS": "Burnhard Nero Outdoor Pizza Oven"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-cambio-lena-a-gas",
+      "heading": "Cómo funciona el cambio entre leña y gas en un horno híbrido",
+      "level": 2,
+      "paragraphs": [
+        "En hornos como el Ooni Karu 12G, Karu 16 o Burnhard Nero, la parte trasera cuenta con una tapa o trampilla desmontable. Cuando cocinas con madera o carbón, colocas la cesta metálica dentro, cierras la trampilla trasera y abres el tiro de la chimenea para crear corriente ascendente.",
+        "Cuando quieres usar gas, simplemente retiras la cesta de cenizas (siempre en frío), acoplas el quemador de gas con dos tornillos en la abertura trasera, retiras la chimenea o abres su deflector según indique el fabricante y conectas la manguera a tu bombona de propano de 30 mbar."
+      ],
+      "callout": {
+        "label": "Regla de oro de seguridad con gas",
+        "text": "En modelos Ooni Karu, nunca enciendas el quemador de gas con la puerta cerrada a menos que el manual de esa generación específica (como el Karu 16 con ventilación superior) lo autorice expresamente."
+      }
+    },
+    {
+      "id": "madera-y-carbon-recomendados",
+      "heading": "Qué leña y carbón usar para llegar a 500 °C sin humo negro",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico en hornos multicombustible pequeños es meter leña verde o troncos demasiado gruesos. Los trozos húmedos humean, manchan el cristal de hollín y nunca superan los 350 °C.",
+        "La combinación ganadora de los pizzeros expertos consiste en crear primero una cama de brasas con <strong>carbón vegetal de encina o quebracho</strong> (que aporta calor constante durante una hora) y añadir encima 1 o 2 astillas finas de <strong>madera dura seca</strong> (roble, haya, olivo o frutales cortadas a 12–15 cm) justo 60 segundos antes de meter cada pizza."
+      ],
+      "bullets": [
+        "<strong>Humedad máxima de la leña:</strong> inferior al 15–20 % (leña curada o secada al horno).",
+        "<strong>Tamaño ideal de astilla:</strong> 2–3 cm de grosor para que prenda al instante con llama limpia.",
+        "<strong>Para fiestas largas:</strong> si vas a sacar 12 pizzas seguidas, usa el módulo de gas y calcula la masa en nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ]
+    },
+    {
+      "id": "merece-la-pena-multicombustible-frente-a-solo-gas",
+      "heading": "¿Merece la pena un multicombustible frente a uno solo de gas?",
+      "level": 2,
+      "paragraphs": [
+        "Sé honesto contigo mismo antes de comprar: la gran mayoría de usuarios que compran un horno híbrido con su módulo de gas acaban usando el gas el 85 % de las veces porque enciende en 1 segundo y mantiene la piedra a temperatura estable sin vigilar brasas.",
+        "Sin embargo, tener la posibilidad de encender fuego real en una comida de domingo o si te quedas sin bombona en mitad de una fiesta es una tranquilidad impagable. Si sabes que nunca usarás leña, ahorra dinero mirando directamente los <a href=\"/mejores-hornos-pizza-gas-portatiles/\">mejores hornos de pizza a gas portátiles</a> como el <a href=\"/ooni-koda-16-analisis-opiniones/\">Ooni Koda 16</a>."
+      ]
+    },
+    {
+      "id": "limpieza-tras-usar-lena",
+      "heading": "Limpieza de hollín y cuidados tras usar madera",
+      "level": 2,
+      "paragraphs": [
+        "Usar leña deja ceniza fina y algo de hollín en la parte superior interna del horno. Es totalmente normal. Deja enfriar el horno por completo, vacía la bandeja de brasas y pasa un cepillo seco por la piedra y el techo interior antes de volver a montar el quemador de gas.",
+        "Consulta más opciones comparativas en nuestra guía principal de <a href=\"/mejores-hornos-pizza-exterior/\">mejores hornos de pizza para exterior</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Qué horno multicombustible comprar?",
+    "paragraphs": [
+      "Si el espacio y el presupuesto no son un freno y quieres el mejor horno híbrido de tamaño familiar, el <strong>Ooni Karu 16</strong> (con su quemador de gas opcional) es la referencia absoluta.",
+      "Para terrazas más compactas donde quieras disfrutar de la puerta acristalada y 500 °C reales, elige el <strong>Ooni Karu 12G</strong>. Si en cambio sabes que el gas será tu combustible principal pero quieres el respaldo puntual de la leña y una piedra gruesa de 19 mm, el <strong>Gozney Roccbox</strong> te da el quemador de gas incluido de fábrica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se nota mucha diferencia de sabor entre hornear con leña y con gas en 90 segundos?",
+      "answer": "En una cocción ultrarrápida de 60–90 segundos, el sabor ahumado de la leña sobre la masa es muy sutil (casi imperceptible frente al aroma del propio tueste de la harina y el queso). La gran diferencia está en el placer de cocinar con fuego vivo y la estética de la llama natural."
+    },
+    {
+      "question": "¿Puedo usar pellets en un Ooni Karu 12G o Karu 16?",
+      "answer": "No se recomienda usar pellets directamente en la cesta de leña del Karu porque están diseñados para leña partida y carbón en trozos grandes; los pellets pueden caer por la rejilla o ahogar el tiro de aire."
+    },
+    {
+      "question": "¿El quemador de gas del Ooni Karu sirve para bombonas españolas de 30 mbar?",
+      "answer": "Sí, siempre que compres la versión europea de 30 mbar (o 37 mbar según el país) en Amazon España o distribuidores oficiales. Revisa la etiqueta del producto antes de añadirlo al carrito."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-exterior",
+    "mejores-hornos-pizza-gas-portatiles",
+    "ooni-koda-16-analisis-opiniones",
+    "gozney-roccbox-analisis-opiniones"
+  ]
+}

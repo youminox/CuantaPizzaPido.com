@@ -1,0 +1,198 @@
+{
+  "id": 154,
+  "slug": "cuantas-pizzas-pedir-para-50-personas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eventos-y-servicio-pizza",
+  "title": "Cuántas Pizzas Pedir para 50 Personas: Logística de Evento",
+  "metaDescription": "Cálculo por perfiles, mesas de servicio, proporción de dietas especiales y cómo negociar pedidos grandes para 50 asistentes.",
+  "primaryKeyword": "cuantas pizzas pedir para 50 personas",
+  "secondaryKeywords": [
+    "cuantas pizzas pedir para 50 personas guia",
+    "cuantas pizzas pedir para 50 personas tabla",
+    "consejos eventos y servicio pizza"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"cuantas pizzas pedir para 50 personas\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Winco BGPZ-18",
+    "Tapete Calentador Silicona"
+  ],
+  "specsBadge": {
+    "tempSpec": "18 a 25 pizzas familiares (o 25–30 medianas)",
+    "sizeSpec": "3–4 porciones por adulto · 2 porciones por niño",
+    "fuelOrMaterialSpec": "Reserva 15 % para dietas especiales (veggie/sin gluten)",
+    "keyAlert": "Para 50 personas divide la entrega en 2 tandas de 10–12 pizzas calientes para que no se enfríen"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1116,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para <strong>50 personas</strong> necesitas entre <strong>18 y 22 pizzas familiares</strong> (40 cm, 8–10 porciones) o entre <strong>25 y 30 pizzas medianas</strong> (30–32 cm, 6–8 porciones) si la pizza es el plato único. Si hay entrantes o pica-pica previo, baja a 15–16 familiares; si predominan adolescentes o deportistas, sube a 25 familiares.",
+  "products": [
+    {
+      "name": "Winco BGPZ-18",
+      "badge": "Bolsa térmica profesional para eventos",
+      "bestFor": "Mantener calientes hasta 3–4 cajas grandes a la vez si recoges el pedido o trasladas tandas",
+      "tempSpec": "Aislamiento multicapa hasta 1 hora",
+      "sizeSpec": "46 × 46 × 20 cm (caben cajas de 40 cm)",
+      "fuelOrMaterialSpec": "Nailon impermeable con aislamiento térmico de alta densidad",
+      "priceRange": "28–38 €",
+      "keySpecs": [
+        "Capacidad para 3–4 cajas familiares de 40 cm",
+        "Ventilación controlada para no ablandar la corteza",
+        "Asas reforzadas para carga pesada"
+      ],
+      "pros": [
+        "Evita que las últimas pizzas lleguen frías en eventos de 50 personas.",
+        "Muy resistente y fácil de plegar."
+      ],
+      "cons": [
+        "Necesitarás 2 o 3 bolsas si recoges 20 pizzas en coche propio."
+      ],
+      "analysis": "En pedidos grandes de 20 pizzas, el mayor enemigo no es la cantidad sino la temperatura: las primeras salen del horno 20 minutos antes que las últimas. La <strong>Winco BGPZ-18</strong> conserva el calor sin condensar exceso de humedad.",
+      "queryES": "Winco bolsa termica pizza 18 pulgadas",
+      "queryUS": "Winco BGPZ-18 Pizza Delivery Bag"
+    },
+    {
+      "name": "Tapete Calentador Silicona",
+      "badge": "Bufé caliente en mesa de servicio",
+      "bestFor": "Mantener porciones de pizza calientes sobre la mesa del evento sin secar el queso",
+      "tempSpec": "Regulable 60–100 °C",
+      "sizeSpec": "60 × 40 cm enrollable",
+      "fuelOrMaterialSpec": "Silicona alimentaria flexible con resistencia uniforme",
+      "priceRange": "39–55 €",
+      "keySpecs": [
+        "Calienta en 10 segundos y mantiene temperatura constante",
+        "Apto para apoyar cajas o bandejas metálicas encima",
+        "Se enrolla al terminar para guardar en cualquier cajón"
+      ],
+      "pros": [
+        "Mantiene la mesa de servicio caliente durante toda la fiesta.",
+        "Ideal para zonas de dietas especiales o rezagados."
+      ],
+      "cons": [
+        "Requiere un enchufe cerca de la mesa del bufé."
+      ],
+      "analysis": "Un <strong>tapete calentador de silicona</strong> colocado en la mesa de servicio evita que la pizza se quede fría a la media hora de abrir las cajas, manteniendo la base firme y el queso elástico.",
+      "queryES": "tapete calentador alimentos silicona electrico",
+      "queryUS": "electric silicone food warming mat"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-pizzas-50-personas-por-perfil",
+      "heading": "Tabla de cálculo para 50 personas según perfil de asistentes y formato",
+      "level": 2,
+      "paragraphs": [
+        "No come igual un evento corporativo con ensaladas previas que una fiesta universitaria o un cumpleaños mixto con 20 niños y 30 adultos. Antes de llamar a la pizzería, define el escenario exacto y recuerda que la superficie de una pizza familiar de 40 cm equivale prácticamente a dos medianas de 28–30 cm.",
+        "Si quieres ajustar al milímetro el número exacto mezclando niños, adultos con poco apetito y comilones, introduce tus cifras reales en nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ],
+      "table": {
+        "caption": "Número recomendado de pizzas para 50 personas según escenario",
+        "headers": [
+          "Escenario del evento (50 asistentes)",
+          "Pizzas medianas (30–32 cm)",
+          "Pizzas familiares (40 cm)",
+          "Porciones medias / persona"
+        ],
+        "rows": [
+          [
+            "Con entrantes / pica-pica previo",
+            "20–22 pizzas",
+            "15–16 pizzas",
+            "2,5–3 porciones"
+          ],
+          [
+            "Adultos estándar (plato único)",
+            "25–28 pizzas",
+            "18–20 pizzas",
+            "3,5–4 porciones"
+          ],
+          [
+            "Grupo mixto (30 adultos + 20 niños)",
+            "22–25 pizzas",
+            "16–18 pizzas",
+            "3,5 adultos / 2 niños"
+          ],
+          [
+            "Adolescentes / deportistas / nocturno",
+            "32–35 pizzas",
+            "23–25 pizzas",
+            "4,5–5 porciones"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "proporcion-sabores-y-dietas-especiales",
+      "heading": "Reparto inteligente de sabores y dietas especiales (sin que sobren raras)",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico en pedidos de 20 pizzas es pedir 10 sabores exóticos distintos para quedar bien y descubrir al final de la noche que faltó Margarita y sobró pizza con piña o anchoas. En grupos de 50 personas funciona mucho mejor la regla <strong>50 / 35 / 15</strong>.",
+        "El 50 % deben ser clásicos universales (Margarita, Jamón y Queso, Pepperoni), el 35 % combinaciones populares seguras (4 Quesos, Barbacoa, Carbonara o Champiñones) y el 15 % restante reservado para dietas especiales (vegetarianas puras, veganas sin queso lácteo y opciones sin gluten en cajas separadas)."
+      ],
+      "bullets": [
+        "Para 20 familiares: 6 Margarita, 4 Pepperoni, 3 Jamón y Queso, 3 Cuatro Quesos, 2 Barbacoa, 2 Vegetarianas/Sin Gluten.",
+        "Etiqueta con rotulador grueso las cajas sin gluten o veganas y colócalas en un extremo aparte de la mesa para evitar contaminación cruzada."
+      ]
+    },
+    {
+      "id": "logistica-de-mesas-de-servicio-y-temperatura",
+      "heading": "Cómo montar las mesas de servicio y evitar atascos de 50 personas",
+      "level": 2,
+      "paragraphs": [
+        "Si colocas 20 cajas cerradas en una sola esquina contra la pared, se formará una cola de 15 minutos y la gente de atrás comerá frío. Monta una <strong>mesa tipo isla</strong> accesible por ambos lados (o dos mesas separadas de 10 pizzas cada una), deja las cajas abiertas con los triángulos ya cortados y coloca servilletas y platos en los dos extremos.",
+        "Si vas a transportar o almacenar parte del pedido mientras llegan los invitados, apóyate en una de las <a href=\"/mejores-bolsas-termicas-transporte-pizza/\">mejores bolsas térmicas para transporte de pizza</a>. Y si en lugar de pedir a domicilio vais a hornear en directo en terraza o jardín, organiza una zona de apoyo cómoda con las <a href=\"/mejores-mesas-exteriores-hornos-pizza/\">mejores mesas exteriores para hornos de pizza</a> como la <a href=\"/keter-unity-xl-mesa-exterior-horno-pizza/\">Keter Unity XL</a> y organiza ingredientes en una estación dedicada tipo <a href=\"/ooni-pizza-topping-station-analisis/\">Ooni Pizza Topping Station</a>."
+      ],
+      "callout": {
+        "label": "Entrega en dos oleadas",
+        "text": "Si pides a pizzería para 50 personas, negocia que te entreguen 12 pizzas a la hora de inicio y las 8 restantes 25 minutos después. Así nadie hace fila eterna y la segunda ronda sale humeante."
+      }
+    },
+    {
+      "id": "como-negociar-pedidos-grandes-con-pizzeria",
+      "heading": "Cómo pedir 20 pizzas a una pizzería sin colapsar su cocina",
+      "level": 2,
+      "paragraphs": [
+        "Ninguna pizzería artesanal puede improvisar 25 pizzas un viernes a las 21:00 h sin aviso previo. Para un evento de 50 personas, llama con al menos <strong>48–72 horas de antelación</strong>, confirma si tienen capacidad de horno para sacarlas juntas o en dos tandas y pregunta por descuento por volumen (en pedidos de 15–25 unidades es habitual conseguir entre un 10 % y un 20 % de rebaja o bebidas incluidas).",
+        "Pide siempre que las corten en <strong>8 o 10 porciones</strong> (en lugar de 6): las porciones ligeramente más pequeñas permiten a los invitados probar dos o tres sabores distintos sin desperdiciar bordes a medio comer."
+      ]
+    },
+    {
+      "id": "presupuesto-bebidas-y-desperdicio-cero",
+      "heading": "Bebidas complementarias y qué hacer con las sobras",
+      "level": 2,
+      "paragraphs": [
+        "Junto a las 18–22 pizzas, calcula aproximadamente <strong>2 latas o 500–600 ml de bebida por adulto</strong> (mitad refrescos/agua con gas y mitad cerveza o agua mineral). Ten bolsas de basura resistentes y unas cuantas cajas vacías extra o papel de aluminio por si sobran 10 o 12 porciones al final de la noche.",
+        "Puedes encontrar más guías de organización, cajas y equipamiento para grupos grandes en nuestro hub de <a href=\"/eventos-y-servicio-pizza/\">eventos y servicio de pizza</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas pizzas familiares necesito exactamente para 50 adultos sin entrantes?",
+      "answer": "Entre 18 y 20 pizzas familiares de 40 cm (cortadas en 8 o 10 porciones cada una), lo que equivale a 3–4 porciones por persona con un pequeño margen de seguridad para quienes repiten."
+    },
+    {
+      "question": "¿Es mejor pedir 28 medianas o 19 familiares para 50 personas?",
+      "answer": "Para eventos grandes casi siempre conviene pedir familiares (40 cm): salen más económicas por centímetro cuadrado de comida, ocupan menos cajas que gestionar en la mesa y permiten negociar mejor precio con la pizzería."
+    },
+    {
+      "question": "¿Con cuánta antelación debo encargar un pedido de 20 pizzas?",
+      "answer": "Al menos con 48 horas de margen si es fin de semana o festivo, y confirma la franja exacta de entrega o recogida esa misma mañana."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-exteriores-hornos-pizza",
+    "mejores-bolsas-termicas-transporte-pizza",
+    "keter-unity-xl-mesa-exterior-horno-pizza",
+    "ooni-pizza-topping-station-analisis"
+  ]
+}

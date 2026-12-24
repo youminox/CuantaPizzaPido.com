@@ -1,0 +1,208 @@
+{
+  "id": 178,
+  "slug": "calcular-acompanamientos-bebida-pan-ajo-pizza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eventos-y-servicio-pizza",
+  "title": "Cuánta Bebida y Acompañamientos Calcular Cuando Pides Pizza",
+  "metaDescription": "Fórmula de litros de refresco/cerveza por invitado y cuánto reducir el número de pizzas si sirves pan de ajo, alitas o ensalada.",
+  "primaryKeyword": "cuanta bebida y acompanamientos calcular con pizza",
+  "secondaryKeywords": [
+    "cuanta bebida y acompanamientos calcular con pizza guia",
+    "cuanta bebida y acompanamientos calcular con pizza tabla",
+    "consejos eventos y servicio pizza"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"cuanta bebida y acompanamientos calcular con pizza\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Tapete Calentador Silicona",
+    "Ooni Pizza Topping Station"
+  ],
+  "specsBadge": {
+    "tempSpec": "Bebida fría: 500–750 ml por adulto (2–3 h de reunión)",
+    "sizeSpec": "Descuento en pizza: -15 % a -20 % si hay entrantes abundantes",
+    "fuelOrMaterialSpec": "Pan de ajo + alitas/nachos + ensalada ligera + bebidas",
+    "keyAlert": "La pizza lleva queso y sal: calcula siempre un 25 % más de agua de lo habitual"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1262,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando pides pizza para una reunión de 2–3 horas, calcula <strong>600–750 ml de bebida por adulto</strong> (2 latas de cerveza o refresco + agua abundante, ya que la pizza da sed) y <strong>350–400 ml por niño</strong>. Si sirves pan de ajo, alitas o patatas antes de abrir las cajas, <strong>reduce el pedido de pizzas entre un 15 % y un 20 %</strong>.",
+  "products": [
+    {
+      "name": "Tapete Calentador Silicona",
+      "badge": "Entrantes y porciones calientes",
+      "bestFor": "Mantener calientes las bandejas de pan de ajo, alitas y cajas abiertas durante toda la cena",
+      "tempSpec": "Temperatura regulable de 60 a 100 °C",
+      "sizeSpec": "60 x 40 cm enrollable",
+      "fuelOrMaterialSpec": "Silicona alimentaria flexible con cable desmontable",
+      "priceRange": "35–49 €",
+      "keySpecs": [
+        "Se enrolla y guarda en un cajón tras la fiesta",
+        "Permite apoyar fuentes de cerámica, aluminio o cajas",
+        "Evita que el pan de ajo se quede duro al enfriarse"
+      ],
+      "pros": [
+        "Mantiene la comida en temperatura agradable durante 2 horas de picoteo.",
+        "Fácil de limpiar si cae queso o salsa."
+      ],
+      "cons": [
+        "No sustituye al horno para recalentar desde frío; sirve para mantener."
+      ],
+      "analysis": "En cenas largas de amigos o partidos, el pan de ajo y las alitas se enfrían en 10 minutos mientras la gente charla. Colocarlos sobre un <strong>tapete calentador de silicona</strong> en la mesa auxiliar evita tener que recalentar tandas en el microondas y conserva la textura crujiente.",
+      "queryES": "tapete calentador comida silicona electrico",
+      "queryUS": "electric food warming mat silicone"
+    },
+    {
+      "name": "Ooni Pizza Topping Station",
+      "badge": "Barra de salsas y toppings",
+      "bestFor": "Servir dips, aceitunas, jalapeños, queso rallado extra y condimentos ordenados junto a las pizzas",
+      "tempSpec": "Cubetas aptas para frío y exterior",
+      "sizeSpec": "6 recipientes con tapa hermética",
+      "fuelOrMaterialSpec": "Acero inoxidable y plástico libre de BPA",
+      "priceRange": "99–119 €",
+      "keySpecs": [
+        "Separa dips fríos (ranch, ajo) y encurtidos sin manchar la mesa",
+        "Tapa protectora para eventos al aire libre",
+        "Fácil reposición de cuencos"
+      ],
+      "pros": [
+        "Ordena la mesa de acompañamientos sin llenar todo de platos pequeños.",
+        "Ideal si además horneas pizzas en casa."
+      ],
+      "cons": [
+        "Pensada más para anfitriones frecuentes que para una cena puntual."
+      ],
+      "analysis": "Si montas una mesa de apoyo con salsas para mojar bordes, orégano, chili flakes y guarniciones frescas, la <a href=\"/ooni-pizza-topping-station-analisis/\">Ooni Pizza Topping Station</a> centraliza todo en un único bloque limpio.",
+      "queryES": "Ooni Pizza Topping Station",
+      "queryUS": "Ooni Pizza Topping Station"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-bebida-por-invitado",
+      "heading": "Fórmula exacta de bebida por persona (por qué la pizza dispara el consumo de agua)",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una cena ligera con ensalada o pescado, la pizza combina masa horneada, salsa de tomate condimentada, queso curado o fundido y embutidos salados como el pepperoni o el bacon. Esa carga de sodio hace que los invitados beban aproximadamente un <strong>25 % más de líquido</strong> durante la noche.",
+        "La regla práctica para una reunión de 2,5 a 3 horas es calcular <strong>2 a 3 consumiciones principales por adulto</strong> (entre 660 ml y 1 litro contando cerveza o refresco) más <strong>500 ml de agua mineral por cabeza</strong>. En fiestas nocturnas que se alargan más allá de las 3 horas, añade una consumición extra por persona."
+      ],
+      "table": {
+        "caption": "Cálculo de bebidas y entrantes según tamaño del grupo (reunión de 3 horas)",
+        "headers": [
+          "Invitados",
+          "Cerveza / Refrescos (latas 33 cl)",
+          "Agua fría (botellas 1,5 L)",
+          "Pan de ajo / Entrantes",
+          "Ajuste en el n.º de pizzas"
+        ],
+        "rows": [
+          [
+            "6 adultos",
+            "14–16 latas (aprox. 5 L)",
+            "2 botellas (3 L)",
+            "2 barras pan de ajo o 1 ración alitas",
+            "Bajar 1 pizza mediana"
+          ],
+          [
+            "10 adultos",
+            "24–26 latas (aprox. 8,5 L)",
+            "3–4 botellas (5 L)",
+            "3 barras pan de ajo + 2 raciones alitas/nachos",
+            "Bajar 1–2 pizzas"
+          ],
+          [
+            "15 adultos",
+            "36–40 latas (aprox. 12,5 L)",
+            "5 botellas (7,5 L)",
+            "4–5 barras pan de ajo + 3 bandejas picoteo",
+            "Bajar 2 pizzas"
+          ],
+          [
+            "20 adultos",
+            "48–54 latas (aprox. 17 L)",
+            "7 botellas (10,5 L)",
+            "6 barras pan de ajo + 4 bandejas picoteo",
+            "Bajar 3 pizzas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuanto-reducir-pizzas-por-entrantes",
+      "heading": "Cuánto reducir el número de pizzas si hay pan de ajo, alitas o ensalada",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los cálculos más útiles para no tirar comida ni gastar de más es ajustar la estimación base según lo que pongas antes en la mesa. Primero obtén tu cifra pura de pizzas con nuestra <a href=\"/calculadora/\">calculadora de pizzas por persona</a> y después aplica estos descuentos:",
+        "<strong>• Solo ensalada verde o crudités (sin carbohidratos):</strong> no reduzcas el número de pizzas (0 % de descuento). La ensalada refresca el paladar, pero no quita hambre.",
+        "<strong>• Pan de ajo o palitos de queso (1–2 unidades por persona):</strong> reduce el pedido total en un <strong>15 %</strong> (equivale aproximadamente a 1 pizza mediana menos por cada 6–7 personas).",
+        "<strong>• Alitas de pollo, patatas gajo o nachos abundantes:</strong> reduce las pizzas entre un <strong>20 % y un 25 %</strong>. Los entrantes fritos o con proteínas sacian rápido antes de que llegue la segunda ronda de pizza."
+      ]
+    },
+    {
+      "id": "proporcion-refrescos-cerveza-agua",
+      "heading": "Cómo repartir entre cerveza, refrescos de cola, limón y opciones sin azúcar",
+      "level": 2,
+      "paragraphs": [
+        "Si compras botellas de 2 litros para un grupo adulto mixto, sobrará mucho gas perdido al final de la noche salvo en refresco de cola. Las <strong>latas de 33 cl</strong> permiten controlar mejor el inventario y se enfrían en la mitad de tiempo. Una proporción equilibrada para adultos es:",
+        "<strong>• 40 % cerveza</strong> (incluyendo un 10 % sin alcohol o 0,0 % para conductores).",
+        "<strong>• 35 % refrescos</strong> (mitad cola normal/zero y mitad naranja, limón o té frío).",
+        "<strong>• 25 % agua con y sin gas</strong> en jarras o botellas frías visibles sobre la mesa."
+      ],
+      "callout": {
+        "label": "Regla del hielo en verano",
+        "text": "Si no tienes espacio en la nevera para enfriar 40 latas a la vez, compra 2 bolsas de hielo de 2 kg y llena un barreño o nevera portátil con agua fría + hielo + un puñado de sal gorda: enfría las latas en 12 minutos."
+      }
+    },
+    {
+      "id": "acompanamientos-inteligentes-bajo-coste",
+      "heading": "Los 3 acompañamientos que mejor equilibran la pizza (y estiran el presupuesto)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el presupuesto por persona es ajustado —por ejemplo en reuniones de estudiantes o cumpleaños juveniles—, completar la mesa con guarniciones económicas evita tener que pedir tres pizzas extra:",
+        "1. <strong>Pan de ajo casero con baguette o chapata:</strong> cuesta menos de 2 € la barra y rinde 8–10 rebanadas crujientes en 8 minutos de horno.",
+        "2. <strong>Ensalada César o de rúcula con tomate cherry y parmesano:</strong> aporta acidez y frescor entre porciones grasas, haciendo la cena mucho más ligera.",
+        "3. <strong>Patatas gajo especiadas al horno o airfryer:</strong> gustan a todo el mundo y llenan mucho más que el pan blanco."
+      ],
+      "bullets": [
+        "<strong>Salsas para los bordes:</strong> prepara un cuenco de salsa ranchera o alioli suave para mojar los bordes crujientes; reduce el desperdicio de cortezas en la basura.",
+        "<strong>Servilletas y platos:</strong> calcula 3 servilletas por invitado y platos de cartón rígido de al menos 23 cm."
+      ]
+    },
+    {
+      "id": "transporte-y-mesa-de-servicio",
+      "heading": "Logística si recoges el pedido o sirves en terraza",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a buscar tanto las pizzas como los complementos calientes al local para ahorrar envío, no apiles las tarrinas de alitas encima de las cajas de pizza porque aplastan el cartón contra el queso. Usa una bolsa aislante amplia siguiendo nuestra guía de <a href=\"/mejores-bolsas-termicas-transporte-pizza/\">mejores bolsas térmicas para transporte de pizza</a>. Y si sirves en jardín o patio, organiza bebidas y entrantes en una mesa auxiliar de exterior como las de <a href=\"/mejores-mesas-exteriores-hornos-pizza/\">mejores mesas exteriores</a> (por ejemplo la <a href=\"/keter-unity-xl-mesa-exterior-horno-pizza/\">Keter Unity XL</a>) dentro de nuestro hub de <a href=\"/eventos-y-servicio-pizza/\">eventos y servicio de pizza</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas latas de refresco o cerveza compro para 12 personas con pizza?",
+      "answer": "Para una cena de unas 3 horas, calcula entre 28 y 32 latas variadas (unos 10 litros en total) más 4 botellas de agua de 1,5 L."
+    },
+    {
+      "question": "¿Si pongo patatas bravas o nachos antes, cuántas pizzas menos pido?",
+      "answer": "Puedes reducir el total de pizzas entre un 20 % y un 25 %. Por ejemplo, si para 10 personas ibas a pedir 5 pizzas grandes, baja a 4 pizzas."
+    },
+    {
+      "question": "¿Qué bebida marida mejor con pizza aparte de cerveza y refrescos?",
+      "answer": "Un vino tinto joven ligero (Lambrusco seco, Chianti joven o Garnacha fresca) o un agua con gas con rodaja de limón cortan muy bien la grasa del queso sin resultar pesados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-exteriores-hornos-pizza",
+    "mejores-bolsas-termicas-transporte-pizza",
+    "keter-unity-xl-mesa-exterior-horno-pizza",
+    "ooni-pizza-topping-station-analisis"
+  ]
+}

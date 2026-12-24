@@ -1,0 +1,218 @@
+{
+  "id": 202,
+  "slug": "tabla-tamanos-diametros-pizza-espana-latinoamerica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eventos-y-servicio-pizza",
+  "title": "Tabla Oficial de Tamaños de Pizza en cm y Pulgadas (10\" a 18\")",
+  "metaDescription": "Equivalencia exacta entre Personal, Mediana, Familiar y XXL en España y Latinoamérica con superficie en cm² y porciones reales.",
+  "primaryKeyword": "tamanos y diametros de pizza cm y pulgadas",
+  "secondaryKeywords": [
+    "tamanos y diametros de pizza cm y pulgadas guia",
+    "tamanos y diametros de pizza cm y pulgadas tabla",
+    "consejos eventos y servicio pizza"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"tamanos y diametros de pizza cm y pulgadas\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Tabla Bambú Ranurada",
+    "OXO Good Grips 4 Pizza Wheel"
+  ],
+  "specsBadge": {
+    "tempSpec": "Rango estándar comercial: 20 cm (8\") hasta 45 cm (18\")",
+    "sizeSpec": "Mediana España: 28–30 cm | Familiar: 36–40 cm",
+    "fuelOrMaterialSpec": "Superficie real = π × radio² (clave para comparar precios)",
+    "keyAlert": "Una pizza de 40 cm tiene casi el doble de comida que una de 30 cm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1193,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los tamaños estándar de pizza van desde <strong>20–25 cm (8–10\")</strong> en formato Personal o Pequeña, <strong>28–31 cm (11–12\")</strong> en Mediana, <strong>35–40 cm (14–16\")</strong> en Grande o Familiar y hasta <strong>45 cm (18\")</strong> en formato XXL. Al comparar ofertas, recuerda que la superficie crece al cuadrado: una pizza de 40 cm equivale a <strong>1,78 pizzas de 30 cm</strong>.",
+  "products": [
+    {
+      "name": "Tabla Bambú Ranurada",
+      "badge": "Servicio limpio y porciones simétricas",
+      "bestFor": "Cortar pizzas medianas y familiares de hasta 38–40 cm en porciones exactamente iguales",
+      "tempSpec": "Bambú natural tratado con aceite mineral",
+      "sizeSpec": "40 x 40 cm con guías para 6 u 8 porciones",
+      "fuelOrMaterialSpec": "Bambú antibacteriano de alta densidad",
+      "priceRange": "18–26 €",
+      "keySpecs": [
+        "Surcos grabados para guiar el corte en 6 u 8 triángulos",
+        "Borde elevado o mango para llevar directo a la mesa",
+        "Protege la hoja de tus cortadores"
+      ],
+      "pros": [
+        "Evita discusiones en cenas de grupo al sacar porciones idénticas.",
+        "Resiste bien la humedad y no transmite olores."
+      ],
+      "cons": [
+        "No debe meterse nunca al lavavajillas."
+      ],
+      "analysis": "Cuando organizas una noche de pizzas caseras o pides varios tamaños familiares para compartir, servirlas en una <strong>tabla de bambú ranurada</strong> agiliza el reparto y mantiene la mesa ordenada. Si sueles preparar eventos en terraza o jardín, te interesa revisar nuestra guía de <a href=\"/mejores-mesas-exteriores-hornos-pizza/\">mejores mesas exteriores para hornos de pizza</a> y el análisis de la <a href=\"/keter-unity-xl-mesa-exterior-horno-pizza/\">Keter Unity XL</a>.",
+      "queryES": "tabla pizza bambu ranurada 40 cm",
+      "queryUS": "Bamboo Pizza Peel Cutting Board Grooved"
+    },
+    {
+      "name": "OXO Good Grips 4 Pizza Wheel",
+      "badge": "Imprescindible para formatos XXL",
+      "bestFor": "Dividir pizzas familiares de 38–45 cm sin perder el trazo recto",
+      "tempSpec": "Rueda de acero inoxidable de 10 cm",
+      "sizeSpec": "4 pulgadas de diámetro",
+      "fuelOrMaterialSpec": "Acero inoxidable + empuñadura ergonómica",
+      "priceRange": "16–22 €",
+      "keySpecs": [
+        "Cuchilla alta que no toca la masa con el eje",
+        "Protección integrada para el pulgar",
+        "Corte continuo en bordes gruesos"
+      ],
+      "pros": [
+        "Permite cruzar una pizza XXL de 45 cm en un solo movimiento fluido.",
+        "Muy duradera frente a cortadores baratos que cogen holgura."
+      ],
+      "cons": [
+        "Ocupa algo más en el cajón que una rueda estándar de 6 cm."
+      ],
+      "analysis": "A partir de los 36 cm de diámetro, un cortador pequeño obliga a repasar dos veces y termina rompiendo el queso. La <strong>OXO Good Grips 4 Pizza Wheel</strong> mantiene la línea recta de extremo a extremo. Si además necesitas transportar pizzas calientes a casa de amigos, consulta nuestras <a href=\"/mejores-bolsas-termicas-transporte-pizza/\">mejores bolsas térmicas para transporte de pizza</a> o la <a href=\"/ooni-pizza-topping-station-analisis/\">Ooni Pizza Topping Station</a> para montar ingredientes en serie.",
+      "queryES": "OXO Good Grips cortador pizza 4 pulgadas",
+      "queryUS": "OXO Good Grips 4 Inch Pizza Wheel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "equivalencia-espana-latinoamerica-eeuu",
+      "heading": "Por qué cambian los nombres entre España, Latinoamérica y EE. UU.",
+      "level": 2,
+      "paragraphs": [
+        "Una de las mayores confusiones al pedir pizza o comprar moldes y piedras por internet viene de la nomenclatura. En Estados Unidos y en muchos países de Latinoamérica (México, Colombia, Perú o Chile) los tamaños se estandarizan en <strong>pulgadas</strong>: 10\", 12\", 14\", 16\" y 18\". En España y Argentina se habla en <strong>centímetros</strong> o por nombres comerciales como Individual, Mediana y Familiar.",
+        "Además, lo que en España muchas cadenas llaman <em>Mediana</em> (unos 28–30 cm) en México o Estados Unidos suele equivaler a una <em>Chica</em> o <em>Small</em> (10\"–12\"), mientras que la <em>Familiar</em> española (36–38 cm) corresponde a una <em>Large</em> de 14\"–15\". Conocer el diámetro exacto en centímetros evita quedarse corto cuando hay invitados."
+      ]
+    },
+    {
+      "id": "tabla-oficial-diametros-superficie",
+      "heading": "Tabla oficial de diámetros, superficie real en cm² y porciones",
+      "level": 2,
+      "paragraphs": [
+        "Para comparar de verdad cuánta pizza estás comprando o horneando, el dato clave no es el diámetro sino el <strong>área total (π × r²)</strong>. Esta tabla reúne las medidas reales de referencia desde 8 hasta 18 pulgadas."
+      ],
+      "table": {
+        "caption": "Equivalencias de tamaños de pizza en cm, pulgadas, área y comensales",
+        "headers": [
+          "Nombre habitual",
+          "Pulgadas",
+          "Diámetro (cm)",
+          "Superficie (cm²)",
+          "Porciones y personas"
+        ],
+        "rows": [
+          [
+            "Mini / Individual",
+            "8\" – 9\"",
+            "20 – 23 cm",
+            "314 – 415 cm²",
+            "4 porciones (1 persona)"
+          ],
+          [
+            "Pequeña / Personal",
+            "10\"",
+            "25 – 26 cm",
+            "490 – 530 cm²",
+            "6 porciones (1–2 personas)"
+          ],
+          [
+            "Mediana / Napolitana",
+            "12\"",
+            "29 – 31 cm",
+            "660 – 755 cm²",
+            "6–8 porciones (2 personas)"
+          ],
+          [
+            "Grande / Large",
+            "14\"",
+            "35 – 36 cm",
+            "962 – 1.018 cm²",
+            "8 porciones (2–3 personas)"
+          ],
+          [
+            "Familiar / Extra Large",
+            "16\"",
+            "38 – 40 cm",
+            "1.134 – 1.257 cm²",
+            "8–10 porciones (3–4 personas)"
+          ],
+          [
+            "XXL / Fiesta / NY Slice",
+            "18\"",
+            "45 – 46 cm",
+            "1.590 – 1.662 cm²",
+            "12 porciones (4–5 personas)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "matematica-de-la-pizza",
+      "heading": "La matemática de la pizza: por qué una grande siempre rinde más",
+      "level": 2,
+      "paragraphs": [
+        "El ojo humano tiende a subestimar el crecimiento de un círculo. Pasar de una pizza de 30 cm a una de 40 cm parece solo un 33 % más grande si miras la caja, pero en realidad supone pasar de <strong>707 cm² a 1.257 cm²</strong>: es un <strong>78 % más de superficie comestible</strong>. Dicho de otro modo, una pizza de 40 cm alimenta casi lo mismo que dos pizzas de 28 cm juntas.",
+        "Incluso hay un beneficio oculto en el borde: en una pizza grande, el porcentaje de masa dedicada al borde exterior respecto al centro con queso y salsa es menor, por lo que recibes proporcionalmente más relleno por cada euro o dólar pagado."
+      ],
+      "callout": {
+        "label": "Calcula el pedido exacto sin sobras",
+        "text": "Si estás organizando una reunión y no sabes si pedir 3 medianas o 2 familiares, introduce el número de adultos y niños en nuestra calculadora de pizzas y obtendrás el equivalente exacto por tamaño y apetito."
+      }
+    },
+    {
+      "id": "tamano-segun-tu-horno",
+      "heading": "Qué tamaño máximo cabe en tu horno de casa o portátil",
+      "level": 2,
+      "paragraphs": [
+        "Si haces pizza casera, el diámetro final lo marca tu equipamiento. En hornos portátiles compactos de 12 pulgadas (como Ooni Koda 12, Burnhard Nero o G3 Ferrari Delizia), el límite práctico son <strong>29–30 cm</strong> para poder girar la pizza sin quemar el borde contra el quemador.",
+        "En un horno eléctrico doméstico estándar de 60 cm de ancho, las bandejas y piedras rectangulares suelen medir 38 x 30 cm o 40 x 35 cm, lo que permite hornear pizzas redondas de hasta <strong>34–35 cm</strong> o pizzas rectangulares en bandeja de hasta 1.200 cm². Para acertar con el pedido o la masa casera, apóyate siempre en nuestra <a href=\"/calculadora/\">calculadora de pizzas por personas</a>."
+      ],
+      "bullets": [
+        "<strong>Horno eléctrico redondo (Delizia / Ariete):</strong> máximo 29–30 cm (bollo de 220–240 g).",
+        "<strong>Horno portátil 12 pulgadas:</strong> 28–30 cm cómodos (bollo de 240–260 g).",
+        "<strong>Horno portátil 16 pulgadas:</strong> hasta 38–40 cm (bollo de 320–360 g).",
+        "<strong>Horno doméstico con piedra:</strong> 32–35 cm redonda o rectangular en bandeja."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-pedir-por-tamano",
+      "heading": "Errores habituales al elegir tamaño para grupos grandes",
+      "level": 2,
+      "paragraphs": [
+        "Al pedir para más de 6 personas, el error más común es pedir demasiadas pizzas personales o medianas de sabores muy distintos y olvidar que las cajas ocupan el doble de mesa y se enfrían mucho antes.",
+        "Combinar pizzas familiares de 36–40 cm con dos sabores por mitad (mitad y mitad) reduce el gasto por comensal, conserva mejor el calor gracias a la mayor masa térmica y simplifica el reparto en la mesa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos centímetros mide una pizza de 12 pulgadas?",
+      "answer": "12 pulgadas equivalen exactamente a 30,48 cm. Es el tamaño estándar de una pizza mediana comercial en España o una pizza napolitana tradicional de pizzería."
+    },
+    {
+      "question": "¿Qué alimenta más: dos pizzas medianas de 30 cm o una familiar de 40 cm?",
+      "answer": "Dos pizzas de 30 cm suman 1.414 cm² de superficie total, frente a los 1.257 cm² de una familiar de 40 cm. Por tanto, dos medianas ofrecen un 12,5 % más de pizza que una sola familiar de 40 cm."
+    },
+    {
+      "question": "¿Cuántas porciones salen de una pizza de 36 cm (14 pulgadas)?",
+      "answer": "Lo habitual es cortarla en 8 porciones triangulares generosas. Sirve perfectamente para 2 adultos con buen apetito o para 3 personas acompañadas de algún entrante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-exteriores-hornos-pizza",
+    "mejores-bolsas-termicas-transporte-pizza",
+    "keter-unity-xl-mesa-exterior-horno-pizza",
+    "ooni-pizza-topping-station-analisis"
+  ]
+}

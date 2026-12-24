@@ -1,0 +1,206 @@
+{
+  "id": 175,
+  "slug": "hornear-pizza-con-ventilador-o-calor-arriba-abajo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "piedras-y-aceros-pizza",
+  "title": "Hornear Pizza: ¿Con Ventilador (Convección) o Arriba y Abajo?",
+  "metaDescription": "Cuándo el ventilador reseca el borde antes de tiempo y qué modo exacto elegir según uses piedra refractaria, acero o bandeja metálica.",
+  "primaryKeyword": "hornear pizza con ventilador o sin ventilador",
+  "secondaryKeywords": [
+    "hornear pizza con ventilador o sin ventilador guia",
+    "hornear pizza con ventilador o sin ventilador tabla",
+    "consejos piedras y aceros pizza"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"hornear pizza con ventilador o sin ventilador\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Unicook Cordierita 38x30",
+    "Baking Steel Original"
+  ],
+  "specsBadge": {
+    "tempSpec": "Estático (arriba/abajo) + Grill final o convección solo en masa gruesa",
+    "sizeSpec": "Balda media-alta (piedra/acero) o baja (bandeja)",
+    "fuelOrMaterialSpec": "250–275 °C con precalentamiento de 40–45 min",
+    "keyAlert": "El ventilador continuo en pizzas finas reseca el borde y endurece el queso"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1270,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para pizza casera fina o napolitana en horno doméstico, es mejor usar <strong>calor estático arriba y abajo (sin ventilador)</strong> sobre piedra o acero precalentado a máxima temperatura, activando el <strong>grill superior</strong> los últimos 2 minutos. El modo con <strong>ventilador (convección)</strong> solo conviene en pizzas gruesas en molde o al hornear varias bandejas a la vez.",
+  "products": [
+    {
+      "name": "Unicook Cordierita 38x30",
+      "badge": "Calor por contacto sin resecar",
+      "bestFor": "Hornear pizza fina en modo estático arriba y abajo logrando base crujiente en 7–8 minutos",
+      "tempSpec": "Hasta 780 °C sin choque térmico",
+      "sizeSpec": "38 x 30 x 1,5 cm",
+      "fuelOrMaterialSpec": "Piedra de cordierita microporosa",
+      "priceRange": "32–42 €",
+      "keySpecs": [
+        "1,5 cm de espesor para buena retención térmica",
+        "Superficie amplia para pizzas familiares o rectangulares",
+        "Absorbe humedad de la base en los primeros minutos"
+      ],
+      "pros": [
+        "Compensa la falta de potencia de los hornos domésticos de 250 °C.",
+        "Evita tener que abusar del ventilador para dorar la masa."
+      ],
+      "cons": [
+        "Necesita 40–45 minutos de precalentamiento previo."
+      ],
+      "analysis": "Cuando cambias la rejilla por una piedra refractaria como la <strong>Unicook Cordierita 38x30</strong>, la transferencia de calor deja de depender del aire caliente y pasa a hacerse por conducción directa. Puedes ver nuestras pruebas en <a href=\"/unicook-piedra-cordierita-38x30-analisis/\">análisis de Unicook Cordierita 38x30</a> o explorar alternativas en <a href=\"/mejores-piedras-refractarias-pizza-cordierita/\">mejores piedras refractarias de cordierita</a>.",
+      "queryES": "Unicook piedra pizza cordierita 38x30",
+      "queryUS": "Unicook Heavy Duty Cordierite Pizza Stone"
+    },
+    {
+      "name": "Baking Steel Original",
+      "badge": "Máxima conductividad en casa",
+      "bestFor": "Conseguir base tipo pizzería en 4–5 minutos usando calor estático + grill superior",
+      "tempSpec": "Indestructible · Acero al carbono",
+      "sizeSpec": "40 x 35 x 0,6 cm",
+      "fuelOrMaterialSpec": "Acero macizo de alta conductividad",
+      "priceRange": "95–125 €",
+      "keySpecs": [
+        "Transfiere el calor hasta 18 veces más rápido que la piedra",
+        "Permite hornear sin ventilador en 4–5 minutos",
+        "Dura toda la vida sin agrietarse"
+      ],
+      "pros": [
+        "Produce un alveolado superior en bordes con horno doméstico.",
+        "Recupera la temperatura entre pizzas mucho más rápido."
+      ],
+      "cons": [
+        "Pesa unos 7–8 kg; requiere rejilla firme."
+      ],
+      "analysis": "Con un <strong>Baking Steel</strong> en la balda superior bajo el grill, el calor estático alcanza para hornear una pizza en menos de 5 minutos sin que el aire forzado reseque la miga. Consulta nuestra comparativa en <a href=\"/mejores-aceros-para-pizza-baking-steel/\">mejores aceros para pizza</a>.",
+      "queryES": "Baking Steel plancha acero pizza",
+      "queryUS": "Baking Steel Original Pizza"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-ventilador-vs-estatico",
+      "heading": "Qué hace realmente el ventilador dentro del horno (y por qué reseca la pizza)",
+      "level": 2,
+      "paragraphs": [
+        "El modo <strong>convección o ventilador</strong> hace circular aire caliente a gran velocidad por toda la cavidad del horno. En repostería o asados de carne es útil porque iguala la temperatura entre bandejas y acelera el dorado superficial. Sin embargo, en una pizza fina de 250 g ocurre justo lo contrario de lo que buscamos.",
+        "Ese flujo constante de aire seco evapora rápidamente la humedad superficial de la masa antes de que la levadura termine de expandirse por el choque térmico (oven spring). El resultado es un borde más plano, duro como un colín, y una mozzarella que se seca y se vuelve gomosa antes de que la base quede bien cocida.",
+        "En cambio, el modo <strong>calor estático arriba y abajo</strong> mantiene una cámara más húmeda y permite que la resistencia inferior cargue la piedra o el acero mientras el calor radiante superior funde el queso con suavidad."
+      ]
+    },
+    {
+      "id": "tabla-modo-segun-superficie",
+      "heading": "Qué modo elegir según tu superficie y estilo de pizza",
+      "level": 2,
+      "paragraphs": [
+        "No existe un único botón válido para todos los casos. La elección depende de si horneas sobre piedra, acero o bandeja metálica, y de si metes una pizza o varias a la vez. Usa esta tabla como referencia rápida antes de encender el horno."
+      ],
+      "table": {
+        "caption": "Configuración recomendada de horno doméstico según superficie y estilo",
+        "headers": [
+          "Superficie / Estilo",
+          "Modo recomendado",
+          "Altura de balda",
+          "Tiempo aprox. a 250 °C"
+        ],
+        "rows": [
+          [
+            "Piedra de cordierita (pizza fina / napolitana)",
+            "Arriba y abajo (estático) + 2 min grill",
+            "Media-alta (2.º nivel desde arriba)",
+            "7–8 minutos"
+          ],
+          [
+            "Acero para pizza / Baking Steel",
+            "Arriba y abajo para precalentar + Grill al hornear",
+            "Alta (15 cm bajo el grill)",
+            "4–5 minutos"
+          ],
+          [
+            "Bandeja metálica (pizza casera en molde)",
+            "Calor solo abajo o arriba y abajo estático",
+            "Baja (1.er o 2.º nivel desde abajo)",
+            "12–15 minutos"
+          ],
+          [
+            "Pizza Detroit / Chicago / focaccia gruesa",
+            "Arriba y abajo estático (últimos 3 min ventilador opcional)",
+            "Media-baja",
+            "14–18 minutos"
+          ],
+          [
+            "2 o 3 pizzas a la vez en bandejas",
+            "Ventilador (convección / aire caliente)",
+            "Niveles 1 y 3 (rotar a mitad)",
+            "12–14 minutos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-si-usar-ventilador",
+      "heading": "Los 3 escenarios donde el ventilador sí juega a tu favor",
+      "level": 2,
+      "paragraphs": [
+        "Aunque para una pizza individual artesanal recomendamos apagar el ventilador, hay situaciones domésticas concretas donde la convección es la mejor herramienta:",
+        "<strong>1. Horneado simultáneo en varios niveles:</strong> si organizas una cena familiar y necesitas sacar 2 o 3 pizzas a la vez en bandejas o en una torre multicapa, el calor estático dejará cruda la pizza intermedia. Con ventilador el aire reparte el calor entre baldas, aunque conviene intercambiar alturas a mitad de cocción.",
+        "<strong>2. Precalentamiento rápido:</strong> puedes usar el ventilador durante los primeros 15 minutos para calentar la cavidad y la piedra más deprisa, y cambiar a modo estático o grill justo cuando vayas a introducir la primera pizza.",
+        "<strong>3. Pizzas muy cargadas de verduras húmedas:</strong> champiñones frescos, calabacín o pimientos sueltan agua. Un golpe de aire caliente en los últimos 2 minutos ayuda a evaporar ese exceso de humedad."
+      ]
+    },
+    {
+      "id": "el-truco-del-grill-superior",
+      "heading": "El método estático + grill: lo más cercano a un horno de leña en casa",
+      "level": 2,
+      "paragraphs": [
+        "Si tu horno doméstico llega a 250 °C o 275 °C, la combinación más efectiva sobre piedra o acero es aprovechar la inercia térmica de la base y sumar radiación directa desde arriba:",
+        "Precalienta la piedra durante <strong>40–45 minutos en modo calor arriba y abajo</strong> al máximo. Cinco minutos antes de lanzar la pizza, cambia el selector a <strong>grill máximo</strong> (resistencia superior encendida). Al meter la masa, la piedra ya está cargada de calor para cocer el suelo mientras el grill emula la cúpula de un horno profesional, inflando el borde y fundiendo la mozzarella en 5–6 minutos sin resecarla."
+      ],
+      "callout": {
+        "label": "Cuidado con el ventilador + grill en hornos modernos",
+        "text": "Algunos hornos tienen un modo llamado 'Turbogrill' (grill + ventilador). Úsalo solo si tu horno se queda corto de potencia superior; en masas muy finas puede tostar los bordes en exceso antes de que el centro esté hecho."
+      }
+    },
+    {
+      "id": "errores-frecuentes-en-horno-casa",
+      "heading": "Errores típicos al ajustar el horno doméstico",
+      "level": 2,
+      "paragraphs": [
+        "Además del selector de ventilador, dos fallos estropean muchas hornadas caseras. El primero es hornear sobre papel de horno durante toda la cocción en modo estático: el papel aísla la masa de la piedra y retiene humedad en la base. Si lo usas para lanzar la pizza, retíralo tirando de una esquina pasados 90 segundos.",
+        "El segundo error es abrir la puerta cada dos minutos para comprobar cómo va el queso. Cada apertura hace caer la temperatura del aire entre 25 y 40 °C. Si necesitas calcular cuántas masas preparar para aprovechar bien la hora de horno caliente, usa nuestra <a href=\"/calculadora/\">calculadora de pizzas</a> y revisa comparativas como <a href=\"/hans-grill-piedra-pizza-pala-analisis/\">Hans Grill piedra y pala</a> dentro de la sección de <a href=\"/piedras-y-aceros-pizza/\">piedras y aceros para pizza</a>."
+      ],
+      "bullets": [
+        "<strong>No engrases la piedra de cordierita:</strong> usa sémola fina o harina de maíz bajo la masa para deslizarla sin humo.",
+        "<strong>Escurre el tomate y la mozzarella:</strong> a 250 °C el agua tarda más en evaporarse que a 450 °C."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El modo pizza de mi horno usa ventilador?",
+      "answer": "Sí, en la mayoría de marcas (Bosch, Balay, Siemens, Teka) el símbolo de 'modo pizza' combina la resistencia inferior con el ventilador circular para cocer la base y repartir aire sin quemar la parte superior."
+    },
+    {
+      "question": "¿A qué temperatura debo poner el horno si uso ventilador?",
+      "answer": "Cuando hornees con ventilador, baja unos 15–20 °C respecto a la receta estática (por ejemplo, de 250 °C a 230 °C) o reduce 1–2 minutos el tiempo para evitar que el borde quede duro."
+    },
+    {
+      "question": "¿Es mejor piedra o acero si mi horno no tiene mucha potencia?",
+      "answer": "El acero para pizza (Baking Steel) transfiere el calor mucho más rápido que la piedra de cordierita, por lo que compensa mejor los hornos domésticos limitados a 250 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-piedras-refractarias-pizza-cordierita",
+    "mejores-aceros-para-pizza-baking-steel",
+    "unicook-piedra-cordierita-38x30-analisis",
+    "hans-grill-piedra-pizza-pala-analisis"
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "id": 142,
+  "slug": "spice-caliente-horno-pizza-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hornos-pizza-electricos",
+  "title": "Spice Caliente 1200W: Análisis de Horno 400 °C Barato",
+  "metaDescription": "Review honesta del Spice Caliente italiano con piedra refractaria de 32 cm: rendimiento real frente a Ariete 909 y G3 Ferrari Delizia.",
+  "primaryKeyword": "spice caliente horno pizza 1200w",
+  "secondaryKeywords": [
+    "spice caliente horno pizza 1200w amazon",
+    "spice caliente horno pizza 1200w espana",
+    "spice caliente 1200w opiniones",
+    "ariete 909"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar \"spice caliente horno pizza 1200w\" con análisis técnico real en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Spice Caliente 1200W",
+    "Ariete 909",
+    "G3 Ferrari Delizia G10006"
+  ],
+  "specsBadge": {
+    "tempSpec": "Hasta 400 °C · 5 niveles de potencia",
+    "sizeSpec": "Piedra refractaria de 32 cm de diámetro",
+    "fuelOrMaterialSpec": "Eléctrico 1200 W · Cúpula metálica con reflector interno",
+    "keyAlert": "No incluye temporizador sonoro; vigila la cocción a partir del minuto 3"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "8 min de lectura",
+  "wordCount": 1509,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El <strong>Spice Caliente 1200W</strong> es uno de los hornos eléctricos de sobremesa más económicos capaces de alcanzar los <strong>400 °C</strong> sobre piedra refractaria de 32 cm, logrando pizzas caseras en unos 4 minutos. Frente al <strong>Ariete 909</strong> ofrece un rendimiento térmico prácticamente idéntico pero con piedra natural sin recubrimiento antiadherente y a menudo un precio inferior en Amazon España; frente al <strong>G3 Ferrari Delizia G10006</strong> prescinde del temporizador acústico para recortar coste.",
+  "comparisonTable": {
+    "caption": "Spice Caliente 1200W frente a Ariete 909 y G3 Ferrari Delizia G10006",
+    "headers": [
+      "Modelo",
+      "Potencia y Temp.",
+      "Tipo de piedra",
+      "Temporizador",
+      "Palas incluidas",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Spice Caliente 1200W",
+        "1200 W · 400 °C",
+        "Refractaria natural (32 cm)",
+        "No (termostato 5 niveles)",
+        "2 de aluminio o madera (según lote)",
+        "75–95 €"
+      ],
+      [
+        "Ariete 909",
+        "1200 W · 400 °C",
+        "Antiadherente (32 cm)",
+        "No (termostato 5 niveles)",
+        "2 de madera",
+        "89–110 €"
+      ],
+      [
+        "G3 Ferrari Delizia G10006",
+        "1200 W · 400 °C",
+        "Refractaria natural (31 cm)",
+        "Sí (5 minutos con timbre)",
+        "2 de aluminio",
+        "95–115 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Spice Caliente 1200W",
+      "badge": "Modelo analizado · Mejor precio 400 °C",
+      "bestFor": "Quienes buscan gastar lo mínimo posible en un horno eléctrico de 400 °C con piedra natural",
+      "tempSpec": "Hasta 400 °C en 10–12 minutos",
+      "sizeSpec": "32 cm de diámetro",
+      "fuelOrMaterialSpec": "Eléctrico 1200 W · Piedra refractaria natural sin teflón",
+      "priceRange": "75–95 €",
+      "keySpecs": [
+        "Piedra refractaria de 32 cm que absorbe la humedad de la base",
+        "Termostato regulable en 5 posiciones para pizza, pan o repostería",
+        "Cúpula interna de acero reflectante para concentrar el calor arriba",
+        "Asas laterales frías al tacto para abrir la tapa con seguridad"
+      ],
+      "pros": [
+        "Suele ser entre 15 y 25 € más barato que el Delizia y el Ariete 909.",
+        "La piedra natural de 32 cm da un ligero plus de tamaño y crujiente frente a piedras tratadas.",
+        "Mismo formato compacto y ligero fácil de guardar en cualquier armario."
+      ],
+      "cons": [
+        "Sin temporizador con aviso sonoro: si te despistas, a 400 °C se quema rápido.",
+        "La piedra natural se mancha desde la primera pizza y exige raspar en seco."
+      ],
+      "analysis": "El <strong>Spice Caliente 1200W</strong> comparte arquitectura con los clásicos hornos italianos tipo concha: resistencia circular superior e inferior de 1200 W, piedra refractaria de 32 cm y termostato de 5 niveles. Su gran baza es el precio. Mientras otras marcas cobran por el nombre o por acabados de color especiales, Spice va directo al grano: calor real a 400 °C, cúpula reflectante y piedra porosa que seca la base de la masa en 4 minutos. Es ideal para iniciarse sin gastar más de 90 €.",
+      "queryES": "Spice Caliente horno pizza 1200W",
+      "queryUS": "Spice Caliente Electric Pizza Oven 1200W"
+    },
+    {
+      "name": "Ariete 909",
+      "badge": "Alternativa con piedra antiadherente",
+      "bestFor": "Principiantes que prefieren una piedra con recubrimiento fácil de limpiar tras usarla",
+      "tempSpec": "400 °C · 5 niveles",
+      "sizeSpec": "32 cm de diámetro",
+      "fuelOrMaterialSpec": "Eléctrico 1200 W · Piedra con tratamiento antiadherente",
+      "priceRange": "89–110 €",
+      "keySpecs": [
+        "Piedra tratada que evita que la masa o el queso se peguen",
+        "Incluye dos palas de madera natural",
+        "Peso ligero de unos 4 kg"
+      ],
+      "pros": [
+        "Limpieza mucho más rápida y menos miedo a manchas permanentes.",
+        "Las palas de madera incluidas deslizan muy bien."
+      ],
+      "cons": [
+        "La piedra tratada absorbe algo menos humedad que la piedra natural porosa.",
+        "Tampoco incorpora temporizador acústico."
+      ],
+      "analysis": "Como vimos en el <a href=\"/ariete-909-horno-pizza-analisis/\">análisis del Ariete 909</a>, la principal diferencia frente al Spice Caliente está en la superficie de la piedra: Ariete apuesta por comodidad de limpieza, mientras Spice mantiene la piedra refractaria clásica porosa que prefieren quienes buscan una base más seca y rústica.",
+      "queryES": "Ariete 909 horno pizza",
+      "queryUS": "Ariete 909 Pizza Oven"
+    },
+    {
+      "name": "G3 Ferrari Delizia G10006",
+      "badge": "El clásico con temporizador",
+      "bestFor": "Quienes valoran tener un timbre de aviso de 5 minutos y acabados ligeramente más pesados",
+      "tempSpec": "400 °C · 3 niveles + timbre",
+      "sizeSpec": "31 cm de diámetro",
+      "fuelOrMaterialSpec": "Eléctrico 1200 W · Piedra refractaria natural",
+      "priceRange": "95–115 €",
+      "keySpecs": [
+        "Temporizador mecánico integrado de 5 minutos",
+        "Cuerpo algo más pesado (5,4 kg) con buena estabilidad",
+        "Amplia comunidad de usuarios y recambios disponibles"
+      ],
+      "pros": [
+        "El timbre integrado evita distracciones en cenas con amigos.",
+        "Piedra natural con excelente respuesta térmica."
+      ],
+      "cons": [
+        "Piedra de 31 cm (1 cm menor que Spice) y precio habitualmente más alto."
+      ],
+      "analysis": "El <strong>G3 Ferrari Delizia G10006</strong> sigue siendo el referente histórico del segmento (puedes leer nuestro <a href=\"/g3-ferrari-delizia-g10006-analisis/\">análisis del G3 Ferrari Delizia</a>). Si el temporizador integrado y la marca clásica te dan más confianza, merece la pena pagar esos 15–20 € extra; si usas el cronómetro del móvil y buscas ahorrar al máximo, el Spice Caliente hace exactamente la misma pizza.",
+      "queryES": "G3 Ferrari Delizia G10006 horno pizza",
+      "queryUS": "G3 Ferrari Delizia Pizza Oven"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-hornea-el-spice-caliente",
+      "heading": "Cómo hornea el Spice Caliente 1200W en uso real",
+      "level": 2,
+      "paragraphs": [
+        "Al enchufar el Spice Caliente y girar el dial al nivel 5 (máximo), la piedra tarda entre 10 y 12 minutos en estabilizarse cerca de los 380–400 °C. Un detalle práctico importante en todos los hornos de 1200 W es no esperar con la tapa abierta: una vez precalentado, abre, desliza la pizza con las dos medias palas incluidas y cierra de inmediato para no perder el calor de la cúpula.",
+        "En 4 minutos exactos obtienes una pizza de 28–30 cm con bordes dorados, mozzarella bien fundida y base crujiente sin zonas crudas. No es un horno de 90 segundos como los de gas exterior de 500 °C, pero frente a los 12–15 minutos de un horno convencional de cocina, la diferencia en esponjosidad de la masa es enorme."
+      ],
+      "callout": {
+        "label": "Truco para evitar que el termostato corte antes de tiempo",
+        "text": "En los hornos tipo concha de 1200 W, si precalientas al nivel 5 y el piloto se apaga justo antes de meter la pizza, la resistencia superior estará apagada durante el primer minuto. Deja la tapa entreabierta 10 segundos o precalienta al nivel 4 y sube al 5 justo al cargar la pizza para mantener la resistencia superior al rojo."
+      }
+    },
+    {
+      "id": "piedra-refractaria-32cm-cuidados",
+      "heading": "La piedra refractaria de 32 cm: ventajas y mantenimiento",
+      "level": 2,
+      "paragraphs": [
+        "El Spice Caliente monta una piedra refractaria natural de 32 cm sin recubrimiento químico. Esa porosidad es clave para absorber el exceso de humedad de la masa durante el primer minuto de cocción, logrando un suelo seco y crujiente.",
+        "Como contrapartida, cualquier gota de tomate o queso que caiga sobre la piedra dejará una marca oscura permanente. Es completamente normal y no afecta a la higiene ni al sabor si raspas los restos sólidos en frío con una espátula de madera o plástico. Nunca laves la piedra bajo el grifo ni uses detergente."
+      ],
+      "bullets": [
+        "<strong>Tamaño real de pizza:</strong> aunque la piedra mide 32 cm, trabaja bollos de 220–250 g estirados a 27–29 cm para que no toquen el borde metálico ni la resistencia.",
+        "<strong>Recuperación entre pizzas:</strong> cierra la tapa 3 o 4 minutos entre una pizza y la siguiente para que la piedra recupere temperatura.",
+        "<strong>Limpieza en frío:</strong> espera a que baje por completo de temperatura y pasa un cepillo seco o paño húmedo muy escurrido sin jabón."
+      ]
+    },
+    {
+      "id": "diferencias-spice-vs-ariete-g3ferrari",
+      "heading": "Spice Caliente frente a Ariete 909 y G3 Ferrari: ¿cuál compensa?",
+      "level": 2,
+      "paragraphs": [
+        "Los tres comparten potencia (1200 W), temperatura máxima anunciada (400 °C) y tamaño compacto de sobremesa. La decisión se reduce a tres detalles muy concretos: precio, tipo de piedra y temporizador.",
+        "Si buscas la opción más barata con piedra natural de 32 cm, gana el Spice Caliente. Si prefieres no preocuparte por manchas en la piedra y priorizas la limpieza fácil, el Ariete 909 es más cómodo. Si quieres timbre de aviso y mayor peso de chasis, el Delizia sigue siendo el clásico. Puedes comparar toda la gama en <a href=\"/mejores-hornos-pizza-electricos-casa/\">mejores hornos de pizza eléctricos para casa</a> y en <a href=\"/mejores-hornos-pizza-sobremesa-calidad-precio/\">mejores hornos de pizza de sobremesa calidad-precio</a>."
+      ]
+    },
+    {
+      "id": "masas-ideales-para-1200w",
+      "heading": "Qué masa funciona mejor en un horno de 400 °C y 1200 W",
+      "level": 2,
+      "paragraphs": [
+        "Un horno eléctrico de 400 °C rinde de maravilla con masas de hidratación media entre el 60 % y el 64 % fermentadas en frío 24 o 48 horas. Si subes demasiado la hidratación (por encima del 70 %), la masa tardará más en secarse y correrás el riesgo de que se pegue a las medias palas al transferirla.",
+        "Usa poca salsa de tomate espesa y mozzarella fresca bien escurrida al menos dos horas antes. Calcula tus ingredientes exactos con la <a href=\"/calculadora/\">calculadora de pizzas</a> y explora más modelos en la categoría de <a href=\"/hornos-pizza-electricos/\">hornos de pizza eléctricos</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: ¿para quién es el Spice Caliente 1200W?",
+    "paragraphs": [
+      "El <strong>Spice Caliente 1200W</strong> es el mejor punto de entrada al mundo de la pizza a 400 °C si tienes un presupuesto ajustado (por debajo de 95 €) y no necesitas controles digitales ni ventana superior. Te dará pizzas infinitamente mejores que el horno convencional de la cocina ocupando lo mismo que una gofrera grande.",
+      "Si en cambio horneas para muchas personas cada semana y buscas no abrir la tapa para vigilar la cocción, te compensará ahorrar un poco más y saltar a un horno frontal de doble resistencia con visor de cristal."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Spice Caliente 1200W sirve para pizza congelada o precocida?",
+      "answer": "Sí, pero debes usar el nivel 2 o 3 del termostato (unos 220–260 °C) en lugar del nivel 5. A 400 °C una pizza congelada se quemaría por fuera antes de descongelarse y fundir el queso en el centro."
+    },
+    {
+      "question": "¿Cuánto peso de masa se recomienda por pizza?",
+      "answer": "El peso ideal para una piedra de 32 cm en horno tipo concha es de 220 a 250 gramos por bollo, estirado a unos 28 cm de diámetro para dejar un margen limpio en todo el perímetro."
+    },
+    {
+      "question": "¿Se puede cambiar la piedra si se rompe con el tiempo?",
+      "answer": "Sí, las piedras redondas de 31–32 cm para hornos eléctricos tipo concha se venden como recambio universal en Amazon y tiendas de repuestos por unos 20–25 €."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-electricos-casa",
+    "mejores-hornos-pizza-sobremesa-calidad-precio",
+    "g3-ferrari-delizia-g10006-analisis",
+    "ariete-909-horno-pizza-analisis"
+  ]
+}

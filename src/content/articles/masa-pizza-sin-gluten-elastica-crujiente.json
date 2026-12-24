@@ -1,0 +1,197 @@
+{
+  "id": 241,
+  "slug": "masa-pizza-sin-gluten-elastica-crujiente",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utensilios-masa-y-corte",
+  "title": "Masa de Pizza Sin Gluten Elástica y Protocolo Celíaco",
+  "metaDescription": "Técnica con psyllium husk o harina Caputo Fioreglut, control de contaminación cruzada en hornos y cómo lograr borde dorado.",
+  "primaryKeyword": "masa de pizza sin gluten crujiente receta",
+  "secondaryKeywords": [
+    "masa de pizza sin gluten crujiente receta guia",
+    "masa de pizza sin gluten crujiente receta tabla",
+    "consejos utensilios masa y corte"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"masa de pizza sin gluten crujiente receta\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Caputo Fioreglut Sin Gluten",
+    "Wilton Perfect Results 14"
+  ],
+  "specsBadge": {
+    "tempSpec": "Hidratación alta (75–82 %) · Horneado en bandeja exclusiva",
+    "sizeSpec": "Bollos de 240–260 g estirados con aceite o sémola de maíz",
+    "fuelOrMaterialSpec": "Mix Caputo Fioreglut o harina arroz/tapioca + psyllium husk",
+    "keyAlert": "Nunca hornees una pizza sin gluten directamente sobre la piedra compartida con harina de trigo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1094,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conseguir una <strong>masa de pizza sin gluten elástica y crujiente</strong>, utiliza un mix específico con almidón de trigo deglutenizado como <strong>Caputo Fioreglut</strong> (o mezcla de arroz/tapioca con psyllium husk al 2–3 %), sube la hidratación al <strong>75–80 %</strong> y hornea siempre sobre bandeja exclusiva con papel vegetal para evitar cualquier contaminación cruzada.",
+  "products": [
+    {
+      "name": "Caputo Fioreglut Sin Gluten",
+      "badge": "La referencia para pizza sin gluten",
+      "bestFor": "Conseguir un borde aireado, elástico y dorado indistinguible de una pizza napolitana tradicional",
+      "tempSpec": "Apta para fermentación de 4 a 24 horas",
+      "sizeSpec": "Paquete de 1 kg (rinde 4–5 pizzas)",
+      "fuelOrMaterialSpec": "Mix certificado sin gluten a base de almidón de trigo deglutenizado, arroz y psyllium",
+      "priceRange": "7–10 € (1 kg)",
+      "keySpecs": [
+        "Certificada sin gluten (<20 ppm) con textura y sabor muy superiores a mezclas genéricas",
+        "Contiene psyllium y goma guar ya equilibrados de fábrica para estirar con las manos",
+        "Dora de forma natural sin quedar pálida como la harina de arroz sola"
+      ],
+      "pros": [
+        "Permite estirar la bola con los dedos formando borde sin romperse.",
+        "Sabor neutro de panadería italiana sin regusto amargo a legumbre o maíz."
+      ],
+      "cons": [
+        "Contiene almidón de trigo deglutenizado (apto para celíacos, pero NO para alérgicos al trigo)."
+      ],
+      "analysis": "Quien prueba la <strong>Caputo Fioreglut Sin Gluten</strong> por primera vez no cree que sea apta para celíacos. Su equilibrio de almidones y fibra de psyllium permite trabajar una hidratación del 78–80 % y obtener un cornicione crujiente por fuera y tierno por dentro.",
+      "queryES": "Caputo Fioreglut harina sin gluten 1 kg",
+      "queryUS": "Caputo Fioreglut Gluten Free Flour 1kg"
+    },
+    {
+      "name": "Wilton Perfect Results 14",
+      "badge": "Barrera segura contra contaminación",
+      "bestFor": "Hornear pizzas sin gluten de forma aislada sobre piedra compartida o en horno doméstico sin contacto con restos de trigo",
+      "tempSpec": "Acero resistente hasta 250 °C (o con papel vegetal)",
+      "sizeSpec": "35,5 cm (14 pulgadas)",
+      "fuelOrMaterialSpec": "Acero antiadherente exclusivo para uso sin gluten",
+      "priceRange": "15–22 €",
+      "keySpecs": [
+        "Crea una barrera física limpia frente a la rejilla o piedra donde hubo harina normal",
+        "Superficie antiadherente fácil de lavar y guardar etiquetada aparte",
+        "Borde bajo que facilita sacar la pizza con espátula limpia"
+      ],
+      "pros": [
+        "Económica y fácil de identificar guardándola en una bolsa cerrada aparte.",
+        "Evita que la masa húmeda sin gluten se pegue al lanzar."
+      ],
+      "cons": [
+        "En hornos de exterior de 450 °C no debe usarse por el recubrimiento antiadherente; ahí usa bandeja de acero inoxidable o aluminio sin teflón."
+      ],
+      "analysis": "Si en casa conviven personas celíacas y no celíacas, tener una bandeja dedicada como la <strong>Wilton Perfect Results 14</strong> (marcada y guardada aparte) es la forma más práctica de hornear en el horno doméstico sin riesgo de trazas.",
+      "queryES": "Wilton bandeja pizza 35 cm",
+      "queryUS": "Wilton Perfect Results 14 inch Pizza Pan"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-rompe-la-masa-sin-gluten",
+      "heading": "Por qué las masas sin gluten se agrietan y cómo lo resuelve el psyllium",
+      "level": 2,
+      "paragraphs": [
+        "En una pizza normal, el gluten crea una malla elástica capaz de retener burbujas de gas y estirarse sin romperse. Cuando eliminas el gluten, las harinas de arroz, maíz o patata forman una pasta arenosa que se quiebra al intentar abrirla y sale dura y pálida del horno.",
+        "La solución técnica moderna tiene nombre propio: <strong>psyllium husk (cáscara de psyllium molida)</strong>. Esta fibra natural absorbe hasta 20 veces su peso en agua formando un gel elástico que imita el comportamiento del gluten, atrapa el gas de la levadura y aporta flexibilidad para que puedas doblar una porción sin que se parta en dos."
+      ]
+    },
+    {
+      "id": "receta-e-hidratacion-sin-gluten",
+      "heading": "Proporciones exactas y comparación: Caputo Fioreglut vs mezcla casera",
+      "level": 2,
+      "paragraphs": [
+        "No intentes amasar una masa sin gluten buscando que quede seca al tacto como una de trigo. Las harinas sin gluten absorben muchísima agua: necesitas entre un <strong>75 % y un 82 % de hidratación</strong> para que el gel de psyllium trabaje y la miga quede jugosa."
+      ],
+      "table": {
+        "caption": "Fórmulas para 4 bollos sin gluten de ~250 g cada uno",
+        "headers": [
+          "Ingrediente",
+          "Con Mix Caputo Fioreglut",
+          "Mezcla casera (Arroz + Tapioca + Psyllium)"
+        ],
+        "rows": [
+          [
+            "Harina / Mix base",
+            "550 g Caputo Fioreglut",
+            "350 g harina arroz + 150 g almidón tapioca + 50 g almidón patata"
+          ],
+          [
+            "Aglutinante extra",
+            "Ya incluido en el mix",
+            "15 g psyllium husk en polvo (2,7 %)"
+          ],
+          [
+            "Agua templada",
+            "430 ml (78 %)",
+            "440 ml (80 %)"
+          ],
+          [
+            "Aceite de oliva virgen extra",
+            "20 g (ayuda a dorar)",
+            "25 g (imprescindible)"
+          ],
+          [
+            "Sal y levadura seca",
+            "12 g sal · 3 g levadura seca",
+            "12 g sal · 4 g levadura seca"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-amasado-y-estirado-con-aceite",
+      "heading": "Cómo estirar masa sin gluten sin que se pegue ni se rompa",
+      "level": 2,
+      "paragraphs": [
+        "Mezcla primero los ingredientes secos con el agua en un bol (con cuchara o batidora con gancho durante 4 minutos) hasta obtener una crema espesa y homogénea. Déjala reposar 20 minutos tapada: verás que el psyllium absorbe el agua y la masa se vuelve moldeable.",
+        "Divide en bolas con una rasqueta limpia y úntate ligeramente las manos con <strong>aceite de oliva virgen extra</strong> (o usa harina de maíz muy fina / arroz) para darle forma redonda. En lugar de lanzarla al aire, colócala directamente sobre un cuadrado de papel de horno engrasado y presiónala suavemente del centro hacia los bordes con las yemas aceitadas."
+      ],
+      "bullets": [
+        "<strong>No uses rodillo si buscas borde aireado:</strong> aplasta solo el centro con los dedos dejando 1,5 cm de borde libre.",
+        "<strong>Truco del dorado en horno de casa:</strong> pincela el borde con unas gotas de aceite de oliva antes de hornear para que tueste igual que el trigo."
+      ]
+    },
+    {
+      "id": "protocolo-estricto-contaminacion-cruzada",
+      "heading": "Protocolo celíaco estricto: cómo evitar contaminación cruzada en casa",
+      "level": 2,
+      "paragraphs": [
+        "Si cocinas para una persona con enfermedad celíaca en una cocina donde también haces pizzas normales, la harina de trigo en suspensión y los restos quemados en la piedra son un peligro real. Una mínima miga invisible desencadena reacción.",
+        "Sigue este protocolo obligatorio siempre que haya comensales celíacos: prepara y hornea primero la pizza sin gluten antes de abrir ningún paquete de harina de trigo; usa una <a href=\"/mejores-cajas-fermentacion-masa-pizza/\">caja de fermentación exclusiva</a>; y hornea siempre sobre bandeja metálica limpia con papel vegetal (nunca directamente sobre la piedra porosa donde cocinaste trigo)."
+      ],
+      "callout": {
+        "label": "Cortador exclusivo para evitar trazas",
+        "text": "Una rueda de pizza que cortó trigo guarda restos de gluten en el eje. Corta siempre la pizza sin gluten con un cuchillo limpio recién lavado o unas tijeras exclusivas como las Dreamfarm Scizza desmontables."
+      }
+    },
+    {
+      "id": "horneado-y-corte-seguro",
+      "heading": "Tiempos de horneado y corte seguro",
+      "level": 2,
+      "paragraphs": [
+        "En horno doméstico precalentado al máximo (250 °C) sobre bandeja metálica exclusiva, hornea unos <strong>10–12 minutos</strong> hasta que el borde esté firme y dorado. Si usas horno exterior de gas a 380–400 °C, usa una bandeja metálica sin antiadherente (acero inoxidable o aluminio apto para alta temperatura) y hornea unos 3–4 minutos vigilando que no se queme el borde.",
+        "Para calcular cuántas pizzas normales y cuántas sin gluten necesitas en una reunión mixta, usa nuestra <a href=\"/calculadora/\">calculadora de pizzas</a> y revisa nuestra selección de <a href=\"/mejores-cortadores-de-pizza-profesionales/\">mejores cortadores de pizza profesionales</a> para asignar uno exclusivo a la mesa sin gluten."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar la piedra de cordierita de mi Ooni o horno de casa para una pizza sin gluten?",
+      "answer": "Si en esa piedra has horneado pizzas con harina de trigo anteriormente, NO pongas la pizza sin gluten directamente encima porque la piedra es porosa y retiene restos microscópicos de gluten. Coloca siempre una bandeja metálica exclusiva o doble capa limpia entre la piedra y la masa."
+    },
+    {
+      "question": "¿Cuánto tiempo se puede fermentar en nevera la masa sin gluten?",
+      "answer": "Con Caputo Fioreglut o mezclas con psyllium puedes fermentar de 12 a 24 horas en frigorífico bien tapada. Más allá de 24–36 horas no aporta ventaja porque no hay gluten que madurar y la masa puede volverse demasiado ácida o pegajosa."
+    },
+    {
+      "question": "¿Es segura la harina Caputo Fioreglut si contiene almidón de trigo?",
+      "answer": "Sí para personas celíacas, ya que el almidón está purificado y certificado por debajo de 20 ppm de gluten. Sin embargo, NO es apta para personas con alergia o hipersensibilidad al trigo no celíaca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cortadores-de-pizza-profesionales",
+    "mejores-cajas-fermentacion-masa-pizza",
+    "oxo-good-grips-cortador-pizza-4-pulgadas",
+    "dreamfarm-scizza-tijeras-pizza-analisis"
+  ]
+}

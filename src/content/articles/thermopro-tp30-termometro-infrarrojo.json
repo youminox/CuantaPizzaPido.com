@@ -1,0 +1,224 @@
+{
+  "id": 90,
+  "slug": "thermopro-tp30-termometro-infrarrojo",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "utensilios-masa-y-corte",
+  "title": "ThermoPro TP30 (550 °C): Termómetro Láser Emisividad",
+  "metaDescription": "Evaluamos el ThermoPro TP30 con ajuste de emisividad para medir con exactitud tanto piedras de cordierita como aceros oscuros de cocción.",
+  "primaryKeyword": "thermopro tp30 termometro infrarrojo opiniones",
+  "secondaryKeywords": [
+    "thermopro tp30 termometro infrarrojo opiniones amazon",
+    "thermopro tp30 termometro infrarrojo opiniones espana",
+    "thermopro tp30 opiniones",
+    "etekcity lasergrip 1080"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar \"thermopro tp30 termometro infrarrojo opiniones\" con análisis técnico real en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "ThermoPro TP30",
+    "Etekcity Lasergrip 1080",
+    "Ooni Infrared Thermometer"
+  ],
+  "specsBadge": {
+    "tempSpec": "Rango -50 °C a 550 °C · Respuesta 0,5 s",
+    "sizeSpec": "Relación distancia-punto 12:1",
+    "fuelOrMaterialSpec": "Emisividad ajustable (0,10 a 1,00) + Pantalla LCD retroiluminada",
+    "keyAlert": "La emisividad regulable evita errores en planchas de acero o hierro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1279,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El <strong>ThermoPro TP30</strong> es el pirómetro infrarrojo con mejor equilibrio entre precio y precisión para hacer pizza: mide hasta <strong>550 °C</strong> (suficiente para hornos de leña y gas), ofrece lectura en 0,5 segundos y permite ajustar la <strong>emisividad (0,10–1,00)</strong> para medir bien tanto piedras de cordierita como aceros oscuros o hierro fundido. Frente al <strong>Etekcity Lasergrip 1080</strong> añade esa emisividad regulable y mejor ergonomía; frente al <strong>Ooni Infrared Thermometer</strong> cuesta menos de la mitad con prestaciones casi idénticas.",
+  "comparisonTable": {
+    "caption": "ThermoPro TP30 frente a Etekcity Lasergrip 1080 y Ooni Infrared Thermometer",
+    "headers": [
+      "Modelo",
+      "Rango máximo",
+      "Emisividad",
+      "Relación D:S",
+      "Lectura MAX/MIN",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "ThermoPro TP30",
+        "550 °C",
+        "Ajustable (0,10–1,00)",
+        "12:1",
+        "Sí (MAX/MIN/AVG)",
+        "22–32 €"
+      ],
+      [
+        "Etekcity Lasergrip 1080",
+        "550 °C",
+        "Fija (0,95)",
+        "12:1",
+        "Solo lectura puntual",
+        "18–26 €"
+      ],
+      [
+        "Ooni Infrared Thermometer",
+        "600 °C",
+        "Fija (0,95)",
+        "10:1",
+        "Lectura puntual + anillo",
+        "45–59 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "ThermoPro TP30",
+      "badge": "Modelo analizado · Mejor precisión por su precio",
+      "bestFor": "Pizzaiolos que usan piedra de cordierita, Baking Steel, plancha de hierro fundido o aceite para fritura",
+      "tempSpec": "-50 °C a 550 °C (precisión ±1,5 %)",
+      "sizeSpec": "Compacto tipo pistola · Óptica 12:1",
+      "fuelOrMaterialSpec": "Emisividad ajustable · Funciona con 2 pilas AAA incluidas",
+      "priceRange": "22–32 €",
+      "keySpecs": [
+        "Rango real hasta 550 °C que cubre hornos napolitanos de gas y leña",
+        "Ajuste digital de emisividad desde 0,10 hasta 1,00",
+        "Modo escaneo continuo manteniendo el gatillo pulsado con registro MAX",
+        "Pantalla retroiluminada legible de noche junto al horno exterior"
+      ],
+      "pros": [
+        "Por unos 25 € ofrece ajuste de emisividad, función ausente en rivales más baratos.",
+        "Lectura instantánea de 0,5 segundos y cambio rápido entre °C y °F.",
+        "Incluye pilas AAA en la caja y apagado automático para ahorrar batería."
+      ],
+      "cons": [
+        "El plástico de la carcasa es sencillo (aunque cumple bien si no recibe golpes).",
+        "No sirve para medir temperatura interna de alimentos ni aire ambiente."
+      ],
+      "analysis": "En hornos de pizza de alta temperatura, lanzar la masa con la piedra a 330 °C en lugar de 430 °C marca la diferencia entre una base cruda y un leopardeado perfecto; y en un Baking Steel dentro de casa, saber que el acero ya alcanzó 260 °C evita errores. El <strong>ThermoPro TP30</strong> destaca en Amazon porque incorpora ajuste de emisividad y registro de temperatura máxima mientras barres el centro y los bordes de la piedra, dándote un mapa térmico real en dos segundos.",
+      "queryES": "ThermoPro TP30 termometro infrarrojo",
+      "queryUS": "ThermoPro TP30 infrared thermometer"
+    },
+    {
+      "name": "Etekcity Lasergrip 1080",
+      "badge": "Rival económico clásico",
+      "bestFor": "Quienes solo miden piedra de cordierita estándar y buscan el precio mínimo absoluto",
+      "tempSpec": "-50 °C a 550 °C",
+      "sizeSpec": "Óptica 12:1",
+      "fuelOrMaterialSpec": "Emisividad fija 0,95 · Pila de 9 V",
+      "priceRange": "18–26 €",
+      "keySpecs": [
+        "Muy popular y económico",
+        "Alcance de 550 °C",
+        "Puntero láser sencillo"
+      ],
+      "pros": [
+        "Suele costar unos 5 € menos en oferta.",
+        "Sencillez total de un solo botón."
+      ],
+      "cons": [
+        "Emisividad bloqueada en 0,95.",
+        "Usa pila rectangular de 9 V, algo más cara y menos común en casa que las AAA."
+      ],
+      "analysis": "El <strong>Etekcity Lasergrip 1080</strong> cumple bien sobre piedra refractaria mate, pero la imposibilidad de ajustar emisividad y el uso de pila de 9 V hacen que el ThermoPro TP30 sea una compra más redonda por apenas unos euros más.",
+      "queryES": "Etekcity Lasergrip 1080 termometro",
+      "queryUS": "Etekcity Lasergrip 1080 infrared thermometer"
+    },
+    {
+      "name": "Ooni Infrared Thermometer",
+      "badge": "Alternativa de marca oficial",
+      "bestFor": "Fans de la estética Ooni que buscan un accesorio a juego con su horno",
+      "tempSpec": "Hasta 600 °C",
+      "sizeSpec": "Óptica 10:1",
+      "fuelOrMaterialSpec": "Emisividad fija 0,95 · Pantalla a color",
+      "priceRange": "45–59 €",
+      "keySpecs": [
+        "Diseño ergonómico con colores de la marca",
+        "Llega hasta 600 °C",
+        "Anillo láser guía"
+      ],
+      "pros": [
+        "Acabado muy cuidado y pantalla de alto contraste.",
+        "50 °C extra de techo máximo."
+      ],
+      "cons": [
+        "Cuesta casi el doble que el ThermoPro TP30.",
+        "Sin ajuste de emisividad."
+      ],
+      "analysis": "El <strong>termómetro de Ooni</strong> es atractivo y preciso sobre su propia piedra, pero pagas un sobreprecio evidente de marca frente al ThermoPro TP30.",
+      "queryES": "Ooni termometro infrarrojo",
+      "queryUS": "Ooni infrared thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-la-emisividad-en-pizza",
+      "heading": "Qué es la emisividad y por qué cambia la lectura en piedra y acero",
+      "level": 2,
+      "paragraphs": [
+        "Todos los objetos emiten radiación infrarroja, pero no todos la emiten con la misma eficiencia. Una piedra refractaria de cordierita mate tiene una emisividad cercana a <strong>0,95</strong> (el valor fijo que traen los termómetros baratos). Sin embargo, un Baking Steel pulido, una sartén de hierro fundido recién aceitada o una bandeja de acero azul brillante reflejan parte del calor y tienen una emisividad real de entre <strong>0,75 y 0,88</strong>.",
+        "Si mides una plancha metálica con un termómetro fijo a 0,95, la pantalla puede engañarte marcando 30 o 40 °C menos de la temperatura real. En el <strong>ThermoPro TP30</strong> puedes bajar la emisividad a 0,80–0,85 en dos clics cuando mides acero o hierro, y volver a 0,95 para piedra de cordierita."
+      ]
+    },
+    {
+      "id": "como-medir-bien-la-piedra-distancia-12-a-1",
+      "heading": "Cómo apuntar bien con óptica 12:1 (y el error de medir la llama)",
+      "level": 2,
+      "paragraphs": [
+        "La relación distancia-punto <strong>12:1</strong> del ThermoPro TP30 significa que si apuntas desde 36 cm de distancia, el sensor promedia la temperatura de un círculo de 3 cm de diámetro en la piedra. No te quedes a un metro de la boca del horno porque entonces el círculo medido abarca también las paredes laterales frías o el fuego.",
+        "Acércate a unos <strong>30–40 cm</strong> de la entrada del horno, apunta al centro exacto de la piedra (evitando que el láser cruce llamas directas) y mantén el gatillo pulsado mientras barres hacia el fondo y el frente. Así sabrás si necesitas esperar otros 4 minutos antes de lanzar la siguiente pizza o si toca bajar el gas."
+      ],
+      "callout": {
+        "label": "No sirve para medir fiebre ni el interior de la masa",
+        "text": "Un termómetro infrarrojo solo lee la temperatura superficial. Para saber si un calzone grueso está cocido por dentro o medir la temperatura del agua de amasado en profundidad, utiliza una sonda de pincho digital."
+      }
+    },
+    {
+      "id": "uso-en-fermentacion-y-servicio",
+      "heading": "Otros usos útiles: agua de amasado, aceite y control de servicio",
+      "level": 2,
+      "paragraphs": [
+        "Más allá del horno a 450 °C, el TP30 se convierte en un aliado diario en la cocina. Sirve para comprobar rápidamente la temperatura superficial del bol de masa o del agua en la jarra antes de disolver la levadura (clave para controlar los tiempos si trabajas con <a href=\"/mejores-cajas-fermentacion-masa-pizza/\">cajas de fermentación de masa</a>), o para medir si la sartén está a 220 °C al hacer pizza en sartén.",
+        "Una vez sale la pizza perfecta del horno a su punto térmico ideal, recuerda cuidar también el corte y las raciones: elige buenas herramientas en nuestra guía de <a href=\"/mejores-cortadores-de-pizza-profesionales/\">mejores cortadores de pizza profesionales</a>, reparte porciones exactas siguiendo <a href=\"/como-cortar-pizza-porciones-iguales-6-8-10-12-cuadrados/\">cómo cortar pizza en porciones iguales</a> y ajusta las cantidades de <a href=\"/cuanto-queso-mozzarella-y-salsa-lleva-una-pizza/\">mozzarella y salsa por pizza</a>."
+      ]
+    },
+    {
+      "id": "planificacion-tandas-seguidas",
+      "heading": "Control térmico entre tandas en cenas de grupo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando cocinas para seis u ocho personas seguidas, la piedra pierde entre 35 y 60 °C cada vez que absorbe el frío de una masa recién estirada. Con el ThermoPro TP30 a mano sabes al instante cuándo la piedra ha recuperado los 400–430 °C para meter la siguiente sin arriesgarte a bases pálidas. Y si quieres calcular cuántas pizzas preparar antes de encender el horno, usa nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Comprar el ThermoPro TP30 o gastar más en el de Ooni?",
+    "paragraphs": [
+      "Compra el <strong>ThermoPro TP30</strong> si buscas máxima fiabilidad al mejor precio (~25 €), valoras poder ajustar la emisividad para distintos materiales (piedra, acero, hierro fundido) y prefieres pilas AAA estándar.",
+      "Solo tiene sentido pagar el doble por el <strong>Ooni Infrared Thermometer</strong> si quieres superar la barrera de los 550 °C (hasta 600 °C) o te hace ilusión tener el accesorio oficial a juego con tu horno."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué valor de emisividad debo poner en el ThermoPro TP30 para medir la piedra del horno?",
+      "answer": "Déjalo en 0,95 (el valor que trae por defecto) para piedra refractaria de cordierita o biscotto. Si mides una plancha de acero oscuro o hierro fundido, ajústalo alrededor de 0,80–0,85."
+    },
+    {
+      "question": "¿Es peligroso el láser del ThermoPro TP30?",
+      "answer": "Es un láser de clase 2 de baja potencia pensado solo como guía visual de puntería. Nunca debes apuntar directamente a los ojos de personas o animales."
+    },
+    {
+      "question": "¿Mide bien la temperatura dentro de un horno doméstico cerrado?",
+      "answer": "Para medir la piedra o el acero dentro del horno doméstico, abre la puerta un segundo, apunta rápido con el TP30 a 30–40 cm y vuelve a cerrar. No introduzcas el cuerpo plástico del termómetro dentro de la cámara caliente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cortadores-de-pizza-profesionales",
+    "mejores-cajas-fermentacion-masa-pizza",
+    "como-cortar-pizza-porciones-iguales-6-8-10-12-cuadrados",
+    "cuanto-queso-mozzarella-y-salsa-lleva-una-pizza"
+  ]
+}

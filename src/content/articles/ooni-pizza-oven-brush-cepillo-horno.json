@@ -1,0 +1,224 @@
+{
+  "id": 95,
+  "slug": "ooni-pizza-oven-brush-cepillo-horno",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "palas-y-accesorios-horno",
+  "title": "Ooni Pizza Oven Brush: Cepillo 2 en 1 con Raspador",
+  "metaDescription": "Analizamos el cepillo de cerdas de acero inoxidable y raspador Ooni para limpiar ceniza y restos de queso sobre piedras refractarias calientes.",
+  "primaryKeyword": "ooni pizza oven brush cepillo piedra",
+  "secondaryKeywords": [
+    "ooni pizza oven brush cepillo piedra amazon",
+    "ooni pizza oven brush cepillo piedra espana",
+    "ooni pizza oven brush opiniones",
+    "gozney oven brush"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar \"ooni pizza oven brush cepillo piedra\" con análisis técnico real en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Ooni Pizza Oven Brush",
+    "Gozney Oven Brush",
+    "Cepillo Latón Horno Pizza"
+  ],
+  "specsBadge": {
+    "tempSpec": "Apto para piedras a 450–500 °C",
+    "sizeSpec": "60 cm de longitud · Cabezal 2 en 1",
+    "fuelOrMaterialSpec": "Bambú sostenible + cerdas y raspador de acero inoxidable",
+    "keyAlert": "Evita presionar en exceso el raspador sobre piedras blandas recubiertas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1317,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El <strong>Ooni Pizza Oven Brush</strong> es el cepillo 2 en 1 más práctico para limpiar piedras refractarias entre tandas de horneado: combina <strong>cerdas de acero inoxidable</strong> para barrer harina quemada o ceniza y un <strong>raspador trasero</strong> para levantar queso pegado, todo en un mango de bambú de 60 cm que protege las manos del calor a 500 °C.",
+  "comparisonTable": {
+    "caption": "Ooni Pizza Oven Brush frente a Gozney Oven Brush y Cepillo de Latón genérico",
+    "headers": [
+      "Modelo",
+      "Longitud",
+      "Material cerdas",
+      "Raspador trasero",
+      "Cabezal reemplazable",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Ooni Pizza Oven Brush",
+        "60 cm",
+        "Acero inoxidable",
+        "Sí (acero inoxidable)",
+        "No",
+        "25–35 €"
+      ],
+      [
+        "Gozney Oven Brush",
+        "58 cm",
+        "Latón (brass)",
+        "Sí (acero inoxidable)",
+        "Sí (atornillado)",
+        "45–59 €"
+      ],
+      [
+        "Cepillo Latón Horno Pizza",
+        "50–65 cm",
+        "Latón suave",
+        "Sí (acero)",
+        "Según modelo",
+        "14–24 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ooni Pizza Oven Brush",
+      "badge": "Modelo analizado · 2 en 1 compacto",
+      "bestFor": "Usuarios de hornos Ooni, Cozze o similares de 12\" a 16\" que buscan limpieza rápida entre pizzas",
+      "tempSpec": "Resistente a piedras a 500 °C",
+      "sizeSpec": "60 × 2 × 4,5 cm (260 g)",
+      "fuelOrMaterialSpec": "Mango de bambú + cerdas y rasqueta de acero inoxidable",
+      "priceRange": "25–35 €",
+      "keySpecs": [
+        "Diseño 2 en 1: cepillo frontal + raspador metálico en el dorso",
+        "Mango largo de bambú de 60 cm con lazo para colgar",
+        "Peso ligero de 260 g muy manejable con una mano",
+        "Cerdas firmes de acero inoxidable para ceniza y sémola carbonizada"
+      ],
+      "pros": [
+        "Alcance perfecto para llegar al fondo de hornos de 12 y 16 pulgadas sin quemarse los nudillos.",
+        "El raspador trasero despega costras de mozzarella quemada tras la pirólisis.",
+        "Muy ligero y con buena relación calidad-precio frente a alternativas de marca."
+      ],
+      "cons": [
+        "Las cerdas de acero inoxidable son más rígidas que el latón: conviene barrer sin hacer fuerza bruta.",
+        "El cabezal no es reemplazable cuando se desgasta tras años de uso."
+      ],
+      "analysis": "El <strong>Ooni Pizza Oven Brush</strong> resuelve uno de los momentos más críticos de cualquier noche de pizzas: cuando se cae algo de sémola o queso fundido sobre la piedra a 450 °C y empieza a humear amargando la siguiente pizza. Con 60 cm de largo y apenas 260 g, entras en la boca del horno en un segundo, volteas el cepillo si hay un pegote adherido para rasparlo con la pletina trasera y barres las cenizas hacia la parte posterior o hacia afuera antes de lanzar la siguiente masa.",
+      "queryES": "Ooni Pizza Oven Brush cepillo horno",
+      "queryUS": "Ooni Pizza Oven Brush"
+    },
+    {
+      "name": "Gozney Oven Brush",
+      "badge": "Alternativa premium con latón",
+      "bestFor": "Quienes prefieren cerdas de latón más suaves con la piedra y cabezal recambiable",
+      "tempSpec": "Apto hasta 500 °C",
+      "sizeSpec": "58 cm de longitud",
+      "fuelOrMaterialSpec": "Madera de haya + latón + raspador inox",
+      "priceRange": "45–59 €",
+      "keySpecs": [
+        "Cerdas de latón que no rayan la cordierita",
+        "Cabezal reemplazable mediante tornillo",
+        "Raspador trasero integrado"
+      ],
+      "pros": [
+        "El latón es más blando que la piedra refractaria y reduce cualquier desgaste superficial.",
+        "Puedes cambiar solo el cabezal cuando las cerdas se deforman."
+      ],
+      "cons": [
+        "Cuesta casi el doble que el cepillo de Ooni.",
+        "Algo más pesado en mano."
+      ],
+      "analysis": "El <strong>Gozney Oven Brush</strong> es el rival directo de gama alta: sustituye el acero inoxidable de las cerdas por latón (más amable con la piedra) y ofrece cabezal intercambiable, aunque su precio se dispara cerca de los 50 €.",
+      "queryES": "Gozney Oven Brush cepillo",
+      "queryUS": "Gozney Pizza Oven Brush"
+    },
+    {
+      "name": "Cepillo Latón Horno Pizza",
+      "badge": "Opción económica multipropósito",
+      "bestFor": "Presupuestos ajustados o hornos domésticos con piedra de cordierita estándar",
+      "tempSpec": "Apto hasta 450 °C",
+      "sizeSpec": "50 a 65 cm según versión",
+      "fuelOrMaterialSpec": "Mango de madera + cerdas de latón",
+      "priceRange": "14–24 €",
+      "keySpecs": [
+        "Cerdas suaves de latón doradas",
+        "Mango extensible o fijo de madera",
+        "Rasqueta metálica trasera"
+      ],
+      "pros": [
+        "Muy económico y disponible en varios largos.",
+        "Cerdas suaves aptas para piedras porosas."
+      ],
+      "cons": [
+        "Acabados más sencillos y mangos que a veces cogen holgura con el tiempo."
+      ],
+      "analysis": "Un <strong>cepillo de latón genérico para horno de pizza</strong> cumple perfectamente en hornos eléctricos o domésticos si buscas gastar lo mínimo, aunque el ajuste del mango y la ergonomía del Ooni original suelen ser superiores.",
+      "queryES": "cepillo laton horno pizza rasqueta",
+      "queryUS": "brass pizza oven brush scraper"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-limpiar-piedra-en-caliente",
+      "heading": "Por qué necesitas un cepillo de mango largo y nunca debes lavar la piedra",
+      "level": 2,
+      "paragraphs": [
+        "Las piedras de cordierita que equipan los hornos de pizza de alta temperatura son extremadamente porosas. Si las sumerges en agua o usas detergente, absorben humedad y jabón en su interior: la próxima vez que enciendas el horno a 450 °C, el vapor interno puede rajar la piedra o dejar sabor químico en la masa.",
+        "La limpieza correcta es siempre en seco y por <strong>pirólisis</strong>: dejas el horno al máximo 10–15 minutos para carbonizar los restos de salsa o queso y luego pasas un cepillo resistente al calor como el <strong>Ooni Pizza Oven Brush</strong> para barrer la ceniza blanca resultante."
+      ],
+      "callout": {
+        "label": "Revisa siempre que no queden cerdas sueltas",
+        "text": "Con cualquier cepillo metálico (de acero o latón), tras pasar el cepillo sobre la piedra caliente conviene dar un soplido suave o pasar una bayeta seca en frío antes de la siguiente sesión para asegurarte de que no ha quedado ningún hilo metálico suelto."
+      }
+    },
+    {
+      "id": "acero-inoxidable-vs-laton",
+      "heading": "Cerdas de acero inoxidable vs latón: mitos y realidad sobre la cordierita",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los debates clásicos entre pizzeros es si las cerdas de acero inoxidable del cepillo Ooni rayan la piedra frente a las de latón. En la escala de dureza, la cordierita es un material cerámico muy duro, pero las cerdas finas de acero pueden dejar ligeras marcas si presionas con fuerza excesiva sobre un mismo punto.",
+        "La ventaja del acero inoxidable es su <strong>durabilidad y rigidez</strong>: no se aplasta ni se funde aunque barres una piedra a 500 °C durante meses. Si aplicas pasadas suaves y rápidas para empujar sémola quemada, la piedra permanece intacta; deja la presión firme solo para el raspador trasero cuando haya un pegote duro."
+      ]
+    },
+    {
+      "id": "ergonomia-y-alcance-60cm",
+      "heading": "Ergonomía del mango de bambú de 60 cm en hornos de 12\" y 16\"",
+      "level": 2,
+      "paragraphs": [
+        "Con sus <strong>60 centímetros de longitud</strong>, el Ooni Pizza Oven Brush mantiene tu mano fuera de la zona crítica de radiación frente a la boca del horno. En modelos de 12 pulgadas (33 cm de piedra) llegas al fondo sin esfuerzo; en modelos de 16 pulgadas (40 cm) todavía trabajas cómodo sin necesidad de guantes térmicos si la limpieza es rápida.",
+        "Además, el cabezal tiene un perfil estrecho que gira bien dentro de bocas bajas. Si quieres completar tu equipo de manejo en horno, consulta nuestras comparativas de <a href=\"/mejores-palas-para-pizza-aluminio-madera/\">mejores palas para pizza</a> y <a href=\"/mejores-palines-giro-turning-peel-pizza/\">mejores palines de giro</a>."
+      ]
+    },
+    {
+      "id": "consejos-para-ensuciar-menos",
+      "heading": "Cómo ensuciar menos la piedra desde el principio",
+      "level": 2,
+      "paragraphs": [
+        "El mejor complemento de un buen cepillo es evitar que la harina se queme en cada tanda. Utiliza sémola rimacinata para estirar en lugar de exceso de harina blanca, ya que la sémola aguanta mejor el calor y se barre con facilidad; te explicamos las diferencias en <a href=\"/semola-rimacinata-vs-harina-maiz-estirar-pizza/\">sémola rimacinata vs harina de maíz</a>.",
+        "También evitarás roturas y derrames de tomate en medio de la piedra si dejas reposar bien las bolas para que no se encogan al abrirlas, como detallamos en <a href=\"/por-que-masa-pizza-se-encoge-al-estirar/\">por qué la masa de pizza se encoge al estirar</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Vale la pena comprar el Ooni Pizza Oven Brush?",
+    "paragraphs": [
+      "El <strong>Ooni Pizza Oven Brush</strong> merece totalmente la pena si tienes un horno de piedra refractaria (Ooni, Cozze, Burnhard, Gozney o piedra gruesa en horno doméstico) y quieres una herramienta equilibrada, ligera y duradera sin gastar los 50 € que piden otros modelos de marca.",
+      "Solo deberías descartarlo si tu piedra tiene algún recubrimiento antiadherente delicado (como la de ciertos hornos eléctricos de sobremesa, donde un cepillo metálico rayaría la capa) o si prefieres invertir más en el <strong>Gozney Oven Brush</strong> para contar con cabezal de latón recambiable."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el Ooni Pizza Oven Brush para hornos eléctricos de sobremesa como Ariete 909?",
+      "answer": "No se recomienda en piedras con tratamiento antiadherente como la del Ariete 909 porque las cerdas de acero y el raspador rayarían el recubrimiento. Úsalo solo en piedras de cordierita o cerámica natural sin recubrimiento."
+    },
+    {
+      "question": "¿Se queman las cerdas o el mango de bambú a 500 °C?",
+      "answer": "Las cerdas y el raspador son de acero inoxidable y resisten sin problema los 500 °C. El mango es de bambú, por lo que no debes dejarlo apoyado dentro del horno encendido; está pensado para pasadas rápidas de limpieza."
+    },
+    {
+      "question": "¿Cómo se limpia el propio cepillo después de usarlo?",
+      "answer": "Sacúdelo en seco sobre el cubo de basura o pasa un papel de cocina por el raspador cuando esté frío. No lo metas en el lavavajillas para no deteriorar el mango de bambú."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-palas-para-pizza-aluminio-madera",
+    "mejores-palines-giro-turning-peel-pizza",
+    "semola-rimacinata-vs-harina-maiz-estirar-pizza",
+    "por-que-masa-pizza-se-encoge-al-estirar"
+  ]
+}

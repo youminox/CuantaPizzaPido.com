@@ -1,0 +1,200 @@
+{
+  "id": 200,
+  "slug": "pizza-hawaiana-gourmet-pina-asada-crujiente",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bandejas-y-moldes-pizza",
+  "title": "Pizza Hawaiana Gourmet: Truco de Piña Asada Sin Humedad",
+  "metaDescription": "Cómo caramelizar la piña a la plancha antes de hornear y equilibrar el dulzor con jalapeño fresco y buen jamón o bacon crujiente.",
+  "primaryKeyword": "pizza hawaiana casera truco pina sin agua",
+  "secondaryKeywords": [
+    "pizza hawaiana casera truco pina sin agua guia",
+    "pizza hawaiana casera truco pina sin agua tabla",
+    "consejos bandejas y moldes pizza"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"pizza hawaiana casera truco pina sin agua\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Wilton Perfect Results 14",
+    "OXO Good Grips 4 Pizza Wheel"
+  ],
+  "specsBadge": {
+    "tempSpec": "Plancha previa a fuego fuerte + horno a 250–260 °C",
+    "sizeSpec": "Piña en láminas de 4 mm · 120–140 g por pizza",
+    "fuelOrMaterialSpec": "Piña natural o en su jugo escurrida + bandeja perforada",
+    "keyAlert": "Nunca pongas piña cruda de lata sobre el queso o encharcarás el centro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1331,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El secreto de una <strong>pizza hawaiana casera sin agua</strong> está en <strong>deshidratar y caramelizar la piña a la plancha</strong> durante 4 minutos antes de montarla. Así eliminas hasta un 35 % de humedad libre, concentras sus azúcares naturales y logras bordes tostados que combinan con mozzarella seca, bacon crujiente y un toque de jalapeño.",
+  "products": [
+    {
+      "name": "Wilton Perfect Results 14",
+      "badge": "Base crujiente en horno doméstico",
+      "bestFor": "Hornear pizzas con ingredientes jugosos sin que la masa quede blanda en el centro",
+      "tempSpec": "Apta hasta 260 °C en horno eléctrico o gas",
+      "sizeSpec": "35,5 cm (14 pulgadas) de diámetro",
+      "fuelOrMaterialSpec": "Acero laminado perforado con recubrimiento antiadherente",
+      "priceRange": "15–22 €",
+      "keySpecs": [
+        "Superficie microperforada que evacua el vapor inferior",
+        "Acero resistente a deformaciones térmicas",
+        "Asas laterales integradas para retirar con guantes"
+      ],
+      "pros": [
+        "Evita el efecto esponja cuando horneas piña, jamón y tomate en horno convencional.",
+        "Se limpia en segundos gracias al antiadherente."
+      ],
+      "cons": [
+        "No admite cortar la pizza directamente encima con cuchilla metálica."
+      ],
+      "analysis": "Cuando preparas una pizza con fruta y embutido en casa, el aire circulante debajo de la masa marca la diferencia. La <strong>Wilton Perfect Results 14</strong> deja escapar el vapor residual desde el primer minuto y garantiza un piso dorado. Si buscas más alternativas para tu horno, revisa nuestra guía de <a href=\"/mejores-bandejas-para-pizza-horno/\">mejores bandejas para pizza de horno</a> y también los <a href=\"/mejores-moldes-pizza-detroit-chicago/\">mejores moldes estilo Detroit y Chicago</a> si te apetece una versión de masa gruesa.",
+      "queryES": "Wilton Perfect Results bandeja pizza 14",
+      "queryUS": "Wilton Perfect Results 14 inch Pizza Pan"
+    },
+    {
+      "name": "OXO Good Grips 4 Pizza Wheel",
+      "badge": "Corte limpio sin arrastrar ingredientes",
+      "bestFor": "Dividir porciones con láminas de piña asada y queso fundido sin desarmar el topping",
+      "tempSpec": "Rueda de acero inoxidable de 10 cm",
+      "sizeSpec": "Hoja de 4 pulgadas con protector de pulgar",
+      "fuelOrMaterialSpec": "Acero inoxidable + mango ergonómico antideslizante",
+      "priceRange": "16–22 €",
+      "keySpecs": [
+        "Rueda grande de 10 cm que corta piña caramelizada de una pasada",
+        "Mango grueso que transmite presión vertical limpia",
+        "Apto para lavavajillas"
+      ],
+      "pros": [
+        "No engancha las lonchas de jamón ni arrastra la piña fuera de la porción.",
+        "Muy estable incluso con masas gruesas estilo pan pizza."
+      ],
+      "cons": [
+        "Conviene usarla siempre sobre tabla de madera o bambú, nunca sobre bandeja antiadherente."
+      ],
+      "analysis": "Una rueda pequeña suele atascarse al chocar con un trozo de piña o bacon crujiente, desplazando todo el queso hacia un lado. Con la <strong>OXO Good Grips de 4 pulgadas</strong> ejerces corte vertical de una sola pasada. Si quieres comparar estilos de horneado donde la piña caramelizada brilla aún más, echa un vistazo a nuestra reseña del <a href=\"/lloydpans-molde-pizza-detroit-10x14-analisis/\">molde LloydPans Detroit 10x14</a> o del <a href=\"/chicago-metallic-deep-dish-14-analisis/\">molde Chicago Metallic Deep Dish</a>.",
+      "queryES": "OXO Good Grips cortador pizza 4 pulgadas",
+      "queryUS": "OXO Good Grips 4 Inch Pizza Wheel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-pina-arruina-la-pizza-casera",
+      "heading": "Por qué la piña de lata suele arruinar la pizza casera",
+      "level": 2,
+      "paragraphs": [
+        "La mala fama de la pizza hawaiana viene casi siempre de un error técnico, no de la combinación de sabores. Una rodaja de piña fresca contiene alrededor de un <strong>86 % de agua</strong>, y la piña en conserva en su jugo ronda el 82–84 %. Cuando la colocas fría y húmeda directamente sobre la mozzarella y la metes en un horno doméstico a 240–250 °C, el calor libera ese líquido de golpe durante los 10 minutos de horneado.",
+        "Ese exceso de vapor impide que el queso gratine, diluye la salsa de tomate y convierte el centro de la masa en una lámina pálida y gomosa. Además, si usas piña en almíbar ligero, el azúcar añadido se quema de forma irregular mientras el centro sigue frío y acuoso."
+      ]
+    },
+    {
+      "id": "metodo-plancha-caramelizacion",
+      "heading": "El truco de la plancha: piña asada en 4 minutos sin humedad",
+      "level": 2,
+      "paragraphs": [
+        "La solución es tan sencilla como tratar la piña como tratarías unos champiñones o un calabacín antes de hornear: cocinarla previamente para evaporar el agua sobrante. Corta piña natural madura (o rodajas en su jugo bien escurridas) en triángulos o láminas finas de <strong>4 mm de grosor</strong>. Sécalas primero apretando suavemente entre dos hojas de papel de cocina.",
+        "Calienta una sartén de hierro o plancha antiadherente a fuego medio-alto sin aceite (o con una gota mínima de aceite neutro) y dora las láminas <strong>2 minutos por cada lado</strong>. Verás cómo sueltan vapor rápido y empiezan a aparecer marcas tostadas color ámbar gracias a la caramelización de la fructosa. Retíralas a un plato con rejilla o papel absorbente mientras estiras la masa."
+      ],
+      "table": {
+        "caption": "Comparativa de métodos de preparación de la piña antes de hornear",
+        "headers": [
+          "Método",
+          "Pérdida de agua",
+          "Sabor y textura",
+          "Resultado en la base"
+        ],
+        "rows": [
+          [
+            "Piña de lata directa sin escurrir",
+            "0 %",
+            "Dulzor plano y textura blanda",
+            "Centro encharcado y masa cruda"
+          ],
+          [
+            "Secada con papel de cocina",
+            "10–12 %",
+            "Ligera mejora, aún suelta jugo",
+            "Queso algo aguado en el centro"
+          ],
+          [
+            "Asada en sartén/plancha 4 min",
+            "30–35 %",
+            "Notas tostadas, acidez equilibrada",
+            "Base seca, crujiente y queso gratinado"
+          ],
+          [
+            "Deshidratada al horno a 120 °C (20 min)",
+            "45 %",
+            "Muy concentrada, casi confitada",
+            "Cero humedad, ideal para estilo Detroit"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "equilibrio-gourmet-salado-picante",
+      "heading": "Cómo equilibrar el dulzor: jamón, bacon, queso y picante",
+      "level": 2,
+      "paragraphs": [
+        "Una pizza hawaiana de nivel gastronómico funciona por contraste entre <strong>dulce, salado, ácido y picante</strong>. Sustituye el típico fiambre de york barato —que también suelta agua y polifosfatos— por <strong>jamón cocido a la brasa</strong> cortado en tiras o por <strong>bacon ahumado</strong> pasado brevemente por la sartén para que quede crujiente sin soltar grasa en exceso sobre el queso.",
+        "Para el queso, evita la mozzarella fresca en bola salvo que la escurras 4 horas en nevera; funciona mucho mejor una <strong>mozzarella rallada o en bloque de baja humedad</strong> combinada con un 15 % de provolone dulce o queso scamorza ahumado. Remata el montaje con rodajas finísimas de <strong>jalapeño fresco o guindilla verde</strong> y unas escamas de sal Maldon o cebolla morada en juliana muy fina."
+      ],
+      "callout": {
+        "label": "Regla de oro del montaje",
+        "text": "Coloca primero el tomate triturado espeso (70 g para una pizza de 30 cm), luego la mozzarella seca, encima el jamón o bacon y por último la piña ya asada y fría. Así el calor directo termina de tostar los bordes de la fruta sin encerrar vapor debajo del queso."
+      }
+    },
+    {
+      "id": "cantidad-y-horneado",
+      "heading": "Cantidades exactas por pizza y horneado perfecto",
+      "level": 2,
+      "paragraphs": [
+        "Para una cena de varios amigos en casa, calcula cuántas bolas de masa necesitas con nuestra <a href=\"/calculadora/\">calculadora de pizzas</a> y mantén el equilibrio en cada unidad de 30–32 cm (bollo de 240–260 g). Si sobrecargas de fruta, el contraste desaparece y vuelve a pesar demasiado."
+      ],
+      "bullets": [
+        "<strong>Salsa de tomate:</strong> 70–80 g de tomate triturado natural escurrido, con pizca de sal y orégano (sin cocer previamente).",
+        "<strong>Queso:</strong> 95 g de mozzarella de baja humedad en tiras + 15 g de scamorza o parmesano rallado.",
+        "<strong>Proteína salada:</strong> 60 g de bacon crujiente o jamón asado en tiras finas.",
+        "<strong>Piña asada:</strong> 120 g ya caramelizada (equivale a unos 170 g en crudo).",
+        "<strong>Toque fresco:</strong> 4–6 rodajas finas de jalapeño fresco y cilantro o albahaca al salir del horno."
+      ]
+    },
+    {
+      "id": "temperaturas-y-moldes",
+      "heading": "Temperatura ideal según tu horno y bandeja",
+      "level": 2,
+      "paragraphs": [
+        "En horno doméstico convencional, precalienta al máximo (250–260 °C) durante al menos 30 minutos. Si usas una bandeja perforada o una rejilla metálica en la balda inferior durante los primeros 6 minutos y subes los últimos 3 minutos bajo el grill superior, obtendrás un borde aireado y una base firme que sostiene cada porción al levantarla con la mano.",
+        "Si prefieres el estilo Detroit en molde rectangular alto, distribuye la piña asada en los huecos entre los dados de queso brick o mozzarella para que los bordes del molde formen esa costra caramelizada característica sin humedecer la miga."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor usar piña natural o piña en lata para hacer pizza hawaiana?",
+      "answer": "La piña natural madura ofrece mejor equilibrio entre acidez y dulzor y tiene fibras más firmes tras pasar por la plancha. Si usas piña en lata, elige siempre la versión en su jugo natural (nunca en almíbar), escúrrela bien y sécala antes de asarla."
+    },
+    {
+      "question": "¿Cuándo se pone el bacon o el jamón: antes o después del horno?",
+      "answer": "El jamón cocido de buena calidad puede ir directo al horno encima del queso. El bacon crudo conviene saltearlo 3 minutos antes junto con la piña (en tandas separadas) para eliminar el exceso de grasa y asegurar que quede crujiente."
+    },
+    {
+      "question": "¿Puedo hacer pizza hawaiana en horno de 450 °C estilo napolitano?",
+      "answer": "Sí, pero es todavía más importante asar antes la piña y cortarla en dados pequeños o láminas muy finas. En 90 segundos a 450 °C la piña cruda no tiene tiempo de calentarse ni evaporar agua, y enfriaría el centro de la pizza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bandejas-para-pizza-horno",
+    "mejores-moldes-pizza-detroit-chicago",
+    "lloydpans-molde-pizza-detroit-10x14-analisis",
+    "chicago-metallic-deep-dish-14-analisis"
+  ]
+}

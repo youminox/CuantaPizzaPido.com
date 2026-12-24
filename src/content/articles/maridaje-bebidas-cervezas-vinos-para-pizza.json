@@ -1,0 +1,204 @@
+{
+  "id": 242,
+  "slug": "maridaje-bebidas-cervezas-vinos-para-pizza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eventos-y-servicio-pizza",
+  "title": "Maridaje para Noches de Pizza: Cervezas, Vinos y Refrescos",
+  "metaDescription": "Guía rápida para elegir cerveza Pilsner, IPA, Lambic o vinos tintos jóvenes (Chianti, Lambrusco) según si la pizza es Margarita, Diavola o 4 Quesos.",
+  "primaryKeyword": "que cerveza o vino combina con pizza maridaje",
+  "secondaryKeywords": [
+    "que cerveza o vino combina con pizza maridaje guia",
+    "que cerveza o vino combina con pizza maridaje tabla",
+    "consejos eventos y servicio pizza"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"que cerveza o vino combina con pizza maridaje\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Tabla Bambú Ranurada",
+    "New Star Foodservice Pizza Stand"
+  ],
+  "specsBadge": {
+    "tempSpec": "Cerveza a 4–6 °C · Tinto joven a 14–16 °C",
+    "sizeSpec": "Previsión base: 2–3 bebidas por adulto en 2 horas",
+    "fuelOrMaterialSpec": "Regla de oro: acidez o burbuja para cortar grasa y tomate",
+    "keyAlert": "Evita tintos con mucha barrica frente a tomate ácido o picante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1275,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para acertar con el maridaje de pizza, busca bebidas con <strong>acidez viva o carbonatación marcada</strong> que limpien la grasa del queso y equilibren el tomate. Una <strong>Pilsner o Lager</strong> funciona con Margarita y carnes suaves, una <strong>IPA</strong> resiste el picante de la Diavola, y tintos jóvenes como <strong>Chianti o Lambrusco</strong> brillan con embutidos curados.",
+  "products": [
+    {
+      "name": "Tabla Bambú Ranurada",
+      "badge": "Servicio limpio en mesa",
+      "bestFor": "Presentar y cortar pizzas en 8 porciones iguales en el centro de la mesa durante cenas con amigos",
+      "tempSpec": "Apta para servir pizzas recién salidas del horno",
+      "sizeSpec": "35–40 cm de diámetro con surcos guía",
+      "fuelOrMaterialSpec": "Bambú natural de alta densidad",
+      "priceRange": "18–26 €",
+      "keySpecs": [
+        "Guías grabadas para cortar porciones simétricas de 6 u 8 triángulos",
+        "Mango lateral ergonómico para pasar la pizza sin quemarse",
+        "Madera amable con el filo de ruedas y cuchillos"
+      ],
+      "pros": [
+        "Organiza el servicio en mesa cuando hay varias variedades de pizza y bebidas.",
+        "Evita rayar platos o encimeras al cortar."
+      ],
+      "cons": [
+        "Requiere lavado a mano con paño húmedo y secado vertical."
+      ],
+      "analysis": "Cuando sirves distintas pizzas con cervezas o vinos en una misma mesa, cortar cada pieza en porciones exactas sobre una <strong>tabla de bambú ranurada</strong> facilita que los invitados prueben un triángulo de cada estilo sin peleas ni migas por todo el mantel.",
+      "queryES": "tabla pizza bambu ranurada 35 cm",
+      "queryUS": "grooved bamboo pizza cutting board"
+    },
+    {
+      "name": "New Star Foodservice Pizza Stand",
+      "badge": "Ahorra espacio entre copas",
+      "bestFor": "Mesas pequeñas llenas de vasos, botellas y cubiteras donde no cabe la caja o bandeja plana",
+      "tempSpec": "Acero cromado resistente al calor directo",
+      "sizeSpec": "Altura aprox. 18 cm · Base 22–24 cm",
+      "fuelOrMaterialSpec": "Alambre de acero cromado de calibre grueso",
+      "priceRange": "14–22 €",
+      "keySpecs": [
+        "Eleva la bandeja de pizza 18 cm sobre el nivel de los platos",
+        "Permite colocar cubiertos, servilletas o cuencos debajo",
+        "Apilable para guardar en cualquier armario"
+      ],
+      "pros": [
+        "Libera espacio vital para copas de vino y pintas de cerveza sin riesgo de vuelcos.",
+        "Mantiene la mesa despejada cuando salen 3 o 4 pizzas seguidas."
+      ],
+      "cons": [
+        "Necesita una bandeja metálica o tabla rígida encima; no sirve para cajas de cartón blandas."
+      ],
+      "analysis": "En noches de maridaje con varias botellas y copas sobre la mesa, el espacio desaparece rápido. Un <strong>soporte elevador New Star Foodservice</strong> sube la pizza por encima de las copas, evita codazos y deja sitio debajo para aceites picantes o platillos.",
+      "queryES": "soporte elevador pizza acero mesa",
+      "queryUS": "New Star Foodservice Pizza Stand"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ciencia-del-maridaje-pizza",
+      "heading": "La regla de los tres elementos: tomate, grasa y tueste",
+      "level": 2,
+      "paragraphs": [
+        "Toda pizza combina tres sensaciones que condicionan la bebida: la <strong>acidez del tomate</strong>, la <strong>untuosidad de la mozzarella</strong> y los <strong>tostados del borde</strong>. Si eliges un vino tinto con mucha madera y taninos secos, el ácido del tomate chocará con el tanino y dejará un sabor metálico en boca.",
+        "Por el contrario, las bebidas con burbuja fina (cervezas Lager, Weissbier, Lambrusco o sidra seca) barren la capa grasa del queso entre bocado y bocado. Antes de comprar la bebida, calcula cuánta comida habrá realmente con nuestra <a href=\"/calculadora/\">calculadora de pizzas</a> para ajustar las cajas de cerveza o botellas de vino sin quedarte corto a mitad de la cena."
+      ]
+    },
+    {
+      "id": "tabla-maridaje-por-pizza",
+      "heading": "Tabla rápida de maridaje: qué cerveza, vino o refresco va con cada pizza",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta montar una cata compleja en casa: con tener tres perfiles de bebida cubres el 95 % de las pizzas habituales. Usa esta tabla como guía práctica antes de ir al supermercado."
+      ],
+      "table": {
+        "caption": "Combinación recomendada de cerveza, vino y opción sin alcohol según el estilo de pizza",
+        "headers": [
+          "Pizza",
+          "Cerveza ideal",
+          "Vino ideal",
+          "Opción sin alcohol"
+        ],
+        "rows": [
+          [
+            "Margarita / Marinara",
+            "Pilsner checa o Lager italiana (Peroni, Moretti)",
+            "Chianti joven o Rosado seco de Provenza",
+            "Agua con gas y rodaja de limón o té frío sin azúcar"
+          ],
+          [
+            "Pepperoni / Diavola",
+            "American IPA o Pale Ale cítrica",
+            "Syrah joven o Zinfandel ligero (sin exceso de roble)",
+            "Cerveza 0,0 % tostada o ginger beer picante"
+          ],
+          [
+            "4 Quesos / Carbonara",
+            "Saison belga, Tripel o cerveza de trigo (Weissbier)",
+            "Chardonnay sin madera, Albariño o Cava Brut Nature",
+            "Kombucha de jengibre o tónica cítrica"
+          ],
+          [
+            "Barbacoa / Carnívora",
+            "Amber Ale, Porter suave o Brown Ale",
+            "Tempranillo joven o Malbec frutal",
+            "Refresco de cola clásico o cerveza negra 0,0 %"
+          ],
+          [
+            "Vegetal / Champiñones / Trufa",
+            "Pilsner sin filtrar o Lambic/Kriek afrutada",
+            "Pinot Noir ligero o Pinot Grigio",
+            "Limonada casera con hierbabuena"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cervezas-para-pizza",
+      "heading": "Qué cerveza elegir según el peso de la masa y los ingredientes",
+      "level": 2,
+      "paragraphs": [
+        "Si sirves pizzas ligeras de masa fina o napolitana clásica, una <strong>Lager o Pilsner</strong> limpia respeta el sabor del tomate San Marzano y la albahaca sin taparlos. Es la opción más segura cuando vienen invitados con gustos muy distintos.",
+        "Cuando aparecen embutidos picantes como la 'nduja, el salami picante o el chorizo, el amargor del lúpulo de una <strong>Pale Ale o IPA</strong> corta el picante y realza las notas especiadas. Para pizzas blancas muy grasas como la 4 Quesos, una cerveza de trigo o una belga con burbuja alta evita la sensación de pesadez."
+      ],
+      "bullets": [
+        "<strong>Temperatura de servicio:</strong> mantén las Lager a 4–5 °C y las IPA o Amber Ale entre 7 y 9 °C para que no pierdan aroma.",
+        "<strong>Cerveza 0,0 %:</strong> hoy existen versiones tostadas y IPA sin alcohol que conservan el amargor necesario para limpiar el queso.",
+        "<strong>Formato práctico:</strong> en reuniones de más de 8 personas, latas o tercios fríos en cubitera con hielo evitan que la gente se levante cada cinco minutos a la nevera."
+      ]
+    },
+    {
+      "id": "vinos-para-pizza",
+      "heading": "Vinos que sí funcionan con pizza (y los que conviene evitar)",
+      "level": 2,
+      "paragraphs": [
+        "El mito de que «cualquier tinto sirve para todo» falla bastante con la pizza. Los tintos reserva con 18 meses de barrica y mucho cuerpo chocan frontalmente con la salsa de tomate y el orégano.",
+        "En su lugar, apuesta por <strong>tintos italianos jóvenes de acidez media-alta</strong> como un Chianti Classico joven, un Barbera d'Asti o un Valpolicella, que nacieron literalmente para acompañar pasta y pizza con tomate. Si prefieres vino blanco o espumoso, un <strong>Lambrusco seco (Secco, nunca dulce empalagoso)</strong>, un Prosecco Brut o un Cava Brut Nature funcionan de maravilla con pizzas de quesos curados o mortadela con pistacho."
+      ],
+      "callout": {
+        "label": "Cuidado con el Lambrusco dulce",
+        "text": "El Lambrusco comercial muy dulce empacha rápido junto al queso fundido. Busca siempre en la etiqueta las palabras «Secco» o «Brut» si quieres que refresque el paladar."
+      }
+    },
+    {
+      "id": "calculo-bebida-por-invitado",
+      "heading": "Cuánta bebida comprar para una noche de pizza sin quedarte corto",
+      "level": 2,
+      "paragraphs": [
+        "Como referencia realista para una cena de 2 horas y media, calcula <strong>2 a 3 cervezas de 33 cl por adulto</strong> que beba cerveza, o <strong>media botella de vino por persona</strong> (una botella cada dos comensales). La pizza es salada por la masa y el queso, así que la gente bebe ligeramente más que en una cena convencional.",
+        "Añade siempre 1 litro de agua (con y sin gas) por cada 3 personas y al menos un par de latas de refresco o cerveza 0,0 % por invitado que no tome alcohol. Si estás organizando un evento completo con mesas auxiliares y servicio en exterior, te ayudará revisar nuestro hub de <a href=\"/eventos-y-servicio-pizza/\">eventos y servicio de pizza</a> y la comparativa de <a href=\"/mejores-bolsas-termicas-transporte-pizza/\">mejores bolsas térmicas para transportar pizza</a> si vas a recoger el pedido."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué vino tinto español combina bien con pizza de pepperoni o barbacoa?",
+      "answer": "Un Tempranillo joven sin crianza (de Rioja o Ribera), una Garnacha fresca de Navarra o un Mencía del Bierzo funcionan muy bien porque tienen fruta viva, poco tanino de madera y suficiente acidez para acompañar el tomate y los embutidos."
+    },
+    {
+      "question": "¿Es mejor servir cerveza en copa o directamente en botella/lata?",
+      "answer": "En una fiesta informal la botella o lata es más práctica, pero si sirves cervezas aromáticas como IPA, trigo o Saison, pasarlas a un vaso ancho libera la espuma, reduce la sensación de hinchazón en el estómago y permite oler el lúpulo."
+    },
+    {
+      "question": "¿Qué bebida sin alcohol combina mejor con pizza aparte de los refrescos de cola?",
+      "answer": "El agua con gas y limón, la cerveza 0,0 % tostada, la kombucha de jengibre o una tónica seca con hielo limpian mucho mejor el queso que los refrescos muy azucarados, que suelen saturar el paladar tras dos porciones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-exteriores-hornos-pizza",
+    "mejores-bolsas-termicas-transporte-pizza",
+    "keter-unity-xl-mesa-exterior-horno-pizza",
+    "ooni-pizza-topping-station-analisis"
+  ]
+}

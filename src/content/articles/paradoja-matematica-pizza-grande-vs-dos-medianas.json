@@ -1,0 +1,206 @@
+{
+  "id": 196,
+  "slug": "paradoja-matematica-pizza-grande-vs-dos-medianas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eventos-y-servicio-pizza",
+  "title": "Paradoja Matemática de la Pizza: 1 Grande vs 2 Medianas",
+  "metaDescription": "Explicación visual con A = π·r²: descubre por qué una pizza de 40 cm supera en comida útil y ahorra hasta un 38% frente a tamaños pequeños.",
+  "primaryKeyword": "por que una pizza grande tiene mas comida que dos medianas",
+  "secondaryKeywords": [
+    "por que una pizza grande tiene mas comida que dos medianas guia",
+    "por que una pizza grande tiene mas comida que dos medianas tabla",
+    "consejos eventos y servicio pizza"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"por que una pizza grande tiene mas comida que dos medianas\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Tabla Bambú Ranurada",
+    "Checkered Chef Mezzaluna"
+  ],
+  "specsBadge": {
+    "tempSpec": "Fórmula clave: Área = π · r² (crece al cuadrado del radio)",
+    "sizeSpec": "1 de 40 cm (1.256 cm²) vs 2 de 25 cm (981 cm²)",
+    "fuelOrMaterialSpec": "Ahorro de hasta un 30–38 % por cm² en tamaño familiar",
+    "keyAlert": "Además de tener más área total, una pizza grande tiene mucha menos proporción de borde seco sin ingredientes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1133,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una <strong>pizza grande tiene más comida que dos medianas</strong> porque el área de un círculo crece con el cuadrado del radio ($A = \\pi \\cdot r^2$). Una pizza familiar de <strong>40 cm</strong> suma <strong>1.257 cm²</strong>, un 28 % más que dos de 25 cm (982 cm²), y ofrece mayor proporción de centro con queso frente al borde seco.",
+  "products": [
+    {
+      "name": "Tabla Bambú Ranurada",
+      "badge": "Porciones exactas para pizzas grandes",
+      "bestFor": "Servir y dividir pizzas familiares de 38–40 cm en 8 o 12 porciones simétricas sin peleas en la mesa",
+      "tempSpec": "Bambú natural antibacteriano",
+      "sizeSpec": "40–45 cm de diámetro con guías de corte",
+      "fuelOrMaterialSpec": "Madera de bambú prensada",
+      "priceRange": "18–28 €",
+      "keySpecs": [
+        "Surcos grabados para guiar el corte en 6 u 8 triángulos iguales",
+        "Tamaño amplio que soporta pizzas familiares sin que cuelguen los bordes",
+        "Protege el filo de cuchillos y cortadores basculantes"
+      ],
+      "pros": [
+        "Convierte una pizza gigante en porciones equitativas para grupos.",
+        "Fácil de limpiar y ligera para llevar a la mesa."
+      ],
+      "cons": [
+        "No debe meterse al lavavajillas para evitar que se curve."
+      ],
+      "analysis": "Cuando aplicas la matemática de la pizza y pasas de pedir varias pequeñas a hornear o servir una gran pizza familiar de 40 cm, necesitas una base amplia donde cortarla sin destrozar el mantel. Una <strong>tabla de bambú ranurada</strong> de 40+ cm guía el corte en 8 o 12 porciones exactas para que todos coman la misma superficie real.",
+      "queryES": "tabla bambu pizza ranurada 40 cm",
+      "queryUS": "Bamboo Pizza Peel Cutting Board 16 Inch"
+    },
+    {
+      "name": "Checkered Chef Mezzaluna",
+      "badge": "Corte de un golpe en pizzas XL",
+      "bestFor": "Dividir pizzas familiares grandes en 8–12 porciones limpias en 3 segundos",
+      "tempSpec": "Acero inoxidable de grado alimentario",
+      "sizeSpec": "Hoja de 35 cm (14 pulgadas)",
+      "fuelOrMaterialSpec": "Acero inox con funda rígida",
+      "priceRange": "18–25 €",
+      "keySpecs": [
+        "Corta porciones grandes de un solo balanceo limpio",
+        "No arrastra el queso ni los ingredientes del centro"
+      ],
+      "pros": [
+        "Apta para lavavajillas.",
+        "Mucho más rápida que una ruleta en pizzas familiares."
+      ],
+      "cons": [
+        "En pizzas de más de 38 cm requiere un pequeño desplazamiento final."
+      ],
+      "analysis": "Combinar una tabla amplia con el <strong>Checkered Chef Mezzaluna</strong> hace que repartir una pizza familiar entre 4 o 5 personas sea instantáneo. Si sueles organizar cenas con mucha gente, revisa también nuestras opciones en <a href=\"/mejores-mesas-exteriores-hornos-pizza/\">mesas exteriores para hornos de pizza</a> y <a href=\"/mejores-bolsas-termicas-transporte-pizza/\">bolsas térmicas de transporte</a>.",
+      "queryES": "Checkered Chef cortador pizza mezzaluna",
+      "queryUS": "Checkered Chef Pizza Cutter Rocker 14"
+    }
+  ],
+  "sections": [
+    {
+      "id": "geometria-del-circulo-explicada",
+      "heading": "La explicación matemática sencilla: por qué nuestro cerebro falla con los diámetros",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una pizzería ofrece una pizza mediana de <strong>25 cm</strong> por 11 € y una familiar de <strong>40 cm</strong> por 18 €, nuestro cerebro tiende a comparar los diámetros de forma lineal y piensa: «40 no es el doble de 25, así que dos de 25 cm (50 cm sumados) deben tener más pizza».",
+        "Ese es el engaño intuitivo. La cantidad de pizza no depende del diámetro, sino del <strong>área del círculo: A = π · r²</strong>. Al elevar el radio al cuadrado, un pequeño aumento en el diámetro multiplica la superficie total mucho más rápido de lo que parece. Duplicar el diámetro de una pizza (por ejemplo, pasar de 20 cm a 40 cm) no duplica la comida: la <strong>cuadruplica</strong>."
+      ],
+      "callout": {
+        "label": "Dato clave en cm²",
+        "text": "Una pizza de 45 cm (18 pulgadas) tiene 1.590 cm², prácticamente la misma superficie que tres pizzas pequeñas de 25 cm (1.472 cm²). Si pides dos medianas de 25 cm en oferta 2x1, sigues comiendo menos que con una sola familiar de 40 cm."
+      }
+    },
+    {
+      "id": "tabla-comparativa-tamanos-reales",
+      "heading": "Tabla comparativa real: superficie total y coste por cm²",
+      "level": 2,
+      "paragraphs": [
+        "Comprueba en esta tabla la superficie exacta en centímetros cuadrados de los tamaños comerciales más habituales en pizzerías y hornos domésticos:"
+      ],
+      "table": {
+        "caption": "Comparativa de área útil (A = π·r²) y rendimiento real por tamaño de pizza",
+        "headers": [
+          "Tamaño / Diámetro",
+          "Radio (r)",
+          "Área total (cm²)",
+          "Equivalencia real",
+          "Precio medio / €/100 cm²"
+        ],
+        "rows": [
+          [
+            "Pequeña (22 cm)",
+            "11 cm",
+            "380 cm²",
+            "Base de referencia (1x)",
+            "9,00 € · 2,37 €/100 cm²"
+          ],
+          [
+            "Mediana (28 cm)",
+            "14 cm",
+            "616 cm²",
+            "1,62x una pequeña",
+            "13,00 € · 2,11 €/100 cm²"
+          ],
+          [
+            "Grande estándar (33 cm)",
+            "16,5 cm",
+            "855 cm²",
+            "2,25x una pequeña",
+            "15,50 € · 1,81 €/100 cm²"
+          ],
+          [
+            "Familiar (40 cm)",
+            "20 cm",
+            "1.257 cm²",
+            "3,30x una pequeña / > 2 de 28 cm (casi)",
+            "19,00 € · 1,51 €/100 cm²"
+          ],
+          [
+            "2x Medianas de 25 cm",
+            "12,5 cm c/u",
+            "982 cm²",
+            "28 % menos comida que 1 de 40 cm",
+            "22,00 € · 2,24 €/100 cm²"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-factor-oculto-del-borde-sin-queso",
+      "heading": "El segundo truco geométrico: menos borde seco y más centro con ingredientes",
+      "level": 2,
+      "paragraphs": [
+        "La paradoja mejora todavía más si restamos el anillo exterior de corteza (cornicione) donde no hay tomate ni mozzarella. Supongamos que cualquier pizza tiene un borde de <strong>2 cm de ancho</strong>.",
+        "En una pizza pequeña de 22 cm de diámetro, ese borde de 2 cm representa casi el <strong>33 % de toda la superficie</strong>: un tercio de lo que pagas es solo pan. En una pizza familiar de 40 cm, el mismo borde de 2 cm supone apenas el <strong>19 %</strong> del área total. Es decir, en una pizza grande el 81 % de la superficie lleva queso, salsa y toppings."
+      ]
+    },
+    {
+      "id": "cuando-si-conviene-pedir-dos-medianas",
+      "heading": "La única excepción: ¿cuándo sí merece la pena elegir dos medianas?",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la matemática favorezca de forma aplastante a la pizza grande, existen dos situaciones prácticas donde dos medianas tienen sentido:"
+      ],
+      "bullets": [
+        "<strong>Alergias o dietas incompatibles:</strong> si un invitado es celíaco, vegano o alérgico a algún ingrediente y no puedes arriesgar contaminación cruzada en una pizza mitad y mitad.",
+        "<strong>Ofertas agresivas 2x1 reales:</strong> si dos pizzas de 30 cm (1.414 cm² juntas) te cuestan exactamente lo mismo que una sola de 38 cm (1.134 cm²) gracias a un cupón 2x1 real sobre tarifa base, ahí sí ganas superficie con las dos medianas."
+      ]
+    },
+    {
+      "id": "como-calcular-pedido-perfecto-por-personas",
+      "heading": "Cómo calcular el pedido óptimo para tu grupo sin pasarte de presupuesto",
+      "level": 2,
+      "paragraphs": [
+        "La próxima vez que pidas para cuatro o seis amigos, pide pizzas del mayor diámetro disponible en la carta usando la opción «mitad y mitad» para variar sabores sin perder la ventaja del área cuadrática. Para saber exactamente cuántas pizzas grandes equivalen al hambre de tus invitados, usa nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>, y descubre más guías prácticas en <a href=\"/eventos-y-servicio-pizza/\">eventos y servicio de pizza</a> (como el <a href=\"/keter-unity-xl-mesa-exterior-horno-pizza/\">Keter Unity XL</a> o la <a href=\"/ooni-pizza-topping-station-analisis/\">Ooni Topping Station</a> si prefieres montarlas tú en casa)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una pizza de 40 cm tiene más comida que dos de 25 cm?",
+      "answer": "Sí, bastante más. Una pizza de 40 cm tiene 1.257 cm² de superficie, mientras que dos pizzas de 25 cm suman 982 cm². Además, la de 40 cm tiene mayor proporción de centro con ingredientes."
+    },
+    {
+      "question": "¿Cuántas pizzas medianas de 30 cm equivalen a una familiar de 42 cm?",
+      "answer": "Una pizza de 42 cm tiene 1.385 cm², prácticamente lo mismo que dos pizzas de 30 cm juntas (1.414 cm²). Si la familiar cuesta menos que dos medianas, siempre sale más rentable la familiar."
+    },
+    {
+      "question": "¿Se aplica la misma fórmula a las pizzas cuadradas o rectangulares?",
+      "answer": "En las pizzas rectangulares el área es base por altura, pero la regla de la corteza sigue aplicando: una bandeja grande de 30 x 40 cm tiene proporcionalmente mucho menos borde seco que dos bandejas pequeñas de 15 x 20 cm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-exteriores-hornos-pizza",
+    "mejores-bolsas-termicas-transporte-pizza",
+    "keter-unity-xl-mesa-exterior-horno-pizza",
+    "ooni-pizza-topping-station-analisis"
+  ]
+}

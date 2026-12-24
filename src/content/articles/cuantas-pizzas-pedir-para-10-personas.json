@@ -1,0 +1,199 @@
+{
+  "id": 98,
+  "slug": "cuantas-pizzas-pedir-para-10-personas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eventos-y-servicio-pizza",
+  "title": "Cuántas Pizzas Pedir para 10 Personas: Tamaños y Sabores",
+  "metaDescription": "Desglose exacto para 10 invitados (solo adultos o mixto con niños): cuántas medianas vs familiares pedir y cómo repartir los sabores.",
+  "primaryKeyword": "cuantas pizzas pedir para 10 personas",
+  "secondaryKeywords": [
+    "cuantas pizzas pedir para 10 personas guia",
+    "cuantas pizzas pedir para 10 personas tabla",
+    "consejos eventos y servicio pizza"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"cuantas pizzas pedir para 10 personas\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Tabla Bambú Ranurada",
+    "OXO Good Grips 4 Pizza Wheel"
+  ],
+  "specsBadge": {
+    "tempSpec": "Adultos: 3–4 porciones · Niños: 1,5–2 porciones",
+    "sizeSpec": "4 familiares (40 cm) o 5–6 medianas (30–32 cm)",
+    "fuelOrMaterialSpec": "Regla mixta de sabores: 50 % clásicas, 30 % carne, 20 % veggie",
+    "keyAlert": "Pide 1 pizza extra si no hay entrantes ni picoteo previo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1086,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para <strong>10 personas</strong> la regla segura es pedir <strong>4 pizzas familiares</strong> (de 38–40 cm, 8–10 porciones cada una) o <strong>5 a 6 pizzas medianas</strong> (de 30–32 cm, 8 porciones). Si el grupo es mixto con niños pequeños, bastan 3 familiares y 1 mediana; si son 10 adultos con buen apetito y sin entrantes, sube a 5 familiares o 6 medianas.",
+  "products": [
+    {
+      "name": "Tabla Bambú Ranurada",
+      "badge": "Servicio rápido en reuniones",
+      "bestFor": "Cortar porciones idénticas en fiestas de 10 personas sin discusiones ni desorden",
+      "tempSpec": "Resistente al corte diario",
+      "sizeSpec": "35 a 40 cm con guías para 8 porciones",
+      "fuelOrMaterialSpec": "Bambú natural antibacteriano",
+      "priceRange": "18–29 €",
+      "keySpecs": [
+        "Guías fresadas para dividir en 8 triángulos exactos",
+        "Mango ergonómico para llevar a la mesa",
+        "Fácil lavado a mano"
+      ],
+      "pros": [
+        "Asegura que todas las porciones tengan el mismo tamaño al repartir entre 10 comensales.",
+        "Protege la mesa del calor y queda vistosa como bandeja de presentación."
+      ],
+      "cons": [
+        "No debe meterse en el lavavajillas para evitar que la madera se abombe."
+      ],
+      "analysis": "Cuando sirves 5 o 6 pizzas para 10 invitados, cortar a ojo suele dejar trozos gigantes y otros diminutos. Una <strong>tabla de bambú ranurada de 35–40 cm</strong> guía la rueda para sacar 8 porciones simétricas en dos segundos.",
+      "queryES": "tabla pizza bambu ranurada 35 cm",
+      "queryUS": "bamboo pizza peel cutting board grooved"
+    },
+    {
+      "name": "OXO Good Grips 4 Pizza Wheel",
+      "badge": "Corte limpio en una pasada",
+      "bestFor": "Trocear varias pizzas seguidas con masa crujiente o borde grueso sin esfuerzo",
+      "tempSpec": "Cuchilla de acero inoxidable de 10 cm",
+      "sizeSpec": "Rueda de 4 pulgadas (10 cm)",
+      "fuelOrMaterialSpec": "Acero inoxidable y mango antideslizante",
+      "priceRange": "16–22 €",
+      "keySpecs": [
+        "Rueda grande de 4 pulgadas que atraviesa bordes altos",
+        "Protector de pulgar integrado para mayor seguridad",
+        "Apta para lavavajillas"
+      ],
+      "pros": [
+        "No arrastra el queso fundido al cortar varias pizzas seguidas.",
+        "Mango cómodo incluso si tienes que cortar 40 o 50 porciones."
+      ],
+      "cons": [
+        "Ocupa algo más en el cajón que un cortador pequeño."
+      ],
+      "analysis": "Con el <strong>cortador OXO Good Grips de 4 pulgadas</strong> resuelves el servicio de 5 o 6 pizzas en menos de un minuto. Su rueda de gran diámetro pasa limpiamente por bordes crujientes sin desarmar los ingredientes.",
+      "queryES": "OXO Good Grips cortador pizza 4 pulgadas",
+      "queryUS": "OXO Good Grips 4 inch Pizza Wheel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calculo-por-tipo-de-grupo",
+      "heading": "Cálculo exacto para 10 personas según el perfil del grupo",
+      "level": 2,
+      "paragraphs": [
+        "No comen lo mismo 10 adultos después de un partido de fútbol que 6 adultos y 4 niños en un cumpleaños familiar con patatas fritas y tarta. El cálculo base parte de estimar <strong>3,5 porciones de tamaño estándar por adulto</strong> y <strong>1,5 a 2 porciones por niño</strong> (calculando pizzas medianas de 30–32 cm cortadas en 8 triángulos).",
+        "Si vas a pedir pizzas familiares (38–40 cm), cada porción equivale casi a 1,5 porciones de una mediana, por lo que 3 porciones familiares suelen saciar a un adulto medio. Puedes afinar el cálculo al milímetro según edades y nivel de hambre en nuestra <a href=\"/calculadora/\">calculadora de pizzas por persona</a>."
+      ],
+      "table": {
+        "caption": "Cuántas pizzas pedir para 10 personas según grupo y tamaño",
+        "headers": [
+          "Escenario (10 personas)",
+          "Pizzas Medianas (30–32 cm)",
+          "Pizzas Familiares (38–40 cm)",
+          "Total porciones aprox."
+        ],
+        "rows": [
+          [
+            "10 adultos + picoteo previo",
+            "5 pizzas",
+            "4 pizzas",
+            "36–40 porciones"
+          ],
+          [
+            "10 adultos sin entrantes (hambre alta)",
+            "6 pizzas",
+            "5 pizzas",
+            "44–48 porciones"
+          ],
+          [
+            "6 adultos + 4 niños (cumpleaños)",
+            "4 a 5 pizzas",
+            "3 familiares + 1 mediana",
+            "32–36 porciones"
+          ],
+          [
+            "10 niños / preadolescentes",
+            "3 a 4 pizzas",
+            "3 pizzas",
+            "24–30 porciones"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "medianas-vs-familiares-ventajas",
+      "heading": "¿Conviene pedir 5–6 medianas o 4 familiares?",
+      "level": 2,
+      "paragraphs": [
+        "Desde el punto de vista del bolsillo, pedir <strong>4 pizzas familiares</strong> suele resultar entre un 15 % y un 25 % más barato que pedir 6 medianas en casi todas las cadenas y pizzerías de barrio. Sin embargo, las familiares limitan la variedad de sabores a cuatro opciones (salvo que pidas mitades).",
+        "Por eso, si en tu grupo hay vegetarianos, intolerantes a algún ingrediente o gustos muy divididos, elegir <strong>5 o 6 medianas</strong> evita conflictos y reduce las sobras de sabores demasiado arriesgados."
+      ],
+      "callout": {
+        "label": "Truco de las mitades en familiares",
+        "text": "Pide 4 pizzas familiares mitad y mitad: pagas precio de familiar pero ofreces hasta 8 combinaciones distintas de sabores para tus 10 invitados."
+      }
+    },
+    {
+      "id": "reparto-inteligente-de-sabores",
+      "heading": "Cómo repartir los sabores para que no sobre ni falte nada",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al pedir para 10 personas es elegir sabores demasiado exóticos (piña, anchoas, picante extremo o quesos muy fuertes) pensando que 'así hay variedad'. Al final, todo el mundo ataca primero la de jamón y queso o pepperoni, y las demás se quedan frías en la caja.",
+        "Aplica la regla <strong>50 / 30 / 20</strong> en un pedido de 5 medianas o 4 familiares:"
+      ],
+      "bullets": [
+        "<strong>50 % Clásicas universales (2–3 pizzas):</strong> Margarita, Jamón y Queso (Prosciutto) o 4 Quesos suave. Gustan a adultos y niños por igual.",
+        "<strong>30 % Carnes populares (1–2 pizzas):</strong> Pepperoni, Barbacoa o Carbonara. Son las primeras en desaparecer entre adultos.",
+        "<strong>20 % Especial / Vegetal (1 pizza):</strong> Vegetal asada, Champiñones o Diavola picante para cubrir gustos específicos sin arriesgar el presupuesto."
+      ]
+    },
+    {
+      "id": "logistica-temperatura-y-corte",
+      "heading": "Cómo mantenerlas calientes y organizar el servicio",
+      "level": 2,
+      "paragraphs": [
+        "Si recoges el pedido en coche o haces las pizzas en casa por tandas, las primeras cajas pierden temperatura rápido mientras salen las últimas. Mantenerlas en <a href=\"/mejores-bolsas-termicas-transporte-pizza/\">bolsas térmicas de transporte</a> o dentro del horno doméstico apagado a 50 °C (con la puerta entreabierta para que no sude la masa) las conserva perfectas.",
+        "Si organizas la cena en jardín o terraza con tu propio horno portátil, organiza las mesas de apoyo revisando nuestras guías de <a href=\"/mejores-mesas-exteriores-hornos-pizza/\">mesas exteriores para hornos de pizza</a>, el análisis de la <a href=\"/keter-unity-xl-mesa-exterior-horno-pizza/\">mesa Keter Unity XL</a> o la estación de ingredientes <a href=\"/ooni-pizza-topping-station-analisis/\">Ooni Topping Station</a>."
+      ]
+    },
+    {
+      "id": "bebida-y-sobras-para-10",
+      "heading": "Bebida recomendada y qué hacer si sobra pizza",
+      "level": 2,
+      "paragraphs": [
+        "Para 10 personas cenando pizza calcula al menos <strong>2 latas o botellines por persona</strong> (20–24 unidades variadas entre cerveza, refrescos y agua con o sin gas), ya que el queso y el tomate salado dan sed.",
+        "Si te sobran algunas porciones, guárdalas en frío envueltas en papel de horno dentro de un recipiente hermético y recaliéntalas al día siguiente en sartén tapada a fuego medio-bajo durante 3 minutos: la base volverá a quedar crujiente y el queso fundido. Descubre más trucos organizativos en nuestro hub de <a href=\"/eventos-y-servicio-pizza/\">eventos y servicio de pizza</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas pizzas Domino's o Telepizza pedir para 10 personas?",
+      "answer": "En cadenas como Domino's o Telepizza, 4 familiares (o 5–6 medianas) cubren perfectamente una cena de 10 adultos. Si hay oferta de 2x1 o 3x1 en medianas, pedir 6 medianas suele salir muy rentable."
+    },
+    {
+      "question": "¿Cuántos gramos de masa necesito si hago pizza casera para 10 personas?",
+      "answer": "Calcula 10 bolas de 250 g (2,5 kg de masa total) si haces pizzas individuales de 30 cm, o 2 bandejas grandes estilo Sicilian/Grandma más 2 individuales para tener variedad."
+    },
+    {
+      "question": "¿Es mejor pedir antes para que lleguen todas juntas?",
+      "answer": "Sí, en pedidos de 4 a 6 pizzas en viernes o sábado noche conviene encargar con al menos 45–60 minutos de antelación para que entren juntas en el horno de la pizzería."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-exteriores-hornos-pizza",
+    "mejores-bolsas-termicas-transporte-pizza",
+    "keter-unity-xl-mesa-exterior-horno-pizza",
+    "ooni-pizza-topping-station-analisis"
+  ]
+}

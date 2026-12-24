@@ -1,0 +1,203 @@
+{
+  "id": 140,
+  "slug": "cuantas-pizzas-pedir-para-30-personas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eventos-y-servicio-pizza",
+  "title": "Cuántas Pizzas Pedir para 30 Personas sin Que Sobre Dinero",
+  "metaDescription": "Por qué a partir de 30 invitados conviene pasar a formato familiar/XXL o rectangular y cómo escalonar las entregas en dos tandas.",
+  "primaryKeyword": "cuantas pizzas pedir para 30 personas",
+  "secondaryKeywords": [
+    "cuantas pizzas pedir para 30 personas guia",
+    "cuantas pizzas pedir para 30 personas tabla",
+    "consejos eventos y servicio pizza"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"cuantas pizzas pedir para 30 personas\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Winco BGPZ-18",
+    "New Star Foodservice Pizza Stand"
+  ],
+  "specsBadge": {
+    "tempSpec": "Escalonar en 2 entregas de 45 min evita pizza fría",
+    "sizeSpec": "10–12 familiares (40 cm) o 14–16 medianas (32 cm)",
+    "fuelOrMaterialSpec": "Formato familiar/XXL o rectangular ahorra hasta un 25 %",
+    "keyAlert": "No pidas todas en tamaño mediano: encarece el pedido y colapsa la mesa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1252,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para <strong>30 personas</strong> (adultos en cena principal) necesitas entre <strong>10 y 12 pizzas familiares (40 cm, 10 porciones)</strong> o entre <strong>14 y 16 pizzas medianas (32 cm, 8 porciones)</strong>, calculando 3–4 porciones por invitado. A partir de 30 personas conviene pedir siempre formato familiar/XXL o rectangular para ahorrar un 20–25 % y recibir el pedido en dos tandas.",
+  "products": [
+    {
+      "name": "Winco BGPZ-18",
+      "badge": "Bolsa térmica gran capacidad",
+      "bestFor": "Recoger el pedido en pizzería o mantener caliente la primera tanda mientras llega la segunda",
+      "tempSpec": "Aislamiento térmico profesional para cajas de hasta 45 cm",
+      "sizeSpec": "Capacidad para 3–4 cajas familiares de 40–45 cm",
+      "fuelOrMaterialSpec": "Nylon resistente con aislamiento de espuma y cierre velcro",
+      "priceRange": "28–38 €",
+      "keySpecs": [
+        "Cabe formato familiar y XXL de hasta 18 pulgadas (45 cm)",
+        "Asas reforzadas para transportar varias cajas sin inclinarlas",
+        "Ventilación controlada que evita condensación excesiva"
+      ],
+      "pros": [
+        "Mantiene la temperatura por encima de 65 °C durante 30–40 minutos.",
+        "Se pliega plana cuando no se usa."
+      ],
+      "cons": [
+        "Si vas a pedir con reparto a domicilio, no la necesitarás salvo para guardar sobras calientes."
+      ],
+      "analysis": "Cuando recoges 10 o 12 pizzas en coche para ahorrar gastos de envío en un evento de 30 personas, las cajas del maletero llegan tibias si no van aisladas. La <strong>Winco BGPZ-18</strong> permite llevar tandas de 3–4 pizzas familiares bien calientes hasta la mesa. Puedes ver más modelos en <a href=\"/mejores-bolsas-termicas-transporte-pizza/\">mejores bolsas térmicas para transporte de pizza</a>.",
+      "queryES": "Winco bolsa termica pizza 18 pulgadas",
+      "queryUS": "Winco BGPZ-18 Insulated Pizza Delivery Bag"
+    },
+    {
+      "name": "New Star Foodservice Pizza Stand",
+      "badge": "Orden en mesas de bufé",
+      "bestFor": "Elevar las bandejas de pizza sobre la mesa para liberar espacio para vasos y platos",
+      "tempSpec": "Acero cromado resistente",
+      "sizeSpec": "18 cm de altura · Aro para bandejas de 30–45 cm",
+      "fuelOrMaterialSpec": "Varilla de acero cromado de hostelería",
+      "priceRange": "16–24 €",
+      "keySpecs": [
+        "Permite colocar platos y bebidas debajo de las pizzas",
+        "Evita apilar cajas cerradas unas encima de otras",
+        "Muy estable para que 30 invitados se sirvan de pie"
+      ],
+      "pros": [
+        "Despeja al instante una mesa saturada con 12 cajas.",
+        "Aspecto profesional en cumpleaños y reuniones."
+      ],
+      "cons": [
+        "Requiere apoyar una bandeja metálica o tabla encima del aro."
+      ],
+      "analysis": "Poner diez cajas de cartón de 40 cm sobre una mesa normal de comedor es físicamente imposible sin apilarlas. Con dos o tres soportes elevados como el <strong>New Star Foodservice Pizza Stand</strong> organizas un bufé limpio donde todo el mundo coge su porción sin bloquear las bebidas.",
+      "queryES": "New Star Foodservice soporte elevado pizza",
+      "queryUS": "New Star Foodservice Pizza Pan Stand"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-pizzas-30-personas",
+      "heading": "Tabla exacta: cuántas pizzas pedir para 30 personas según el evento",
+      "level": 2,
+      "paragraphs": [
+        "Treinta personas no comen siempre lo mismo: no es igual una reunión de oficina a mediodía con entrantes, un cumpleaños infantil con niños de 8 años o una cena de sábado noche con adultos hambrientos y cerveza. Pedir a ojo suele traducirse en cinco cajas intactas al final de la noche o en invitados pasando hambre.",
+        "Usa esta tabla según el perfil real de tu evento. Si además quieres ajustar proporciones exactas mezclando adultos, niños y aperitivos previos, haz el cálculo personalizado en nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ],
+      "table": {
+        "caption": "Cantidad recomendada de pizzas para 30 personas según tamaño y tipo de evento",
+        "headers": [
+          "Tipo de evento (30 invitados)",
+          "Pizzas Medianas (30–32 cm · 8 porc.)",
+          "Pizzas Familiares (38–40 cm · 10 porc.)",
+          "Pizzas Rectangulares / XXL (60×40 cm)",
+          "Porciones por persona"
+        ],
+        "rows": [
+          [
+            "Cena principal (30 adultos, sin entrantes)",
+            "14–16 medianas",
+            "10–12 familiares",
+            "7–8 rectangulares",
+            "3,5–4 porciones"
+          ],
+          [
+            "Picoteo / Evento con entrantes previos",
+            "10–11 medianas",
+            "8–9 familiares",
+            "5–6 rectangulares",
+            "2,5–3 porciones"
+          ],
+          [
+            "Cumpleaños mixto (15 adultos + 15 niños)",
+            "11–12 medianas",
+            "8–9 familiares",
+            "6 rectangulares",
+            "3 adultos / 2 niños"
+          ],
+          [
+            "Evento infantil (30 niños de 6–11 años)",
+            "8–9 medianas",
+            "6–7 familiares",
+            "4–5 rectangulares",
+            "2–2,5 porciones"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-familiar-o-rectangular",
+      "heading": "Por qué a partir de 30 personas conviene pasar a familiar o rectangular",
+      "level": 2,
+      "paragraphs": [
+        "La geometría juega a tu favor cuando subes de tamaño. Una pizza mediana de 30 cm tiene unos 706 cm² de superficie; una familiar de 40 cm tiene 1.256 cm², es decir, casi un 78 % más de comida por apenas un 30–35 % más de precio en la mayoría de pizzerías.",
+        "En un pedido de 30 personas, elegir 11 familiares en lugar de 15 medianas suele ahorrar entre 40 € y 70 € en la factura final. Además, las porciones rectangulares (corte en cuadrícula de 12 o 16 trozos) rinden mucho mejor en eventos de pie porque cada invitado coge un cuadrado pequeño de un par de bocados y se desperdician muchísimos menos bordes mordisqueados."
+      ],
+      "callout": {
+        "label": "Regla de los 4 sabores para no complicar el pedido",
+        "text": "Para 30 personas, evita pedir 12 pizzas de 12 sabores distintos: la cocina se retrasará y habrá peleas por la única porción de trufa. Limítate a 4 sabores ganadores: 35 % Margarita/Quesos, 30 % Pepperoni/Diavola, 20 % Jamón y Champiñones o Barbacoa, y 15 % Vegetariana/Vegana."
+      }
+    },
+    {
+      "id": "escalonar-en-dos-tandas",
+      "heading": "Cómo escalonar el pedido en dos tandas para que no se enfríe",
+      "level": 2,
+      "paragraphs": [
+        "Ninguna pizzería de barrio mete 15 pizzas en el horno al mismo segundo. Cuando haces un pedido único gigante, las primeras cinco pizzas esperan 20 minutos en cajas de cartón cerradas mientras salen las últimas, llegando húmedas y templadas.",
+        "La estrategia que mejor funciona en fiestas de 30 o más personas es dividir el pedido en dos entregas separadas por 35–45 minutos: pides el 60 % de las pizzas para la hora de inicio (por ejemplo, 7 familiares a las 21:00) y el 40 % restante para las 21:45 (5 familiares recién salidas). Todos comen pizza caliente y crujiente sin acumular cartón."
+      ],
+      "bullets": [
+        "<strong>Llama con 24 horas de antelación:</strong> avisa a la pizzería el día anterior si vas a pedir más de 10 pizzas en viernes o sábado noche.",
+        "<strong>Si horneas tú en casa:</strong> prepara una estación organizada siguiendo nuestras ideas de <a href=\"/ooni-pizza-topping-station-analisis/\">Ooni Pizza Topping Station</a> y monta una base firme como la mesa <a href=\"/keter-unity-xl-mesa-exterior-horno-pizza/\">Keter Unity XL</a> para trabajar en cadena."
+      ]
+    },
+    {
+      "id": "logistica-mesa-y-sobras",
+      "heading": "Logística de mesa, servilletas y bebidas para 30 invitados",
+      "level": 2,
+      "paragraphs": [
+        "Para 30 personas no compres platos grandes ni cubiertos: basta con servilletas gruesas de papel (calcula 3 por persona, unas 90–100 unidades) y platos pequeños de cartón o bandejas de apoyo. En bebida, calcula 2 latas de refresco o cerveza por adulto (60 unidades en total) más 1 litro de agua por cada 3 personas.",
+        "Si quieres profundizar en el montaje completo para fiestas y eventos en terraza, revisa las guías de <a href=\"/eventos-y-servicio-pizza/\">eventos y servicio de pizza</a> y la comparativa de <a href=\"/mejores-mesas-exteriores-hornos-pizza/\">mejores mesas exteriores para hornos de pizza</a>."
+      ]
+    },
+    {
+      "id": "que-hacer-con-las-sobras",
+      "heading": "Cómo calcular el margen de sobras sin tirar dinero",
+      "level": 2,
+      "paragraphs": [
+        "En un grupo de 30 personas siempre hay quienes comen dos porciones y quienes repiten hasta cinco. Si quieres evitar quedarte corto sin pagar dos pizzas de más, el truco está en ajustar una pizza familiar extra de sabor neutro (Margarita o Jamón y Queso), que es la que mejor se recalienta al día siguiente en sartén tapada o airfryer.",
+        "Guarda las porciones sobrantes en bolsas herméticas o recipientes cerrados en la nevera en cuanto termine la fiesta; aguantan perfectamente 48 horas y conservan la base crujiente si las calientas 3 minutos en sartén sin aceite."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas pizzas familiares necesito si hay otros entrantes o picoteo?",
+      "answer": "Si ya sirves patatas, embutidos, ensaladas o nachos antes, reduce el cálculo a 2,5 porciones por persona: con 8 o 9 pizzas familiares (de 10 porciones cada una) tendrás suficiente para 30 invitados."
+    },
+    {
+      "question": "¿Es mejor pedir corte en 8 o en 10 porciones para 30 personas?",
+      "answer": "En pizzas medianas de 30–32 cm mantén el corte en 8 porciones para que no queden tiras demasiado estrechas. En pizzas familiares de 38–40 cm pide corte en 10 o 12 porciones (o corte cuadrado estilo fiesta) para repartir mejor."
+    },
+    {
+      "question": "¿Cuántas pizzas vegetarianas o sin gluten conviene incluir por defecto?",
+      "answer": "Reserva al menos un 15–20 % del pedido para opciones sin carne (por ejemplo, 2 Margarita o 4 Quesos en un pedido de 11 familiares) y pregunta siempre con antelación si algún invitado es celíaco para pedir su pizza en caja separada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-exteriores-hornos-pizza",
+    "mejores-bolsas-termicas-transporte-pizza",
+    "keter-unity-xl-mesa-exterior-horno-pizza",
+    "ooni-pizza-topping-station-analisis"
+  ]
+}

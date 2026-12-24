@@ -1,0 +1,230 @@
+{
+  "id": 127,
+  "slug": "gozney-arc-xl-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hornos-pizza-exterior",
+  "title": "Gozney Arc XL: Análisis de Llama Lateral y Opiniones",
+  "metaDescription": "Evaluamos el Gozney Arc XL de 16 pulgadas: quemador lateral tipo leña, termómetro digital, boca ancha y comparativa frente a Witt ETNA y Ooni Koda 16.",
+  "primaryKeyword": "gozney arc xl opiniones",
+  "secondaryKeywords": [
+    "gozney arc xl opiniones amazon",
+    "gozney arc xl opiniones espana",
+    "gozney arc xl opiniones",
+    "witt etna rotante 16"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar \"gozney arc xl opiniones\" con análisis técnico real en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Gozney Arc XL",
+    "Witt ETNA Rotante 16",
+    "Ooni Koda 16"
+  ],
+  "specsBadge": {
+    "tempSpec": "Hasta 500 °C · Llama lateral envolvente",
+    "sizeSpec": "Pizzas de hasta 16\" (40 cm) · Boca de 42 cm",
+    "fuelOrMaterialSpec": "Gas propano/butano · Piedra cordierita de 20 mm extraíble",
+    "keyAlert": "Peso de 26,5 kg: pensado para terraza fija o mesa robusta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "8 min de lectura",
+  "wordCount": 1622,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El <strong>Gozney Arc XL</strong> es uno de los hornos de gas de 16 pulgadas mejor diseñados del mercado doméstico avanzado: su quemador lateral replica el movimiento envolvente de la llama de leña, incorpora <strong>piedra de cordierita de 20 mm extraíble</strong> y añade termómetro digital frontal integrado. Frente al <strong>Ooni Koda 16</strong> ofrece mejor retención térmica gracias a la piedra más gruesa y mayor altura de cúpula; frente al <strong>Witt ETNA Rotante 16</strong> exige girar la pizza manualmente, pero resulta más compacto y con estética más refinada.",
+  "comparisonTable": {
+    "caption": "Gozney Arc XL frente a Witt ETNA Rotante 16 y Ooni Koda 16",
+    "headers": [
+      "Modelo",
+      "Tamaño máx. pizza",
+      "Tipo de quemador",
+      "Grosor piedra",
+      "Peso aprox.",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Gozney Arc XL",
+        "16\" (40 cm)",
+        "Llama lateral curva (gas)",
+        "20 mm extraíble",
+        "26,5 kg",
+        "799–899 €"
+      ],
+      [
+        "Witt ETNA Rotante 16",
+        "16\" (40 cm)",
+        "Quemador en U + piedra giratoria",
+        "22 mm rotatoria",
+        "29,8 kg",
+        "749–849 €"
+      ],
+      [
+        "Ooni Koda 16",
+        "16\" (40 cm)",
+        "Quemador en L (fondo + lateral)",
+        "15 mm",
+        "18,2 kg",
+        "549–599 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gozney Arc XL",
+      "badge": "Mejor control de llama lateral en 16\"",
+      "bestFor": "Entusiastas que buscan estética premium, piedra gruesa de 20 mm y cocción tipo leña sin girar piedra motorizada",
+      "tempSpec": "500 °C (950 °F) en 25–30 min",
+      "sizeSpec": "Pizzas de 16\" (40 cm) · Dimensiones 53 × 62,9 × 34,2 cm",
+      "fuelOrMaterialSpec": "Gas propano/butano · Carcasa aislada + cordierita de 20 mm",
+      "priceRange": "799–899 €",
+      "keySpecs": [
+        "Quemador lateral que lanza una llama amarilla envolvente por la cúpula",
+        "Piedra de cordierita de 20 mm fácilmente reemplazable",
+        "Termómetro digital integrado en el frente (pilas AAA)",
+        "Boca amplia y alta que facilita ver y girar la pizza con palín"
+      ],
+      "pros": [
+        "Retención de calor excelente entre tandas seguidas gracias a la piedra de 20 mm.",
+        "La llama lateral deja libre todo el centro y evita quemar la parte trasera nada más lanzar.",
+        "Aislamiento multicapa muy superior que reduce la pérdida de calor con viento."
+      ],
+      "cons": [
+        "Precio elevado (~800 €) frente al Ooni Koda 16.",
+        "Con 26,5 kg no es un horno para llevar de picnic; necesita mesa exterior fija."
+      ],
+      "analysis": "El <strong>Gozney Arc XL</strong> hereda la filosofía del Dome profesional en un formato puro de gas mucho más manejable para terrazas y jardines. Su gran acierto técnico está en el <strong>quemador lateral curvo</strong>: en lugar de rodear la pizza en forma de L como otros hornos, la llama nace en el lateral izquierdo y barre la bóveda en arco, replicando exactamente el comportamiento térmico de un horno de leña napolitano. Eso permite hornear pizzas napolitanas en 60–90 segundos con un leopardeado uniforme, o bajar la llama al mínimo para estirar pizzas estilo New York de 40 cm crujientes sin arrebatar los bordes. La piedra de 20 mm recupera temperatura rápido entre pizza y pizza.",
+      "queryES": "Gozney Arc XL horno pizza gas",
+      "queryUS": "Gozney Arc XL Gas Pizza Oven"
+    },
+    {
+      "name": "Witt ETNA Rotante 16",
+      "badge": "Mejor si quieres piedra giratoria",
+      "bestFor": "Quienes organizan cenas grandes y prefieren no estar girando manualmente cada pizza con el palín",
+      "tempSpec": "500 °C en 18–20 min",
+      "sizeSpec": "16\" (40,5 cm)",
+      "fuelOrMaterialSpec": "Gas + motor giratorio a pilas o USB + quemador inferior auxiliar",
+      "priceRange": "749–849 €",
+      "keySpecs": [
+        "Piedra giratoria motorizada de 360°",
+        "Quemador adicional bajo la piedra para recuperación térmica rápida",
+        "Patas plegables de aluminio"
+      ],
+      "pros": [
+        "Cocción homogénea automática: metes la pizza y solo la sacas a los 75 segundos.",
+        "Muy rápido en precalentar gracias al quemador inferior."
+      ],
+      "cons": [
+        "Añade componentes móviles y motor que requieren mantenimiento.",
+        "Estética más voluminosa que el Gozney Arc XL."
+      ],
+      "analysis": "El <strong>Witt ETNA Rotante 16</strong> es la alternativa directa si priorizas la comodidad absoluta sobre el ritual manual del palín de giro. Su plato motorizado gira la pizza de forma continua y su quemador booster bajo la piedra mantiene el suelo caliente en reuniones largas, aunque renuncia al diseño compacto y a la sensación artesanal del Arc XL.",
+      "queryES": "Witt ETNA Rotante 16 horno pizza",
+      "queryUS": "Witt ETNA Rotante Pizza Oven"
+    },
+    {
+      "name": "Ooni Koda 16",
+      "badge": "Más ligero y económico en 16\"",
+      "bestFor": "Quienes quieren hornear pizzas de 16 pulgadas ahorrando 250 € y necesitan mover el horno con frecuencia",
+      "tempSpec": "500 °C en 20 min",
+      "sizeSpec": "16\" (40,6 cm)",
+      "fuelOrMaterialSpec": "Gas · Piedra de 15 mm · Patas plegables",
+      "priceRange": "549–599 €",
+      "keySpecs": [
+        "Quemador en forma de L (trasero y lateral)",
+        "Solo 18,2 kg de peso con patas plegables",
+        "Ecosistema enorme de accesorios y repuestos"
+      ],
+      "pros": [
+        "Más barato y casi 8 kg más ligero que el Arc XL.",
+        "Muy probado y fácil de transportar."
+      ],
+      "cons": [
+        "Sin termómetro integrado ni pantalla frontal.",
+        "La piedra de 15 mm pierde algo más de temperatura en tandas seguidas."
+      ],
+      "analysis": "El <strong>Ooni Koda 16</strong> sigue siendo una compra fantástica si tu presupuesto ronda los 550 € o si guardas el horno dentro de casa tras cada uso. Puedes leer nuestro análisis completo en <a href=\"/ooni-koda-16-analisis-opiniones/\">Ooni Koda 16 opiniones</a>; frente a él, el Gozney Arc XL justifica el sobrecoste con mejor aislamiento, piedra de 20 mm y una llama lateral mucho más noble y predecible.",
+      "queryES": "Ooni Koda 16 horno pizza gas",
+      "queryUS": "Ooni Koda 16 Gas Pizza Oven"
+    }
+  ],
+  "sections": [
+    {
+      "id": "llama-lateral-vs-quemador-en-l",
+      "heading": "Por qué la llama lateral del Gozney Arc XL cambia la forma de hornear",
+      "level": 2,
+      "paragraphs": [
+        "En la mayoría de hornos portátiles de gas, el quemador está al fondo o en forma de L, lo que obliga a girar la pizza muy rápido para que el borde trasero no se queme en 15 segundos. El <strong>Gozney Arc XL</strong> coloca el quemador en un lateral con salida vertical curva, proyectando una lengua de fuego amarilla que lame el techo de la cúpula.",
+        "Esta geometría crea un gradiente de calor mucho más progresivo sobre la piedra. Puedes lanzar pizzas grandes de 36–40 cm con margen visual en todo momento, controlar el dorado del borde (cornicione) y hacer giros suaves de 90° sin estrés. Si vienes de modelos más pequeños como el <a href=\"/gozney-roccbox-analisis-opiniones/\">Gozney Roccbox</a>, notarás al instante el salto de espacio útil en la boca."
+      ]
+    },
+    {
+      "id": "piedra-20mm-y-termometro-digital",
+      "heading": "Piedra de cordierita de 20 mm y termómetro digital: datos reales",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los puntos fuertes del Arc XL frente a otros modelos de <a href=\"/mejores-hornos-pizza-gas-portatiles/\">hornos de pizza de gas portátiles</a> es su suelo de cordierita de <strong>20 mm de grosor</strong>. Esos 5 mm adicionales frente a los hornos de 15 mm almacenan bastante más masa térmica: cuando sacas la primera pizza, la piedra sigue por encima de 390–410 °C y apenas necesitas esperar 90 segundos para lanzar la siguiente.",
+        "Además, la piedra es extraíble sin desmontar la carcasa, un detalle práctico si alguna vez se fractura por un golpe o un cambio brusco. El termómetro digital integrado en el marco frontal lee la temperatura bajo la piedra con buena precisión para saber cuándo está listo, aunque para medir el punto exacto de la superficie antes de cada tanda sigue siendo recomendable usar un pirómetro láser."
+      ],
+      "callout": {
+        "label": "Regulador de gas según tu país",
+        "text": "Si compras el Gozney Arc XL en Amazon España, comprueba que incluye el regulador de gas adecuado (habitualmente 30 mbar para butano/propano español con boquilla o cabezal estándar). En USA/Latam verifica la rosca QCC1/POL de tu bombona."
+      }
+    },
+    {
+      "id": "napolitana-vs-new-york-en-arc-xl",
+      "heading": "Rendimiento real: pizza napolitana a 480 °C vs estilo New York a 350 °C",
+      "level": 2,
+      "paragraphs": [
+        "Con el dial al máximo y tras 25–30 minutos de precalentamiento, el Arc XL hornea una napolitana de 32–34 cm en <strong>70 a 85 segundos</strong>, logrando burbujas alveoladas y manchas atigradas sin quemar la base.",
+        "Donde también brilla frente a hornos de boca más baja es en estilos más pausados como la pizza New York de 38–40 cm: precalientas la piedra a 360 °C, lanzas la pizza y bajas el regulador al mínimo (o incluso apagas la llama los primeros 60 segundos) para que la base quede firme y crujiente mientras el queso se funde sin carbonizar el borde. Para planificar las cantidades de masa en tus reuniones, apóyate en nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ],
+      "bullets": [
+        "Tiempo de precalentamiento real: 25–30 minutos hasta 450 °C en el centro de la piedra.",
+        "Consumo aproximado: ~500–600 g de gas por sesión de 1 hora (precalentado + 6–8 pizzas).",
+        "Altura libre de boca: suficiente para meter sartenes de hierro fundido, moldes Detroit pequeños o asados."
+      ]
+    },
+    {
+      "id": "espacio-peso-y-donde-colocarlo",
+      "heading": "Peso de 26,5 kg, mesa recomendada y mantenimiento",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de hornos ligeros con patas plegables pensados para guardar en un armario, el Gozney Arc XL pesa <strong>26,5 kg</strong> y tiene una base ancha de goma antideslizante. Necesita una mesa exterior sólida o carro de trabajo dedicado que soporte bien el peso y deje espacio lateral para apoyar palas y platos.",
+        "La carcasa exterior cuenta con revestimiento cerámico mate muy resistente a la intemperie, pero si va a vivir en el jardín todo el año conviene cubrirlo con su funda impermeable una vez frío. Puedes comparar otras alternativas de jardín en <a href=\"/mejores-hornos-pizza-exterior/\">mejores hornos de pizza de exterior</a> y en el hub de <a href=\"/hornos-pizza-exterior/\">hornos de pizza exterior</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Para quién merece la pena pagar los ~800 € del Gozney Arc XL?",
+    "paragraphs": [
+      "El Gozney Arc XL no es el horno más barato ni el más portátil, pero sí uno de los más refinados para quien hornea pizza en terraza o jardín casi cada semana y quiere resultados consistentes en 16 pulgadas. Su combinación de piedra de 20 mm, aislamiento grueso y llama lateral envolvente reduce errores de cocción incluso si estás perfeccionando el giro con el palín.",
+      "Si tu presupuesto es más ajustado o necesitas guardarlo dentro de casa tras cada uso, el Ooni Koda 16 sigue siendo más práctico por peso y precio; si buscas comodidad automática sin girar a mano, mira el Witt ETNA Rotante. Para todo lo demás, el Arc XL juega en la primera división doméstica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Gozney Arc XL funciona con leña o solo con gas?",
+      "answer": "El Gozney Arc XL funciona exclusivamente con gas (propano o butano según el regulador de tu país). Su quemador lateral está diseñado para imitar la llama amarilla de la leña sin el humo ni la gestión de brasas."
+    },
+    {
+      "question": "¿Qué tamaño máximo de pala cabe en el Gozney Arc XL?",
+      "answer": "Admite sin problemas palas de 14 pulgadas (35–36 cm) e incluso de 16 pulgadas (40 cm) estrechas, ya que su boca útil supera los 41 cm de ancho."
+    },
+    {
+      "question": "¿Cuánto tarda en llegar a 450–500 °C?",
+      "answer": "En condiciones sin viento fuerte tarda entre 25 y 30 minutos en alcanzar 450–480 °C en el centro de la piedra de 20 mm. Al ser más gruesa que la media, tarda unos 5 minutos más en cargar calor que un horno de piedra fina, pero luego mantiene la temperatura mucho mejor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-exterior",
+    "mejores-hornos-pizza-gas-portatiles",
+    "ooni-koda-16-analisis-opiniones",
+    "gozney-roccbox-analisis-opiniones"
+  ]
+}

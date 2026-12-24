@@ -1,0 +1,198 @@
+{
+  "id": 184,
+  "slug": "como-organizar-pizza-party-casera-barra-libre",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eventos-y-servicio-pizza",
+  "title": "Cómo Organizar una Pizza Party Casera Sin Estrés",
+  "metaDescription": "Cantidades exactas de bolas de masa, salsa y queso por persona, montaje de barra de ingredientes y ritmo de horneado para 10–15 amigos.",
+  "primaryKeyword": "como organizar una pizza party en casa",
+  "secondaryKeywords": [
+    "como organizar una pizza party en casa guia",
+    "como organizar una pizza party en casa tabla",
+    "consejos eventos y servicio pizza"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"como organizar una pizza party en casa\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Ooni Pizza Topping Station",
+    "Keter Unity XL"
+  ],
+  "specsBadge": {
+    "tempSpec": "Ritmo: 1 pizza cada 3–4 min (horno gas) o cada 8 min (horno casa)",
+    "sizeSpec": "Bollos de 230–250 g | 1,2–1,5 bolas por adulto",
+    "fuelOrMaterialSpec": "Mise en place en frío + barra de toppings + mesa auxiliar",
+    "keyAlert": "El anfitrión no debe estirar, montar y hornear todo solo: crea dos estaciones"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1172,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para organizar una <strong>pizza party casera para 10–15 personas sin estrés</strong>, calcula <strong>1,3 a 1,5 bollos de 240 g por adulto</strong> (deja 2–3 de reserva), ten toda la salsa, mozzarella escurrida y toppings picados 2 horas antes en cuencos, y hornea primero 2 pizzas para cortar en porciones mientras los invitados montan las suyas por turnos.",
+  "products": [
+    {
+      "name": "Ooni Pizza Topping Station",
+      "badge": "Barra de ingredientes limpia",
+      "bestFor": "Montar una barra libre ordenada con 6 toppings distintos sin llenar la cocina de boles",
+      "tempSpec": "Cubetas extraíbles aptas para frío previo",
+      "sizeSpec": "6 cubetas con tapas individuales",
+      "fuelOrMaterialSpec": "Acero inoxidable con revestimiento resistente",
+      "priceRange": "99–119 €",
+      "keySpecs": [
+        "Permite preparar las cubetas por la mañana y guardarlas en nevera",
+        "Cubierta superior que protege del aire y los insectos en terraza",
+        "Incluye 2 cubetas grandes para queso y salsa"
+      ],
+      "pros": [
+        "Mantiene la mesa despejada incluso con 12 personas montando pizzas.",
+        "Facilita la limpieza posterior en lavavajillas."
+      ],
+      "cons": [
+        "Necesita unos 55 cm de largo en la mesa de trabajo."
+      ],
+      "analysis": "En una fiesta de pizzas caseras el caos empieza cuando hay doce platos, botes de aceitunas y bolsas abiertas por toda la encimera. Con la <a href=\"/ooni-pizza-topping-station-analisis/\">Ooni Pizza Topping Station</a> tienes los ingredientes en línea, tapados hasta que arranca el servicio y listos para que cada invitado monte su pizza.",
+      "queryES": "Ooni Pizza Topping Station",
+      "queryUS": "Ooni Pizza Topping Station"
+    },
+    {
+      "name": "Keter Unity XL",
+      "badge": "Estación móvil para terraza",
+      "bestFor": "Sostener el horno exterior o las bandejas de servicio mientras guardas palas, servilletas y bebidas debajo",
+      "tempSpec": "Encimera de acero inoxidable fácil de limpiar",
+      "sizeSpec": "134 x 52 x 90 cm · 207 L de almacenaje",
+      "fuelOrMaterialSpec": "Resina resistente UV + acero inoxidable",
+      "priceRange": "229–279 €",
+      "keySpecs": [
+        "Ruedas para moverla junto a la zona de invitados",
+        "Armario cerrado inferior para cajas de masa y platos",
+        "Ganchos laterales para paños, cortapizzas y pala"
+      ],
+      "pros": [
+        "Crea un espacio amplio para estirar y lanzar sin entrar y salir de casa.",
+        "Aguanta todo el año en patio o jardín."
+      ],
+      "cons": [
+        "Requiere montaje inicial de unos 40 minutos."
+      ],
+      "analysis": "Si vas a hornear fuera con horno de gas o eléctrico portátil, trabajar sobre una mesa improvisada resulta incómodo. La <a href=\"/keter-unity-xl-mesa-exterior-horno-pizza/\">Keter Unity XL</a> te da encimera de acero para el horno y espacio lateral para apoyar tablas y cortar.",
+      "queryES": "Keter Unity XL mesa barbacoa acero",
+      "queryUS": "Keter Unity XL Outdoor Prep Table"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cantidades-exactas-para-10-15-amigos",
+      "heading": "Cantidades exactas de masa, salsa y queso para 10–15 invitados",
+      "level": 2,
+      "paragraphs": [
+        "El primer paso para no quedarte corto ni pasar la semana siguiente comiendo restos es calcular el volumen real de ingredientes. Si cada pizza individual mide unos 28–30 cm (bollo de <strong>240 g</strong>), la mayoría de adultos come entre <strong>1 y 1,5 pizzas</strong> a lo largo de la noche, especialmente si van probando porciones compartidas.",
+        "Aplica nuestra fórmula base o ajústala según edad y entrantes en la <a href=\"/calculadora/\">calculadora de pizzas</a>. Esta tabla te da la lista de la compra cerrada para 10, 12 y 15 adultos:"
+      ],
+      "table": {
+        "caption": "Lista de ingredientes exacta para pizza party casera (bollos de 240 g)",
+        "headers": [
+          "Invitados",
+          "Bollos de masa (incl. +2 reserva)",
+          "Salsa de tomate triturado",
+          "Mozzarella / Fior di latte",
+          "Toppings variados totales"
+        ],
+        "rows": [
+          [
+            "10 adultos",
+            "15 bollos (3,6 kg masa)",
+            "1,1 kg (70 g/pizza)",
+            "1,3 kg (85 g/pizza)",
+            "900 g totales"
+          ],
+          [
+            "12 adultos",
+            "18 bollos (4,3 kg masa)",
+            "1,3 kg",
+            "1,6 kg",
+            "1,1 kg totales"
+          ],
+          [
+            "15 adultos",
+            "22 bollos (5,3 kg masa)",
+            "1,6 kg",
+            "2,0 kg",
+            "1,35 kg totales"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cronograma-sin-estres",
+      "heading": "Cronograma de preparación: qué hacer el día antes y 2 horas antes",
+      "level": 2,
+      "paragraphs": [
+        "El secreto de los anfitriones que disfrutan de su propia fiesta es que <strong>cuando suena el timbre no queda ni un cuchillo por usar</strong>. Divide la preparación en tres momentos claros:",
+        "<strong>• 24 horas antes:</strong> amasa y bolea (o compra masa fresca de pizzería local si no quieres amasar 5 kg en casa). Guarda los bollos en cajas herméticas en nevera.",
+        "<strong>• 3 horas antes:</strong> saca la masa para atemperar (según temperatura de la sala), corta y escurre la mozzarella en un colador y tritura el tomate con sal y albahaca.",
+        "<strong>• 1 hora antes:</strong> pica cebolla en juliana muy fina, lamina champiñones (mejor salteados 3 minutos antes para quitarles el agua), coloca embutidos en cuencos y precalienta el horno."
+      ]
+    },
+    {
+      "id": "truco-de-las-dos-primeras-pizzas",
+      "heading": "El sistema de arranque: 2 pizzas al centro antes de la barra libre",
+      "level": 2,
+      "paragraphs": [
+        "Un fallo clásico es esperar a que todo el mundo haya llegado para empezar a estirar la primera pizza. Si los invitados tienen hambre desde el minuto uno, se agolparán alrededor del horno mirando con impaciencia.",
+        "Hornea tú mismo <strong>dos pizzas clásicas (una Margarita y una Pepperoni o Jamón)</strong> justo cuando lleguen los primeros amigos, córtalas en 8 porciones y ponlas en el centro con bebida fría. Con el primer bocado en la mano, el ritmo se relaja y ya puedes invitarles a pasar por turnos a montar la suya."
+      ],
+      "callout": {
+        "label": "Evita el 'efecto pizza imposible de lanzar'",
+        "text": "Si dejas que los invitados monten su pizza libremente, el 80 % pondrá demasiada salsa y exceso de queso, pegando la masa a la mesa o a la pala. Pon un cucharón pequeño (70 ml) dentro del bol de tomate con la regla clara: 'un cucharón por pizza y sin tocar el borde', y estira tú los discos si ves que alguien nunca lo ha hecho."
+      }
+    },
+    {
+      "id": "ritmo-de-horneado-y-estaciones",
+      "heading": "Cómo organizar el flujo: estación de estirado vs estación de horno",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un horno rápido de gas exterior, el cuello de botella aparece si estiras y horneas sobre el mismo palmo de mesa. Separa físicamente dos zonas:",
+        "<strong>1. Zona de montaje (mesa limpia):</strong> sémola fina, 1 o 2 tablas o encimera despejada, la barra de ingredientes y dos palas listas (o papel de horno recortado si horneas en casa).",
+        "<strong>2. Zona de horno y corte:</strong> el horno a temperatura estable, una rejilla metálica para apoyar la pizza recién salida 30 segundos y una tabla grande con cortapizzas. Si tienes horno doméstico convencional (250 °C), en lugar de hacer pizzas individuales de una en una, puedes sacar tandas de dos en dos o usar <a href=\"/mejores-bolsas-termicas-transporte-pizza/\">bolsas térmicas</a> si combinas con alguna caja de apoyo."
+      ],
+      "bullets": [
+        "<strong>Limpia la pala cada dos pizzas:</strong> si cae queso o harina quemada, pasa un paño seco antes de estirar la siguiente.",
+        "<strong>Ten un cubo de basura y papel de cocina a la vista:</strong> ahorrarás decenas de paseos a la cocina."
+      ]
+    },
+    {
+      "id": "equipamiento-y-guia-completa",
+      "heading": "Qué equipamiento marca la diferencia cuando cocinas para muchos",
+      "level": 2,
+      "paragraphs": [
+        "Si repites este formato varias veces al año en jardín o terraza, invertir en una buena superficie de apoyo ahorra mucho estrés. Puedes comparar opciones en nuestra guía de <a href=\"/mejores-mesas-exteriores-hornos-pizza/\">mejores mesas exteriores para hornos de pizza</a> y encontrar más guías de planificación, cantidades y servicio en el hub de <a href=\"/eventos-y-servicio-pizza/\">eventos y servicio de pizza</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo antes saco las bolas de masa de la nevera para una fiesta?",
+      "answer": "Sácalas entre 2 y 3 horas antes si la cocina está a 21–23 °C. Si hace mucho calor (más de 27 °C), con 90 minutos bastará para que no sobrefermenten."
+    },
+    {
+      "question": "¿Qué hago si solo tengo horno eléctrico de cocina normal para 12 personas?",
+      "answer": "Hornea pizzas algo más grandes (rectangulares en bandeja de horno o redondas de 34 cm) para sacar 2 a la vez cada 10–12 minutos y córtalas en cuadraditos o 10 porciones para compartir mientras sale la siguiente."
+    },
+    {
+      "question": "¿Cuántos toppings distintos conviene poner en la barra?",
+      "answer": "Entre 6 y 8 ingredientes bien elegidos son suficientes: tomate, mozzarella, jamón o prosciutto, pepperoni, champiñones salteados, cebolla morada, aceitunas negras y albahaca fresca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-exteriores-hornos-pizza",
+    "mejores-bolsas-termicas-transporte-pizza",
+    "keter-unity-xl-mesa-exterior-horno-pizza",
+    "ooni-pizza-topping-station-analisis"
+  ]
+}

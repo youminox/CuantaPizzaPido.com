@@ -1,0 +1,257 @@
+{
+  "id": 183,
+  "slug": "harinas-mulino-caputo-amazon-guia",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "utensilios-masa-y-corte",
+  "title": "Harinas Mulino Caputo en Amazon: Azul, Roja, Nuvola y Más",
+  "metaDescription": "Guía definitiva para elegir la harina Caputo exacta según las horas de fermentación y tu horno: Pizzeria, Cuoco, Nuvola, Manitoba y Fioreglut.",
+  "primaryKeyword": "harinas caputo tipos cual comprar",
+  "secondaryKeywords": [
+    "harinas caputo tipos cual comprar amazon",
+    "harinas caputo tipos cual comprar espana",
+    "caputo pizzeria 00 opiniones",
+    "caputo cuoco roja"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) para posicionar \"harinas caputo tipos cual comprar\" con análisis técnico real en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Caputo Pizzeria 00",
+    "Caputo Cuoco Roja",
+    "Caputo Nuvola",
+    "Caputo Fioreglut Sin Gluten"
+  ],
+  "specsBadge": {
+    "tempSpec": "Fuerza W 260 a W 380 según color del paquete",
+    "sizeSpec": "Formatos de 1 kg (doméstico) y sacos de 5 kg",
+    "fuelOrMaterialSpec": "Trigo blando tipo 00 italiano 100 % natural sin aditivos",
+    "keyAlert": "No compres fuerza W 320+ si solo vas a fermentar 4 horas: quedará chiclosa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1398,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para elegir la <strong>harina Mulino Caputo</strong> correcta, fíjate en el tiempo de fermentación: compra la <strong>Caputo Pizzeria Azul</strong> (W 260–270) para fermentaciones de 8–24 h y napolitana clásica; la <strong>Caputo Cuoco Roja</strong> (W 300–320) para fermentaciones largas de 24–72 h, biga o alta hidratación; la <strong>Caputo Nuvola</strong> para bordes muy aireados contemporáneos; y <strong>Caputo Fioreglut</strong> si necesitas masa sin gluten.",
+  "comparisonTable": {
+    "caption": "Guía rápida de harinas Mulino Caputo: fuerza (W), hidratación y fermentación",
+    "headers": [
+      "Harina Caputo",
+      "Fuerza (W)",
+      "Proteína",
+      "Hidratación ideal",
+      "Fermentación",
+      "Uso principal"
+    ],
+    "rows": [
+      [
+        "Caputo Pizzeria (Azul)",
+        "W 260–270",
+        "12,5 %",
+        "58–65 %",
+        "8–24 horas",
+        "Napolitana tradicional y horno alta temp."
+      ],
+      [
+        "Caputo Cuoco / Saccorosso (Roja)",
+        "W 300–320",
+        "13,0 %",
+        "65–75 %",
+        "24–72 horas",
+        "Fermentación larga en frío, biga y casa"
+      ],
+      [
+        "Caputo Nuvola (Morada/Blanca)",
+        "W 260–280",
+        "12,5 %",
+        "65–72 %",
+        "12–24 horas",
+        "Borde alto alveolado (pizza contemporánea)"
+      ],
+      [
+        "Caputo Fioreglut (Sin Gluten)",
+        "Sin gluten",
+        "N/A",
+        "75–85 %",
+        "2–6 horas",
+        "Pizza apta para celíacos con buena miga"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Caputo Pizzeria 00",
+      "badge": "La referencia napolitana (Azul)",
+      "bestFor": "Masas tradicionales de 8 a 24 horas con estirado suave a mano y hornos de 400–480 °C",
+      "tempSpec": "W 260–270 · P/L 0,50–0,60",
+      "sizeSpec": "Paquetes de 1 kg (pack 2–4 uds) o 5 kg",
+      "fuelOrMaterialSpec": "Harina de trigo blando tipo 00",
+      "priceRange": "3,00–4,50 €/kg",
+      "keySpecs": [
+        "Extensibilidad equilibrada: no se encoge al estirar",
+        "Certificada para pizza napolitana tradicional",
+        "Ideal entre 60 % y 63 % de hidratación",
+        "Molienda ultrafina libre de enzimas añadidas"
+      ],
+      "pros": [
+        "Muy fácil de estirar sin romper ni necesitar rodillo.",
+        "Sabor limpio a trigo y corteza ligera."
+      ],
+      "cons": [
+        "Por encima de 48 horas en nevera pierde algo de tenacidad frente a la Roja."
+      ],
+      "analysis": "La <strong>Caputo Pizzeria Azul</strong> es la harina más equilibrada para el pizzero doméstico que hace masa un viernes por la tarde para hornear el sábado por la noche (16–24 horas). A diferencia de harinas de fuerza extrema, su gluten es elástico pero dócil, permitiendo abrir discos de 30 cm con las manos en segundos.",
+      "queryES": "Caputo Pizzeria harina 00 azul 1 kg",
+      "queryUS": "Caputo 00 Pizzeria Flour Blue Bag"
+    },
+    {
+      "name": "Caputo Cuoco Roja",
+      "badge": "La todoterreno de fermentación larga",
+      "bestFor": "Fermentaciones de 24–72 horas en frío, bigas italianas y masas de alta hidratación (68–75 %)",
+      "tempSpec": "W 300–320 · Proteína 13 %",
+      "sizeSpec": "Paquetes de 1 kg o saco de 5 kg",
+      "fuelOrMaterialSpec": "Harina de trigo blando tipo 00 de alta fuerza",
+      "priceRange": "3,50–5,20 €/kg",
+      "keySpecs": [
+        "Absorbe mucha más agua sin volverse pegajosa",
+        "Aguanta hasta 3 días de maduración en frigorífico",
+        "También excelente para pan, roscones o focaccia",
+        "Mantiene el borde firme en hornos domésticos de 250 °C"
+      ],
+      "pros": [
+        "Versátil: sirve tanto para pizza larga como para masas en molde o pan.",
+        "Imprescindible si preparas biga al 45 % o masas muy hidratadas."
+      ],
+      "cons": [
+        "Si la usas con solo 4 horas de reposo, la masa opondrá resistencia al estirado."
+      ],
+      "analysis": "La <strong>Caputo Cuoco Roja</strong> (equivalente doméstico del saco profesional Saccorosso) es probablemente la primera harina Caputo que deberías probar si horneas en horno convencional de casa con fermentaciones de 24 a 48 horas en nevera. Soporta hidrataciones del 68–70 % que evitan que la masa quede seca tras 8 minutos a 250 °C.",
+      "queryES": "Caputo Cuoco harina 00 roja 1 kg",
+      "queryUS": "Caputo 00 Chef Flour Red Bag"
+    },
+    {
+      "name": "Caputo Nuvola",
+      "badge": "Efecto nube en el borde",
+      "bestFor": "Quienes buscan el borde alto, crujiente y muy aireado de la pizza napolitana contemporánea",
+      "tempSpec": "W 260–280 · Selección de trigos tipo 0",
+      "sizeSpec": "Paquetes de 1 kg (pack múltiple en Amazon)",
+      "fuelOrMaterialSpec": "Harina tipo 0 rica en almidones solubles",
+      "priceRange": "3,80–5,50 €/kg",
+      "keySpecs": [
+        "Molienda tipo 0 seleccionada para máxima fermentación",
+        "Genera alvéolos grandes y ligeros en el cornicione",
+        "Ideal para hidrataciones de 65–70 %",
+        "Funciona muy bien con poolish o método directo de 18–24 h"
+      ],
+      "pros": [
+        "Consigue bordes espectaculares casi sin esfuerzo técnico.",
+        "Miga muy aireada y nada gomosa."
+      ],
+      "cons": [
+        "Suele costar algo más por kilo que la Azul o la Roja."
+      ],
+      "analysis": "La <strong>Caputo Nuvola</strong> se diseñó específicamente para responder a la tendencia actual de pizzas de borde pronunciado y etéreo (tipo 'canotto'). Al emplear grano tipo 0 con fermentación natural optimizada, produce una explosión de volumen en el horno superior a la Pizzeria tradicional.",
+      "queryES": "Caputo Nuvola harina pizza 1 kg",
+      "queryUS": "Caputo Nuvola Pizza Flour"
+    },
+    {
+      "name": "Caputo Fioreglut Sin Gluten",
+      "badge": "La mejor masa sin gluten del mercado",
+      "bestFor": "Celíacos e intolerantes al gluten que quieren una pizza elástica con borde dorado real",
+      "tempSpec": "Sin gluten (almidón de trigo deglutinado)",
+      "sizeSpec": "Paquetes de 1 kg",
+      "fuelOrMaterialSpec": "Mezcla sin gluten apta para celíacos",
+      "priceRange": "6,50–8,50 €/kg",
+      "keySpecs": [
+        "Permite estirar la masa con las manos sin que se rompa como galleta",
+        "Sabor neutro muy parecido al trigo tradicional",
+        "Admite 75–80 % de hidratación en bol",
+        "Válida también para pan y focaccia sin gluten"
+      ],
+      "pros": [
+        "Resultados a años luz de las harinas sin gluten genéricas de supermercado.",
+        "Permite hacer masa fermentada con levadura fresca."
+      ],
+      "cons": [
+        "Precio por kilo elevado frente a las harinas con trigo.",
+        "Aunque es apta para celíacos (certificada <20 ppm), lleva almidón de trigo sin gluten (no apta para alérgicos al trigo)."
+      ],
+      "analysis": "Quien convive con la celiaquía sabe lo frustrante que es lograr una masa de pizza que no sepa a cartón ni se desmigue. <strong>Caputo Fioreglut</strong> ha ganado fama mundial porque permite trabajar con alta hidratación (800 ml de agua por kilo) y obtener un borde esponjoso y crujiente sorprendente.",
+      "queryES": "Caputo Fioreglut harina sin gluten 1 kg",
+      "queryUS": "Caputo Fioreglut Gluten Free Flour"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-la-fuerza-w",
+      "heading": "Qué significa la fuerza (W) y por qué no siempre gana la más fuerte",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al comprar harina italiana en Amazon es pensar que a mayor número de <strong>W (fuerza panadera)</strong>, mejor saldrá la pizza. La W mide la resistencia del gluten y su capacidad para retener gas y agua durante horas.",
+        "Si compras una <strong>Caputo Manitoba Oro (W 360–380)</strong> para hacer una masa rápida el mismo día (4–6 horas), el gluten no habrá tenido tiempo de relajarse: al estirar el disco volverá hacia el centro como una goma elástica y en boca quedará correosa. La Manitoba solo se usa para fermentaciones extremas de 48–72 horas o para reforzar harinas débiles al 10–20 %. Para el 90 % de cenas caseras, quédate entre <strong>W 260 (Azul) y W 310 (Roja)</strong>."
+      ]
+    },
+    {
+      "id": "cual-comprar-segun-tu-horno",
+      "heading": "Qué Caputo elegir según hornees en horno de casa (250 °C) o de pizza (450 °C)",
+      "level": 2,
+      "paragraphs": [
+        "<strong>• Horno eléctrico doméstico (250 °C):</strong> la cocción dura entre 7 y 9 minutos, por lo que la masa pierde más agua. Elige <strong>Caputo Cuoco Roja</strong> al 66–70 % de hidratación (con un 1,5 % de aceite de oliva) para que la miga siga tierna por dentro y crujiente por fuera.",
+        "<strong>• Horno de pizza (Ooni, Gozney, G3 Ferrari, Unold a 400–480 °C):</strong> la pizza se cuece en 60–120 segundos. La <strong>Caputo Pizzeria Azul</strong> al 60–63 % es perfecta para estilo napolitano clásico, mientras que la <strong>Caputo Nuvola</strong> brilla si buscas bordes muy altos."
+      ],
+      "callout": {
+        "label": "No olvides la sémola rimacinata para estirar",
+        "text": "Caputo también vende Sémola Rimacinata di Grano Duro (paquete amarillo). Úsala únicamente sobre la mesa para estirar los bollos sin que se peguen: no se quema tan rápido en el horno como la harina blanca 00 y aporta un crujiente extra en la base."
+      }
+    },
+    {
+      "id": "conservacion-fermentacion-y-calculo",
+      "heading": "Cuánto rinde un paquete de 1 kg y dónde guardar los bollos",
+      "level": 2,
+      "paragraphs": [
+        "Con <strong>1 kg de harina Caputo</strong> al 62 % de hidratación obtienes unos 1.645 g de masa total, lo que equivale exactamente a <strong>6 bollos grandes de 270 g</strong> o <strong>7 bollos medianos de 235 g</strong>. Para ajustar los gramos exactos al número de invitados, consulta nuestra <a href=\"/calculadora/\">calculadora de pizzas</a> y nuestra guía sobre <a href=\"/cuanto-queso-mozzarella-y-salsa-lleva-una-pizza/\">cuánto queso y salsa lleva cada pizza</a>.",
+        "Durante las 16–24 horas de fermentación, evita dejar los bollos en platos tapados con film que se pega: organiza las tandas en <a href=\"/mejores-cajas-fermentacion-masa-pizza/\">cajas de fermentación para masa de pizza</a>."
+      ]
+    },
+    {
+      "id": "corte-sin-aplastar-el-borde",
+      "heading": "El remate final: cortar una masa bien fermentada sin aplastarla",
+      "level": 2,
+      "paragraphs": [
+        "Cuando inviertes en buena harina italiana y 24 horas de maduración para lograr un borde ligero lleno de aire, el peor final posible es aplastarlo con un cuchillo desafilado. Acompaña tu equipo con alguno de los <a href=\"/mejores-cortadores-de-pizza-profesionales/\">mejores cortadores de pizza profesionales</a> de nuestro catálogo en <a href=\"/utensilios-masa-y-corte/\">utensilios de masa y corte</a>, y revisa consejos prácticos en <a href=\"/como-cortar-pizza-porciones-iguales-6-8-10-12-cuadrados/\">cómo cortar la pizza en porciones iguales</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido: qué paquete Caputo añadir al carrito",
+    "paragraphs": [
+      "Si tienes horno de pizza (gas o eléctrico de 400–450 °C) y fermentas de un día para otro (12–24 h), compra la <strong>Caputo Pizzeria Azul</strong>. Si horneas en horno convencional de casa a 250 °C, haces biga o fermentas 48 horas en nevera, la <strong>Caputo Cuoco Roja</strong> es la más versátil y segura.",
+      "Si quieres experimentar bordes altos contemporáneos ve a por la <strong>Caputo Nuvola</strong>, y si hay algún invitado celíaco en casa ten siempre un paquete de <strong>Caputo Fioreglut</strong> en la despensa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre Caputo Cuoco y Caputo Saccorosso?",
+      "answer": "Son exactamente la misma harina (W 300–320): 'Cuoco' es el nombre comercial del paquete de 1 kg pensado para el consumidor doméstico y 'Saccorosso' es el saco rojo de 5 kg o 25 kg para pizzería."
+    },
+    {
+      "question": "¿Por qué en Amazon suele ser más barato comprar packs de 2 o 3 kg?",
+      "answer": "Al ser un producto pesado de bajo coste unitario, los gastos de envío encarecen mucho un paquete suelto de 1 kg. Los packs de 3 o 5 kg suelen reducir el precio por kilo a la mitad y aguantan más de un año bien cerrados en lugar fresco y seco."
+    },
+    {
+      "question": "¿Puedo mezclar harina Caputo con harina normal de supermercado?",
+      "answer": "Sí. Por ejemplo, puedes mezclar mitad Caputo Roja (W 310) y mitad harina común de fuerza media (W 200) para obtener una fuerza intermedia ideal para fermentaciones de 12–16 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cortadores-de-pizza-profesionales",
+    "mejores-cajas-fermentacion-masa-pizza",
+    "como-cortar-pizza-porciones-iguales-6-8-10-12-cuadrados",
+    "cuanto-queso-mozzarella-y-salsa-lleva-una-pizza"
+  ]
+}

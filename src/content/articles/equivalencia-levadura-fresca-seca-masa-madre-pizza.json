@@ -1,0 +1,196 @@
+{
+  "id": 125,
+  "slug": "equivalencia-levadura-fresca-seca-masa-madre-pizza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utensilios-masa-y-corte",
+  "title": "Equivalencia Exacta: Levadura Fresca, Seca y Masa Madre",
+  "metaDescription": "Regla 3:1 verificada, cómo disolver cada levadura sin matarla con la sal y ajustes de hidratación al sustituir por masa madre.",
+  "primaryKeyword": "equivalencia levadura fresca y levadura seca pizza",
+  "secondaryKeywords": [
+    "equivalencia levadura fresca y levadura seca pizza guia",
+    "equivalencia levadura fresca y levadura seca pizza tabla",
+    "consejos utensilios masa y corte"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"equivalencia levadura fresca y levadura seca pizza\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Ooni Dual Platform Scales",
+    "KitchenTour 0.1g"
+  ],
+  "specsBadge": {
+    "tempSpec": "Agua tibia máx. 35–38 °C (nunca >45 °C)",
+    "sizeSpec": "Regla 3:1 (3 g fresca = 1 g seca instantánea)",
+    "fuelOrMaterialSpec": "Báscula de precisión 0,1 g para fermentaciones de 24–48 h",
+    "keyAlert": "No mezcles la levadura en contacto directo con la sal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1226,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La equivalencia exacta para masa de pizza es <strong>3 a 1</strong>: cada <strong>3 gramos de levadura fresca</strong> prensada equivalen a <strong>1 gramo de levadura seca instantánea</strong> (o 1,2 g de seca activa). Si sustituyes levadura comercial por masa madre líquida al 100 % de hidratación, usa entre un 15 % y 20 % sobre el peso de harina y ajusta agua y harina.",
+  "products": [
+    {
+      "name": "Ooni Dual Platform Scales",
+      "badge": "Doble plataforma (kg + 0,1 g)",
+      "bestFor": "Pesar tanto el kilo de harina como los 0,8 gramos exactos de levadura seca en un solo aparato",
+      "tempSpec": "Plataforma grande hasta 10 kg · Precisión 0,1 g hasta 200 g",
+      "sizeSpec": "26 × 18 × 2,7 cm · Acero inoxidable",
+      "fuelOrMaterialSpec": "Báscula digital dual con pantallas independientes",
+      "priceRange": "49–59 €",
+      "keySpecs": [
+        "Dos platos independientes en el mismo cuerpo",
+        "Lectura simultánea de harina (resolución 1 g) y levadura/sal (resolución 0,1 g)",
+        "Superficie cepillada fácil de limpiar"
+      ],
+      "pros": [
+        "Elimina la necesidad de tener dos básculas distintas en la cocina.",
+        "Imprescindible para fermentaciones largas de 24–72 h donde 1 g cambia el resultado."
+      ],
+      "cons": [
+        "Precio superior al de una báscula de precisión sencilla."
+      ],
+      "analysis": "En masas de pizza de fermentación lenta, una báscula de cocina normal que salta de 1 en 1 gramo no detecta bien 0,5 o 1,2 g de levadura seca. La <strong>Ooni Dual Platform Scales</strong> resuelve el problema combinando una plataforma de 10 kg para harina y agua con una micro-plataforma de 0,1 g para levadura y sal.",
+      "queryES": "Ooni Dual Platform bascula digital pizza",
+      "queryUS": "Ooni Dual Platform Digital Scales"
+    },
+    {
+      "name": "KitchenTour 0.1g",
+      "badge": "Micro-báscula económica de 0,1 g",
+      "bestFor": "Quienes ya tienen báscula grande para la harina y solo necesitan medir gramos y décimas de levadura",
+      "tempSpec": "Precisión de 0,1 g hasta 500 g",
+      "sizeSpec": "12,7 × 10,6 × 1,8 cm",
+      "fuelOrMaterialSpec": "Acero inoxidable con pantalla retroiluminada",
+      "priceRange": "12–18 €",
+      "keySpecs": [
+        "Lectura rápida desde 0,1 g con función tara",
+        "Incluye dos bandejas transparentes para pesar polvos",
+        "Cabe en cualquier cajón de cubiertos"
+      ],
+      "pros": [
+        "Cuesta menos de 18 € y evita pasarse con la levadura seca.",
+        "Útil también para café de especialidad y especias."
+      ],
+      "cons": [
+        "Su límite de 500 g no sirve para pesar 1 kg de harina de golpe."
+      ],
+      "analysis": "Si ya tienes una báscula doméstica normal, añadir una mini-báscula de 0,1 g como la <strong>KitchenTour</strong> es la inversión más barata para clavar las fermentaciones de 24 y 48 horas en nevera sin que la masa sobrefermente.",
+      "queryES": "KitchenTour bascula precision 0.1g",
+      "queryUS": "KitchenTour Digital Pocket Scale 0.1g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-equivalencia-levaduras",
+      "heading": "Tabla de equivalencia rápida por cada 1 kg de harina de pizza",
+      "level": 2,
+      "paragraphs": [
+        "Una receta pensada para 24 horas en nevera no lleva la misma cantidad de levadura que una masa rápida de 4 horas a temperatura ambiente. Sin embargo, la proporción de conversión entre formatos comerciales se mantiene constante: <strong>1 parte de levadura seca instantánea = 3 partes de levadura fresca prensada</strong>.",
+        "En esta tabla tienes las dosis orientativas por cada <strong>1.000 g de harina</strong> (para unos 6 bollos de 260 g). Si quieres ajustar las cantidades exactas de harina, agua y sal según tus invitados, usa nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ],
+      "table": {
+        "caption": "Equivalencia de levadura fresca, seca y masa madre por 1 kg de harina",
+        "headers": [
+          "Tipo de fermentación",
+          "Levadura fresca (cubito)",
+          "Levadura seca instantánea",
+          "Levadura seca activa",
+          "Masa madre (100 % hidr.)"
+        ],
+        "rows": [
+          [
+            "Rápida (4–6 h a 22 °C)",
+            "9–12 g",
+            "3–4 g",
+            "3,5–5 g",
+            "200–250 g (6–8 h)"
+          ],
+          [
+            "Media (12–16 h a 20 °C)",
+            "2,5–3,5 g",
+            "0,8–1,2 g",
+            "1–1,5 g",
+            "150–180 g"
+          ],
+          [
+            "Larga en frío (24–48 h a 4 °C)",
+            "1,5–2,5 g",
+            "0,5–0,8 g",
+            "0,7–1 g",
+            "120–150 g (ferm. mixta)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-seca-instantanea-vs-activa",
+      "heading": "Levadura seca instantánea vs. seca activa vs. fresca: cómo activarlas",
+      "level": 2,
+      "paragraphs": [
+        "No todas las levaduras secas de sobre se usan igual. La <strong>levadura seca instantánea</strong> (la más habitual en supermercados, en polvo fino) se puede mezclar directamente con la harina o disolver en el agua sin esperar. En cambio, la <strong>levadura seca activa</strong> viene en gránulos algo más gruesos y necesita rehidratarse 10 minutos en agua tibia (35–38 °C) antes de añadir la harina.",
+        "La <strong>levadura fresca prensada</strong> (los cubitos refrigerados de 25 g) se disuelve directamente con los dedos en el agua de amasado a temperatura ambiente o ligeramente tibia. Ten en cuenta que caduca en 3–4 semanas en nevera, mientras que un sobre cerrado de levadura seca dura más de un año en la despensa."
+      ],
+      "bullets": [
+        "Temperatura letal: por encima de 45–50 °C las células de levadura mueren; usa agua fresca o tibia al tacto, nunca caliente.",
+        "No confundir con levadura química (impulsor tipo Royal): la levadura química es bicarbonato para bizcochos y NO fermenta masa de pizza."
+      ]
+    },
+    {
+      "id": "el-enemigo-de-la-levadura-la-sal",
+      "heading": "Por qué nunca debes juntar la sal y la levadura directamente",
+      "level": 2,
+      "paragraphs": [
+        "La sal común es higroscópica y, en contacto directo y concentrado con la levadura disuelta, deshidrata las células por ósmosis y frena gravemente la fermentación.",
+        "El orden seguro al amasar es sencillo: disuelve primero la levadura en el 90 % del agua, incorpora la mayor parte de la harina hasta formar una pasta húmeda y añade la <strong>sal disuelta en el 10 % de agua restante</strong> cuando ya exista barrera de harina entre medias. Así garantizas un crecimiento predecible en tus <a href=\"/mejores-cajas-fermentacion-masa-pizza/\">cajas de fermentación para masa de pizza</a>."
+      ],
+      "callout": {
+        "label": "Si solo tienes cucharas medidoras",
+        "text": "Como referencia de emergencia sin báscula de 0,1 g, una cucharadita rasa de café de levadura seca instantánea pesa aproximadamente 3 gramos (equivalente a 9 g de levadura fresca)."
+      }
+    },
+    {
+      "id": "como-sustituir-por-masa-madre",
+      "heading": "Cómo ajustar el agua y la harina al sustituir por masa madre",
+      "level": 2,
+      "paragraphs": [
+        "Pasar de levadura comercial a <strong>masa madre natural</strong> no es un cambio directo de gramo por gramo, porque la masa madre contiene harina y agua dentro de su propio peso. Si usas un fermento líquido habitual al 100 % de hidratación (partes iguales de agua y harina), 200 gramos de masa madre aportan 100 g de harina y 100 g de agua a la receta.",
+        "Por eso, al sustituir levadura por 200 g de masa madre en una receta de 1 kg de harina y 650 g de agua, debes restar esos 100 g de harina (pones 900 g) y 100 g de agua (pones 550 g) para mantener exactamente el 65 % de hidratación final. Además, recuerda que la masa madre fermenta más lento y aporta acidez láctica que hace la masa más extensible."
+      ]
+    },
+    {
+      "id": "consejos-almacenamiento-y-corte",
+      "heading": "Cómo conservar la levadura abierta y organizar tu flujo de masa",
+      "level": 2,
+      "paragraphs": [
+        "Si abres un sobre de levadura seca instantánea de 7 o 10 gramos y solo gastas 1 gramo, dóblalo bien, ciérralo con una pinza hermética y guárdalo en la nevera o incluso en el congelador: mantendrá su fuerza fermentativa durante meses. La levadura fresca sobrante, en cambio, conviene envolverla apretada en film y usarla en menos de 10 días (si congelas levadura fresca, pierde algo de vigor al descongelar).",
+        "Para completar tu estación de trabajo desde el pesaje hasta el servicio, revisa también nuestras guías de <a href=\"/mejores-cortadores-de-pizza-profesionales/\">mejores cortadores de pizza profesionales</a>, las pruebas de <a href=\"/oxo-good-grips-cortador-pizza-4-pulgadas/\">OXO Good Grips 4 pulgadas</a> y <a href=\"/dreamfarm-scizza-tijeras-pizza-analisis/\">tijeras Dreamfarm Scizza</a>, o todo el hub de <a href=\"/utensilios-masa-y-corte/\">utensilios de masa y corte</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo mezclar levadura fresca y levadura seca en la misma masa?",
+      "answer": "Sí, no hay ningún problema técnico si te quedaste corto con una de las dos. Solo calcula la equivalencia 3:1 para completar la dosis total que pide tu receta."
+    },
+    {
+      "question": "¿Qué pasa si echo el doble de levadura para que la masa suba más rápido?",
+      "answer": "La masa subirá antes, pero perderá complejidad aromática, se agotarán antes los azúcares de la harina (dejando una corteza pálida en el horno) y puede saber ligeramente a alcohol o cerveza si se pasa de fermentación."
+    },
+    {
+      "question": "¿Cuánto dura un sobre de levadura seca abierto?",
+      "answer": "Bien cerrado en un bote hermético dentro del frigorífico conserva prácticamente el 100 % de su actividad durante 3 a 4 meses, y hasta 1 año en el congelador."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cortadores-de-pizza-profesionales",
+    "mejores-cajas-fermentacion-masa-pizza",
+    "oxo-good-grips-cortador-pizza-4-pulgadas",
+    "dreamfarm-scizza-tijeras-pizza-analisis"
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "id": 150,
+  "slug": "acero-inoxidable-vs-acero-carbono-vs-aluminio-pizza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "piedras-y-aceros-pizza",
+  "title": "Acero Inoxidable vs Acero al Carbono vs Aluminio en Pizza",
+  "metaDescription": "Conductividad térmica en W/m·K explicada fácil para elegir con criterio entre bandejas, baking steels y planchas de horno.",
+  "primaryKeyword": "acero inoxidable vs acero carbono vs aluminio pizza",
+  "secondaryKeywords": [
+    "acero inoxidable vs acero carbono vs aluminio pizza guia",
+    "acero inoxidable vs acero carbono vs aluminio pizza tabla",
+    "consejos piedras y aceros pizza"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"acero inoxidable vs acero carbono vs aluminio pizza\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Baking Steel Original",
+    "De Buyer Acero Azul"
+  ],
+  "specsBadge": {
+    "tempSpec": "Aluminio ~205 W/m·K · Acero carbono ~50 W/m·K · Inox ~15 W/m·K",
+    "sizeSpec": "Planchas de 6–10 mm vs bandejas de 1–2 mm",
+    "fuelOrMaterialSpec": "Conductividad térmica vs capacidad calorífica",
+    "keyAlert": "El acero al carbono de 6 mm es el rey del horno doméstico (250 °C); el inoxidable conduce 3 veces menos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1262,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hornear pizza en horno doméstico (250–275 °C), el <strong>acero al carbono</strong> (baking steel de 6 mm) es el ganador absoluto porque combina alta conductividad térmica (~50 W/m·K) con enorme masa calorífica. El <strong>aluminio</strong> (~205 W/m·K) calienta muy rápido pero pierde temperatura al instante en bandejas finas, y el <strong>acero inoxidable</strong> (~15 W/m·K) transfiere el calor tres veces más lento.",
+  "products": [
+    {
+      "name": "Baking Steel Original",
+      "badge": "Referencia en acero al carbono 6 mm",
+      "bestFor": "Horno doméstico convencional a 250–275 °C para lograr suelo crujiente y burbujas en 5–6 minutos",
+      "tempSpec": "Conductividad ~50 W/m·K · 6 mm grosor",
+      "sizeSpec": "40 × 35 cm aprox. (10 kg)",
+      "fuelOrMaterialSpec": "Acero al carbono A36 precurado",
+      "priceRange": "89–125 €",
+      "keySpecs": [
+        "Transfiere calor hasta 18 veces más rápido que la piedra cerámica",
+        "Masa térmica capaz de hornear varias pizzas seguidas",
+        "Indestructible de por vida si se mantiene seco y aceitado"
+      ],
+      "pros": [
+        "Transforma un horno eléctrico de cocina normal en una máquina de estilo New York o napolitana rápida.",
+        "No se parte nunca por choque térmico."
+      ],
+      "cons": [
+        "Pesa alrededor de 10 kg y requiere 45 min de precalentamiento."
+      ],
+      "analysis": "El <strong>Baking Steel Original</strong> demuestra en la práctica por qué el acero al carbono domina los hornos domésticos de 250 °C: entrega tanta energía en los primeros 60 segundos de contacto que la masa sube de golpe antes de resecarse.",
+      "queryES": "plancha acero pizza baking steel 6 mm",
+      "queryUS": "Baking Steel Original 14 x 16"
+    },
+    {
+      "name": "De Buyer Acero Azul",
+      "badge": "Bandeja ligera de acero al carbono",
+      "bestFor": "Pizzas en bandeja, tonda romana o focaccias crujientes sin levantar 10 kg de peso",
+      "tempSpec": "Acero azul tratado térmicamente",
+      "sizeSpec": "30–32 cm de diámetro",
+      "fuelOrMaterialSpec": "Chapa de acero al carbono azulado (sin recubrimiento sintético)",
+      "priceRange": "22–34 €",
+      "keySpecs": [
+        "Se cura con aceite para crear pátina antiadherente natural",
+        "Resiste temperaturas muy altas sin liberar recubrimientos",
+        "Calentamiento ágil para uso diario"
+      ],
+      "pros": [
+        "Mucho más rápida de calentar que una plancha maciza.",
+        "Dura décadas con un mínimo curado de aceite."
+      ],
+      "cons": [
+        "No se debe lavar con lavavajillas ni dejar en remojo para evitar óxido."
+      ],
+      "analysis": "La bandeja <strong>De Buyer Acero Azul</strong> lleva la excelente conductividad del acero al carbono a un formato ligero de molde. Ideal si horneas pizzas en bandeja o tonda romana con base bien tostada.",
+      "queryES": "De Buyer bandeja pizza acero azul",
+      "queryUS": "De Buyer Blue Steel Pizza Pan"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-conductividad-termica-metales",
+      "heading": "Conductividad térmica (W/m·K) y capacidad calorífica explicadas sin física pesada",
+      "level": 2,
+      "paragraphs": [
+        "Cuando apoyas una masa fría sobre una superficie caliente, ocurren dos cosas: la velocidad a la que el material cede su calor hacia la masa (<strong>conductividad térmica</strong>, medida en W/m·K) y la cantidad total de energía que tiene almacenada para no enfriarse al instante (<strong>capacidad calorífica volumétrica</strong>).",
+        "Por eso una bandeja de aluminio finita y una plancha gruesa de acero se comportan de manera opuesta en el horno, aunque ambas sean metálicas."
+      ],
+      "table": {
+        "caption": "Comparativa térmica real de materiales para hornear pizza en casa",
+        "headers": [
+          "Material",
+          "Conductividad (W/m·K)",
+          "Retención de calor",
+          "Mantenimiento / Óxido",
+          "Mejor uso en pizza"
+        ],
+        "rows": [
+          [
+            "Acero al carbono (plancha 6 mm)",
+            "~45–54 W/m·K",
+            "Muy alta (gran densidad)",
+            "Requiere curado ligero con aceite; puede oxidarse con agua",
+            "Horno doméstico 250 °C (NY, napolitana rápida)"
+          ],
+          [
+            "Aluminio (bandeja / pala)",
+            "~205 W/m·K",
+            "Baja en chapas finas",
+            "No se oxida (anodizado); no usar a >300 °C si lleva teflón",
+            "Bandejas rápidas, mallas (screens) y palas de lanzamiento"
+          ],
+          [
+            "Acero inoxidable (304)",
+            "~15 W/m·K",
+            "Media-alta",
+            "Cero mantenimiento, apto lavavajillas",
+            "Mesas de trabajo, cortadores y espátulas (pobre para hornear)"
+          ],
+          [
+            "Piedra de cordierita (referencia)",
+            "~1,5–2,5 W/m·K",
+            "Media",
+            "Limpieza en seco; frágil ante golpes o agua",
+            "Hornos de 400–480 °C (gas/leña/eléctrico alta temp.)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-el-acero-inoxidable-no-sirve-como-base",
+      "heading": "Por qué el acero inoxidable brilla en la encimera pero falla horneando",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente pregunta si puede encargar a un herrero una plancha de <strong>acero inoxidable 304</strong> para no tener que curarla con aceite. Aunque el inoxidable es higiénico y eterno para mesas, palas de giro o rasquetas, su conductividad térmica es de apenas 15 W/m·K: transfiere el calor tres veces más despacio que el acero al carbono.",
+        "En un horno doméstico de 250 °C esa lentitud se traduce en pizzas que tardan 9–10 minutos en dorar la base, tiempo suficiente para que la mozzarella hierva y la miga pierda humedad."
+      ]
+    },
+    {
+      "id": "acero-al-carbono-el-rey-del-horno-domestico",
+      "heading": "Acero al carbono: cuándo elegir plancha de 6 mm vs bandeja fina",
+      "level": 2,
+      "paragraphs": [
+        "El acero al carbono combina una conductividad de ~50 W/m·K con una densidad de 7,85 g/cm³. Una plancha de 6 u 8 mm acumula tanta energía térmica que, al lanzar una pizza de 250 g a 250 °C, la base recibe un choque térmico inmediato y sale con manchas tostadas en 5–6 minutos usando el grill superior.",
+        "Si quieres profundizar en grosores y marcas comerciales, visita nuestra guía de <a href=\"/mejores-aceros-para-pizza-baking-steel/\">mejores aceros para pizza (baking steel)</a>, o compáralo con las <a href=\"/mejores-piedras-refractarias-pizza-cordierita/\">mejores piedras refractarias de cordierita</a> si tienes un horno que supere los 380 °C (donde el acero quemaría la base antes de cocer arriba). También puedes ver análisis concretos como la <a href=\"/unicook-piedra-cordierita-38x30-analisis/\">Unicook piedra cordierita 38x30</a> o el kit <a href=\"/hans-grill-piedra-pizza-pala-analisis/\">Hans Grill piedra + pala</a>."
+      ],
+      "callout": {
+        "label": "Regla térmica según tu horno",
+        "text": "En horno de cocina (máx. 250–275 °C) gana el acero al carbono de 6 mm. En horno de pizza de 400–480 °C gana la piedra de cordierita o biscotto, porque el acero a 450 °C carbonizaría la base en 20 segundos."
+      }
+    },
+    {
+      "id": "el-papel-del-aluminio-en-bandejas-y-mallas",
+      "heading": "El aluminio en pizza: cuándo aprovechar sus 205 W/m·K",
+      "level": 2,
+      "paragraphs": [
+        "El aluminio conduce el calor cuatro veces más rápido que el acero al carbono y más de trece veces más que el inoxidable, pero pesa menos de un tercio. Eso significa que se calienta al instante, pero también pierde temperatura en cuanto apoya una masa fría encima si la chapa es delgada.",
+        "Por eso el aluminio funciona de maravilla en <strong>mallas perforadas (pizza screens)</strong> para estilo New York crujiente, en moldes Detroit anodizados oscuros (que absorben mejor la radiación infrarroja del horno) y en palas perforadas de lanzamiento, donde su ligereza y baja retención térmica evitan que la masa cruda empiece a sudar antes de entrar al horno."
+      ],
+      "bullets": [
+        "Aluminio anodizado oscuro: excelente en moldes Detroit y bandejas ligeras.",
+        "Aluminio natural en mallas: perfecto para secar bases en hornos convección.",
+        "Nunca uses aluminio fino sin recubrimiento con salsas muy ácidas en reposo largo."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-curado-del-acero-al-carbono",
+      "heading": "Cómo curar y proteger el acero al carbono sin que se oxide",
+      "level": 2,
+      "paragraphs": [
+        "El único cuidado que exige el acero al carbono frente al inoxidable o al aluminio es evitar la humedad estancada. Al recibir una plancha o bandeja de acero azul, lávala con agua caliente, sécala por completo al fuego o en el horno y aplica una película casi invisible de aceite vegetal refinado (girasol o colza), horneando 45 minutos a 230 °C.",
+        "Esa capa polimerizada crea un acabado oscuro antiadherente natural que protege del óxido. Si quieres seguir explorando qué base encaja mejor con tu equipo, consulta nuestro hub de <a href=\"/piedras-y-aceros-pizza/\">piedras y aceros para pizza</a> y calcula tus porciones antes de hornear en la <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar una plancha de acero al carbono dentro de un horno Ooni o Cozze a 450 °C?",
+      "answer": "No es recomendable. A 450 °C la altísima conductividad térmica del acero transferirá demasiado calor en segundos y quemará la base de la pizza mientras los ingredientes de arriba siguen crudos. En hornos de 400–480 °C debes usar cordierita o barro biscotto."
+    },
+    {
+      "question": "¿Una plancha de aluminio gruesa (6–10 mm) funciona mejor que el acero al carbono?",
+      "answer": "El aluminio grueso conduce el calor aún más rápido que el acero y pesa menos, por lo que también ofrece resultados muy buenos en horno doméstico (250 °C). Sin embargo, el aluminio puro es más blando, se raya con facilidad con la pala y cuesta más encontrarlo en formato plancha alimentaria que el acero al carbono."
+    },
+    {
+      "question": "¿Qué hago si mi baking steel de acero al carbono desarrolla algo de óxido superficial?",
+      "answer": "No pasa nada: frótalo con un estropajo metálico o lana de acero fina con un poco de vinagre hasta dejar el metal limpio, aclara, sécalo inmediatamente en el horno caliente y vuelve a aplicar una gota muy fina de aceite para curarlo 30 minutos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-piedras-refractarias-pizza-cordierita",
+    "mejores-aceros-para-pizza-baking-steel",
+    "unicook-piedra-cordierita-38x30-analisis",
+    "hans-grill-piedra-pizza-pala-analisis"
+  ]
+}

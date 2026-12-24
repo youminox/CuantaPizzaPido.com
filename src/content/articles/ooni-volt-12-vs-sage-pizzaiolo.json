@@ -1,0 +1,209 @@
+{
+  "id": 204,
+  "slug": "ooni-volt-12-vs-sage-pizzaiolo",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "hornos-pizza-electricos",
+  "title": "Ooni Volt 12 vs Sage Smart Oven Pizzaiolo: Duelo 450 °C",
+  "metaDescription": "Enfrentamos los dos hornos eléctricos domésticos de gama alta más deseados: potencia bruta y uso mixto del Volt 12 frente a la precisión Element iQ de Sage.",
+  "primaryKeyword": "ooni volt 12 vs sage pizzaiolo",
+  "secondaryKeywords": [
+    "ooni volt 12 vs sage pizzaiolo amazon",
+    "ooni volt 12 vs sage pizzaiolo espana",
+    "ooni volt 12 opiniones",
+    "sage smart oven pizzaiolo"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) para posicionar \"ooni volt 12 vs sage pizzaiolo\" con análisis técnico real en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Ooni Volt 12",
+    "Sage Smart Oven Pizzaiolo"
+  ],
+  "specsBadge": {
+    "tempSpec": "Ooni Volt 12: 450 °C | Sage Pizzaiolo: 400 °C",
+    "sizeSpec": "Ambos para pizzas de hasta 30–33 cm (12\")",
+    "fuelOrMaterialSpec": "Eléctricos de interior (1600 W vs 2100 W)",
+    "keyAlert": "El Ooni Volt 12 puede usarse también en exterior; el Sage es exclusivo de cocina"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "8 min de lectura",
+  "wordCount": 1465,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El <strong>Ooni Volt 12</strong> gana si buscas <strong>máxima temperatura (450 °C), cámara más amplia (33 cm) y versatilidad interior/exterior</strong> con una interfaz directa por diales. El <strong>Sage Smart Oven Pizzaiolo</strong> gana si cocinas exclusivamente dentro de casa, prefieres <strong>automatización total por estilos</strong> (Element iQ, sistema de extracción de piedra al abrir la puerta) y buscas una estética compacta de electrodoméstico premium.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Ooni Volt 12 vs Sage Smart Oven Pizzaiolo",
+    "headers": [
+      "Característica",
+      "Ooni Volt 12",
+      "Sage Smart Oven Pizzaiolo"
+    ],
+    "rows": [
+      [
+        "Temperatura máxima",
+        "450 °C",
+        "400 °C"
+      ],
+      [
+        "Potencia eléctrica",
+        "1600 W",
+        "2100 W"
+      ],
+      [
+        "Piedra / Tamaño máx.",
+        "Cordierita 33,7 x 33,7 cm (pizzas 32–33 cm)",
+        "Cordierita 30 cm (pizzas 30 cm)"
+      ],
+      [
+        "Precalentamiento",
+        "20 minutos hasta 450 °C",
+        "15–18 minutos hasta 400 °C"
+      ],
+      [
+        "Uso en exterior",
+        "Sí (certificación IPX4)",
+        "No (solo interior)"
+      ],
+      [
+        "Control de calor",
+        "Manual: Temp, Tiempo y Balance arriba/abajo",
+        "7 programas automáticos + Modo Manual Element iQ"
+      ],
+      [
+        "Precio orientativo",
+        "799–899 €",
+        "729–829 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ooni Volt 12",
+      "badge": "Ganador en temperatura y versatilidad",
+      "bestFor": "Pizzaiolos exigentes que quieren 450 °C reales, pizzas de hasta 33 cm y poder sacar el horno a la terraza",
+      "tempSpec": "450 °C en 20 min",
+      "sizeSpec": "33,7 x 33,7 cm",
+      "fuelOrMaterialSpec": "Eléctrico 1600 W · Acero con recubrimiento resistente a intemperie",
+      "priceRange": "799–899 €",
+      "keySpecs": [
+        "Alcanza 450 °C para auténtica pizza napolitana en 90 segundos",
+        "Dial de balance térmico entre resistencia superior e inferior",
+        "Certificación IPX4 apta para jardín o balcón",
+        "Filtro de humo integrado y puerta de triple cristal"
+      ],
+      "pros": [
+        "Esos 50 °C extra frente al Sage se notan en el leoparding y el volumen del cornicione.",
+        "Cámara más espaciosa que permite pizzas algo más grandes y giros cómodos.",
+        "Funciona igual de bien en la encimera que en una mesa exterior."
+      ],
+      "cons": [
+        "Huella más ancha y pesada (17,8 kg) sobre encimeras pequeñas.",
+        "No tiene bandeja deslizante al abrir la puerta: necesitas pala obligatoriamente."
+      ],
+      "analysis": "El <strong>Ooni Volt 12</strong> supuso la entrada de Ooni en el terreno eléctrico doméstico y lo hizo atacando directamente el punto débil de la competencia: la temperatura tope. Sus <strong>450 °C reales</strong> permiten cocciones de 90 a 105 segundos con bordes muy inflados y motas tostadas típicas de horno de leña. Su dial central de balance (Boost) te deja enviar más potencia arriba o abajo en plena tanda según veas la masa, aunque exige usar pala de aluminio para meter y sacar cada pizza.",
+      "queryES": "Ooni Volt 12 horno pizza electrico",
+      "queryUS": "Ooni Volt 12 Electric Pizza Oven"
+    },
+    {
+      "name": "Sage Smart Oven Pizzaiolo",
+      "badge": "Ganador en comodidad y automatización",
+      "bestFor": "Quienes buscan un electrodoméstico compacto de cocina con programas preconfigurados y piedra deslizante",
+      "tempSpec": "400 °C en 15–18 min",
+      "sizeSpec": "Piedra redonda de 30 cm",
+      "fuelOrMaterialSpec": "Eléctrico 2100 W · Acero inoxidable cepillado",
+      "priceRange": "729–829 €",
+      "keySpecs": [
+        "Sistema Element iQ que gestiona resistencias dinámicamente",
+        "7 estilos predefinidos (Wood Fired, NY, Pan, Thin & Crispy, Frozen)",
+        "Puerta solidaria con la piedra que la adelanta al abrir",
+        "Incluye pala metálica y molde Pan Pizza de 28 cm"
+      ],
+      "pros": [
+        "Muy fácil de usar incluso para principiantes gracias a sus modos automáticos.",
+        "La piedra se desliza hacia fuera al abrir la puerta, facilitando muchísimo sacar la pizza.",
+        "Sus 2100 W recuperan muy rápido el calor entre pizzas."
+      ],
+      "cons": [
+        "Limitado a 400 °C (cocción napolitana en ~2 minutos en lugar de 90 segundos).",
+        "Solo para uso en interior y limitado a 30 cm exactos."
+      ],
+      "analysis": "El <strong>Sage Smart Oven Pizzaiolo</strong> (comercializado como Breville en EE. UU.) es una joya de ingeniería doméstica pensada para vivir sobre la encimera de la cocina. Su sistema <strong>Element iQ</strong> dirige sus 2100 W hacia la periferia del borde o hacia el centro según el estilo elegido, y el mecanismo que acerca la piedra al abrir la puerta reduce drásticamente el riesgo de quemarte los nudillos o doblar la masa al cargarla.",
+      "queryES": "Sage Smart Oven Pizzaiolo horno pizza",
+      "queryUS": "Breville Smart Oven Pizzaiolo"
+    }
+  ],
+  "sections": [
+    {
+      "id": "temperatura-y-resultado-napolitano",
+      "heading": "450 °C vs 400 °C: ¿cuánto se nota en una pizza napolitana?",
+      "level": 2,
+      "paragraphs": [
+        "Aunque sobre el papel 50 °C parezcan poca diferencia, en el horneado de alta temperatura marcan el salto entre una pizza de <strong>90 segundos (Ooni Volt 12)</strong> y una de <strong>2 minutos (Sage Pizzaiolo)</strong>. Al trabajar a 450 °C, la humedad superficial de la masa se convierte en vapor más rápido, el borde sube con alvéolos más finos y la mozzarella fior di latte termina de fundirse justo antes de soltar suero.",
+        "En el Sage Pizzaiolo la pizza napolitana también queda espectacular para ser un horno de cocina, pero el borde sale ligeramente más crujiente y menos elástico al necesitar unos 30 segundos adicionales. Si tu estilo favorito es la pizza <strong>New York, Tonda Romana o Pan Pizza</strong> (que se hornean entre 300 y 360 °C), ambos empatan en resultados y el Sage resulta incluso más cómodo por sus presets. Si buscas opciones más económicas para empezar en interior, puedes ver nuestro análisis del <a href=\"/g3-ferrari-delizia-g10006-analisis/\">G3 Ferrari Delizia</a> o del <a href=\"/ariete-909-horno-pizza-analisis/\">Ariete 909</a>."
+      ]
+    },
+    {
+      "id": "tamano-encimera-y-uso-exterior",
+      "heading": "Dimensiones en cocina, peso y posibilidad de uso en terraza",
+      "level": 2,
+      "paragraphs": [
+        "El <strong>Sage Smart Oven Pizzaiolo</strong> mide aproximadamente 46 x 47 x 27 cm, encaja bajo casi cualquier mueble alto de cocina estándar y pesa unos 14,5 kg. Su estética de acero inoxidable combina a la perfección con cafeteras y robots de cocina de gama alta.",
+        "El <strong>Ooni Volt 12</strong> es más voluminoso (61,7 x 52,9 x 27,9 cm) y roza los 18 kg, por lo que ocupa bastante fondo de encimera si lo dejas fijo. A cambio, tiene asas laterales empotradas y protección <strong>IPX4 contra salpicaduras</strong>: puedes usarlo en la cocina en enero y sacarlo al jardín o al porche en julio sin miedo. Para ver cómo encajan frente a otros modelos de cámara cerrada, consulta nuestra guía de <a href=\"/mejores-hornos-pizza-electricos-casa/\">mejores hornos de pizza eléctricos para casa</a>."
+      ],
+      "callout": {
+        "label": "Potencia eléctrica en casa",
+        "text": "El Sage consume 2100 W y el Ooni Volt 1600 W. Ambos funcionan en un enchufe doméstico europeo estándar de 16 A (230 V), pero evita conectarlos a la misma regleta que un hervidor o un lavavajillas funcionando al mismo tiempo."
+      }
+    },
+    {
+      "id": "curva-de-aprendizaje-y-accesorios",
+      "heading": "Curva de aprendizaje, palas y control manual",
+      "level": 2,
+      "paragraphs": [
+        "El Sage Pizzaiolo brilla desde el minuto uno porque incluye su propia pala de carga y un molde hondo para Pan Pizza; además, su piedra móvil permite apoyar la masa con mucha calma. Si activas el <em>Modo Manual</em>, puedes ajustar el calor superior e inferior con precisión, igual que en el Volt.",
+        "En el Ooni Volt 12 tienes una boca más amplia (33,7 cm de piedra), lo que te da espacio para usar una pala perforada de 30 cm y hacer girar la pizza dentro si hiciera falta, aunque la resistencia superior envuelve la cámara de forma bastante uniforme. Recuerda planificar los bollos (230–250 g para 30 cm) usando nuestra <a href=\"/calculadora/\">calculadora de pizzas</a> y comparar si prefieres algo más asequible en nuestro ranking de <a href=\"/mejores-hornos-pizza-sobremesa-calidad-precio/\">hornos de sobremesa calidad-precio</a>."
+      ]
+    },
+    {
+      "id": "consumo-y-gestion-del-humo",
+      "heading": "Humo en cocina cerrada y recuperación entre pizzas",
+      "level": 2,
+      "paragraphs": [
+        "Alcanzar 400–450 °C dentro de un piso siempre genera algo de olor cuando se quema la harina sobrante de la base. El Ooni Volt 12 incluye un pequeño filtro catalítico en la parte superior para reducir el humo visible, mientras que el Sage sella muy bien la puerta con doble vidrio y disipa el calor por detrás.",
+        "En ambos casos, el secreto para no hacer saltar el detector de humos es sacudir bien la sémola antes de hornear y encender la campana extractora. En recuperación entre pizzas seguidas, los 2100 W del Sage recuperan la piedra en unos 2 minutos, mientras que el Volt 12 tarda unos 2,5–3 minutos en volver a 450 °C."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿Ooni Volt 12 o Sage Pizzaiolo?",
+    "paragraphs": [
+      "Compra el <strong>Ooni Volt 12</strong> si tu prioridad absoluta es la <strong>pizza napolitana auténtica a 450 °C</strong>, quieres margen para hacer pizzas de hasta 32–33 cm o te ilusiona poder sacar el horno eléctrico al balcón o terraza cuando hace buen tiempo.",
+      "Elige el <strong>Sage Smart Oven Pizzaiolo</strong> si vas a tenerlo siempre en la encimera de la cocina, valoras el diseño compacto, quieres que la piedra salga hacia ti al abrir la puerta y te encanta alternar entre masa fina, estilo New York y Pan Pizza con programas automáticos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál hace mejor pizza napolitana: Ooni Volt 12 o Sage Pizzaiolo?",
+      "answer": "El Ooni Volt 12 logra resultados ligeramente más cercanos a la pizzería napolitana gracias a sus 450 °C reales (frente a 400 °C del Sage), lo que acorta la cocción a 90 segundos y produce un borde más aireado y moteado."
+    },
+    {
+      "question": "¿Necesito una instalación eléctrica especial para el Sage de 2100 W?",
+      "answer": "No en Europa ni en España: 2100 W a 230 V equivalen a unos 9,1 amperios, por lo que funciona en cualquier enchufe doméstico estándar de 16 A. En países de 110–120 V (EE. UU. o México) la versión local de 1800 W también va en toma estándar de 15 A."
+    },
+    {
+      "question": "¿Se puede meter el Ooni Volt 12 debajo de un armario de cocina?",
+      "answer": "Necesita ventilación superior y trasera libre (unos 15–20 cm arriba y 10 cm detrás) mientras está a 450 °C para no dañar los muebles. Lo ideal es colocarlo en una zona despejada de la encimera o sacarlo al usar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-electricos-casa",
+    "mejores-hornos-pizza-sobremesa-calidad-precio",
+    "g3-ferrari-delizia-g10006-analisis",
+    "ariete-909-horno-pizza-analisis"
+  ]
+}

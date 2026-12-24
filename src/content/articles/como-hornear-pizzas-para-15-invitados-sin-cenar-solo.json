@@ -1,0 +1,211 @@
+{
+  "id": 120,
+  "slug": "como-hornear-pizzas-para-15-invitados-sin-cenar-solo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hornos-pizza-exterior",
+  "title": "Cómo Hornear 12 Pizzas Seguidas sin Quedarte Solo en el Horno",
+  "metaDescription": "Sistema de cadena de montaje con 2 palas, recuperación de piedra entre tandas y servicio al centro cortado en 8 porciones.",
+  "primaryKeyword": "como hornear muchas pizzas seguidas para invitados",
+  "secondaryKeywords": [
+    "como hornear muchas pizzas seguidas para invitados guia",
+    "como hornear muchas pizzas seguidas para invitados tabla",
+    "consejos hornos pizza exterior"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"como hornear muchas pizzas seguidas para invitados\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Keter Unity XL",
+    "Ooni Perforated Peel 12"
+  ],
+  "specsBadge": {
+    "tempSpec": "Recuperación piedra: 2–3 min entre pizzas a 430 °C",
+    "sizeSpec": "10–12 pizzas de 30–32 cm para 15 invitados",
+    "fuelOrMaterialSpec": "Flujo con 2 palas + mesa auxiliar + corte en 8 porciones",
+    "keyAlert": "Sirve siempre al centro para no cenar frío al final"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1295,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hornear 12 pizzas seguidas para 15 invitados sin cenar solo, divide el trabajo en cadena: estira y prepara 3 o 4 bases con antelación, usa <strong>dos palas</strong> (una seca para armar y lanzar, otra metálica para girar y sacar), deja recuperar la piedra 2 minutos entre tandas y sirve cada pizza al centro cortada en 8 porciones.",
+  "products": [
+    {
+      "name": "Keter Unity XL",
+      "badge": "Estación de trabajo exterior",
+      "bestFor": "Organizar el horno, las cajas de bollos y los ingredientes en un mismo mueble sin entrar y salir de la cocina",
+      "tempSpec": "Encimera de acero inoxidable fácil de limpiar",
+      "sizeSpec": "124 × 54 × 90 cm · Almacenaje inferior cerrado",
+      "fuelOrMaterialSpec": "Resina resistente a la intemperie + acero inoxidable + ruedas",
+      "priceRange": "210–265 €",
+      "keySpecs": [
+        "Superficie amplia para apoyar el horno y estirar masa al lado",
+        "Armario inferior para guardar bombona de gas, palas y sémola",
+        "Ganchos laterales para colgar trapos y cortapizzas"
+      ],
+      "pros": [
+        "Evita paseos continuos a la cocina mientras el horno está a 450 °C.",
+        "Fácil de mover en terraza o jardín gracias a sus dos ruedas."
+      ],
+      "cons": [
+        "Requiere montaje inicial de unos 45 minutos."
+      ],
+      "analysis": "El mayor cuello de botella al hornear para 15 personas es trabajar en una mesa pequeña donde no caben ni los bollos ni los cuencos de salsa. La mesa <strong>Keter Unity XL</strong> centraliza el horno exterior, los ingredientes y las palas en una sola estación estable a la altura correcta de trabajo.",
+      "queryES": "Keter Unity XL mesa exterior barbacoa",
+      "queryUS": "Keter Unity XL Outdoor Prep Table"
+    },
+    {
+      "name": "Ooni Perforated Peel 12",
+      "badge": "Lanzamiento limpio en tandas",
+      "bestFor": "Evitar que la sémola acumulada se queme en la piedra tras hornear 10 o 12 pizzas seguidas",
+      "tempSpec": "Aluminio anodizado hasta 500 °C",
+      "sizeSpec": "30,5 cm de hoja · 585 g",
+      "fuelOrMaterialSpec": "Aluminio perforado ligero",
+      "priceRange": "55–69 €",
+      "keySpecs": [
+        "Perforaciones que tamizan la sémola sobrante antes de entrar al horno",
+        "Borde biselado rápido para recoger pizzas ya montadas",
+        "No acumula humedad ni calor residual entre tandas"
+      ],
+      "pros": [
+        "Mantiene la piedra mucho más limpia durante sesiones largas de 12 pizzas.",
+        "Muy ligera para trabajar rápido durante 45 minutos."
+      ],
+      "cons": [
+        "Si dejas la pizza cruda encima más de 2 minutos puede pegarse en los agujeros."
+      ],
+      "analysis": "Cuando horneas 12 pizzas seguidas, la harina quemada sobre la piedra arruina las últimas 4 pizzas con humo y sabor amargo. Usar la <strong>Ooni Perforated Peel 12</strong> para lanzar elimina el exceso de sémola justo antes de entrar al horno y mantiene la piedra limpia hasta la última ronda.",
+      "queryES": "Ooni pala pizza perforada 12 pulgadas",
+      "queryUS": "Ooni Perforated Pizza Peel 12 inch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cronograma-tandas-15-invitados",
+      "heading": "Cronograma real para hornear 12 pizzas en 40 minutos",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno del anfitrión es intentar hacer pizzas individuales personalizadas («a la carta») para 15 personas. Si cada invitado pide una pizza distinta de principio a fin, pasarás una hora y media de pie junto al horno mientras todos cenan y tú acabas comiendo frío y solo.",
+        "La solución probada es el formato <strong>servicio al centro en 3 oleadas</strong>: sacas pizzas de 30–32 cm cortadas en 8 porciones cada 3–4 minutos para que todo el grupo pique a la vez. En la siguiente tabla tienes los tiempos exactos de una sesión real con horno portátil de gas. Calcula antes el número exacto de bolas según apetito con nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ],
+      "table": {
+        "caption": "Planificación paso a paso para 15 invitados (12 pizzas en 3 oleadas)",
+        "headers": [
+          "Fase",
+          "Tiempo",
+          "Tarea clave",
+          "Temperatura piedra",
+          "Estado de la cena"
+        ],
+        "rows": [
+          [
+            "Pre-preparación",
+            "-30 min",
+            "Sacar bollos de nevera, picar ingredientes y encender horno",
+            "Subiendo a 430 °C",
+            "Invitados con aperitivo"
+          ],
+          [
+            "Oleada 1 (Pizzas 1–4)",
+            "0–14 min",
+            "Hornear 4 clásicas rápidas (Margarita, Pepperoni)",
+            "430–400 °C",
+            "Todos comen las primeras porciones"
+          ],
+          [
+            "Pausa breve",
+            "14–18 min",
+            "Subir llama 3 min y limpiar piedra con cepillo",
+            "Recuperando 430 °C",
+            "Anfitrión pica y bebe algo"
+          ],
+          [
+            "Oleada 2 (Pizzas 5–8)",
+            "18–32 min",
+            "4 pizzas especiales (4 Quesos, Diavola, Champiñón)",
+            "425–395 °C",
+            "Ritmo estable sin prisas"
+          ],
+          [
+            "Oleada 3 (Pizzas 9–12)",
+            "34–48 min",
+            "Últimas 4 pizzas (o 1–2 dulces de cierre)",
+            "420–390 °C",
+            "Anfitrión se sienta con las últimas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "regla-de-las-dos-palas",
+      "heading": "La regla de las dos palas y el ayudante de armado",
+      "level": 2,
+      "paragraphs": [
+        "Si intentas estirar, poner tomate, lanzar, girar y sacar usando una sola pala, esa pala acabará caliente, húmeda de condensación y manchada de queso fundido. En la pizza número cuatro se te quedará pegada la masa y perderás diez minutos rascando la piedra.",
+        "Trabaja siempre con <strong>dos herramientas separadas</strong>: la pala principal (perforada o de madera) permanece fría y seca en la mesa de armado; un palín de giro metálico (o segunda pala fina) se encarga únicamente de rotar y retirar la pizza cocida. Mejor aún: delega el estirado o el reparto de ingredientes en un invitado mientras tú solo lanzas y controlas el fuego."
+      ],
+      "bullets": [
+        "Estación de armado en línea: bollos → sémola → salsa → quesos → toppings secos.",
+        "Pre-estira 3 discos de masa a la vez y déjalos listos sobre bandejas ligeramente enharinadas (sin salsa hasta el último minuto).",
+        "Usa un máximo de 3 ingredientes por pizza: menos peso equivale a lanzamiento seguro y cocción más uniforme."
+      ]
+    },
+    {
+      "id": "recuperacion-piedra-y-llama",
+      "heading": "Cómo evitar que la piedra se enfríe entre la pizza 1 y la 12",
+      "level": 2,
+      "paragraphs": [
+        "Cada masa fría a 20 °C roba calor directamente de la piedra refractaria. Si lanzas doce pizzas sin pausa en un horno portátil, hacia la quinta pizza la superficie habrá caído de 440 °C a 310 °C: el borde se quemará arriba pero la base saldrá pálida y blanda.",
+        "El truco en hornos como el <a href=\"/ooni-koda-16-analisis-opiniones/\">Ooni Koda 16</a> o el <a href=\"/gozney-roccbox-analisis-opiniones/\">Gozney Roccbox</a> es muy sencillo: mientras horneas la pizza, baja la llama al 50–60 % para que el queso funda sin quemar la corteza; en cuanto saques la pizza, vuelve a subir el dial al 100 % durante esos <strong>2 minutos</strong> en los que montas la siguiente."
+      ],
+      "callout": {
+        "label": "Pre-horneado de bases (plan B infalible)",
+        "text": "Si quieres sentarte desde el minuto uno, puedes pre-hornear las 12 bases solo con tomate durante 45 segundos dos horas antes. Cuando lleguen los invitados, añades queso e ingredientes y terminas cada pizza en 60 segundos."
+      }
+    },
+    {
+      "id": "menu-inteligente-3-sabores",
+      "heading": "Menú de 3 o 4 sabores para reducir el caos en mesa",
+      "level": 2,
+      "paragraphs": [
+        "Tener 15 ingredientes distintos en boles ocupa media terraza y ralentiza cada pizza. Prepara una carta cerrada de <strong>3 o 4 combinaciones estrella</strong> que compartan base: por ejemplo, Margarita clásica, Pepperoni picante, Champiñones con cebolla morada y una blanca de quesos.",
+        "Así los ingredientes están siempre a mano, no se mezclan sabores raros ni se acumula humedad en la encimera. Si estás comparando equipos para este tipo de reuniones, revisa nuestra selección de <a href=\"/mejores-hornos-pizza-gas-portatiles/\">mejores hornos de pizza de gas portátiles</a> y <a href=\"/mejores-hornos-pizza-exterior/\">mejores hornos de pizza exterior</a>."
+      ]
+    },
+    {
+      "id": "corte-y-servicio-para-que-coman-todos",
+      "heading": "Corte en 8 porciones y truco para que el anfitrión también cene",
+      "level": 2,
+      "paragraphs": [
+        "Corta cada pizza sobre una tabla de madera amplia en 8 triángulos pequeños y llévala directa al centro de la mesa. Las porciones pequeñas se comen de pie o sentados sin cubiertos y permiten que todos prueben varios sabores.",
+        "Reserva la última oleada (pizzas 10, 11 y 12) para hacer una pausa de 5 minutos, apagar el horno y sentarte a comer caliente con el grupo mientras aún quedan porciones en las tablas. Descubre más trucos y equipamiento en el hub de <a href=\"/hornos-pizza-exterior/\">hornos de pizza exterior</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos gramos de masa necesito para 15 invitados?",
+      "answer": "Calculando 12 pizzas medianas de unos 250 gramos por bollo (unas 6 porciones grandes equivalentes por cada 1,2 invitados), necesitarás unos 3.000 gramos de masa total, es decir, alrededor de 1,8 kg de harina y 1,1 litros de agua."
+    },
+    {
+      "question": "¿Cuánto tiempo antes debo sacar las bolas de masa de la nevera?",
+      "answer": "Sácalas entre 2 y 3 horas antes de empezar a hornear (a 20–22 °C de temperatura ambiente) para que pierdan el frío y se estiren sin encogerse. Si hace mucho calor en verano en exterior, mantenlas a la sombra y ve sacando las cajas en dos tandas."
+    },
+    {
+      "question": "¿Cómo mantengo calientes las primeras pizzas si quiero sacar varias juntas?",
+      "answer": "Puedes dejar el horno de la cocina encendido a 70–80 °C con una rejilla metálica (nunca sobre plato plano para que no sude la base) y guardar ahí 2 o 3 pizzas durante 5–10 minutos antes de servir la primera tanda junta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-exterior",
+    "mejores-hornos-pizza-gas-portatiles",
+    "ooni-koda-16-analisis-opiniones",
+    "gozney-roccbox-analisis-opiniones"
+  ]
+}

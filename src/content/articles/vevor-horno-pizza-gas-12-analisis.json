@@ -1,0 +1,224 @@
+{
+  "id": 209,
+  "slug": "vevor-horno-pizza-gas-12-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hornos-pizza-exterior",
+  "title": "Vevor Horno de Pizza a Gas 12\": Análisis Económico",
+  "metaDescription": "¿Merece la pena el horno de pizza portátil Vevor a gas de 12 pulgadas? Probamos su quemador, retención térmica y diferencia real frente a Cozze y Ooni.",
+  "primaryKeyword": "vevor horno pizza gas 12 pulgadas",
+  "secondaryKeywords": [
+    "vevor horno pizza gas 12 pulgadas amazon",
+    "vevor horno pizza gas 12 pulgadas espana",
+    "vevor horno pizza gas 12 opiniones",
+    "cozze 13 gas"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar \"vevor horno pizza gas 12 pulgadas\" con análisis técnico real en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Vevor Horno Pizza Gas 12",
+    "Cozze 13 Gas",
+    "Ooni Koda 12"
+  ],
+  "specsBadge": {
+    "tempSpec": "Hasta 450–500 °C en 15–18 min",
+    "sizeSpec": "Piedra cordierita 30–32 cm (pizzas de 28–30 cm)",
+    "fuelOrMaterialSpec": "Gas propano/butano · Acero inoxidable / acero al carbono",
+    "keyAlert": "Comprueba si tu versión incluye regulador y manguera para España (30/37 mbar) antes de estrenar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1407,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El <strong>Vevor Horno de Pizza a Gas 12\"</strong> es la puerta de entrada más económica para hornear pizzas napolitanas en terraza o jardín: alcanza <strong>450–480 °C</strong> en unos 15–18 minutos y cocina en 90 segundos por prácticamente la mitad de precio que un Ooni. Frente al <strong>Cozze 13 Gas</strong> y al <strong>Ooni Koda 12</strong> tiene acabados más sencillos, menor aislamiento frente al viento y una piedra algo más fina, pero cumple sobradamente para uso ocasional.",
+  "comparisonTable": {
+    "caption": "Vevor Horno Pizza Gas 12\" frente a Cozze 13 Gas y Ooni Koda 12",
+    "headers": [
+      "Modelo",
+      "Tamaño máx. pizza",
+      "Temp. máx.",
+      "Piedra",
+      "Aislamiento y acabados",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Vevor Horno Gas 12\"",
+        "28–30 cm (12\")",
+        "450–480 °C",
+        "Cordierita 30 x 30 cm (1 cm)",
+        "Básico (sensible al viento)",
+        "139–189 €"
+      ],
+      [
+        "Cozze 13 Gas",
+        "32–33 cm (13\")",
+        "400–450 °C",
+        "Cordierita 34 x 34 cm (1 cm)",
+        "Medio-alto + termómetro",
+        "249–299 €"
+      ],
+      [
+        "Ooni Koda 12",
+        "30 cm (12\")",
+        "500 °C",
+        "Cordierita 33,7 x 33,7 cm (1 cm)",
+        "Alto + recubrimiento premium",
+        "349–399 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Vevor Horno Pizza Gas 12",
+      "badge": "Modelo analizado · Mejor precio de entrada",
+      "bestFor": "Quienes quieren probar la pizza napolitana a gas en exterior sin invertir más de 200 €",
+      "tempSpec": "450–480 °C en 15–18 min",
+      "sizeSpec": "Piedra de 30–32 cm (pizzas 28–30 cm)",
+      "fuelOrMaterialSpec": "Gas propano/butano · Carcasa acero con patas plegables",
+      "priceRange": "139–189 €",
+      "keySpecs": [
+        "Encendido piezoeléctrico integrado en el dial trasero",
+        "Piedra de cordierita cuadrada extraíble",
+        "Patas plegables y peso contenido (~11 kg)",
+        "Algunas versiones incluyen piedra giratoria o pala básica"
+      ],
+      "pros": [
+        "Precio imbatible frente a marcas líderes de 12 pulgadas.",
+        "Alcanza temperatura suficiente para cocinar en 90–120 segundos.",
+        "Fácil de guardar en un armario de terraza gracias a sus patas plegables."
+      ],
+      "cons": [
+        "Pierde calor más rápido si hace viento lateral en la terraza.",
+        "Regulador de gas europeo no siempre compatible sin adaptador en algunos lotes.",
+        "Recupera temperatura entre pizzas más lento que un horno de doble aislamiento."
+      ],
+      "analysis": "El <strong>Vevor Horno Pizza Gas 12\"</strong> democratiza la alta temperatura en exteriores. No busca competir en acabados de lujo con Gozney ni en control de calidad con Ooni, sino ofrecer un quemador potente y una piedra de cordierita por menos de 180 €. Si lo colocas resguardado del viento y precalientas 18 minutos a tope antes de bajar ligeramente la llama al meter la masa, saca pizzas con borde dorado y base crujiente muy resultonas.",
+      "queryES": "Vevor horno pizza gas 12 pulgadas",
+      "queryUS": "Vevor Gas Pizza Oven 12 Inch"
+    },
+    {
+      "name": "Cozze 13 Gas",
+      "badge": "Paso intermedio más amplio",
+      "bestFor": "Quienes quieren un poco más de boca (33 cm), termómetro integrado y mejor reparto de llama",
+      "tempSpec": "400–450 °C en 20 min",
+      "sizeSpec": "34 x 34 cm (pizzas hasta 32 cm)",
+      "fuelOrMaterialSpec": "Acero galvanizado pintado al polvo · Gas",
+      "priceRange": "249–299 €",
+      "keySpecs": [
+        "Quemador en U que rodea tres lados de la pizza",
+        "Termómetro integrado en la parte superior",
+        "Boca de 13 pulgadas más cómoda para girar"
+      ],
+      "pros": [
+        "El quemador en U exige menos giros que el quemador trasero simple.",
+        "Más ancho útil para pizzas medianas generosas."
+      ],
+      "cons": [
+        "Cuesta unos 90–110 € más que el Vevor."
+      ],
+      "analysis": "El <strong>Cozze 13 Gas</strong> es el escalón lógico si el Vevor se te queda justo de espacio o buscas un quemador en forma de U que dore los bordes de manera más uniforme sin estar girando la pizza cada 15 segundos.",
+      "queryES": "Cozze 13 horno pizza gas",
+      "queryUS": "Cozze 13 Gas Pizza Oven"
+    },
+    {
+      "name": "Ooni Koda 12",
+      "badge": "Referencia premium compacta",
+      "bestFor": "Usuarios frecuentes que priorizan durabilidad, garantía y potencia constante hasta 500 °C",
+      "tempSpec": "500 °C en 15 min",
+      "sizeSpec": "33,7 x 33,7 cm",
+      "fuelOrMaterialSpec": "Acero al carbono con aislamiento cerámico · Gas",
+      "priceRange": "349–399 €",
+      "keySpecs": [
+        "Quemador trasero en L de alta eficiencia",
+        "Aislamiento interno superior para días frescos",
+        "Garantía ampliable y enorme disponibilidad de repuestos"
+      ],
+      "pros": [
+        "Calienta más rápido y aguanta mejor el ritmo en cenas de 6–8 pizzas.",
+        "Acabados exteriores muy superiores."
+      ],
+      "cons": [
+        "Prácticamente duplica el precio del Vevor."
+      ],
+      "analysis": "El <strong>Ooni Koda 12</strong> sigue siendo la referencia en portátiles de 12 pulgadas por estabilidad térmica y acabados, pero su precio duplica al del Vevor. Si solo haces pizzas 8 o 10 tardes al año, el ahorro del Vevor puede destinarse a una buena pala perforada y un termómetro láser.",
+      "queryES": "Ooni Koda 12 horno pizza gas",
+      "queryUS": "Ooni Koda 12 Gas Pizza Oven"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-ofrece-vevor-por-su-precio",
+      "heading": "Qué ofrece realmente el Vevor a gas de 12\" frente a marcas caras",
+      "level": 2,
+      "paragraphs": [
+        "Cuando ves un horno de gas a mitad de precio que la competencia, la pregunta obligada es dónde han recortado. En el caso del <strong>Vevor 12 pulgadas</strong>, el recorte está en el grosor de la chapa, la ausencia de recubrimientos térmicos avanzados y un acabado de soldaduras más industrial. Sin embargo, el corazón del horno —un quemador de gas potente con control de llama y una piedra de cordierita— funciona exactamente bajo el mismo principio físico.",
+        "Para quienes dudan si el mundo de la pizza en terraza les va a enganchar, el Vevor elimina la barrera de entrada de los 350–400 €. Si quieres ver dónde se sitúa frente a toda la gama de mercado, revisa nuestra guía de <a href=\"/mejores-hornos-pizza-gas-portatiles/\">mejores hornos de pizza a gas portátiles</a> y el ranking general de <a href=\"/mejores-hornos-pizza-exterior/\">mejores hornos de pizza para exterior</a>."
+      ]
+    },
+    {
+      "id": "potencia-llama-y-tiempo-coccion",
+      "heading": "Potencia del quemador, precalentamiento y gestión de la llama",
+      "level": 2,
+      "paragraphs": [
+        "Con el dial al máximo, el Vevor tarda entre <strong>15 y 18 minutos</strong> en llevar el centro de la piedra por encima de los 420–450 °C (siempre que no sople aire directo hacia la boca abierta). Un truco clave en este modelo es medir la piedra con termómetro infrarrojo y, justo antes de lanzar la pizza, bajar el gas a un <strong>60–70 % de potencia</strong>.",
+        "De este modo evitas que la llama trasera queme el borde antes de que la base de cordierita (de 1 cm) termine de tostar el suelo de la masa. A los 30 segundos giras la pizza 180 grados, y en otros 45–60 segundos la tienes lista. Entre una pizza y la siguiente, vuelve a subir el gas al máximo durante 3 minutos para que la piedra recupere calor."
+      ],
+      "callout": {
+        "label": "Ojo con la conexión de gas en España",
+        "text": "Vevor vende distintos lotes en Amazon Europa: algunos traen manguera y regulador alemán (50 mbar o rosca distinta) y otros llegan sin regulador. En España necesitarás un regulador doméstico de propano/butano de 30 o 37 mbar y abrazaderas homologadas."
+      }
+    },
+    {
+      "id": "tamano-pizzas-y-tandas-en-familia",
+      "heading": "Tamaño útil de la piedra y ritmo en cenas con amigos",
+      "level": 2,
+      "paragraphs": [
+        "La piedra mide alrededor de 30–32 cm según la variante (algunas versiones de Vevor traen piedra giratoria manual con manivela inferior, lo cual facilita mucho no quemar el borde trasero). En cualquiera de ellas, trabaja con <strong>bollos de 220 a 240 g estirados a 28 cm</strong> para no rozar los laterales al girar.",
+        "Si organizas una cena en jardín para varias personas, calcula el número exacto de bollos con nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>. Ten en cuenta que para grupos de más de 6 personas, un horno de 12 pulgadas exige ir sacando pizzas individuales cada 4–5 minutos; si sueles hacer eventos grandes, quizá te convenga mirar un formato de 16 pulgadas como el <a href=\"/ooni-koda-16-analisis-opiniones/\">Ooni Koda 16</a> o la robustez térmica del <a href=\"/gozney-roccbox-analisis-opiniones/\">Gozney Roccbox</a>."
+      ]
+    },
+    {
+      "id": "accesorios-imprescindibles-para-estrenarlo",
+      "heading": "Accesorios que necesitarás sí o sí el primer día",
+      "level": 2,
+      "paragraphs": [
+        "Aunque algunos packs económicos incluyen una pala metálica básica, conviene comprobar la ficha del vendedor antes de comprar. Dos accesorios marcan una diferencia enorme en el Vevor: una <strong>pala perforada de aluminio</strong> de 28–30 cm (para sacudir la harina sobrante y que no se queme sobre la piedra) y un <strong>termómetro láser infrarrojo</strong> para no lanzar la masa con la piedra fría.",
+        "Conviene también colocarlo sobre una mesa estable resistente al calor o un carro exterior alejado de paredes inflamables."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Comprar el Vevor 12\" o ahorrar para Cozze / Ooni?",
+    "paragraphs": [
+      "Elige el <strong>Vevor Horno Pizza Gas 12\"</strong> si tienes un presupuesto ajustado por debajo de 200 €, quieres iniciarte en la pizza napolitana al aire libre sin complicaciones de leña y estás dispuesto a resguardarlo del viento y revisar el regulador de gas local.",
+      "Da el salto al <strong>Cozze 13 Gas</strong> o al <strong>Ooni Koda 12</strong> si vas a hornear todos los fines de semana del año, necesitas mejor retención térmica en invierno o prefieres un quemador envolvente y garantía oficial consolidada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona el horno de pizza Vevor con bombona de butano naranja o propano en España?",
+      "answer": "Sí, funciona tanto con propano como con butano (el propano rinde mejor en invierno porque no pierde presión con el frío), siempre que uses el regulador adecuado de 30 o 37 mbar compatible con la presión indicada en la placa del quemador."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la versión Vevor fija y la de piedra giratoria?",
+      "answer": "La versión con piedra giratoria incluye una ruedecilla lateral o inferior que hace rotar el disco de cordierita sin sacar la pizza del horno, ahorrándote usar un palín de giro."
+    },
+    {
+      "question": "¿Se puede usar el Vevor de gas dentro de una cocina con ventana abierta?",
+      "answer": "No. Ningún horno de gas para pizza exterior debe usarse en interiores ni en terrazas cerradas por riesgo de acumulación de monóxido de carbono y calor extremo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-exterior",
+    "mejores-hornos-pizza-gas-portatiles",
+    "ooni-koda-16-analisis-opiniones",
+    "gozney-roccbox-analisis-opiniones"
+  ]
+}

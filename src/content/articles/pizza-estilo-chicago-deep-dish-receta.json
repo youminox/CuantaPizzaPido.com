@@ -1,0 +1,210 @@
+{
+  "id": 47,
+  "slug": "pizza-estilo-chicago-deep-dish-receta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bandejas-y-moldes-pizza",
+  "title": "Pizza Estilo Chicago Deep Dish: Receta de Masa y Horneado",
+  "metaDescription": "Cómo preparar la tarta profunda de Chicago con mantequilla y sémola de maíz, capas de mozzarella abajo y salsa especiada arriba sin que quede cruda.",
+  "primaryKeyword": "pizza estilo chicago deep dish receta",
+  "secondaryKeywords": [
+    "pizza estilo chicago deep dish receta guia",
+    "pizza estilo chicago deep dish receta tabla",
+    "consejos bandejas y moldes pizza"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"pizza estilo chicago deep dish receta\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Chicago Metallic Deep Dish 14",
+    "OXO Good Grips 4 Pizza Wheel"
+  ],
+  "specsBadge": {
+    "tempSpec": "Horno doméstico: 215–220 °C durante 30–35 minutos",
+    "sizeSpec": "Molde redondo 30–35 cm (profundidad 5 cm) | Masa: 550–700 g",
+    "fuelOrMaterialSpec": "52–55% agua + 18% mantequilla laminada + 10% harina de maíz",
+    "keyAlert": "La mozzarella en láminas va en el fondo para impermeabilizar la masa frente al tomate"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1382,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La <strong>pizza estilo Chicago Deep Dish</strong> usa una masa con <strong>mantequilla (18%), harina de maíz (10%) y baja hidratación (52–55%)</strong> en un molde profundo de 5 cm. El montaje es inverso: <strong>mozzarella en láminas sobre la base</strong>, carne o verduras en el centro y <strong>tomate triturado espeso arriba</strong>, horneando 30–35 minutos a <strong>215–220 °C</strong>.",
+  "products": [
+    {
+      "name": "Chicago Metallic Deep Dish 14",
+      "badge": "Molde clásico de pared alta",
+      "bestFor": "Hornear Chicago Deep Dish auténticas de 35 cm con borde crujiente de galleta mantequillosa",
+      "tempSpec": "Acero aluminizado de calibre pesado (hasta 230–250 °C)",
+      "sizeSpec": "35,5 cm de diámetro x 5 cm de profundidad (14\")",
+      "fuelOrMaterialSpec": "Acero aluminizado con recubrimiento antiadherente",
+      "priceRange": "28–38 €",
+      "keySpecs": [
+        "Altura de 5 cm (2 pulgadas) para contener capas de queso, carne y salsa",
+        "Acero pesado que evita quemar el fondo durante 35 minutos de horneado",
+        "Borde recto para desmoldar porciones limpias"
+      ],
+      "pros": [
+        "Distribución térmica uniforme ideal para cocciones largas a 220 °C.",
+        "No se deforma con el peso de más de 1,5 kg de masa y relleno."
+      ],
+      "cons": [
+        "Para raciones pequeñas (2–3 personas) conviene elegir la versión de 12\" (30 cm)."
+      ],
+      "analysis": "A diferencia de las bandejas finas de pizza rápida, la Chicago Deep Dish necesita paredes de 5 cm y acero grueso que soporte 35 minutos en el horno sin carbonizar la mantequilla de la base. Puedes leer nuestra prueba del <a href=\"/chicago-metallic-deep-dish-14-analisis/\">molde Chicago Metallic Deep Dish 14</a> o ver alternativas en <a href=\"/mejores-moldes-pizza-detroit-chicago/\">mejores moldes para pizza Detroit y Chicago</a>.",
+      "queryES": "Chicago Metallic molde deep dish 14",
+      "queryUS": "Chicago Metallic Deep Dish Pizza Pan 14 Inch"
+    },
+    {
+      "name": "OXO Good Grips 4 Pizza Wheel",
+      "badge": "Corte firme de pared alta",
+      "bestFor": "Dividir bordes altos y rellenos densos de Deep Dish sin aplastar las capas",
+      "tempSpec": "Rueda de acero inoxidable de 10 cm",
+      "sizeSpec": "Hoja de 4\" con mango ergonómico antideslizante",
+      "fuelOrMaterialSpec": "Acero inoxidable de alta resistencia",
+      "priceRange": "16–22 €",
+      "keySpecs": [
+        "Rueda grande que alcanza el fondo de porciones de 4–5 cm",
+        "Mango grueso para aplicar fuerza vertical limpia",
+        "Fácil limpieza tras cortar queso fundido y salsa"
+      ],
+      "pros": [
+        "Atraviesa la pared crujiente de la masa sin desmoronarla.",
+        "Evita que el queso fundido arrastre la capa superior de tomate."
+      ],
+      "cons": [
+        "Para cortar dentro del molde antiadherente es mejor desmoldar primero a tabla."
+      ],
+      "analysis": "Cortar una Deep Dish caliente con un cuchillo de sierra suele arrastrar el tomate y mezclar las capas. Pasar la rueda grande de la <strong>OXO Good Grips 4\"</strong> sobre una tabla de madera tras reposar 10 minutos mantiene cada triángulo intacto.",
+      "queryES": "OXO Good Grips cortador pizza 10 cm",
+      "queryUS": "OXO Good Grips 4 Inch Pizza Wheel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-deep-dish-vs-pizza-normal",
+      "heading": "Por qué la Chicago Deep Dish se hornea como una tarta salada",
+      "level": 2,
+      "paragraphs": [
+        "Aunque comparte nombre con la pizza convencional, la <strong>Chicago Deep Dish</strong> funciona técnicamente como una tarta salada horneada en molde hondo. Su masa no busca alvéolos gigantes ni una fermentación aérea de 72 horas: busca una textura crujiente y friable (parecida a una masa brisa o galleta salada hojaldrada) que sostenga casi un kilo de relleno sin reblandecerse.",
+        "Por eso lleva dos ingredientes clave: <strong>sémola o harina de maíz amarilla</strong> (que aporta mordida arenosa y evita que el fondo absorba humedad) y <strong>mantequilla laminada en dos fases</strong> (aceite en la masa inicial y mantequilla pomada extendida por pliegues, al estilo de los grandes clásicos de Chicago como Lou Malnati's o Giordano's)."
+      ]
+    },
+    {
+      "id": "formula-masa-deep-dish",
+      "heading": "Fórmula en porcentajes panaderos (molde de 30–35 cm)",
+      "level": 2,
+      "paragraphs": [
+        "Una Deep Dish de 30 cm rinde perfectamente para 4 adultos (2 porciones contundentes por persona), y una de 35 cm alimenta a 6 personas. Si quieres ajustar el número de invitados, consulta nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>.",
+        "Para un molde de 30 cm (unos 600 g de masa): utiliza <strong>320 g de harina de trigo común o media fuerza</strong> (90%, W 200–240), <strong>35 g de harina de maíz fina o sémola amarilla</strong> (10%), <strong>190 g de agua tibia</strong> (54%), <strong>64 g de mantequilla sin sal</strong> (18%: 30 g derretida en el amasado + 34 g pomada para laminar), <strong>7 g de sal</strong> (2%) y <strong>2,5 g de levadura seca instantánea</strong> (0,7%)."
+      ],
+      "table": {
+        "caption": "Proporciones exactas de masa y relleno para Chicago Deep Dish",
+        "headers": [
+          "Componente",
+          "Molde 30 cm (12\")",
+          "Molde 35 cm (14\")",
+          "Nota técnica"
+        ],
+        "rows": [
+          [
+            "Harina trigo (90%) + maíz (10%)",
+            "320 g + 35 g",
+            "405 g + 45 g",
+            "Usa harina de fuerza media (10–11,5% prot.) para que quede tierna."
+          ],
+          [
+            "Agua tibia (54%)",
+            "190 g",
+            "243 g",
+            "Masa firme y nada pegajosa."
+          ],
+          [
+            "Mantequilla total (18%)",
+            "64 g (30 + 34 g)",
+            "81 g (38 + 43 g)",
+            "Primera parte en masa, segunda parte laminada por pliegues."
+          ],
+          [
+            "Mozzarella en lonchas (baja humedad)",
+            "300 g",
+            "400 g",
+            "En lonchas gruesas cubriendo todo el fondo y subiendo 2 cm."
+          ],
+          [
+            "Salchicha italiana / pepperoni / verduras",
+            "250 g",
+            "340 g",
+            "Salchicha fresca en trozos crudos o verduras salteadas sin agua."
+          ],
+          [
+            "Tomate triturado troceado (Crushed)",
+            "450 g",
+            "600 g",
+            "Escurrido 15 min en colador; sazonado con ajo, orégano y azúcar."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "laminado-rapido-mantequilla",
+      "heading": "El truco del laminado rápido con mantequilla",
+      "level": 2,
+      "paragraphs": [
+        "Mezcla las harinas, la sal, la levadura, el agua tibia y los primeros 30 g de mantequilla derretida (o aceite de oliva) hasta obtener una bola lisa. Amasa solo 4 minutos y deja fermentar tapada <strong>60 minutos a 23–25 °C</strong> hasta que casi doble volumen.",
+        "Desgasifica la masa y estírala con rodillo formando un rectángulo de 35 x 25 cm. Unta por encima los 34 g de mantequilla pomada en capa fina, enrolla la masa sobre sí misma como un brazo de gitano, aplástala formando un rectángulo, dóblala en tres partes como un tríptico y déjala reposar en nevera <strong>30–45 minutos</strong>. Ese laminado exprés crea microcapas hojaldradas en las paredes de la pizza."
+      ],
+      "callout": {
+        "label": "Engrase del molde con mantequilla",
+        "text": "Unta el fondo y las paredes del molde con 15 g extra de mantequilla blanda o aceite de maíz. Al hornear, esa grasa fríe el exterior de la masa y facilita el desmoldado."
+      }
+    },
+    {
+      "id": "orden-inverso-impermeabilizacion",
+      "heading": "Montaje en orden inverso para que la base nunca quede cruda",
+      "level": 2,
+      "paragraphs": [
+        "Estira la masa fría con rodillo en un disco de 38 cm y colócala dentro del molde presionando bien las esquinas y subiendo la masa por las paredes hasta 3,5–4 cm de altura. Recorta el sobrante del borde con un cuchillo para que quede uniforme.",
+        "El orden de las capas es innegociable: primero cubre todo el fondo con <strong>lonchas de mozzarella firme de baja humedad</strong> (no rallada, sino en láminas solapadas). Esa capa de queso actúa como barrera impermeable para que el tomate no empape la masa durante los 35 minutos de horno. Encima coloca trozos de salchicha italiana fresca especiada (o champiñones salteados y cebolla), cubre con una capa generosa de <strong>tomate triturado escurrido y sazonado</strong> (crudo, sin cocinar antes) y remata con 40 g de queso parmesano rallado y orégano."
+      ],
+      "bullets": [
+        "<strong>¿Por qué tomate crudo y escurrido?</strong> Durante 35 minutos en el horno, la salsa se cocina directamente encima protegiendo el queso de quemarse mientras concentra su sabor.",
+        "<strong>Evita verduras crudas acuosas:</strong> si pones pimiento, champiñón o espinaca, saltéalos antes para eliminar toda el agua."
+      ]
+    },
+    {
+      "id": "horneado-lento-y-reposo",
+      "heading": "Horneado a 215–220 °C y reposo obligatorio de 10 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Precalienta el horno a <strong>215–220 °C</strong> (calor arriba y abajo, sin ventilador) y coloca el molde en el tercio inferior del horno. Hornea durante <strong>30 a 35 minutos</strong> hasta que los bordes de masa estén dorados y crujientes y la salsa de tomate burbujee con manchas oscuras en los bordes. Si notas que el borde se dora demasiado rápido en el minuto 20, cubre suavemente el perímetro con papel de aluminio.",
+        "Al sacarla del horno, resiste la tentación de cortarla al instante: deja reposar la Deep Dish dentro del molde entre <strong>10 y 12 minutos</strong>. Este reposo permite que la mozzarella fundida y los jugos del tomate se estabilicen para poder servir porciones limpias con espátula. Puedes explorar más técnicas de horneado en molde en nuestra guía de <a href=\"/mejores-bandejas-para-pizza-horno/\">mejores bandejas para pizza de horno</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi Deep Dish quedó cruda en el centro de la base?",
+      "answer": "Suele ocurrir por tres motivos: usar un molde de vidrio en lugar de metal oscuro, poner salsa muy líquida debajo del queso, o colocar el molde demasiado alto en el horno. Pon siempre el molde en la rejilla inferior a 215–220 °C y usa lonchas de mozzarella cubriendo toda la base."
+    },
+    {
+      "question": "¿Puedo hacer la masa el día anterior?",
+      "answer": "Sí. Tras hacer el laminado con mantequilla y doblarla en tres, envuelve la masa en film y guárdala en nevera hasta 24 horas. Sácala 30 minutos antes de estirarla con el rodillo dentro del molde."
+    },
+    {
+      "question": "¿Qué queso sustituye a la mozzarella en bloque en España o Latinoamérica?",
+      "answer": "Usa mozzarella firme en barra (para cortar en lonchas, nunca en bolsa de suero) o combina 75% mozzarella firme con 25% provolone tierno o queso gouda joven en lonchas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bandejas-para-pizza-horno",
+    "mejores-moldes-pizza-detroit-chicago",
+    "lloydpans-molde-pizza-detroit-10x14-analisis",
+    "chicago-metallic-deep-dish-14-analisis"
+  ]
+}

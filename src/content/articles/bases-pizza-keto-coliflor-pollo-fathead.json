@@ -1,0 +1,197 @@
+{
+  "id": 124,
+  "slug": "bases-pizza-keto-coliflor-pollo-fathead",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bandejas-y-moldes-pizza",
+  "title": "Bases de Pizza Keto y Proteicas: Coliflor, Pollo y Fathead",
+  "metaDescription": "Comparativa real de textura, carbohidratos netos y truco de escurrido para bases sin harina de trigo que se sostienen con la mano.",
+  "primaryKeyword": "base de pizza keto coliflor pollo fathead",
+  "secondaryKeywords": [
+    "base de pizza keto coliflor pollo fathead guia",
+    "base de pizza keto coliflor pollo fathead tabla",
+    "consejos bandejas y moldes pizza"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"base de pizza keto coliflor pollo fathead\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Wilton Perfect Results 14",
+    "OXO Good Grips 4 Pizza Wheel"
+  ],
+  "specsBadge": {
+    "tempSpec": "Pre-horneado obligatorio a 200–220 °C",
+    "sizeSpec": "Bases de 26–32 cm (2–4 g carbos netos/porción)",
+    "fuelOrMaterialSpec": "Bandeja perforada o papel siliconado + queso rallado",
+    "keyAlert": "Escurre la coliflor al 100 % o quedará blanda"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1204,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Entre las bases de pizza keto sin harina de trigo, la <strong>Fathead</strong> (mozzarella fundida, queso crema, huevo y harina de almendras) ofrece la textura más parecida al pan y se sostiene firme con la mano. La base de <strong>pollo</strong> aporta máxima proteína y cero harinas, mientras que la de <strong>coliflor</strong> es la más ligera si la escurres al máximo y la pre-horneas en bandeja perforada.",
+  "products": [
+    {
+      "name": "Wilton Perfect Results 14",
+      "badge": "Bandeja perforada ideal para bases keto",
+      "bestFor": "Evaporar la humedad extra de bases de coliflor o pollo para que doren por debajo sin quedar cocidas al vapor",
+      "tempSpec": "Acero antiadherente apto hasta 230 °C",
+      "sizeSpec": "35,5 cm (14 pulgadas)",
+      "fuelOrMaterialSpec": "Acero con perforaciones de ventilación inferior",
+      "priceRange": "15–22 €",
+      "keySpecs": [
+        "Orificios distribuidos que permiten circular aire caliente bajo la base",
+        "Recubrimiento antiadherente sin PFAS de fácil desmolde",
+        "Asas laterales integradas"
+      ],
+      "pros": [
+        "Evita que las bases húmedas de coliflor o pollo suden agua en el fondo.",
+        "Muy económica y ligera."
+      ],
+      "cons": [
+        "Conviene poner papel vegetal perforado debajo si la masa Fathead es muy pegajosa."
+      ],
+      "analysis": "Las bases sin gluten ni levadura no tienen malla elástica que retenga vapor: si las horneas sobre una bandeja cerrada, el fondo se cuece en su propio jugo. La bandeja perforada <strong>Wilton Perfect Results 14</strong> deja escapar ese vapor desde abajo y ayuda a tostar el queso de la base.",
+      "queryES": "Wilton Perfect Results bandeja pizza perforada 14",
+      "queryUS": "Wilton Perfect Results 14 Inch Perforated Pizza Pan"
+    },
+    {
+      "name": "OXO Good Grips 4 Pizza Wheel",
+      "badge": "Corte limpio sin arrastrar queso fundido",
+      "bestFor": "Cortar bases blandas o ricas en queso (Fathead y coliflor) sin desgarrar los bordes",
+      "tempSpec": "Acero inoxidable de 10 cm",
+      "sizeSpec": "Rueda XL de 4 pulgadas (10 cm)",
+      "fuelOrMaterialSpec": "Cuchilla afilada + mango ergonómico antideslizante",
+      "priceRange": "16–24 €",
+      "keySpecs": [
+        "Rueda grande de 10 cm que corta en un solo paso firme",
+        "Protector integrado para el pulgar",
+        "Apta para lavavajillas"
+      ],
+      "pros": [
+        "No empuja ni rompe las bases delicadas de coliflor.",
+        "Muy cómoda y segura de agarrar."
+      ],
+      "cons": [
+        "Ocupa algo más en el cajón que una rueda pequeña."
+      ],
+      "analysis": "Una base Fathead o de coliflor tiene mucha más proporción de queso fundido en su estructura que una masa de trigo. Una rueda pequeña tiende a atascarse y arrastrar la cobertura; la cuchilla grande de la <strong>OXO Good Grips de 4 pulgadas</strong> atraviesa toda la porción limpiamente.",
+      "queryES": "OXO Good Grips cortador pizza 4 pulgadas",
+      "queryUS": "OXO Good Grips 4-Inch Pizza Wheel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "comparativa-coliflor-pollo-fathead",
+      "heading": "Coliflor, pollo o Fathead: comparativa real de macros y textura",
+      "level": 2,
+      "paragraphs": [
+        "Quien busca una <strong>base de pizza keto</strong> suele llevarse una decepción con la primera receta que prueba si espera el crujido de una masa fermentada. Cada alternativa sin harina de trigo tiene un perfil nutricional y mecánico muy distinto: la <strong>Fathead</strong> imita la miga elástica gracias al queso fundido; la de <strong>pollo</strong> funciona como una tortilla proteica firme; y la de <strong>coliflor</strong> aporta volumen con muy pocas calorías.",
+        "En la siguiente tabla comparamos una pizza mediana de 28 cm dividida en 6 porciones para que elijas la que mejor encaja en tus macros y apetito (y si alguna vez quieres calcular pizzas tradicionales para invitados mixtos, tienes nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>)."
+      ],
+      "table": {
+        "caption": "Comparativa por porción (1/6 de pizza de 28 cm, solo base sin toppings)",
+        "headers": [
+          "Tipo de base keto",
+          "Carbos netos / porción",
+          "Proteína / porción",
+          "Firmeza al sujetar",
+          "Tiempo total prep."
+        ],
+        "rows": [
+          [
+            "Masa Fathead (almendra + queso)",
+            "2,5–3,5 g",
+            "10–12 g",
+            "Alta (se dobla y sujeta bien)",
+            "25 min"
+          ],
+          [
+            "Base de pollo (pechuga + parmesano)",
+            "< 1 g",
+            "22–26 g",
+            "Muy alta (tipo tortita firme)",
+            "30 min"
+          ],
+          [
+            "Base de coliflor (escurrida + queso)",
+            "3–4 g",
+            "7–9 g",
+            "Media-baja (exige doble horneado)",
+            "45 min"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-escurrido-base-coliflor",
+      "heading": "El secreto de la base de coliflor: escurrir hasta la última gota",
+      "level": 2,
+      "paragraphs": [
+        "La coliflor cruda es más del 90 % agua. Si la trituras, la mezclas con huevo y mozzarella y la metes al horno directamente, obtendrás un puré blando imposible de coger con la mano.",
+        "Para que la <strong>base de pizza de coliflor</strong> salga firme, ralla o pica los ramilletes en grano fino, cuécelos al microondas 5 minutos sin agua añadida (o tuéstalos en sartén seca), deja templar y <strong>exprímelos dentro de un paño de algodón limpio</strong> o gasa de queso haciendo fuerza hasta sacar casi un vaso entero de líquido. Solo entonces mézclala con 1 huevo, 80 g de mozzarella seca rallada y orégano."
+      ],
+      "callout": {
+        "label": "Pre-horneado a doble cara",
+        "text": "Hornea cualquier base keto primero sin toppings durante 12–15 minutos a 210 °C sobre papel vegetal o bandeja perforada, dale la vuelta con cuidado para dorar la cara inferior 4 minutos más, y solo entonces pon la salsa y el queso."
+      }
+    },
+    {
+      "id": "receta-exacta-fathead",
+      "heading": "Cómo hacer masa Fathead perfecta sin que quede gomosa",
+      "level": 2,
+      "paragraphs": [
+        "La fórmula clásica de la <strong>masa Fathead</strong> combina 170 g de mozzarella rallada seca (nunca mozzarella fresca en bola con suero) y 30 g de queso crema fundidos juntos al microondas o en cazo durante 60 segundos. A esa pasta caliente se añaden 90 g de harina de almendras fina, 1 huevo batido, media cucharadita de levadura química y sal.",
+        "El truco para que no quede gomosa es amasar bien mientras el queso está templado y estirarla entre <strong>dos hojas de papel de horno</strong> con rodillo hasta un grosor uniforme de 4–5 mm. Pínchala con un tenedor antes del pre-horneado para que no salgan burbujas gigantes. Si prefieres hornear estilos con molde alto para bordes crujientes de queso, echa un vistazo a <a href=\"/mejores-moldes-pizza-detroit-chicago/\">mejores moldes para pizza Detroit y Chicago</a> y nuestro análisis del <a href=\"/lloydpans-molde-pizza-detroit-10x14-analisis/\">molde LloydPans 10×14</a>."
+      ]
+    },
+    {
+      "id": "base-proteica-de-pollo",
+      "heading": "Base de pizza de pollo picado: cero carbohidratos y máxima saciedad",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas una opción carnívora o alta en proteína con menos de 1 gramo de carbohidratos por porción, la base de pollo es sorprendentemente práctica. Mezcla 300 g de pechuga de pollo cocida y picada muy fina (o pollo en conserva bien escurrido y secado en sartén), 1 huevo entero y 60 g de queso parmesano o mozzarella rallada curada.",
+        "Extiéndela muy fina sobre papel de horno formando un círculo de 26–28 cm y hornea 15 minutos a 200 °C hasta que los bordes queden dorados y secos. A partir de ahí, añade poca salsa de tomate sin azúcar añadido (para no humedecerla en exceso), pepperoni, champiñones o aceitunas y gratina 5 minutos bajo el grill."
+      ],
+      "bullets": [
+        "Salsa baja en carbohidratos: usa tomate triturado natural reducido en sartén con orégano (evita salsas comerciales con azúcar).",
+        "Grosor ideal: entre 4 y 6 mm; si la haces muy gruesa el centro no pierde humedad.",
+        "Conservación: las bases pre-horneadas sin toppings aguantan 3 días en nevera o se congelan bien separadas con papel."
+      ]
+    },
+    {
+      "id": "bandejas-y-moldes-recomendados",
+      "heading": "Qué bandeja usar para hornear bases keto sin que se peguen",
+      "level": 2,
+      "paragraphs": [
+        "Al llevar queso fundido y huevo en la propia masa, las bases keto tienden a pegarse muchísimo más que la masa de harina de trigo si las lanzas directamente sobre piedra porosa sin papel. Por eso funcionan mucho mejor sobre <strong>bandejas perforadas antiadherentes</strong> o moldes de acero con buena conducción térmica.",
+        "Si quieres comparar opciones duraderas para el horno de casa, consulta nuestra guía de <a href=\"/mejores-bandejas-para-pizza-horno/\">mejores bandejas para pizza de horno</a>, el análisis del molde <a href=\"/chicago-metallic-deep-dish-14-analisis/\">Chicago Metallic Deep Dish 14</a> o todo el catálogo del hub de <a href=\"/bandejas-y-moldes-pizza/\">bandejas y moldes para pizza</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar una piedra refractaria para hornear masa Fathead o de coliflor?",
+      "answer": "Sí, pero siempre colocando un trozo de papel de horno debajo de la base keto, al menos durante los primeros 10 minutos de pre-horneado. Sin papel, el queso derretido de la masa se incrusta en los poros de la piedra."
+    },
+    {
+      "question": "¿Se puede sustituir la harina de almendras por harina de coco en la masa Fathead?",
+      "answer": "Sí, pero no en proporción 1:1. La harina de coco absorbe mucha más humedad, por lo que para 170 g de mozzarella necesitarás solo unos 30–35 g de harina de coco y posiblemente un huevo extra para que no quede seca."
+    },
+    {
+      "question": "¿Cuál de las tres bases keto llena más y tiene menos calorías?",
+      "answer": "La de coliflor tiene menos calorías totales, pero sacia menos que la de pollo (muy rica en proteína pura) o la Fathead (muy calórica por la combinación de quesos y almendra)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bandejas-para-pizza-horno",
+    "mejores-moldes-pizza-detroit-chicago",
+    "lloydpans-molde-pizza-detroit-10x14-analisis",
+    "chicago-metallic-deep-dish-14-analisis"
+  ]
+}

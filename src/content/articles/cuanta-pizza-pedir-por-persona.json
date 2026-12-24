@@ -1,0 +1,208 @@
+{
+  "id": 34,
+  "slug": "cuanta-pizza-pedir-por-persona",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eventos-y-servicio-pizza",
+  "title": "Cuánta Pizza Pedir por Persona: Tabla Adultos y Niños",
+  "metaDescription": "Guía definitiva con tabla en porciones y cm² para calcular cuánta pizza pedir por adulto y por niño según tamaño, apetito y acompañamientos.",
+  "primaryKeyword": "cuanta pizza pedir por persona",
+  "secondaryKeywords": [
+    "cuanta pizza pedir por persona guia",
+    "cuanta pizza pedir por persona tabla",
+    "consejos eventos y servicio pizza"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"cuanta pizza pedir por persona\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Ooni Dual Platform Scales",
+    "Tabla Bambú Ranurada"
+  ],
+  "specsBadge": {
+    "tempSpec": "Adulto: 3–4 porciones (500–650 cm²)",
+    "sizeSpec": "Niño: 1,5–2 porciones (250–350 cm²)",
+    "fuelOrMaterialSpec": "Regla base: 1 pizza mediana por cada 2 adultos",
+    "keyAlert": "Una pizza familiar de 40 cm equivale a 2 medianas de 28 cm en superficie"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1249,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para no quedarte corto ni tirar comida, calcula entre <strong>3 y 4 porciones por adulto</strong> (aproximadamente media pizza mediana o un tercio de familiar) y entre <strong>1,5 y 2 porciones por niño</strong>. En eventos con entrantes reduce un 20 %, y si hay adolescentes o deportistas sube a 4–5 porciones por cabeza.",
+  "products": [
+    {
+      "name": "Ooni Dual Platform Scales",
+      "badge": "Precisión en masa y toppings",
+      "bestFor": "Quienes hacen pizza casera para grupos y quieren pesar bollos de 250 g exactos",
+      "tempSpec": "Doble plataforma (10 kg + 200 g precisión 0,1 g)",
+      "sizeSpec": "Compacta de acero inoxidable",
+      "fuelOrMaterialSpec": "Báscula digital dual con pantalla retroiluminada",
+      "priceRange": "45–59 €",
+      "keySpecs": [
+        "Plataforma grande para harina y agua (hasta 10 kg)",
+        "Microplataforma de 0,1 g para levadura y sal",
+        "Superficie de acero fácil de limpiar"
+      ],
+      "pros": [
+        "Evita errores al escalar recetas para 10 o 15 invitados.",
+        "Mide décimas de gramo de levadura seca sin básculas aparte."
+      ],
+      "cons": [
+        "Precio superior a una báscula de cocina genérica."
+      ],
+      "analysis": "Cuando preparas pizza casera para un grupo grande, calcular mal el peso de cada bollo arruina la previsión de porciones. La <strong>Ooni Dual Platform Scales</strong> te permite pesar de golpe 2 kg de harina en la bandeja grande y los 3 gramos exactos de levadura en la plataforma de precisión.",
+      "queryES": "Ooni Dual Platform Scales bascula pizza",
+      "queryUS": "Ooni Dual Platform Digital Scales"
+    },
+    {
+      "name": "Tabla Bambú Ranurada",
+      "badge": "Cortes exactos en fiestas",
+      "bestFor": "Servir pizzas en cumpleaños y reuniones divididas en 8 porciones iguales",
+      "tempSpec": "Resistente al calor y humedad",
+      "sizeSpec": "35–40 cm de diámetro",
+      "fuelOrMaterialSpec": "Bambú natural con surcos guía para cortapizzas",
+      "priceRange": "18–26 €",
+      "keySpecs": [
+        "Guías grabadas para cortar en 6 u 8 porciones simétricas",
+        "Mango ergonómico para llevar directo a la mesa",
+        "Superficie que no desafila la rueda cortadora"
+      ],
+      "pros": [
+        "Todas las porciones salen del mismo tamaño y se evitan discusiones.",
+        "Sirve tanto para cortar como para presentar en el centro."
+      ],
+      "cons": [
+        "No debe meterse en el lavavajillas para evitar deformaciones."
+      ],
+      "analysis": "Un error clásico al pedir o servir pizzas familiares es cortar trozos irregulares que distorsionan el cálculo por persona. Una <strong>tabla de bambú ranurada</strong> con guías de 8 porciones asegura cortes limpios y homogéneos en segundos.",
+      "queryES": "tabla pizza bambu ranurada 35 cm",
+      "queryUS": "grooved bamboo pizza cutting board"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-del-area-cm2",
+      "heading": "Por qué contar solo «pizzas» engaña: la matemática de los cm²",
+      "level": 2,
+      "paragraphs": [
+        "Pedir «dos medianas o una familiar» no es lo mismo aunque mucha gente piense que sí. El área de un círculo crece al cuadrado del radio, lo que provoca diferencias enormes entre tamaños de pizzería. Una pizza pequeña de 25 cm tiene apenas 491 cm², mientras que una familiar de 40 cm alcanza los 1.257 cm²: más del doble de comida.",
+        "Por eso, si quieres acertar siempre sin importar si pides a una cadena, a una pizzería artesanal napolitana o si horneas en casa, conviene pensar en centímetros cuadrados de masa o en el peso total de la bola de masa por comensal (entre 250 y 300 gramos por adulto). Si prefieres automatizar la cuenta en segundos según tu grupo exacto, prueba nuestra <a href=\"/calculadora/\">calculadora de pizzas</a> interactiva."
+      ],
+      "table": {
+        "caption": "Equivalencia real por tamaño de pizza, superficie en cm² y porciones por persona",
+        "headers": [
+          "Tamaño comercial",
+          "Diámetro aprox.",
+          "Superficie (cm²)",
+          "Cortes estándar",
+          "Ración adulto medio",
+          "Ración niño (4–10 años)"
+        ],
+        "rows": [
+          [
+            "Pequeña / Individual",
+            "24–26 cm",
+            "450–530 cm²",
+            "4–6 porciones",
+            "1 pizza completa",
+            "Media pizza (2–3 porciones)"
+          ],
+          [
+            "Mediana / Napolitana",
+            "30–32 cm",
+            "705–805 cm²",
+            "6–8 porciones",
+            "0,6 a 0,75 pizzas (4–5 porciones)",
+            "0,35 pizzas (2–3 porciones)"
+          ],
+          [
+            "Grande",
+            "35–36 cm",
+            "960–1.018 cm²",
+            "8 porciones",
+            "0,5 pizzas (4 porciones)",
+            "0,25 pizzas (2 porciones)"
+          ],
+          [
+            "Familiar / XL",
+            "40–42 cm",
+            "1.257–1.385 cm²",
+            "8–10 porciones",
+            "0,35–0,4 pizzas (3–4 porciones)",
+            "0,2 pizzas (2 porciones)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "calculo-adultos-vs-ninos",
+      "heading": "Cuánta pizza calcular para adultos, adolescentes y niños",
+      "level": 2,
+      "paragraphs": [
+        "No todos los grupos comen igual. Un adulto en una cena informal sin entrantes consume de media entre 550 y 650 cm² de pizza, lo que equivale a 3 o 4 porciones de una pizza familiar o grande. Las personas con apetito moderado suelen quedar satisfechas con 3 porciones, mientras que los más comilones alcanzan fácilmente las 4 o 5.",
+        "En cumpleaños infantiles (niños de 4 a 10 años), la media baja a 1,5 o 2 porciones por niño. Sin embargo, si el grupo está formado por adolescentes de 12 a 17 años, trátalos como adultos de apetito alto: calcula 4 a 5 porciones por persona porque raramente sobra nada."
+      ],
+      "bullets": [
+        "<strong>Cena de 6 adultos:</strong> 3 pizzas grandes (35 cm) o 2 familiares (40 cm) + 1 mediana.",
+        "<strong>Cumpleaños de 12 niños y 6 adultos:</strong> 3 familiares de jamón/queso para los niños + 2 grandes variadas para los adultos.",
+        "<strong>Grupo de 10 amigos con mucha hambre:</strong> 5 familiares (40 cm) o 7 medianas (30–32 cm)."
+      ]
+    },
+    {
+      "id": "factores-que-cambian-pedido",
+      "heading": "3 factores que alteran tu cálculo: masa, entrantes y horario",
+      "level": 2,
+      "paragraphs": [
+        "El estilo de masa modifica cuánto llena cada porción. Una pizza americana de masa gruesa (pan pizza) o borde relleno de queso sacia un 25 % antes que una pizza romana muy fina y crujiente o una napolitana de borde aireado. Si pides masa fina, suma siempre una porción extra cada 3 personas.",
+        "El segundo factor es el acompañamiento. Si en la mesa hay patatas, alitas, pan de ajo, nachos o ensalada abundante, reduce la estimación de pizza en un 20 %. Por último, ten en cuenta el horario: a mediodía o tras hacer deporte se come más que en una cena tardía de domingo. Para organizar cumpleaños o reuniones grandes de principio a fin, revisa también nuestra sección de <a href=\"/eventos-y-servicio-pizza/\">eventos y servicio</a>."
+      ],
+      "callout": {
+        "label": "Truco para grupos grandes (+15 personas)",
+        "text": "Si pides para mucha gente, combina siempre tamaños familiares (más rentables por cm²) y reparte sabores así: 40 % clásicas (margarita, jamón y queso), 40 % cárnicas (pepperoni, barbacoa) y 20 % vegetales o especiales."
+      }
+    },
+    {
+      "id": "porciones-al-hornear-en-casa",
+      "heading": "Si horneas en casa: cuántos gramos de masa preparar por invitado",
+      "level": 2,
+      "paragraphs": [
+        "Cuando en lugar de pedir a domicilio enciendes tu propio horno de pizza, el cálculo se vuelve todavía más exacto pesando los bollos. El estándar napolitano es de 250 a 270 gramos de masa por cada pizza de 30–32 cm.",
+        "Para un grupo de adultos, prepara 1 bollo de 260 g por persona si hay picoteo previo, o 1,3 bollos por persona (por ejemplo, 10 bollos para 7–8 adultos) si la pizza es el plato único. Hacer un par de bolas extra apenas cuesta harina y te permite hornear una pizza dulce de crema de avellanas al final o guardar las sobras para el día siguiente."
+      ]
+    },
+    {
+      "id": "que-hacer-si-sobra-pizza",
+      "heading": "Mejor que sobre un 10 %: cómo recalentar sin dejarla gomosa",
+      "level": 2,
+      "paragraphs": [
+        "Ante la duda entre quedarte justo o pedir una pizza adicional, pide siempre la extra. La pizza sobrante aguanta 2–3 días en nevera en un recipiente hermético y recupera su textura original en apenas 4 minutos si la recalientas en sartén tapada a fuego medio-bajo (con dos gotas de agua en un borde para derretir el queso con vapor mientras la base vuelve a quedar crujiente) o en freidora de aire a 170 °C durante 3 minutos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas pizzas medianas necesito para 10 personas adultas?",
+      "answer": "Para 10 adultos como plato único, calcula entre 6 y 7 pizzas medianas de 30–32 cm (o 4 familiares de 40 cm). Si hay entrantes como alitas, pan de ajo o ensalada, con 5 medianas suele ser suficiente."
+    },
+    {
+      "question": "¿Sale más barato pedir 2 medianas o 1 familiar?",
+      "answer": "Depende de la oferta de la pizzería, pero en superficie pura, 1 familiar de 40 cm (1.257 cm²) equivale aproximadamente a 1,75 medianas de 30 cm (706 cm² cada una). Por tanto, 2 medianas (1.412 cm²) traen algo más de comida que 1 familiar."
+    },
+    {
+      "question": "¿Cuántas porciones come un niño en un cumpleaños?",
+      "answer": "Los niños de 4 a 9 años suelen comer entre 1,5 y 2 porciones de una pizza grande o familiar (sobre todo de jamón y queso o margarita). Entre los 10 y 12 años suben a 2,5–3 porciones, y a partir de 13 años conviene calcularlos como adultos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-exteriores-hornos-pizza",
+    "mejores-bolsas-termicas-transporte-pizza",
+    "keter-unity-xl-mesa-exterior-horno-pizza",
+    "ooni-pizza-topping-station-analisis"
+  ]
+}

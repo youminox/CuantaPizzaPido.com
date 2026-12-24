@@ -1,0 +1,223 @@
+{
+  "id": 99,
+  "slug": "ooni-fyra-12-pellets-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hornos-pizza-exterior",
+  "title": "Ooni Fyra 12 de Pellets: Análisis, Sabor y Opiniones",
+  "metaDescription": "¿Conviene el Ooni Fyra 12 de pellets de madera dura? Analizamos encendido, control de tiro en chimenea, sabor ahumado y alternativas a gas.",
+  "primaryKeyword": "ooni fyra 12 pellets opiniones",
+  "secondaryKeywords": [
+    "ooni fyra 12 pellets opiniones amazon",
+    "ooni fyra 12 pellets opiniones espana",
+    "ooni fyra 12 opiniones",
+    "burnhard nero"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar \"ooni fyra 12 pellets opiniones\" con análisis técnico real en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Ooni Fyra 12",
+    "Burnhard Nero",
+    "Ooni Karu 12G"
+  ],
+  "specsBadge": {
+    "tempSpec": "500 °C en 15 minutos",
+    "sizeSpec": "Pizzas de hasta 30 cm (12\") · 10 kg",
+    "fuelOrMaterialSpec": "Pellets de madera dura 100 % · Chimenea desmontable",
+    "keyAlert": "Requiere recargar pellets cada 10–15 min y vigilar la caída por gravedad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1248,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El <strong>Ooni Fyra 12</strong> es el horno portátil de pellets más icónico para lograr llama viva a 500 °C y un toque sutil de madera por menos dinero que el gas, pesando solo 10 kg. A cambio, exige <strong>alimentar la tolva de pellets con frecuencia</strong>, limpiar ceniza y controlar el tiro de la chimenea; si prefieres cero mantenimiento en cenas largas, el gas o el <strong>Ooni Karu 12G</strong> multicombustible son más cómodos.",
+  "comparisonTable": {
+    "caption": "Ooni Fyra 12 frente a Burnhard Nero y Ooni Karu 12G",
+    "headers": [
+      "Modelo",
+      "Combustible",
+      "Temp. máx.",
+      "Peso",
+      "Puerta / Visor",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Ooni Fyra 12",
+        "Pellets de madera",
+        "500 °C",
+        "10 kg",
+        "Puerta metálica ciega",
+        "279–349 €"
+      ],
+      [
+        "Burnhard Nero",
+        "Pellets / madera / carbón (gas opc.)",
+        "500 °C",
+        "16,5 kg",
+        "Puerta metálica",
+        "249–299 €"
+      ],
+      [
+        "Ooni Karu 12G",
+        "Leña / carbón / gas opcional",
+        "500 °C",
+        "15,5 kg",
+        "Puerta vidrio borosilicato",
+        "399–449 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ooni Fyra 12",
+      "badge": "Modelo analizado · Rey portátil de pellets",
+      "bestFor": "Amantes del fuego real que buscan un horno ultraligero (10 kg) para jardín, camping o escapadas",
+      "tempSpec": "500 °C en 15 minutos",
+      "sizeSpec": "Piedra de cordierita de 33 × 33 cm (12\")",
+      "fuelOrMaterialSpec": "Pellets de madera dura · Acero al carbono con recubrimiento en polvo",
+      "priceRange": "279–349 €",
+      "keySpecs": [
+        "Tolva de pellets con alimentación automática por gravedad",
+        "Chimenea desmontable con regulador de tiro (baffle)",
+        "Peso ultraligero de 10 kg y patas plegables",
+        "Piedra refractaria de 10 mm de grosor"
+      ],
+      "pros": [
+        "Portabilidad imbatible: cabe en el maletero sin bombona de gas.",
+        "Alcanza 500 °C reales en 15 minutos con llama espectacular.",
+        "Precio más accesible dentro del catálogo de Ooni."
+      ],
+      "cons": [
+        "No admite módulo de gas: funciona exclusivamente con pellets.",
+        "Si te despistas al rellenar la tolva o hay viento, la llama cae rápido y produce humo."
+      ],
+      "analysis": "El <strong>Ooni Fyra 12</strong> democratizó el horno de pizza de 500 °C gracias a su ingeniosa tolva vertical alimentada por gravedad. Mientras mantengas el tubo lleno con pellets secos de madera dura (roble, haya o nogal), el fuego se mantiene vivo y hornea pizzas napolitanas en 60–90 segundos con un aroma muy agradable. Eso sí, requiere atención constante: es un horno para quien disfruta gestionando el fuego como en una barbacoa artesanal.",
+      "queryES": "Ooni Fyra 12 horno pizza pellets",
+      "queryUS": "Ooni Fyra 12 Wood Pellet Pizza Oven"
+    },
+    {
+      "name": "Burnhard Nero",
+      "badge": "Rival económico multicombustible",
+      "bestFor": "Quienes buscan acero inoxidable robusto y la posibilidad de añadir módulo de gas más adelante",
+      "tempSpec": "500 °C",
+      "sizeSpec": "Piedra de 33 × 33 cm",
+      "fuelOrMaterialSpec": "Pellets, leña, carbón o gas (accesorio aparte)",
+      "priceRange": "249–299 €",
+      "keySpecs": [
+        "Cuerpo de acero inoxidable con doble pared aislante",
+        "Compatible con módulo de gas Burnhard",
+        "Incluye pala de pizza y funda en algunos packs"
+      ],
+      "pros": [
+        "Más versátil en combustibles que el Fyra 12.",
+        "Buena relación calidad-precio en Amazon España."
+      ],
+      "cons": [
+        "Pesa 16,5 kg, bastante menos portátil que el Ooni Fyra."
+      ],
+      "analysis": "El <strong>Burnhard Nero</strong> compite directamente en precio con el Fyra 12 ofreciendo un cuerpo de acero inoxidable más pesado y la ventaja clave de poder acoplar un quemador de gas si algún día te cansas de los pellets.",
+      "queryES": "Burnhard Nero horno pizza",
+      "queryUS": "Burnhard Nero Pizza Oven"
+    },
+    {
+      "name": "Ooni Karu 12G",
+      "badge": "Alternativa superior con puerta de cristal",
+      "bestFor": "Quienes quieren fuego de leña/carbón pero con opción de gas y visor de vidrio",
+      "tempSpec": "500 °C",
+      "sizeSpec": "Piedra de 15 mm (33 × 33 cm)",
+      "fuelOrMaterialSpec": "Leña, carbón o gas (quemador aparte)",
+      "priceRange": "399–449 €",
+      "keySpecs": [
+        "Puerta de vidrio borosilicato para vigilar la pizza sin abrir",
+        "Piedra más gruesa de 15 mm que retiene mejor el calor",
+        "Termómetro integrado en el lateral"
+      ],
+      "pros": [
+        "Piedra más gruesa y puerta transparente que mejoran muchísimo el control.",
+        "Permite pasar a gas cuando organizas cenas para mucha gente."
+      ],
+      "cons": [
+        "Cuesta unos 100–130 € más que el Fyra 12."
+      ],
+      "analysis": "El <strong>Ooni Karu 12G</strong> corrige casi todas las limitaciones del Fyra 12: cambia pellets por tronquitos o carbón (más estables), añade visor transparente y admite quemador de gas.",
+      "queryES": "Ooni Karu 12G horno pizza",
+      "queryUS": "Ooni Karu 12G Multi-Fuel Pizza Oven"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-tolva-pellets",
+      "heading": "Cómo funciona la tolva de pellets y el control del tiro en la chimenea",
+      "level": 2,
+      "paragraphs": [
+        "El corazón del <strong>Ooni Fyra 12</strong> es su tubo trasero de alimentación por gravedad. Enciendes una pequeña carga inicial de pellets con una pastilla natural en la bandeja inferior y, cuando prende con fuerza, acoplas el tubo lleno hasta arriba. A medida que los pellets de abajo se consumen, los superiores van cayendo por su propio peso.",
+        "Encima de la cámara se monta la chimenea con una mariposa reguladora (baffle). Con la mariposa abierta al 100 % entra el máximo oxígeno para precalentar a <strong>500 °C</strong> en 15 minutos; si necesitas suavizar la llama superior para que el queso no se queme antes que la base, cierras parcialmente el tiro."
+      ],
+      "callout": {
+        "label": "Usa solo pellets de madera dura alimentaria (ENplus A1)",
+        "text": "Nunca utilices pellets de calefacción con resinas, colas o madera blanda de pino: generan hollín negro aceitoso, taponan la rejilla de ceniza y dejan mal sabor. Compra pellets 100 % de haya o roble para barbacoa."
+      }
+    },
+    {
+      "id": "sabor-ahumado-mito-o-realidad",
+      "heading": "¿Realmente aporta sabor ahumado en 90 segundos?",
+      "level": 2,
+      "paragraphs": [
+        "Una pregunta habitual entre compradores es si la pizza sabe distinto en el Fyra 12 frente a un horno a gas como el <a href=\"/ooni-koda-16-analisis-opiniones/\">Ooni Koda 16</a>. A 480 °C, una pizza napolitana pasa dentro del horno apenas <strong>60 a 90 segundos</strong>, un tiempo demasiado corto para que la masa absorba un ahumado profundo como ocurre en una barbacoa lenta.",
+        "Lo que sí aporta el pellet es un aroma sutil a brasa de madera en el borde tostado (cornicione) y, sobre todo, el ritual visual y olfativo de cocinar con fuego vivo en el jardín."
+      ]
+    },
+    {
+      "id": "gestion-fuego-en-cenas-largas",
+      "heading": "El punto débil: qué pasa cuando haces 6 u 8 pizzas seguidas",
+      "level": 2,
+      "paragraphs": [
+        "Para hacer 2 o 3 pizzas en pareja el Fyra 12 es divertidísimo. Sin embargo, cuando invitas a 8 o 10 personas, tienes que vigilar constantemente que los pellets no hagan 'puente' (atasco en el tubo) ni que la bandeja inferior se llene de ceniza bloqueando el paso del aire.",
+        "Si organizas cenas numerosas con frecuencia y quieres girar la rueda del quemador para olvidarte del combustible, te compensará revisar nuestra guía de <a href=\"/mejores-hornos-pizza-gas-portatiles/\">mejores hornos de pizza a gas portátiles</a> o el análisis del <a href=\"/gozney-roccbox-analisis-opiniones/\">Gozney Roccbox</a>."
+      ]
+    },
+    {
+      "id": "portabilidad-y-limpieza",
+      "heading": "Portabilidad de 10 kg, almacenamiento y limpieza tras enfriar",
+      "level": 2,
+      "paragraphs": [
+        "Con <strong>10 kg exactos</strong>, patas plegables y chimenea que se guarda dentro de la cámara, el Fyra 12 es el rey indiscutible si quieres llevar el horno de camping, a una casa rural o guardarlo en un armario pequeño entre fines de semana.",
+        "Al terminar, deja que las brasas se consuman por completo, vacía la bandeja de ceniza fría y pasa un cepillo seco por la piedra. Puedes ver cómo encaja frente a otros modelos en la guía general de <a href=\"/mejores-hornos-pizza-exterior/\">mejores hornos de pizza para exterior</a> o planificar tus bolas de masa en la <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Comprar el Ooni Fyra 12 o dar el salto a gas/multicombustible?",
+    "paragraphs": [
+      "Compra el <strong>Ooni Fyra 12</strong> si buscas el horno portátil más ligero y económico para alcanzar 500 °C reales con fuego de madera, disfrutas encendiendo y vigilando la llama y sueles hacer tandas de 2 a 5 pizzas al aire libre.",
+      "Si vives en un piso con balcón (donde los pellets generan demasiado humo al encender), haces cenas grandes de más de 6 pizzas seguidas o simplemente quieres pulsar un botón y empezar a hornear sin limpiar cenizas, elige directamente un modelo a gas o el <strong>Ooni Karu 12G</strong>."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede convertir el Ooni Fyra 12 a gas?",
+      "answer": "No. A diferencia de la gama Karu, el Ooni Fyra 12 está diseñado exclusivamente para pellets de madera y no es compatible con quemadores de gas oficiales."
+    },
+    {
+      "question": "¿Cuántos pellets gasta por sesión?",
+      "answer": "Unos 1,1 a 1,5 kg de pellets para precalentar 15 minutos y hornear 4 o 5 pizzas. Un saco de 10 kg te da para unas 7 u 8 noches de pizza."
+    },
+    {
+      "question": "¿Hace mucho humo el Ooni Fyra 12?",
+      "answer": "Durante los primeros 3–4 minutos de encendido y si dejas caer la temperatura por falta de pellets sí genera humo visible; una vez la llama está viva y bien ventilada, el humo es mínimo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-exterior",
+    "mejores-hornos-pizza-gas-portatiles",
+    "ooni-koda-16-analisis-opiniones",
+    "gozney-roccbox-analisis-opiniones"
+  ]
+}

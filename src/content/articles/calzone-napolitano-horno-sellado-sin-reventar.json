@@ -1,0 +1,192 @@
+{
+  "id": 49,
+  "slug": "calzone-napolitano-horno-sellado-sin-reventar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hornos-pizza-electricos",
+  "title": "Calzone Napolitano al Horno: Cómo Sellarlo Sin que Suelte Agua",
+  "metaDescription": "Elección de ricotta escurrida, grosor de masa, sellado trenzado y chimenea de vapor para hornear calzones dorados y crujientes.",
+  "primaryKeyword": "como hacer calzone al horno sin que reviente",
+  "secondaryKeywords": [
+    "como hacer calzone al horno sin que reviente guia",
+    "como hacer calzone al horno sin que reviente tabla",
+    "consejos hornos pizza electricos"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"como hacer calzone al horno sin que reviente\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "G3 Ferrari Napoletana G10032",
+    "Unicook Cordierita 38x30"
+  ],
+  "specsBadge": {
+    "tempSpec": "Horno eléctrico pizza: 330–360 °C (4–5 min) | Horno casa: 250 °C (10–12 min)",
+    "sizeSpec": "Bollo: 240–260 g | Media luna de 28–30 cm",
+    "fuelOrMaterialSpec": "60–62% hidratación + relleno escurrido (ricotta y fior di latte)",
+    "keyAlert": "Haz un corte de chimenea de 1 cm arriba o el vapor abrirá el sellado"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1314,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hornear un <strong>calzone napolitano sin que reviente ni suelte agua</strong>, escurre la ricotta y mozzarella <strong>4–6 horas en nevera</strong>, estira la masa a 3–4 mm uniformes, sella con pliegue trenzado sin aire dentro y abre una <strong>chimenea superior de 1 cm</strong>. Hornéalo a <strong>330–360 °C</strong> (o 250 °C en casa) sin quemar la corteza.",
+  "products": [
+    {
+      "name": "G3 Ferrari Napoletana G10032",
+      "badge": "Doble piedra para cocción uniforme",
+      "bestFor": "Hornear calzones altos a 340–360 °C sin quemar la cúpula superior",
+      "tempSpec": "Hasta 400 °C con doble piedra refractaria",
+      "sizeSpec": "31 cm de diámetro",
+      "fuelOrMaterialSpec": "Eléctrico 1200 W con resistencias independientes",
+      "priceRange": "115–145 €",
+      "keySpecs": [
+        "Termostato ajustable para bajar de 400 °C a 340 °C",
+        "Piedra superior extraíble que irradia calor suave sobre el calzone",
+        "Ideal para masas rellenas que necesitan 4–5 minutos"
+      ],
+      "pros": [
+        "Permite hornear calzones en 4 minutos con masa bien cocida por dentro.",
+        "No arrebata la corteza superior como los hornos de llama directa a 480 °C."
+      ],
+      "cons": [
+        "La altura interior obliga a no hacer calzones excesivamente abultados."
+      ],
+      "analysis": "Un calzone tarda el doble o triple que una pizza abierta en alcanzar los 75 °C en el corazón del relleno. En el <strong>G3 Ferrari Napoletana G10032</strong> puedes fijar el termostato alrededor de 340–360 °C para que el calor penetre al centro sin carbonizar la masa. Consulta más opciones en nuestra guía de <a href=\"/mejores-hornos-pizza-electricos-casa/\">mejores hornos eléctricos para casa</a> y en <a href=\"/mejores-hornos-pizza-sobremesa-calidad-precio/\">hornos de sobremesa calidad-precio</a>.",
+      "queryES": "G3 Ferrari Napoletana G10032 horno pizza",
+      "queryUS": "G3 Ferrari Napoletana Pizza Oven"
+    },
+    {
+      "name": "Unicook Cordierita 38x30",
+      "badge": "Sello inferior en horno doméstico",
+      "bestFor": "Hornear dos calzones simultáneos en el horno de casa a 250 °C",
+      "tempSpec": "Cordierita resistente hasta 780 °C",
+      "sizeSpec": "38 x 30 x 1,5 cm",
+      "fuelOrMaterialSpec": "Piedra refractaria microporosa",
+      "priceRange": "32–42 €",
+      "keySpecs": [
+        "Capacidad para 2 calzones medianos a la vez",
+        "Base firme que evita que el calzone quede blando por debajo",
+        "Fácil extracción con pala de aluminio o madera"
+      ],
+      "pros": [
+        "Sella la costura inferior en los primeros minutos.",
+        "Retiene el calor de forma estable durante los 10–12 minutos de horneado."
+      ],
+      "cons": [
+        "Necesita 40 minutos de precalentamiento previo."
+      ],
+      "analysis": "Si cocinas en horno doméstico convencional, colocar los calzones sobre una <strong>Unicook Cordierita 38x30</strong> precalentada a 250 °C evita que la base se quede pálida y gomosa. También puedes ver modelos compactos equivalentes como el <a href=\"/g3-ferrari-delizia-g10006-analisis/\">G3 Ferrari Delizia</a> o el <a href=\"/ariete-909-horno-pizza-analisis/\">Ariete 909</a>.",
+      "queryES": "Unicook piedra pizza cordierita 38x30",
+      "queryUS": "Unicook Heavy Duty Cordierite Pizza Stone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-revienta-un-calzone",
+      "heading": "Por qué revienta un calzone en el horno (la física del vapor)",
+      "level": 2,
+      "paragraphs": [
+        "Un calzone es una bolsa de masa cerrada sometida a calor intenso. Cuando la ricotta, la mozzarella y el tomate se calientan por encima de 100 °C, el agua libre de esos ingredientes se transforma en vapor y expande su volumen cientos de veces. Si ese vapor no tiene por dónde escapar o si la masa quedó demasiado fina en el centro al estirarla, la presión rompe el sellado lateral o rasga el techo.",
+        "Para evitar el desastre hay que atacar el problema desde tres frentes: <strong>reducir la humedad del relleno antes de montar</strong>, <strong>dejar una masa de grosor uniforme (3–4 mm)</strong> sin puntos débiles y <strong>controlar la temperatura de horneado</strong> para que no sea tan violenta como la de una pizza abierta."
+      ]
+    },
+    {
+      "id": "masa-ideal-y-porcentajes",
+      "heading": "Fórmula de masa napolitana adaptada para calzone (4 piezas de 250 g)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque puedes usar tu masa napolitana habitual, bajar ligeramente la hidratación al <strong>60–62%</strong> y añadir un <strong>1,5% de aceite de oliva</strong> ayuda a que el sellado aguante mejor la tensión y el exterior quede crujiente durante los 4–10 minutos de cocción. Si quieres adaptar las cantidades a más comensales, usa nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>.",
+        "Fórmula para 4 bollos de 250 g: <strong>605 g de harina tipo 00</strong> (100%, W 260–280), <strong>363 g de agua fría</strong> (60%), <strong>15 g de sal fina</strong> (2,5%), <strong>9 g de aceite de oliva virgen extra</strong> (1,5%) y <strong>1,5 g de levadura fresca</strong> (0,25%) para 24 horas de fermentación (18 h en nevera a 4 °C y 6 h atemperando en bollos)."
+      ],
+      "table": {
+        "caption": "Guía de temperaturas y tiempos para hornear calzone sin quemarlo",
+        "headers": [
+          "Tipo de horno",
+          "Temperatura ideal",
+          "Tiempo de horneado",
+          "Ajuste clave"
+        ],
+        "rows": [
+          [
+            "Horno doméstico (piedra o acero)",
+            "250–260 °C",
+            "10–12 minutos",
+            "Posición media-baja; 2 últimos minutos con grill si falta color."
+          ],
+          [
+            "Horno eléctrico pizzero (G3 Ferrari / Effeuno)",
+            "330–360 °C",
+            "4–5 minutos",
+            "Bajar techo o termostato respecto a una pizza abierta (no usar 450 °C)."
+          ],
+          [
+            "Horno de gas exterior (Ooni / Gozney)",
+            "340–370 °C",
+            "3,5–4,5 minutos",
+            "Precalentar y bajar llama al mínimo tras meter el calzone; girar cada 45 s."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "escurrido-ricotta-y-relleno",
+      "heading": "El relleno perfecto: ricotta escurrida y tomate dentro vs fuera",
+      "level": 2,
+      "paragraphs": [
+        "La ricotta fresca de tarrina y la mozzarella en suero son los mayores enemigos del calzone crujiente si se usan tal cual salen del envase. Coloca la <strong>ricotta (250 g)</strong> en un colador fino cubierto con papel de cocina o gasa y déjala escurrir en la nevera durante <strong>4 a 6 horas</strong> (perderá hasta un 25% de suero). Haz lo mismo con el fior di latte cortado en cubos pequeños.",
+        "Mezcla la ricotta escurrida con pimienta negra recién molida, queso pecorino o parmesano rallado y hojas de albahaca picadas. Añade el fior di latte, trozos de prosciutto cotto o salami napolitano y solo <strong>2 cucharadas (30–40 g) de tomate triturado espeso</strong> en el centro. Si quieres más salsa de tomate, pon dos cucharadas encima del calzone ya cerrado justo antes de meterlo al horno, al estilo tradicional de Nápoles."
+      ],
+      "callout": {
+        "label": "Proporción máxima de relleno",
+        "text": "Para un bollo de 250 g estirado a 28 cm, no superes los 160–180 g de relleno total. Sobrecargar el calzone estira la masa superior hasta hacerla transparente y provoca fugas inevitables."
+      }
+    },
+    {
+      "id": "sellado-trenzado-y-chimenea",
+      "heading": "Cómo cerrar, trenzar el borde y abrir la chimenea de vapor",
+      "level": 2,
+      "paragraphs": [
+        "Estira el bollo presionando suavemente sin dejar un borde demasiado grueso y sin adelgazar en exceso el centro (busca 3–4 mm homogéneos). Limpia el exceso de harina o sémola del perímetro interior con la mano: si queda harina seca entre las dos capas de masa, el sellado no pegará.",
+        "Coloca el relleno en una mitad dejando 2 cm libres hasta el borde. Dobla la otra mitad por encima expulsando el aire atrapado con la palma de la mano antes de cerrar. Presiona firmemente todo el arco con los dedos y realiza el <strong>sellado trenzado (cordone)</strong>: pellizca el borde y dóblalo hacia arriba en pequeños pliegues superpuestos cada 2 cm. Para terminar, haz una <strong>incisión de 1 cm en la parte superior</strong> con la punta de un cuchillo afilado: esa chimenea liberará el vapor sobrante de forma controlada."
+      ],
+      "bullets": [
+        "<strong>Pincelado opcional:</strong> en horno doméstico (250 °C), untar ligeramente el lomo con aceite de oliva o una cucharada de tomate triturado ayuda a dorar mejor.",
+        "<strong>Traslado a la pala:</strong> forma el calzone directamente sobre la mesa ligeramente espolvoreada con sémola y pásalo a la pala con un movimiento rápido antes de que la humedad del relleno traspase la base."
+      ]
+    },
+    {
+      "id": "reposo-antes-de-cortar",
+      "heading": "El minuto de oro al salir del horno",
+      "level": 2,
+      "paragraphs": [
+        "Un calzone recién horneado contiene queso y ricotta a casi 95 °C en su interior. Si lo abres inmediatamente en el plato, el relleno líquido se derramará por toda la tabla y te quemarás el paladar.",
+        "Déjalo reposar <strong>3 minutos sobre una rejilla metálica</strong> para que la corteza inferior mantenga su punto crujiente y la crema de ricotta y mozzarella espese ligeramente al bajar de temperatura."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar masa de pizza comprada refrigerada para hacer calzone?",
+      "answer": "Sí, pero procura que no sea excesivamente fina ni tenga grietas. Déjala atemperar 30 minutos fuera de la nevera antes de estirarla y limpia bien los bordes con unas gotas de agua si notas que le cuesta pegarse al cerrar."
+    },
+    {
+      "question": "¿Por qué no se debe hornear el calzone a 480 °C como una pizza napolitana?",
+      "answer": "A 480 °C el exterior del calzone se carboniza en 70 segundos, pero al tener doble capa de masa y un relleno frío y grueso en el centro, la ricotta y la mozzarella quedarían tibias y sin fundir por dentro."
+    },
+    {
+      "question": "¿Qué hago si no me gusta la ricotta en el calzone?",
+      "answer": "Puedes sustituirla por una mezcla de mozzarella firme de baja humedad, provolone dulce rallado y un toque de queso crema denso o simplemente hacer un relleno clásico de jamón cocido, champiñones salteados sin agua y mozzarella."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-electricos-casa",
+    "mejores-hornos-pizza-sobremesa-calidad-precio",
+    "g3-ferrari-delizia-g10006-analisis",
+    "ariete-909-horno-pizza-analisis"
+  ]
+}

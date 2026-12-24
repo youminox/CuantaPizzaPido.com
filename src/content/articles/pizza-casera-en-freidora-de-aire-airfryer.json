@@ -1,0 +1,210 @@
+{
+  "id": 51,
+  "slug": "pizza-casera-en-freidora-de-aire-airfryer",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hornos-pizza-electricos",
+  "title": "Pizza Casera en Freidora de Aire (Airfryer): Tiempos y Trucos",
+  "metaDescription": "Prehorneado de 3 minutos para que el queso y el pepperoni no salgan volando con el ventilador y temperatura exacta por tamaño.",
+  "primaryKeyword": "como hacer pizza en freidora de aire airfryer",
+  "secondaryKeywords": [
+    "como hacer pizza en freidora de aire airfryer guia",
+    "como hacer pizza en freidora de aire airfryer tabla",
+    "consejos hornos pizza electricos"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"como hacer pizza en freidora de aire airfryer\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Wilton Perfect Results 14",
+    "Dreamfarm Scizza"
+  ],
+  "specsBadge": {
+    "tempSpec": "185–200 °C (doble fase: 3 min + 5 min)",
+    "sizeSpec": "18–24 cm (cesta) / hasta 30 cm (horno-freidora)",
+    "fuelOrMaterialSpec": "Convección forzada superior",
+    "keyAlert": "Prehornea la base sola 3 minutos y ancla el pepperoni bajo el queso"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1359,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer pizza casera en freidora de aire sin que quede cruda por debajo ni salgan volando los ingredientes, <strong>prehornea la masa sola 3 minutos a 195 °C</strong>. Luego añade salsa fina, mozzarella seca y coloca el pepperoni o embutido <em>debajo</em> del queso para anclarlo frente al ventilador, terminando otros <strong>4–5 minutos a 185 °C</strong>.",
+  "products": [
+    {
+      "name": "Dreamfarm Scizza",
+      "badge": "Corte sin rayar la cesta",
+      "bestFor": "Porcionar pizzas dentro de cestas o bandejas antiadherentes sin dañar el recubrimiento",
+      "tempSpec": "Base de nailon resistente hasta 205 °C",
+      "sizeSpec": "Hoja de 12 cm con patín protector",
+      "fuelOrMaterialSpec": "Acero inoxidable japonés y nailon libre de BPA",
+      "priceRange": "25–32 €",
+      "keySpecs": [
+        "Espátula inferior plana que se desliza bajo la corteza",
+        "No raya superficies antiadherentes ni piedra caliente",
+        "Desmontable para limpieza rápida en lavavajillas"
+      ],
+      "pros": [
+        "Evita usar cortadores de rueda sobre la cesta de la airfryer.",
+        "Corta bordes crujientes y queso fundido sin arrastrar los ingredientes."
+      ],
+      "cons": [
+        "Precio superior al de unas tijeras de cocina convencionales."
+      ],
+      "analysis": "Al sacar una pizza pequeña de una freidora de aire caliente, intentar cortarla con un cortapizzas giratorio dentro de la cubeta destruye el recubrimiento antiadherente en dos usos. Las tijeras <strong>Dreamfarm Scizza</strong> apoyan sobre un patín de nailon que protege el teflón y permiten trocear al instante sin traspasar la pizza a otra tabla.",
+      "queryES": "Dreamfarm Scizza cortador pizza",
+      "queryUS": "Dreamfarm Scizza Pizza Scissors"
+    },
+    {
+      "name": "Wilton Perfect Results 14",
+      "badge": "Ideal para airfryer tipo horno",
+      "bestFor": "Freidoras de aire de gran formato o estilo horno con bandejas de 35 cm",
+      "tempSpec": "Hasta 230 °C en uso continuo",
+      "sizeSpec": "35,5 cm (14 pulgadas) perforada",
+      "fuelOrMaterialSpec": "Acero laminado con recubrimiento antiadherente",
+      "priceRange": "15–22 €",
+      "keySpecs": [
+        "Base microperforada para dejar pasar el flujo de aire caliente",
+        "Calentamiento rápido y uniforme en toda la superficie",
+        "Compatible también con horno doméstico convencional"
+      ],
+      "pros": [
+        "Seca la humedad inferior de la masa mucho mejor que una bandeja ciega.",
+        "Muy económica y ligera para manipular con manoplas."
+      ],
+      "cons": [
+        "Demasiado grande para freidoras de aire de cesta estándar (requiere modelos tipo horno o XXL de más de 12 L)."
+      ],
+      "analysis": "Si usas una freidora de aire tipo horno de 12 a 25 litros, sustituir la bandeja sólida por una chapa perforada como la <strong>Wilton Perfect Results 14</strong> (o su equivalente recortado al tamaño de tu rejilla) marca la diferencia entre una base húmeda y un suelo crujiente, porque permite que la convección circule también por debajo.",
+      "queryES": "Wilton Perfect Results bandeja pizza perforada",
+      "queryUS": "Wilton Perfect Results Mega Pizza Crisper 14"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-vuela-el-queso-y-se-quema-arriba",
+      "heading": "Por qué falla la pizza en freidora de aire si la metes de golpe",
+      "level": 2,
+      "paragraphs": [
+        "Una freidora de aire no hornea por conducción desde abajo como una piedra refractaria: lanza un chorro vertical de aire caliente desde la resistencia superior a gran velocidad. Si introduces la masa cruda ya cubierta con tomate, queso y rodajas ligeras de pepperoni o champiñón, ocurren dos problemas inmediatos.",
+        "Primero, la corriente de aire levanta las lonchas finas y las pega contra la resistencia superior, generando humo y olor a quemado en segundos. Segundo, la parte superior se gratina antes de que la masa en contacto con la rejilla pierda humedad, dejándote una base pálida y gomosa bajo una costra tostada."
+      ]
+    },
+    {
+      "id": "tabla-tiempos-temperaturas-airfryer",
+      "heading": "Tabla de tiempos y temperaturas exactas por tipo de masa y tamaño",
+      "level": 2,
+      "paragraphs": [
+        "El diámetro útil de una cesta estándar (de 4 a 6 litros) ronda los 19 a 23 cm, equivalente a una pizza individual de 150 a 180 gramos de masa. Ajusta la temperatura según el grosor para evitar que el borde se seque antes de cocer el centro."
+      ],
+      "table": {
+        "caption": "Guía de tiempos y temperaturas en freidora de aire (sin precalentamiento largo)",
+        "headers": [
+          "Tipo de masa / formato",
+          "Fase 1: Prehorneado base",
+          "Fase 2: Con ingredientes",
+          "Temperatura",
+          "Ajuste clave"
+        ],
+        "rows": [
+          [
+            "Masa casera fresca (18–22 cm, 160 g)",
+            "3 min (sin tomate ni queso)",
+            "4–5 min",
+            "195 °C / 185 °C",
+            "Dar la vuelta a la base tras los 3 min."
+          ],
+          [
+            "Masa refrigerada fina de supermercado",
+            "2 min",
+            "3–4 min",
+            "190 °C / 180 °C",
+            "Pinchar el centro con tenedor para que no infle."
+          ],
+          [
+            "Base estilo pan pita o tortilla",
+            "No requiere",
+            "4 min",
+            "180 °C",
+            "No cargar exceso de salsa o se ablanda."
+          ],
+          [
+            "Pizza congelada mini (16–20 cm)",
+            "No requiere",
+            "6–8 min",
+            "180 °C",
+            "Sacar 2 min antes si el queso dora rápido."
+          ],
+          [
+            "Recalentar porción fría del día anterior",
+            "No requiere",
+            "3 min",
+            "175 °C",
+            "Recupera el crujiente sin resecar el borde."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-prehorneado-3-minutos",
+      "heading": "El método de los 3 minutos: paso a paso sin desastres",
+      "level": 2,
+      "paragraphs": [
+        "Precalienta la freidora de aire 3 minutos a 200 °C con la rejilla perforada dentro. Mientras tanto, estira tu bollo de unos 160–180 g a un diámetro que deje al menos 1 cm libre respecto a las paredes de la cesta para que el aire pueda descender y rodear la base.",
+        "Coloca la masa desnuda sobre la rejilla ligeramente pincelada con aceite de oliva (o sobre un disco de papel vegetal perforado) y hornea <strong>3 minutos a 195 °C</strong>. Al abrir la cesta verás la superficie seca y con burbujas firmes: dale la vuelta con unas pinzas para que la cara más tostada quede ahora arriba lista para recibir el tomate."
+      ],
+      "callout": {
+        "label": "El truco del anclaje para pepperoni y albahaca",
+        "text": "Extiende una capa muy fina de tomate triturado escurrido, coloca encima el pepperoni, jamón o verduras secas y cúbrelos con la mozzarella rallada o en cubos secos. El peso del queso fundido atrapa los ingredientes ligeros desde el segundo 20 e impide que el ventilador los succione hacia arriba."
+      }
+    },
+    {
+      "id": "accesorios-y-limpieza-cesta",
+      "heading": "Papel perforado, rejilla y errores que arruinan el flujo de aire",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas colocan un molde de silicona cerrado o una hoja grande de papel de horno sin agujeros debajo de la masa. Eso bloquea por completo la circulación inferior y convierte tu freidora en un grill superior mediocre."
+      ],
+      "bullets": [
+        "<strong>Usa la rejilla original o papel microperforado:</strong> si usas papel vegetal, asegúrate de que sea específico con agujeros y recórtalo al tamaño exacto de la masa; nunca metas papel suelto sin peso encima durante el precalentamiento porque saldrá volando hacia la resistencia.",
+        "<strong>Escurre siempre la mozzarella fresca:</strong> una bola de mozzarella en suero suelta agua en 4 minutos y encharca la base; usa mozzarella seca rallada o escurre la fresca en papel absorbente 30 minutos antes.",
+        "<strong>No llenes la cesta hasta los bordes:</strong> si la masa toca las paredes, el aire caliente no baja por los laterales y el fondo queda crudo.",
+        "<strong>Cálculo de porciones:</strong> si organizas cena para varias personas y vas a hornear en tandas de una en una, calcula primero cuántas unidades totales necesitas en nuestra <a href=\"/calculadora/\">calculadora de pizzas</a> para no quedarte corto con los tiempos."
+      ]
+    },
+    {
+      "id": "cuando-dar-el-salto-a-horno-pizza",
+      "heading": "Límites reales de la airfryer frente a un horno de pizza eléctrico",
+      "level": 2,
+      "paragraphs": [
+        "La freidora de aire es fantástica para una cena rápida entre semana de una sola persona, pero tiene dos techos físicos imposibles de superar: su temperatura máxima de 200–210 °C y el diámetro reducido de la cubeta. A esa temperatura no puedes conseguir el borde alveolado y moteado (leoparding) de una napolitana real.",
+        "Si preparas pizza casera todos los fines de semana para 2 o más personas, un equipo dedicado de sobremesa marca un salto enorme. Modelos como los que analizamos en nuestra guía de <a href=\"/mejores-hornos-pizza-electricos-casa/\">mejores hornos de pizza eléctricos para casa</a> o en el análisis del <a href=\"/g3-ferrari-delizia-g10006-analisis/\">G3 Ferrari Delizia G10006</a> alcanzan los 400 °C sobre piedra refractaria en encimera. Puedes explorar toda la categoría de <a href=\"/hornos-pizza-electricos/\">hornos de pizza eléctricos</a> para comparar consumos y tamaños."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede poner papel de aluminio debajo de la pizza en la freidora de aire?",
+      "answer": "No es recomendable cubrir toda la rejilla con papel de aluminio porque bloquea el paso del aire caliente hacia la base de la masa. Es mucho mejor apoyar la masa directamente sobre la rejilla antiadherente ligeramente engrasada o usar discos de papel vegetal perforado del mismo diámetro que la pizza."
+    },
+    {
+      "question": "¿Qué temperatura es mejor para masa fresca casera en airfryer?",
+      "answer": "La combinación más fiable es 195 °C durante 3 minutos para prehornear la masa sola y 185 °C durante 4 a 5 minutos una vez añadidos el tomate, el queso y los ingredientes. Si subes siempre a 200 °C con el queso puesto, los bordes pueden quemarse antes de que el centro pierda la humedad."
+    },
+    {
+      "question": "¿Puedo hacer pizza de tamaño familiar (30 cm) en una freidora de aire?",
+      "answer": "Solo en modelos grandes tipo horno-freidora de 18 a 25 litros o en cestas rectangulares dobles de formato mega. En las freidoras de aire de cesta redonda estándar (4 a 6 litros), el tamaño máximo real es de unos 20 a 22 cm, equivalente a una pizza individual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-electricos-casa",
+    "mejores-hornos-pizza-sobremesa-calidad-precio",
+    "g3-ferrari-delizia-g10006-analisis",
+    "ariete-909-horno-pizza-analisis"
+  ]
+}

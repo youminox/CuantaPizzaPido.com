@@ -1,0 +1,196 @@
+{
+  "id": 52,
+  "slug": "pizza-a-la-barbacoa-parrilla-carbon-gas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hornos-pizza-exterior",
+  "title": "Pizza a la Barbacoa (Carbón y Gas): Fuego Indirecto Exacto",
+  "metaDescription": "Colocación de brasas o quemadores, elevación de la piedra de cordierita para gratinar el queso arriba y evitar bases quemadas.",
+  "primaryKeyword": "como hacer pizza en barbacoa de carbon o gas",
+  "secondaryKeywords": [
+    "como hacer pizza en barbacoa de carbon o gas guia",
+    "como hacer pizza en barbacoa de carbon o gas tabla",
+    "consejos hornos pizza exterior"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"como hacer pizza en barbacoa de carbon o gas\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Weber GBS 8836",
+    "Etekcity Lasergrip 1080"
+  ],
+  "specsBadge": {
+    "tempSpec": "320–380 °C en piedra (tapa cerrada)",
+    "sizeSpec": "Piedra de 33–38 cm elevada 5–8 cm",
+    "fuelOrMaterialSpec": "Fuego indirecto (carbón perimetral o gas lateral)",
+    "keyAlert": "Nunca pongas brasas justo debajo de la piedra o quemarás la base en 90 segundos"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1251,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer pizza a la barbacoa sin quemar la base, configura <strong>fuego indirecto</strong> (brasas en anillo perimetral o quemador central apagado en gas) y <strong>eleva la piedra de cordierita 5–8 cm sobre la parrilla</strong> con ladrillos refractarios o una rejilla auxiliar. Así la piedra trabaja a 330–370 °C mientras el calor acumulado bajo la tapa gratina el queso arriba.",
+  "products": [
+    {
+      "name": "Weber GBS 8836",
+      "badge": "Piedra oficial para barbacoa",
+      "bestFor": "Barbacoas de carbón de 57 cm y parrillas de gas con tapa",
+      "tempSpec": "Soporta hasta 450 °C sin choque térmico",
+      "sizeSpec": "36,5 cm de diámetro (cordierita esmaltada/porosa)",
+      "fuelOrMaterialSpec": "Piedra de cordierita con bandeja portadora de acero",
+      "priceRange": "55–75 €",
+      "keySpecs": [
+        "Cordierita de alta resistencia térmica para calor de brasa",
+        "Incluye soporte metálico con asas para retirar con seguridad",
+        "Superficie amplia para pizzas de 30–32 cm"
+      ],
+      "pros": [
+        "No se agrieta por picos de calor como las piedras cerámicas baratas.",
+        "Las asas del soporte facilitan moverla cuando está caliente."
+      ],
+      "cons": [
+        "Requiere al menos 25–30 minutos de precalentamiento con tapa cerrada."
+      ],
+      "analysis": "La piedra <strong>Weber GBS 8836</strong> está diseñada específicamente para soportar el entorno agresivo de una barbacoa de carbón o gas. Su diámetro de 36,5 cm deja margen suficiente en una kettle de 57 cm para que el aire caliente suba por los lados y rebote en la cúpula de la tapa.",
+      "queryES": "Weber 8836 piedra pizza cordierita",
+      "queryUS": "Weber Gourmet BBQ System Pizza Stone"
+    },
+    {
+      "name": "Etekcity Lasergrip 1080",
+      "badge": "Control de temperatura exacto",
+      "bestFor": "Medir la piedra de la barbacoa sin fiarse del termómetro de la tapa",
+      "tempSpec": "Rango de -50 °C a 550 °C",
+      "sizeSpec": "Lectura instantánea con puntero láser",
+      "fuelOrMaterialSpec": "Sensor infrarrojo digital (pila 9V)",
+      "priceRange": "20–28 €",
+      "keySpecs": [
+        "Mide la temperatura real de la piedra en menos de 1 segundo",
+        "Relación distancia-punto 12:1 para medir sin acercar la mano",
+        "Pantalla retroiluminada para cocinar de noche en jardín"
+      ],
+      "pros": [
+        "Evita lanzar la pizza sobre una piedra a 450 °C que carboniza la harina.",
+        "Sirve también para controlar brasas, planchas y hornos."
+      ],
+      "cons": [
+        "No mide la temperatura del aire interior, solo la de superficies."
+      ],
+      "analysis": "El reloj analógico de la tapa de una barbacoa suele marcar 50 °C por encima o por debajo de lo que ocurre en la piedra. Con un pirómetro como el <strong>Etekcity Lasergrip 1080</strong> compruebas en un segundo si el centro de la cordierita está en su punto dulce de 330–370 °C antes de lanzar.",
+      "queryES": "Etekcity Lasergrip 1080 termometro infrarrojo",
+      "queryUS": "Etekcity Lasergrip 1080 Infrared Thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "problema-clasico-barbacoa-base-quemada",
+      "heading": "El fallo clásico de la barbacoa: suelo negro y mozzarella sin fundir",
+      "level": 2,
+      "paragraphs": [
+        "Cuando alguien coloca una piedra de pizza directamente encima de las brasas encendidas o sobre los quemadores al máximo, la conducción y la radiación infrarroja disparan la piedra por encima de los 440 °C en pocos minutos. En cambio, el aire que hay justo encima de la parrilla está mucho más frío porque una barbacoa no tiene una bóveda baja y cerrada como un horno pizzero.",
+        "El resultado es frustrante: en 2 minutos la base está carbonizada y amarga, mientras el queso de arriba apenas ha empezado a sudar. La solución pasa por equilibrar ambos flujos de calor mediante dos ajustes físicos muy simples: fuego indirecto y elevación de la piedra."
+      ]
+    },
+    {
+      "id": "configuracion-fuego-indirecto-carbon-y-gas",
+      "heading": "Cómo colocar el carbón o regular los quemadores de gas",
+      "level": 2,
+      "paragraphs": [
+        "Tu objetivo es crear una corriente de convección intensa alrededor de la piedra sin atacarla desde abajo. En barbacoas de carbón, utiliza briquetas o carbón vegetal denso de encina/quebracho en una chimenea de encendido completa y repártelas solo por el perímetro o en dos cestas laterales, dejando el centro completamente vacío."
+      ],
+      "table": {
+        "caption": "Configuración óptima de fuego indirecto según el tipo de barbacoa",
+        "headers": [
+          "Tipo de barbacoa",
+          "Colocación de fuego / quemadores",
+          "Temp. objetivo en piedra",
+          "Tiempo por pizza",
+          "Truco de cúpula"
+        ],
+        "rows": [
+          [
+            "Carbón tipo Kettle (57 cm)",
+            "Anillo perimetral o 2 cestas en los extremos; centro libre",
+            "330–370 °C",
+            "4–6 min",
+            "Ventilación superior e inferior abiertas al 100 %."
+          ],
+          [
+            "Gas de 3 o 4 quemadores",
+            "Laterales al máximo; quemadores bajo la piedra apagados o al mínimo",
+            "310–350 °C",
+            "5–7 min",
+            "Precalentar 25 min con tapa siempre cerrada."
+          ],
+          [
+            "Kamado cerámico",
+            "Deflector de calor puesto + parrilla elevada arriba",
+            "370–420 °C",
+            "2,5–4 min",
+            "Añadir trozo pequeño de leña frutal al final."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-elevar-piedra-cordierita",
+      "heading": "El truco decisivo: elevar la piedra 5–8 cm hacia la tapa",
+      "level": 2,
+      "paragraphs": [
+        "En cualquier barbacoa con tapa, el aire más caliente se acumula en el tercio superior de la cúpula. Si dejas la piedra apoyada en la parrilla principal, la pizza queda en una zona tibia. Al elevar la piedra unos 5 a 8 centímetros —apoyándola sobre dos ladrillos refractarios tumbados, latas metálicas vacías o una rejilla secundaria— introduces la superficie de la pizza dentro de la bolsa de calor superior.",
+        "Este pequeño cambio iguala la velocidad de cocción entre el suelo y los ingredientes superiores, permitiéndote fundir la mozzarella y tostar ligeramente el borde sin necesidad de abrir la tapa para dar la vuelta."
+      ],
+      "callout": {
+        "label": "No abras la tapa cada 30 segundos",
+        "text": "Cada vez que levantas la tapa de la barbacoa pierdes de golpe entre 60 y 90 °C de calor convectivo superior, mientras la piedra sigue ardiendo por debajo. Aguanta al menos 3 minutos antes de echar el primer vistazo con una linterna o levantando la tapa solo unos centímetros."
+      }
+    },
+    {
+      "id": "control-temperatura-tapa-y-ahumado",
+      "heading": "Control térmico, leña aromática y manejo de la pala en parrilla",
+      "level": 2,
+      "paragraphs": [
+        "Trabajar en una barbacoa exige cuidar pequeños detalles de flujo de aire y limpieza para que las pizzas salgan limpias una tras otra."
+      ],
+      "bullets": [
+        "<strong>Evita hidrataciones extremas (>68 %):</strong> en barbacoa horneas entre 4 y 6 minutos, no en 60 segundos. Una masa al 60–63 % de hidratación queda mucho más crujiente y manejable.",
+        "<strong>Cuidado con la madera humeante:</strong> si buscas toque ahumado, usa un solo taco seco de roble o manzano cuando las brasas ya estén blancas; el humo denso de leña verde deja sabor acre en la mozzarella.",
+        "<strong>Pala corta o sin bordes altos:</strong> asegúrate de que el borde frontal de la barbacoa no choque con el mango de tu pala al lanzar la pizza sobre la piedra elevada.",
+        "<strong>Planifica el número de discos:</strong> si vas a encender brasas para amigos, calcula primero cuántas unidades preparar usando nuestra <a href=\"/calculadora/\">calculadora de pizzas para eventos</a>."
+      ]
+    },
+    {
+      "id": "barbacoa-vs-horno-pizza-exterior",
+      "heading": "Barbacoa vs horno de pizza portátil de exterior",
+      "level": 2,
+      "paragraphs": [
+        "La barbacoa es un recurso excelente si ya la tienes en el jardín y quieres hacer 3 o 4 pizzas esporádicas en verano, pero consume bastante carbón para mantener 350 °C durante una hora y requiere 30 minutos de espera antes de la primera horneada.",
+        "Si disfrutas horneando tandas rápidas de estilo napolitano a 480–500 °C en 60–90 segundos, un equipo específico de gas o leña rinde mucho mejor. Puedes comparar opciones en nuestra guía de <a href=\"/mejores-hornos-pizza-exterior/\">mejores hornos de pizza para exterior</a>, revisar los <a href=\"/mejores-hornos-pizza-gas-portatiles/\">mejores hornos de gas portátiles</a> o ver análisis a fondo como el del <a href=\"/ooni-koda-16-analisis-opiniones/\">Ooni Koda 16</a> dentro de la categoría de <a href=\"/hornos-pizza-exterior/\">hornos de pizza exterior</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer pizza directamente sobre la rejilla de la barbacoa sin piedra?",
+      "answer": "Sí, pero con otra técnica: se conoce como pizza a la parrilla directa. Debes marcar la masa estirada sin ingredientes 2 minutos por un lado directamente sobre los hierros, darle la vuelta, añadir tomate y queso ya cocinado sobre el lado marcado y cerrar la tapa 3 minutos más con fuego suave. Sin piedra, es muy difícil evitar que una masa cruda cargada se descuelgue entre los barrotes."
+    },
+    {
+      "question": "¿Cuánto tiempo debo precalentar la piedra en una barbacoa de gas?",
+      "answer": "Entre 20 y 30 minutos con la tapa cerrada y los quemadores laterales al máximo. La cordierita tarda en absorber masa térmica; si lanzas antes de tiempo, la primera pizza quedará blanda y pegada."
+    },
+    {
+      "question": "¿Sirve una baldosa de barro o un mármol de cocina en la barbacoa?",
+      "answer": "No. Las baldosas convencionales o el mármol contienen humedad interna y tensiones minerales que pueden estallar violentamente al superar los 250 °C sobre las brasas, además de poder liberar esmaltes no aptos para uso alimentario."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-exterior",
+    "mejores-hornos-pizza-gas-portatiles",
+    "ooni-koda-16-analisis-opiniones",
+    "gozney-roccbox-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "id": 111,
+  "slug": "tabla-cuanta-levadura-por-kilo-harina-pizza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utensilios-masa-y-corte",
+  "title": "Cuánta Levadura Usar por Kilo de Harina Según Horas y Calor",
+  "metaDescription": "Tabla precisa en gramos de levadura fresca y seca para levados de 4, 12, 24, 48 y 72 horas a distintas temperaturas ambiente.",
+  "primaryKeyword": "cuanta levadura por kilo de harina para pizza",
+  "secondaryKeywords": [
+    "cuanta levadura por kilo de harina para pizza guia",
+    "cuanta levadura por kilo de harina para pizza tabla",
+    "consejos utensilios masa y corte"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"cuanta levadura por kilo de harina para pizza\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Ooni Dual Platform Scales",
+    "Ooni Pizza Dough Proofing Trays"
+  ],
+  "specsBadge": {
+    "tempSpec": "Rango térmico: 4 °C (nevera) hasta 28 °C (verano)",
+    "sizeSpec": "Base de cálculo: 1.000 g de harina (6–7 bollos)",
+    "fuelOrMaterialSpec": "Conversión exacta: 1 g levadura seca = 3 g fresca",
+    "keyAlert": "En fermentaciones de 24–72 h, 1 gramo de más arruina la masa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1304,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La cantidad exacta de <strong>levadura por kilo de harina</strong> depende de las horas de fermentación y la temperatura: para un levado rápido de 4 horas a 22 °C necesitas <strong>4,5 g de levadura fresca (1,5 g seca)</strong>; para 24 horas a temperatura ambiente o mixta con nevera baja a <strong>1–1,5 g fresca (0,3–0,5 g seca)</strong>; y para 48–72 horas en frío bastan <strong>1,5–2 g fresca</strong>.",
+  "products": [
+    {
+      "name": "Ooni Dual Platform Scales",
+      "badge": "Precisión de 0,1 g obligatoria",
+      "bestFor": "Pesar dosis mínimas de 0,3 g a 2 g de levadura seca sin errores de báscula convencional",
+      "tempSpec": "Plataforma grande 10 kg (1 g) + pequeña 200 g (0,1 g)",
+      "sizeSpec": "Doble superficie de acero inoxidable",
+      "fuelOrMaterialSpec": "Pilas AAA · Bandeja microdosificadora",
+      "priceRange": "49–59 €",
+      "keySpecs": [
+        "Detecta décimas de gramo desde 0,1 g sin histéresis",
+        "Permite pesar el kilo de harina y el agua en el mismo aparato",
+        "Ideal para fermentaciones largas de 24 a 72 horas"
+      ],
+      "pros": [
+        "Evita el error clásico de echar el doble de levadura en fermentaciones largas.",
+        "Fácil de limpiar y muy estable."
+      ],
+      "cons": [
+        "Más ancha que una báscula cuadrada básica."
+      ],
+      "analysis": "A partir de 12 horas de fermentación, las dosis de levadura seca bajan por debajo de 1 gramo por kilo de harina. Una báscula normal de 1 g no distingue entre 0,4 g y 1,4 g. Con la <strong>Ooni Dual Platform Scales</strong> mides harina al gramo y levadura a la décima en el mismo flujo de trabajo.",
+      "queryES": "Ooni Dual Platform Scales bascula",
+      "queryUS": "Ooni Dual Platform Digital Scales"
+    },
+    {
+      "name": "Ooni Pizza Dough Proofing Trays",
+      "badge": "Control de fermentación en nevera",
+      "bestFor": "Fermentar 6 a 12 bollos en bloque o por separado en frío sin que formen costra seca",
+      "tempSpec": "Apta para frigorífico y congelador",
+      "sizeSpec": "Pack de 2 bandejas apilables con tapa + espátula",
+      "fuelOrMaterialSpec": "Polipropileno alimentario sin BPA",
+      "priceRange": "45–55 €",
+      "keySpecs": [
+        "Medidas pensadas para caber en frigoríficos domésticos estándar",
+        "Tapa hermética que mantiene la humedad del bollo",
+        "Incluye rasqueta/espátula para levantar bolas sin desgasificar"
+      ],
+      "pros": [
+        "Mantiene los bollos redondos y separados para estirar fácil.",
+        "Evita usar film plástico desechable cada semana."
+      ],
+      "cons": [
+        "Comprueba el ancho interior de tu nevera (42 cm) antes de comprar."
+      ],
+      "analysis": "Las tablas de levadura solo funcionan si la masa fermenta en un entorno cerrado que no reseque la superficie. Las <strong>cajas de fermentación Ooni</strong> encajan en neveras normales y sustituyen decenas de boles cubiertos con papel film. Puedes comparar más opciones en nuestra guía de <a href=\"/mejores-cajas-fermentacion-masa-pizza/\">mejores cajas de fermentación para masa de pizza</a>.",
+      "queryES": "Ooni cajas fermentacion masa pizza",
+      "queryUS": "Ooni Pizza Dough Proofing Trays"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-levadura-horas-temperatura",
+      "heading": "Tabla maestra: gramos de levadura por 1 kg de harina",
+      "level": 2,
+      "paragraphs": [
+        "La regla fundamental de la fermentación es inversa: <strong>a más horas o más calor, menos levadura</strong>. Usar un sobre entero de 7 g de levadura seca para 1 kg de harina solo tiene sentido en masas ultrarrápidas de 2 horas en invierno; si lo haces para una masa de 24 horas, las levaduras agotarán los azúcares antes de tiempo, la red de gluten colapsará y la pizza saldrá ácida, pálida y pesada de digerir.",
+        "Esta tabla está calculada para <strong>1.000 g de harina</strong> (unos 6 bollos de 260–275 g al 62–65 % de hidratación) con un 2,5 % de sal (25 g)."
+      ],
+      "table": {
+        "caption": "Dosis de levadura fresca (prensada) y seca instantánea por 1 kg de harina",
+        "headers": [
+          "Tiempo total de fermentación",
+          "Temperatura ambiente / método",
+          "Levadura fresca (g)",
+          "Levadura seca instantánea (g)"
+        ],
+        "rows": [
+          [
+            "4 horas (mismo día)",
+            "20–22 °C (primavera/otoño)",
+            "4,5 g",
+            "1,5 g"
+          ],
+          [
+            "4 horas (mismo día)",
+            "26–28 °C (verano)",
+            "2,5 g",
+            "0,8 g"
+          ],
+          [
+            "12 horas",
+            "18–20 °C (ambiente fresco)",
+            "1,2 g",
+            "0,4 g"
+          ],
+          [
+            "24 horas (ambiente)",
+            "20–22 °C (ej. estilo napolitano)",
+            "0,6 g",
+            "0,2 g"
+          ],
+          [
+            "24 horas (mixta en frío)",
+            "18 h nevera (4 °C) + 6 h atemperado (22 °C)",
+            "2,0 g",
+            "0,7 g"
+          ],
+          [
+            "48 horas (en frío)",
+            "42 h nevera (4 °C) + 6 h atemperado (22 °C)",
+            "1,5 g",
+            "0,5 g"
+          ],
+          [
+            "72 horas (maduración larga)",
+            "66 h nevera (4 °C) + 6 h atemperado (22 °C)",
+            "1,0 g",
+            "0,35 g"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "regla-conversion-fresca-seca",
+      "heading": "Cómo convertir entre levadura fresca prensada y levadura seca",
+      "level": 2,
+      "paragraphs": [
+        "La equivalencia estándar que usan los obradores es <strong>3 a 1</strong>: 3 gramos de levadura fresca prensada (el cubito refrigerado del supermercado) equivalen a 1 gramo de levadura seca instantánea (los gránulos en sobre).",
+        "Si en una receta ves 3 g de levadura fresca y solo tienes levadura seca, divide entre 3 y usa 1 g. Si tu receta indica levadura seca activa (la que necesita hidratarse en agua templada antes de mezclar), la proporción suele ser ligeramente mayor (alrededor de 1,25 g por cada 3 g de fresca)."
+      ],
+      "callout": {
+        "label": "Cuidado al disolver la levadura con la sal",
+        "text": "Nunca mezcles la levadura fresca o seca directamente encima de la sal seca: el choque osmótico puede dañar parte de las células. Disuelve la levadura primero en el agua o espárcela por la harina y añade la sal al final del mezclado."
+      }
+    },
+    {
+      "id": "como-medir-menos-de-1-gramo",
+      "heading": "Qué hacer si necesitas 0,3 g y no tienes báscula de precisión",
+      "level": 2,
+      "paragraphs": [
+        "Cuando ves en la tabla <strong>0,3 g o 0,5 g de levadura seca</strong>, es normal preguntarse cómo pesarlo sin una báscula de joyería o una doble plataforma de 0,1 g. Existen dos atajos fiables.",
+        "El primero es la <strong>dilución en agua</strong>: pesa 3 g de levadura (que casi cualquier báscula detecta bien), disuélvelos en 300 ml de agua y usa exactamente 30 ml de esa mezcla para obtener 0,3 g reales (desechando el resto). El segundo son las cucharas medidoras de precisión: una cucharadita rasa estándar de 1/4 tsp equivale aproximadamente a 0,8 g de levadura seca, y 1/8 tsp ronda los 0,4 g."
+      ]
+    },
+    {
+      "id": "harina-fuerza-y-nevera",
+      "heading": "Relación entre fuerza de la harina (W) y horas de nevera",
+      "level": 2,
+      "paragraphs": [
+        "No basta con ajustar la levadura: la harina debe aguantar el tiempo elegido. Para fermentaciones cortas de <strong>4 a 12 horas</strong> funciona bien cualquier harina panadera de fuerza media (W 200–240, 11 % proteína). Para <strong>24 a 48 horas en nevera</strong> conviene subir a harinas de fuerza W 260–300 (12–13 % proteína), y para <strong>72 horas</strong> usa harinas de gran fuerza W 300–330.",
+        "También recuerda que en la nevera a 4 °C la fermentación se frena casi por completo, pero las enzimas siguen trabajando y relajando el gluten. Por eso es tan importante sacar las cajas del frigorífico entre 4 y 6 horas antes de hornear para que los bollos recuperen temperatura ambiente y doblen suavemente su volumen."
+      ],
+      "bullets": [
+        "<strong>En verano (>26 °C):</strong> usa agua fría de la nevera para amasar y reduce la levadura un 25–30 % respecto a invierno.",
+        "<strong>Si la masa se pasa de fermentación:</strong> bóleala de nuevo suavemente y déjala reposar 45 minutos antes de estirar.",
+        "<strong>Para cortar y porcionar:</strong> revisa herramientas en <a href=\"/oxo-good-grips-cortador-pizza-4-pulgadas/\">cortadores de rueda</a>, <a href=\"/dreamfarm-scizza-tijeras-pizza-analisis/\">tijeras para pizza</a> o <a href=\"/mejores-cortadores-de-pizza-profesionales/\">mejores cortadores profesionales</a>."
+      ]
+    },
+    {
+      "id": "calcular-cantidad-pizzas-y-utensilios",
+      "heading": "Cuántos bollos salen por kilo de harina y cómo planificar",
+      "level": 2,
+      "paragraphs": [
+        "Con 1 kg de harina y un 63 % de hidratación más sal y aceite obtienes unos <strong>1.660 g de masa total</strong>, lo que rinde exactamente 6 bolas de 275 g (pizzas grandes de 32 cm) o 7 bolas de 235 g (ideales para hornos eléctricos compactos).",
+        "Antes de pesar la harina, calcula cuántas pizzas necesita tu grupo con nuestra <a href=\"/calculadora/\">calculadora de pizzas</a> y explora más herramientas de obrador doméstico en nuestro hub de <a href=\"/utensilios-masa-y-corte/\">utensilios de masa y corte</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo congelar la masa si me pasé con el cálculo de pizzas?",
+      "answer": "Sí. Cuando los bollos hayan completado su fermentación principal, úntalos ligeramente con aceite de oliva, mételos en bolsas herméticas individuales y congélalos hasta 3 meses. Para usarlos, pásalos a la nevera la noche anterior y atemperalos 2 horas antes de estirar."
+    },
+    {
+      "question": "¿Qué pasa si uso el doble de levadura para acelerar una masa de 24 horas?",
+      "answer": "La masa subirá demasiado rápido, agotará los azúcares antes de llegar al horno (saliendo pálida y sin dorado) y tendrá un sabor alcohólico o ácido más marcado, además de digerirse peor."
+    },
+    {
+      "question": "¿La levadura fresca caducada sirve para hacer pizza?",
+      "answer": "Si está oscura, viscosa o huele a amoníaco, deséchala. Si solo lleva unos días pasada pero mantiene color crema y olor agradable, puedes probarla disolviendo una pizca en agua tibia con una pizca de azúcar: si hace espuma en 10 minutos, sigue activa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cortadores-de-pizza-profesionales",
+    "mejores-cajas-fermentacion-masa-pizza",
+    "oxo-good-grips-cortador-pizza-4-pulgadas",
+    "dreamfarm-scizza-tijeras-pizza-analisis"
+  ]
+}

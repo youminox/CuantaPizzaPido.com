@@ -1,0 +1,269 @@
+{
+  "id": 231,
+  "slug": "hornos-pizza-pellets-madera",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "hornos-pizza-exterior",
+  "title": "Mejores Hornos de Pizza de Pellets y Leña en Amazon",
+  "metaDescription": "Comparativa de hornos de pellets y madera dura para auténtico sabor ahumado: Ooni Fyra 12, Burnhard Nero, Big Horn Outdoors y Vevor Pellets.",
+  "primaryKeyword": "hornos de pizza de pellets de madera",
+  "secondaryKeywords": [
+    "hornos de pizza de pellets de madera amazon",
+    "hornos de pizza de pellets de madera espana",
+    "ooni fyra 12 opiniones",
+    "burnhard nero"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar \"hornos de pizza de pellets de madera\" con análisis técnico real en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Ooni Fyra 12",
+    "Burnhard Nero",
+    "Big Horn Outdoors",
+    "Vevor Pellets 12"
+  ],
+  "specsBadge": {
+    "tempSpec": "450–500 °C en 15–20 min con tiro de chimenea",
+    "sizeSpec": "Piedras de 30 a 33 cm (12 pulgadas)",
+    "fuelOrMaterialSpec": "Pellets de madera dura (roble, haya, nogal) · Acero inoxidable",
+    "keyAlert": "Usa únicamente pellets 100 % madera dura aptos para uso alimentario, nunca pellets de calefacción con resinas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "9 min de lectura",
+  "wordCount": 1726,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los <strong>hornos de pizza de pellets de madera</strong> alcanzan los <strong>480–500 °C</strong> con un presupuesto mucho menor que los hornos de gas de gama alta y aportan un sutil aroma a brasa tradicional. El <strong>Ooni Fyra 12</strong> lidera en ligereza y diseño de tolva por gravedad, el <strong>Burnhard Nero</strong> ofrece gran versatilidad con pellets, leña o módulo de gas opcional, y opciones económicas como <strong>Big Horn Outdoors</strong> o <strong>Vevor Pellets 12</strong> permiten iniciarse desde unos 130–180 €.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores hornos de pizza de pellets en Amazon",
+    "headers": [
+      "Modelo",
+      "Combustible",
+      "Temp. máx.",
+      "Tamaño pizza",
+      "Peso",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Ooni Fyra 12",
+        "Pellets de madera dura",
+        "500 °C",
+        "30–33 cm (12\")",
+        "10 kg",
+        "299–349 €"
+      ],
+      [
+        "Burnhard Nero",
+        "Pellets, leña, carbón (gas opcional)",
+        "500 °C",
+        "30–33 cm (12\")",
+        "12,5 kg",
+        "249–299 €"
+      ],
+      [
+        "Big Horn Outdoors",
+        "Pellets de madera",
+        "460–480 °C",
+        "30 cm (12\")",
+        "11,3 kg",
+        "149–189 €"
+      ],
+      [
+        "Vevor Pellets 12",
+        "Pellets / leña pequeña",
+        "450–480 °C",
+        "30 cm (12\")",
+        "10,8 kg",
+        "119–159 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ooni Fyra 12",
+      "badge": "Referencia en pellets portátiles",
+      "bestFor": "Quienes buscan máxima portabilidad (10 kg) y alimentación continua de pellets sin complicaciones",
+      "tempSpec": "500 °C en 15 minutos",
+      "sizeSpec": "Piedra de cordierita de 33 × 33 cm (12\")",
+      "fuelOrMaterialSpec": "Pellets de madera dura · Acero al carbono con recubrimiento en polvo",
+      "priceRange": "299–349 €",
+      "keySpecs": [
+        "Tolva trasera de alimentación por gravedad que dosifica pellets automáticamente",
+        "Chimenea desmontable con regulador de tiro integrado (deflector)",
+        "Peso ultraligero de solo 10 kg con patas plegables para llevar al campo",
+        "Puerta frontal extraíble con mirilla para vigilar la llama durante el precalentamiento"
+      ],
+      "pros": [
+        "Alcanza los 500 °C en apenas 15 minutos con un puñado de pellets y pastilla de encendido.",
+        "El tiro de la chimenea genera una llama rodante muy limpia que dora la mozzarella en 60–90 segundos.",
+        "Fácil de desmontar y guardar en su funda mochila."
+      ],
+      "cons": [
+        "La tolva requiere recargarse cada 12–15 minutos para que no baje la llama.",
+        "No admite módulo de gas oficial, es exclusivo de pellets."
+      ],
+      "analysis": "El <strong>Ooni Fyra 12</strong> perfeccionó el concepto de horno de pellets doméstico. Su gran acierto es la <strong>tolva vertical por gravedad</strong>: a medida que los pellets se consumen en la cesta trasera, caen nuevos por su propio peso manteniendo una llama viva y constante. Si vas a salir de escapada, acampar o simplemente prefieres el ritual del fuego real sin cargar con una bombona de propano de 11 kg, es el modelo mejor calibrado del mercado.",
+      "queryES": "Ooni Fyra 12 horno pizza pellets",
+      "queryUS": "Ooni Fyra 12 Wood Pellet Pizza Oven"
+    },
+    {
+      "name": "Burnhard Nero",
+      "badge": "Más versátil · Multicombustible",
+      "bestFor": "Usuarios que quieren empezar con pellets y madera pero dejar abierta la puerta a añadir gas en el futuro",
+      "tempSpec": "500 °C en 15–20 minutos",
+      "sizeSpec": "Piedra de cordierita de 33 × 33 cm",
+      "fuelOrMaterialSpec": "Pellets, briquetas, leña pequeña (y módulo de gas opcional) · Acero inoxidable",
+      "priceRange": "249–299 €",
+      "keySpecs": [
+        "Cajón trasero amplio válido tanto para pellets como para astillas de madera o carbón",
+        "Doble pared de acero inoxidable con aislamiento interno de lana cerámica",
+        "Termómetro analógico integrado en la parte superior",
+        "Compatible con quemador de gas acoplable vendido por separado"
+      ],
+      "pros": [
+        "Cuerpo en acero inoxidable cepillado muy resistente a la corrosión.",
+        "Permite combinar carbón de base térmica con pellets o leña para mantener brasas estables.",
+        "Incluye pala de pizza básica en muchos kits de Amazon."
+      ],
+      "cons": [
+        "Sin tolva vertical de gravedad, hay que alimentar el cajón manualmente con la pala dosificadora.",
+        "Algo más pesado y voluminoso que el Fyra 12."
+      ],
+      "analysis": "El <strong>Burnhard Nero</strong> es un clásico alemán muy bien valorado en Europa por su relación calidad-materiales. A diferencia del Fyra, su cámara de combustión trasera es un cajón extraíble ancho donde puedes mezclar carbón vegetal (que aguanta calor estable durante horas) con pellets o tronquitos finos de encina para lanzar la llama sobre la bóveda. Si algún día te cansas de gestionar fuego, puedes acoplarle su módulo de gas.",
+      "queryES": "Burnhard Nero horno pizza",
+      "queryUS": "Burnhard Nero Pizza Oven"
+    },
+    {
+      "name": "Big Horn Outdoors",
+      "badge": "Mejor compra económica",
+      "bestFor": "Principiantes que quieren probar la pizza a 450 °C con fuego de pellets gastando menos de 190 €",
+      "tempSpec": "460–480 °C en 18–20 minutos",
+      "sizeSpec": "Piedra cuadrada de 30,5 × 30,5 cm",
+      "fuelOrMaterialSpec": "Pellets de madera dura · Acero inoxidable",
+      "priceRange": "149–189 €",
+      "keySpecs": [
+        "Tolva trasera de pellets con tapa de carga superior",
+        "Construcción íntegramente en acero inoxidable fácil de limpiar",
+        "Patas plegables y chimenea desmontable de montaje rápido",
+        "Incluye pala para pellets y bandeja de cenizas extraíble"
+      ],
+      "pros": [
+        "Precio muy accesible para obtener auténtico horneado rápido en 90 segundos.",
+        "Sencillo de montar en 5 minutos sin herramientas complejas.",
+        "Buen flujo de aire gracias a su chimenea alta."
+      ],
+      "cons": [
+        "Aislamiento térmico más fino que Ooni o Burnhard, pierde calor más rápido con viento.",
+        "Piedra de cordierita algo más delgada (10 mm), tarda unos minutos extra en recuperar entre pizzas."
+      ],
+      "analysis": "El <strong>Big Horn Outdoors</strong> demuestra que no hace falta gastar 350 € para disfrutar de una pizza artesanal en el jardín. Su diseño sigue el esquema clásico de acero inoxidable con tolva trasera de pellets y alcanza temperaturas reales cercanas a los 470 °C. Eso sí, en tandas largas para muchos invitados conviene esperar 3–4 minutos entre cada pizza para que su piedra de 10 mm recupere temperatura.",
+      "queryES": "Big Horn Outdoors horno pizza pellets",
+      "queryUS": "Big Horn Outdoors Pellet Pizza Oven"
+    },
+    {
+      "name": "Vevor Pellets 12",
+      "badge": "Presupuesto mínimo",
+      "bestFor": "Uso ocasional en fines de semana con la inversión más baja posible",
+      "tempSpec": "450–480 °C en 20 minutos",
+      "sizeSpec": "Piedra de 30 × 30 cm (12\")",
+      "fuelOrMaterialSpec": "Pellets de madera · Acero inoxidable",
+      "priceRange": "119–159 €",
+      "keySpecs": [
+        "Kit económico que suele incluir piedra, pala de pizza y bolsa de transporte",
+        "Termómetro integrado en la puerta frontal",
+        "Cámara de combustión trasera con rejilla extraíble",
+        "Peso ligero de 10,8 kg"
+      ],
+      "pros": [
+        "El coste de entrada más bajo del mercado incluyendo accesorios básicos.",
+        "Ideal para aprender a manejar pala y masa antes de saltar a un horno de 16 pulgadas."
+      ],
+      "cons": [
+        "Acabados de chapa más finos y juntas menos selladas que marcas premium.",
+        "Requiere vigilar la tolva con frecuencia para evitar que los pellets se atasquen."
+      ],
+      "analysis": "Si buscas un primer horno para hacer 3 o 4 pizzas un domingo sin comprometer presupuesto, el <strong>Vevor Pellets 12</strong> cumple su cometido. Alcanza la temperatura necesaria para fundir la mozzarella y tostar el borde en menos de 2 minutos, aunque su menor aislamiento exige protegerlo del viento y vigilar la carga de pellets más a menudo.",
+      "queryES": "Vevor horno pizza pellets 12 pulgadas",
+      "queryUS": "Vevor Wood Pellet Pizza Oven 12 inch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-elegir-pellets-correctos",
+      "heading": "Qué pellets usar (y cuáles arruinan tus pizzas y tu salud)",
+      "level": 2,
+      "paragraphs": [
+        "El error más grave al estrenar un horno de pellets es comprar sacos baratos de pellets de estufa o caldera. Los pellets de calefacción suelen fabricarse con maderas resinosas de pino o abeto e incluso restos prensados con aglutinantes industriales, lo que produce humo negro aceitoso, hollín amargo y sustancias tóxicas sobre la comida.",
+        "Utiliza exclusivamente <strong>pellets 100 % madera dura de grado alimentario</strong> (roble, haya, encina, nogal o manzano). Arden de forma limpia, generan muy poca ceniza y alcanzan un poder calorífico superior necesario para llegar a los 480–500 °C."
+      ],
+      "callout": {
+        "label": "Almacenamiento sin humedad",
+        "text": "Los pellets se deshacen en serrín al contacto con la humedad ambiental. Guárdalos siempre en cubos herméticos y nunca los dejes al aire libre antes de una sesión."
+      }
+    },
+    {
+      "id": "gestion-del-fuego-y-tiro",
+      "heading": "Trucos para mantener la llama estable a 480 °C sin ahogar el horno",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del gas, donde giras una rueda y la llama responde al instante, un horno de pellets requiere ritmo. No llenes la tolva hasta arriba de golpe al encender: empieza con un puñado de pellets y una pastilla ecológica de lana de madera hasta que prendan con fuerza, y solo entonces rellena la tolva.",
+        "Golpea suavemente la tolva con la pala cada 5–8 minutos para asegurarte de que no se ha formado un puente de pellets atascados. Antes de meter la pizza, añade una pequeña cucharada de pellets frescos y espera 30 segundos: la llama rodante volverá a lamer el techo de la bóveda para gratinar la parte superior en 70 segundos."
+      ],
+      "bullets": [
+        "<strong>Orientación al viento:</strong> coloca la parte trasera (entrada de aire) de cara a la brisa suave para avivar la combustión.",
+        "<strong>No sobrecargues la cesta:</strong> demasiados pellets sin oxígeno generan humo blanco denso y bajan la temperatura.",
+        "<strong>Calcula tus bollos:</strong> planifica cuántas bolas necesitas con nuestra <a href=\"/calculadora/\">calculadora de pizzas</a> para no desperdiciar combustible."
+      ]
+    },
+    {
+      "id": "pellets-vs-gas-exterior",
+      "heading": "Hornos de pellets vs hornos de gas: ¿cuál te conviene?",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el sabor a madera es el gran reclamo de los pellets, en horneados ultrarrápidos de 60–90 segundos la masa apenas absorbe humo comparado con un asado lento. El verdadero atractivo del pellet es el placer del fuego vivo, la portabilidad sin bombonas pesadas y un precio de compra mucho más bajo.",
+        "Si vas a cocinar para más de 6 u 8 personas con frecuencia o prefieres control milimétrico de la temperatura entre pizza y pizza, te resultará más cómodo revisar los <a href=\"/mejores-hornos-pizza-gas-portatiles/\">mejores hornos de pizza a gas portátiles</a> o nuestra guía general de <a href=\"/mejores-hornos-pizza-exterior/\">mejores hornos de pizza para exterior</a>."
+      ]
+    },
+    {
+      "id": "limpieza-cenizas-y-piedra",
+      "heading": "Limpieza de cenizas, chimenea y piedra de cordierita",
+      "level": 2,
+      "paragraphs": [
+        "Cuando termines de hornear, deja que los pellets restantes se consuman por completo y espera al menos una hora a que el acero y la piedra estén totalmente fríos. Vacía la bandeja de cenizas y cepilla el hollín del interior de la chimenea cada 5 o 6 sesiones para mantener un tiro óptimo.",
+        "Para la piedra de cordierita, basta con raspar los restos quemados con un cepillo de cerdas de latón y darle la vuelta en la siguiente sesión: el calor pirolítico de 500 °C limpiará la cara inferior automáticamente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Qué horno de pellets elegir según tu experiencia?",
+    "paragraphs": [
+      "Si valoras la ingeniería pulida, la portabilidad extrema de 10 kg y una tolva por gravedad que prácticamente funciona sola, el <strong>Ooni Fyra 12</strong> es la apuesta más segura del mercado. Su curva de aprendizaje es muy rápida y los repuestos se encuentran fácilmente.",
+      "Si prefieres un cuerpo en acero inoxidable con opción de usar tronquitos finos de leña o instalar un quemador de gas más adelante, el <strong>Burnhard Nero</strong> ofrece más polivalencia. Y si solo quieres probar la experiencia de fuego real gastando lo mínimo posible, <strong>Big Horn Outdoors</strong> o <strong>Vevor Pellets 12</strong> te permitirán hornear pizzas de 30 cm a casi 480 °C sin vaciar el bolsillo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos pellets gasta un horno de pizza en una cena normal?",
+      "answer": "Muy pocos: para precalentar 20 minutos y hornear entre 4 y 6 pizzas consumirás aproximadamente entre 800 gramos y 1,2 kg de pellets de madera dura. Una bolsa estándar de 9–10 kg te durará alrededor de 8 a 10 sesiones."
+    },
+    {
+      "question": "¿Hacen mucho humo los hornos de pellets en una terraza?",
+      "answer": "Durante los primeros 3–5 minutos de encendido y si la tolva se queda casi vacía o atascada, generan algo de humo visible. Una vez alcanzan la temperatura de crucero (450–500 °C) con pellets secos de madera dura, la combustión es muy limpia, aunque siempre deben usarse en exteriores abiertos y nunca en balcones cerrados."
+    },
+    {
+      "question": "¿Se puede usar carbón vegetal en un horno de pellets como el Ooni Fyra?",
+      "answer": "En el Ooni Fyra 12 no, porque su cesta y tolva están diseñadas exclusivamente para pellets cilíndricos de 6 mm. En cambio, modelos con cajón ancho como el Burnhard Nero sí admiten carbón vegetal combinado con madera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-exterior",
+    "mejores-hornos-pizza-gas-portatiles",
+    "ooni-koda-16-analisis-opiniones",
+    "gozney-roccbox-analisis-opiniones"
+  ]
+}

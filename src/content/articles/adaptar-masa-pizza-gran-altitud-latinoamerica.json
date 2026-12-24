@@ -1,0 +1,198 @@
+{
+  "id": 272,
+  "slug": "adaptar-masa-pizza-gran-altitud-latinoamerica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utensilios-masa-y-corte",
+  "title": "Hacer Masa de Pizza en Gran Altitud (CDMX, Bogotá, Quito, La Paz)",
+  "metaDescription": "Por qué la masa sobrefermenta rápido por encima de 1.500 metros y qué ajustes exactos aplicar a levadura, agua y temperatura del horno.",
+  "primaryKeyword": "masa de pizza en altura 2000 metros ajustes",
+  "secondaryKeywords": [
+    "masa de pizza en altura 2000 metros ajustes guia",
+    "masa de pizza en altura 2000 metros ajustes tabla",
+    "consejos utensilios masa y corte"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"masa de pizza en altura 2000 metros ajustes\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Ooni Dual Platform Scales",
+    "ThermoPro TP30"
+  ],
+  "specsBadge": {
+    "tempSpec": "Sube temperatura del horno +10–15 °C y reduce tiempo 1–2 min",
+    "sizeSpec": "Reduce levadura entre 20% y 35% por encima de 2.000 m s. n. m.",
+    "fuelOrMaterialSpec": "Sube hidratación +2–3% y usa harina de fuerza (12,5–13,5% proteína)",
+    "keyAlert": "La menor presión atmosférica hace que los bollos dupliquen volumen hasta un 40% más rápido"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1262,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer <strong>masa de pizza en altura superior a 1.500–2.000 metros</strong> (como Ciudad de México, Bogotá, Quito o La Paz), debes <strong>reducir la levadura entre un 20% y un 35%</strong>, aumentar la hidratación en un <strong>2–3%</strong> y subir ligeramente la temperatura del horno (+10–15 °C). Así evitas que los bollos sobrefermenten, colapsen al estirar o se resequen en cocción.",
+  "products": [
+    {
+      "name": "Ooni Dual Platform Scales",
+      "badge": "Microdosis exactas de levadura",
+      "bestFor": "Reducir la levadura de 1,5 g a 1,0 g o 0,8 g con precisión real en ciudades de altura",
+      "tempSpec": "Resolución 0,1 g en bandeja micro",
+      "sizeSpec": "Doble plataforma inoxidable",
+      "fuelOrMaterialSpec": "Báscula digital dual",
+      "priceRange": "45–55 €",
+      "keySpecs": [
+        "Permite pesar 0,5 g o 0,8 g de levadura sin errores de cuchara",
+        "Control exacto del +2% extra de agua que pide la altitud",
+        "Pantalla retroiluminada de lectura rápida"
+      ],
+      "pros": [
+        "Imprescindible cuando ajustas décimas de gramo para evitar sobrefermentación.",
+        "Evita que un exceso de levadura colapse la masa a 2.600 metros."
+      ],
+      "cons": [
+        "Requiere superficie nivelada para medir décimas."
+      ],
+      "analysis": "En ciudades como Bogotá (2.640 m) o Ciudad de México (2.240 m), pasarse por medio gramo de levadura seca puede hacer que tus bollos doblen su volumen antes de tiempo y pierdan fuerza. Con la <strong>Ooni Dual Platform Scales</strong> ajustas esa reducción del 25–35% con exactitud de décimas. Además, conviene proteger los bollos del aire seco usando recipientes herméticos de nuestra guía de <a href=\"/mejores-cajas-fermentacion-masa-pizza/\">mejores cajas de fermentación para masa de pizza</a>.",
+      "queryES": "Ooni bascula digital doble plataforma",
+      "queryUS": "Ooni Dual Platform Digital Scales"
+    },
+    {
+      "name": "ThermoPro TP30",
+      "badge": "Control real de piedra y horno",
+      "bestFor": "Verificar la temperatura exacta de la piedra antes de hornear en altura",
+      "tempSpec": "Rango -50 °C a 550 °C por infrarrojos",
+      "sizeSpec": "Pistola láser portátil",
+      "fuelOrMaterialSpec": "Termómetro infrarrojo digital con puntero láser",
+      "priceRange": "20–28 €",
+      "keySpecs": [
+        "Mide la superficie de la piedra o acero en 0,5 segundos",
+        "Comprueba que el horno compensa la menor presión atmosférica",
+        "Ayuda a evitar bases secas por horneados demasiado largos"
+      ],
+      "pros": [
+        "Lectura instantánea sin abrir mucho tiempo la puerta del horno.",
+        "Muy útil también para medir la temperatura del agua o la encimera."
+      ],
+      "cons": [
+        "Mide temperatura superficial, no la del aire."
+      ],
+      "analysis": "En gran altitud el agua hierve antes (alrededor de 91–93 °C en Bogotá o CDMX y ~87 °C en La Paz), lo que acelera la evaporación de humedad durante el horneado. Medir la piedra con un <strong>ThermoPro TP30</strong> te asegura que la base entra lo bastante caliente para cuajar la miga rápido sin resecarse. Al sacarla, corta limpio con el <a href=\"/oxo-good-grips-cortador-pizza-4-pulgadas/\">cortador OXO Good Grips de 4 pulgadas</a>.",
+      "queryES": "ThermoPro TP30 termometro infrarrojos",
+      "queryUS": "ThermoPro TP30 Digital Laser Infrared Thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-presion-atmosferica-en-la-masa",
+      "heading": "Por qué la masa sube demasiado rápido en CDMX, Bogotá, Quito o La Paz",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez seguiste al pie de la letra una receta italiana diseñada a nivel del mar y en tu ciudad de montaña la masa se desbordó del bol o quedó llena de burbujas débiles que se rompen al estirar, la culpable es la <strong>menor presión atmosférica</strong>.",
+        "A 2.200–2.800 metros sobre el nivel del mar hay menos presión de aire apretando el exterior de la masa. Eso permite que el dióxido de carbono producido por la levadura se expanda con mucha menos resistencia: las burbujas crecen antes, estiran prematuramente la malla de gluten y, si no reduces la levadura, la masa se agota antes de llegar al horno."
+      ]
+    },
+    {
+      "id": "tabla-ajustes-por-altitud",
+      "heading": "Tabla de ajustes exactos según la altitud de tu ciudad",
+      "level": 2,
+      "paragraphs": [
+        "No necesita los mismos ajustes Medellín (1.495 m) que Quito (2.850 m) o La Paz (3.640 m). Usa esta tabla sobre tu receta base calculada en nuestra <a href=\"/calculadora/\">calculadora de pizzas</a> para adaptar levadura, agua, sal y cocción:"
+      ],
+      "table": {
+        "caption": "Ajustes de fórmula panadera y horneado según altitud sobre el nivel del mar",
+        "headers": [
+          "Rango de altitud (ciudades ejemplo)",
+          "Ajuste de levadura",
+          "Ajuste de agua y sal",
+          "Ajuste de horno"
+        ],
+        "rows": [
+          [
+            "1.000 – 1.500 m (Medellín, San José, Madrid Sierra)",
+            "-10% a -15%",
+            "+1% agua | Sal 2,5%",
+            "+5 °C respecto a nivel del mar"
+          ],
+          [
+            "1.500 – 2.300 m (CDMX, Puebla, Guatemala)",
+            "-20% a -25%",
+            "+2% agua | Sal 2,6–2,7%",
+            "+10 °C y 1 min menos de cocción"
+          ],
+          [
+            "2.300 – 3.000 m (Bogotá, Quito, Toluca, Cuenca)",
+            "-25% a -35%",
+            "+2,5% a +3% agua | Sal 2,7–2,8%",
+            "+15 °C para sellar antes de que reseque"
+          ],
+          [
+            "Más de 3.200 m (La Paz, El Alto, Cusco)",
+            "-35% a -45%",
+            "+3% a +4% agua | Sal 2,8% + harina fuerza",
+            "Máxima potencia con piedra/acero bien cargado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hidratacion-harina-y-clima-seco",
+      "heading": "El segundo factor olvidado: aire seco y pérdida de humedad",
+      "level": 2,
+      "paragraphs": [
+        "Muchas ciudades de gran altitud combinan baja presión con humedad relativa baja, lo que seca la superficie de la harina y de los bollos si quedan expuestos. Además, como el agua hierve a menor temperatura (92 °C en CDMX, 90 °C en Quito), la masa pierde vapor antes dentro del horno.",
+        "Por eso conviene subir la hidratación un <strong>2% a 3%</strong>, elegir harinas con buena proteína (12,5% a 13,5% o harina de fuerza) y fermentar siempre los bollos en cajas cerradas con tapa hermética como las de nuestra guía de <a href=\"/mejores-cajas-fermentacion-masa-pizza/\">cajas de fermentación</a>. Si las bolas forman costra seca por fuera, nunca abrirán bien el borde en el horno."
+      ],
+      "callout": {
+        "label": "Truco de la sal en altura",
+        "text": "Subir ligeramente la sal del 2,5% al 2,7–2,8% refuerza la red de gluten y modera la velocidad de la levadura, ayudando a que los bollos aguanten 24–48 horas en nevera sin sobrefermentar."
+      }
+    },
+    {
+      "id": "fermentacion-en-frio-y-boleado",
+      "heading": "Cómo manejar el boleado y los tiempos en nevera a 2.500 metros",
+      "level": 2,
+      "paragraphs": [
+        "En altura es todavía más recomendable trabajar con <strong>fermentación en frío (4 °C)</strong> que con fermentaciones largas a temperatura ambiente. El frío de la nevera iguala mucho el ritmo metabólico de la levadura y evita que el gas expanda sin control.",
+        "Cuando saques los bollos de la nevera para atemperar antes de cenar, recorta el tiempo fuera del frío: si a nivel del mar los dejas 4 horas a 21 °C, a 2.600 metros suele bastar con <strong>2 a 2,5 horas</strong>. Vigila el tamaño visual del bollo en lugar de guiarte solo por el reloj."
+      ],
+      "bullets": [
+        "<strong>Boleado firme:</strong> cierra bien la base del bollo para darle tensión extra frente a la baja presión.",
+        "<strong>No sobre-fermentes en bloque:</strong> con 30–45 min tras el amasado es suficiente antes de meter a la nevera o bolear.",
+        "<strong>Aceite en horno doméstico:</strong> añadir un 2% de aceite de oliva al final ayuda a compensar la evaporación rápida en altura."
+      ]
+    },
+    {
+      "id": "horneado-y-corte-en-altura",
+      "heading": "Horneado rápido para que la pizza no quede acartonada",
+      "level": 2,
+      "paragraphs": [
+        "Al entrar al horno, una masa hecha en altura expande con mucha fuerza en el primer minuto (oven spring), pero si pasa demasiado tiempo a 240 °C se deshidrata rápido. Precalienta tu piedra o acero al máximo durante 45 minutos y, si tu horno tiene grill superior, úsalo en el último tramo para dorar la superficie en menos tiempo.",
+        "Una vez fuera del horno, deja reposar 1 minuto sobre rejilla y corta con herramientas limpias como el <a href=\"/oxo-good-grips-cortador-pizza-4-pulgadas/\">OXO Good Grips 4\"</a> o las <a href=\"/dreamfarm-scizza-tijeras-pizza-analisis/\">tijeras Dreamfarm Scizza</a> para no aplastar ese borde aireado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi masa se desinfla cuando intento estirarla en Bogotá o CDMX?",
+      "answer": "Es el síntoma clásico de sobrefermentación por altitud: usaste la dosis de levadura pensada para el nivel del mar y las burbujas crecieron tan rápido que debilitaron el gluten. Reduce la levadura un 25–30% y acorta el atemperado final."
+    },
+    {
+      "question": "¿Debo cambiar también la cantidad de polvo de hornear o solo la levadura?",
+      "answer": "Si haces masa rápida sin fermentación (con levadura química), también conviene reducirla un 20–25% en altura. Pero para pizza artesanal siempre es mejor usar levadura de panadería reducida y fermentación en frío."
+    },
+    {
+      "question": "¿El horno de gas exterior (Ooni/Gozney) pierde potencia en altura?",
+      "answer": "Al haber menos oxígeno en el aire por encima de 2.200 metros, la combustión puede ser ligeramente menos eficiente y tardar unos minutos más en calentar la piedra. De ahí la importancia de medir la piedra con termómetro antes de lanzar la pizza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cortadores-de-pizza-profesionales",
+    "mejores-cajas-fermentacion-masa-pizza",
+    "oxo-good-grips-cortador-pizza-4-pulgadas",
+    "dreamfarm-scizza-tijeras-pizza-analisis"
+  ]
+}

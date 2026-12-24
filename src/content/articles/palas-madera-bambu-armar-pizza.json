@@ -1,0 +1,234 @@
+{
+  "id": 123,
+  "slug": "palas-madera-bambu-armar-pizza",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "palas-y-accesorios-horno",
+  "title": "Mejores Palas de Madera y Bambú para Lanzar Pizza",
+  "metaDescription": "Por qué la madera absorbe humedad y evita que la masa hidratada se pegue al montar ingredientes: comparativa de Ooni Bamboo, Eppicotispai y madera de abedul.",
+  "primaryKeyword": "palas de madera y bambu para armar pizza",
+  "secondaryKeywords": [
+    "palas de madera y bambu para armar pizza amazon",
+    "palas de madera y bambu para armar pizza espana",
+    "ooni bamboo peel opiniones",
+    "eppicotispai pala madera"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar \"palas de madera y bambu para armar pizza\" con análisis técnico real en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Ooni Bamboo Peel",
+    "Eppicotispai Pala Madera",
+    "American Metalcraft Wooden Peel"
+  ],
+  "specsBadge": {
+    "tempSpec": "Solo para armar y lanzar (no dejar dentro del horno)",
+    "sizeSpec": "Hojas de 30 a 36 cm (12\" a 14\")",
+    "fuelOrMaterialSpec": "Bambú prensado, madera de abedul o álamo con borde biselado",
+    "keyAlert": "La madera absorbe humedad y frena el efecto ventosa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "9 min de lectura",
+  "wordCount": 1681,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las <strong>palas de madera y bambú</strong> son la mejor superficie para estirar, montar ingredientes con calma y lanzar la pizza al horno sin que la masa se pegue. Al ser porosas, absorben la micro-humedad de la base y permiten usar menos sémola que el aluminio liso. La <strong>Ooni Bamboo Peel</strong> ofrece la mejor resistencia a deformaciones en 12\" y 14\"; la <strong>Eppicotispai Pala Madera</strong> destaca por su madera de abedul tradicional y precio contenido, mientras que la <strong>American Metalcraft Wooden Peel</strong> es la referencia robusta para pizzas grandes estilo New York.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores palas de madera y bambú para armar y lanzar pizza",
+    "headers": [
+      "Modelo",
+      "Material",
+      "Ancho de hoja",
+      "Borde frontal",
+      "Uso ideal",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Ooni Bamboo Peel",
+        "Bambú laminado",
+        "30,5 cm (12\") / 35,5 cm (14\")",
+        "Biselado suave",
+        "Armar, lanzar y servir en mesa",
+        "35–49 €"
+      ],
+      [
+        "Eppicotispai Pala Madera",
+        "Madera de abedul natural",
+        "30–34 cm",
+        "Muy fino y biselado",
+        "Uso doméstico clásico y hornos eléctricos",
+        "18–28 €"
+      ],
+      [
+        "American Metalcraft Wooden Peel",
+        "Madera dura / abedul",
+        "30,5 / 35,5 / 40,6 cm",
+        "Biselado profesional",
+        "Pizzas grandes estilo New York",
+        "26–42 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ooni Bamboo Peel",
+      "badge": "Más estable frente a la humedad",
+      "bestFor": "Quienes montan la pizza directamente sobre la pala, lanzan al horno y luego la usan como tabla de servicio",
+      "tempSpec": "Bambú resistente al calor de lanzamiento (no mantener en llama)",
+      "sizeSpec": "12\" (30,5 × 50 cm totales) y 14\" (35,5 × 56 cm totales)",
+      "fuelOrMaterialSpec": "Bambú laminado de alta densidad con acabado liso repelente a líquidos",
+      "priceRange": "35–49 €",
+      "keySpecs": [
+        "Superficie lisa que retiene la sémola justa para el deslizamiento",
+        "Borde delantero cónico para cargar o retirar pizzas con facilidad",
+        "Doble función: pala de lanzamiento y tabla para cortar y servir",
+        "Mango integrado con orificio para colgar"
+      ],
+      "pros": [
+        "El bambú laminado no se comba ni se tuerce con los cambios de humedad.",
+        "Muy fácil de limpiar con un paño húmedo tras cada sesión.",
+        "Estética cuidada para presentar la pizza en la mesa."
+      ],
+      "cons": [
+        "Algo más pesada que las palas finas de abedul italiano.",
+        "El mango corto requiere precaución si el horno está muy profundo."
+      ],
+      "analysis": "La <strong>Ooni Bamboo Peel</strong> soluciona el punto débil clásico de las palas de madera baratas: la deformación. Al estar construida en bambú laminado de alta densidad, resiste muy bien el choque térmico al acercarse a la boca de un horno a 450 °C sin arquearse con los meses. Sobre ella puedes estirar el disco, extender el tomate y repartir la mozzarella con tranquilidad sabiendo que con un pequeño vaivén la pizza seguirá suelta antes de lanzarla sobre la piedra.",
+      "queryES": "Ooni Bamboo Peel pala madera pizza",
+      "queryUS": "Ooni Bamboo Pizza Peel 12 14"
+    },
+    {
+      "name": "Eppicotispai Pala Madera",
+      "badge": "Mejor relación calidad-precio",
+      "bestFor": "Hornos domésticos, hornos eléctricos de sobremesa y quienes buscan ligereza y precio ajustado",
+      "tempSpec": "Madera natural sin barnices químicos",
+      "sizeSpec": "30 × 41 cm o 34 × 45 cm",
+      "fuelOrMaterialSpec": "Madera multicapa de abedul europeo con borde rebajado",
+      "priceRange": "18–28 €",
+      "keySpecs": [
+        "Fabricación italiana en madera de abedul natural",
+        "Hoja ligera y muy fina en el labio delantero",
+        "Porosidad ideal para masas con hidratación media-alta",
+        "Mango corto manejable en cocinas pequeñas"
+      ],
+      "pros": [
+        "Precio muy económico para empezar con garantías.",
+        "La porosidad natural del abedul absorbe mejor la humedad que el bambú.",
+        "Pesa poquísimo y cabe en cualquier cajón o soporte."
+      ],
+      "cons": [
+        "Si la mojas en exceso o la dejas cerca del fuego se puede oscurecer o arquear ligeramente.",
+        "Requiere un poco más de sémola o harina fina que el aluminio perforado."
+      ],
+      "analysis": "La <strong>Eppicotispai Pala Madera</strong> es un clásico de las cocinas italianas y una compañera perfecta para hornos eléctricos domésticos o piedras refractarias en el horno de casa. Su madera de abedul sin barnizar tiene ese punto justo de porosidad microscópica que atrapa el exceso de humedad bajo la masa, permitiendo que el disco deslice con suavidad. Además, al costar menos de 30 €, es una compra sin riesgo para combinarla con una pala metálica de extracción.",
+      "queryES": "Eppicotispai pala pizza madera",
+      "queryUS": "Eppicotispai Birch Wood Pizza Peel"
+    },
+    {
+      "name": "American Metalcraft Wooden Peel",
+      "badge": "Referencia robusta estilo New York",
+      "bestFor": "Pizzas grandes de 35 a 40 cm y usuarios que prefieren mango largo o pala de pizzería americana",
+      "tempSpec": "Madera dura comercial",
+      "sizeSpec": "Disponibles desde 12\" hasta 16\" con varios largos de mango",
+      "fuelOrMaterialSpec": "Madera de abedul o álamo de grado comercial",
+      "priceRange": "26–42 €",
+      "keySpecs": [
+        "Amplia variedad de tallas (12\", 14\", 16\") y longitudes de mango",
+        "Borde biselado mecanizado con precisión",
+        "Construcción sólida pensada para uso frecuente en cocina",
+        "Superficie amplia ideal para estirar discos finos estilo NY"
+      ],
+      "pros": [
+        "Permite elegir mangos más largos si horneas en hornos profundos o barbacoas.",
+        "Estabilidad excelente al cargar pizzas cargadas de ingredientes.",
+        "Relación durabilidad-precio muy alta en Amazon USA y España."
+      ],
+      "cons": [
+        "Acabado más industrial y rústico que el de Ooni.",
+        "Las versiones de 16\" ocupan bastante espacio de almacenamiento."
+      ],
+      "analysis": "En Estados Unidos, <strong>American Metalcraft</strong> es sinónimo de pala de madera de batalla. Si preparas pizzas grandes de 35–40 cm sobre acero o piedra en el horno convencional, su superficie ancha te da espacio de sobra para estirar el disco al máximo sin que los bordes cuelguen. A diferencia de las palas decorativas finas, tiene el grosor suficiente para soportar años de lanzamiento diario sin rajarse.",
+      "queryES": "American Metalcraft pala madera pizza",
+      "queryUS": "American Metalcraft Wooden Pizza Peel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-madera-para-armar",
+      "heading": "Por qué la madera y el bambú evitan que la masa se pegue al armar",
+      "level": 2,
+      "paragraphs": [
+        "Cuando montas una pizza directamente sobre una pala de aluminio liso y tardas más de un minuto en repartir los ingredientes, la humedad de la masa y del tomate condensa sobre el metal frío. Eso crea una capa líquida que actúa como pegamento: al intentar lanzar la pizza, los ingredientes salen volando hacia la piedra y la base se queda arrugada en la pala.",
+        "La madera y el bambú cambian esa física por completo. Su textura natural ligeramente porosa absorbe esa película de humedad y crea micro-bolsas de aire bajo la sémola. Si además combinas la pala de madera con la técnica correcta de enharinado que explicamos en <a href=\"/semola-rimacinata-vs-harina-maiz-estirar-pizza/\">sémola rimacinata frente a harina de maíz</a>, lanzar pizzas hidratadas deja de ser un momento de tensión."
+      ],
+      "bullets": [
+        "Montaje sin prisas: puedes decorar la pizza con niños o invitados directamente sobre la pala.",
+        "Menos efecto ventosa: las fibras naturales rompen la succión de la masa húmeda.",
+        "Doble utilidad: sirve como tabla de presentación y corte una vez horneada la pizza."
+      ]
+    },
+    {
+      "id": "madera-vs-aluminio-cuando-usar-cada-una",
+      "heading": "Sistema de dos palas: madera para lanzar y aluminio para girar y sacar",
+      "level": 2,
+      "paragraphs": [
+        "Muchos aficionados avanzados acaban adoptando el <strong>combo de dos palas</strong>: una pala de madera o bambú dedicada exclusivamente a armar y lanzar la pizza cruda, y una pala fina de metal (o un palín de giro) para rotar y extraer la pizza horneada. Así aprovechas lo mejor de ambos mundos.",
+        "¿Por qué no sacar la pizza del horno con la pala de madera? Porque su borde biselado siempre es más grueso que el de una hoja de aluminio de 1,5 mm, lo que dificulta deslizarse bajo una pizza recién cocida sin empujarla contra el fondo del horno. Además, la madera se quema si entra repetidamente en contacto con la llama a 450 °C. Puedes comparar ambos materiales en <a href=\"/mejores-palas-para-pizza-aluminio-madera/\">mejores palas para pizza de aluminio y madera</a> y ver opciones de giro en <a href=\"/mejores-palines-giro-turning-peel-pizza/\">mejores palines de giro</a>."
+      ],
+      "callout": {
+        "label": "Prueba del vaivén antes de entrar al horno",
+        "text": "Antes de acercar la pala de madera a la boca del horno, dale dos sacudidas horizontales suaves. Si toda la pizza baila suelta, el lanzamiento será limpio; si una esquina está pegada, levántala con cuidado y sopla un pellizco de sémola debajo."
+      }
+    },
+    {
+      "id": "bambu-vs-abedul-o-alcano",
+      "heading": "Bambú laminado frente a abedul o álamo: diferencias reales",
+      "level": 2,
+      "paragraphs": [
+        "El <strong>bambú</strong> es más denso, más duro y mucho más resistente a la humedad ambiental que la madera maciza tradicional. Esto significa que apenas se alabea y se limpia con mucha facilidad, aunque retiene un poco menos de humedad que el abedul crudo.",
+        "La <strong>madera de abedul o álamo sin barnizar</strong> (como Eppicotispai o American Metalcraft) es más porosa y ligera: ofrece el mejor agarre antiadherente natural para masas muy húmedas, pero exige que no la mojes bajo el grifo ni la dejes cerca de fuentes de calor directo. Si notas que tu masa se resiste al estirar sobre cualquiera de ellas, revisa <a href=\"/por-que-masa-pizza-se-encoge-al-estirar/\">por qué la masa de pizza se encoge al estirar</a>."
+      ]
+    },
+    {
+      "id": "cuidado-y-limpieza-palas-madera",
+      "heading": "Mantenimiento: cómo limpiar una pala de madera sin estropearla",
+      "level": 2,
+      "paragraphs": [
+        "Una pala de madera nunca debe sumergirse en agua ni entrar en el lavavajillas. Después de lanzar la pizza, en la mayoría de casos basta sacudir la sémola seca con un cepillo de cerdas suaves o pasar un paño seco.",
+        "Si ha caído algo de salsa de tomate o queso, espera a que se enfríe, raspa suavemente con una espátula de plástico y limpia solo esa zona con un paño apenas humedecido y sécala de inmediato con papel de cocina. De vez en cuando puedes pasarle una capa finísima de aceite mineral alimentario para nutrir la fibra y evitar grietas. Explora más herramientas en <a href=\"/palas-y-accesorios-horno/\">palas y accesorios de horno</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con el tamaño y material de tu pala de madera",
+    "paragraphs": [
+      "Mide siempre la boca de tu horno antes de elegir entre 12 pulgadas (30 cm) y 14 pulgadas (35 cm). Si tienes un horno portátil de 12\" o un horno eléctrico de sobremesa con piedra de 31–32 cm, compra una pala de 12\". Si horneas en piedra rectangular grande dentro del horno doméstico o en un horno exterior de 16\", la versión de 14\" te dará más margen para estirar discos amplios.",
+      "Para la mayoría de usuarios, la <strong>Ooni Bamboo Peel</strong> es la opción más todoterreno por su estabilidad y doble uso como tabla de servicio, mientras que <strong>Eppicotispai</strong> gana en ligereza y precio si buscas una segunda pala dedicada únicamente al armado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede meter una pala de madera en el horno eléctrico o de gas para sacar la pizza?",
+      "answer": "Se puede entrar y salir en 2 segundos para recoger la pizza cocida, pero nunca debes dejarla apoyada dentro del horno ni acercarla a la llama directa, porque la madera se chamusca y se deforma. Para girar y sacar pizzas a alta temperatura es mejor usar aluminio o acero."
+    },
+    {
+      "question": "¿Qué es mejor poner sobre la pala de madera para que deslice: harina normal o sémola?",
+      "answer": "La sémola fina de trigo duro (semola rimacinata) funciona mucho mejor que la harina de trigo común porque sus granos actúan como micro-rodamientos y no se absorben tan rápido en la masa húmeda ni se queman tan pronto en la piedra."
+    },
+    {
+      "question": "¿Conviene cortar la pizza encima de la pala de madera de lanzamiento?",
+      "answer": "Si tienes otra tabla dedicada para cortar, es preferible reservar la pala de lanzamiento lisa y sin marcas de cuchillo. Los surcos profundos hechos por la rueda cortapizzas pueden enganchar ligeramente la masa cruda en futuros usos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-palas-para-pizza-aluminio-madera",
+    "mejores-palines-giro-turning-peel-pizza",
+    "semola-rimacinata-vs-harina-maiz-estirar-pizza",
+    "por-que-masa-pizza-se-encoge-al-estirar"
+  ]
+}

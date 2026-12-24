@@ -1,0 +1,203 @@
+{
+  "id": 37,
+  "slug": "cuantas-pizzas-pedir-evento-empresarial-oficina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eventos-y-servicio-pizza",
+  "title": "Cuántas Pizzas Pedir para un Evento Empresarial u Oficina",
+  "metaDescription": "Planificación corporativa sin errores: cálculo por empleado, proporción obligatoria vegetariana/sin gluten, cortes limpios y presupuesto.",
+  "primaryKeyword": "cuantas pizzas pedir para evento de empresa oficina",
+  "secondaryKeywords": [
+    "cuantas pizzas pedir para evento de empresa oficina guia",
+    "cuantas pizzas pedir para evento de empresa oficina tabla",
+    "consejos eventos y servicio pizza"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"cuantas pizzas pedir para evento de empresa oficina\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Tapete Calentador Silicona",
+    "New Star Foodservice Pizza Stand"
+  ],
+  "specsBadge": {
+    "tempSpec": "Empleado medio: 2,5–3 porciones (450–550 cm²)",
+    "sizeSpec": "Regla rápida: 1 pizza familiar (40 cm) cada 3 personas",
+    "fuelOrMaterialSpec": "Cuota dietas especiales: 25 % vegetariana + 10 % sin gluten",
+    "keyAlert": "Pide corte en 8 o 10 porciones y servilletas extra para mesa limpia"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1138,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para un evento de empresa u oficina calcula entre <strong>2,5 y 3 porciones de pizza familiar por empleado</strong> (aproximadamente 1 pizza familiar de 40 cm cada 3 personas, o 1 mediana cada 2). Destina al menos un <strong>25 % del pedido a opciones vegetarianas</strong>, reserva cajas individuales para celíacos o veganos y añade un 10 % de margen en almuerzos de trabajo largos.",
+  "products": [
+    {
+      "name": "Tapete Calentador Silicona",
+      "badge": "Ideal para salas de reuniones",
+      "bestFor": "Mantener calientes las pizzas cuando las charlas o presentaciones se alargan",
+      "tempSpec": "Regulación térmica de 60 °C a 100 °C",
+      "sizeSpec": "60 x 40 cm plegable y ligero",
+      "fuelOrMaterialSpec": "Silicona antiadherente conectable a cualquier enchufe de oficina",
+      "priceRange": "35–55 €",
+      "keySpecs": [
+        "No requiere fuego ni alcohol de quemar, apto para edificios corporativos",
+        "Mantiene la temperatura estable durante 2–3 horas de networking",
+        "Superficie lavable sin olores residuales"
+      ],
+      "pros": [
+        "Evita que el equipo de la segunda tanda coma pizza fría.",
+        "Se guarda en un cajón de oficina sin ocupar espacio."
+      ],
+      "cons": [
+        "Necesita una toma de corriente cercana a la mesa de catering."
+      ],
+      "analysis": "En oficinas el pedido suele llegar 15 minutos antes de que termine la reunión. Colocar las bandejas sobre un <strong>tapete calentador de silicona</strong> permite que los empleados se sirvan con calma tras la presentación sin encontrarse el queso solidificado.",
+      "queryES": "tapete calentador comida silicona electrico",
+      "queryUS": "electric silicone food warming mat"
+    },
+    {
+      "name": "New Star Foodservice Pizza Stand",
+      "badge": "Ahorra espacio en mesa",
+      "bestFor": "Apilar bandejas de pizza en mesas de catering estrechas o salas pequeñas",
+      "tempSpec": "Acero cromado resistente al calor",
+      "sizeSpec": "23 cm de diámetro x 18 cm de altura",
+      "fuelOrMaterialSpec": "Estructura metálica elevadora con pies antideslizantes",
+      "priceRange": "14–22 €",
+      "keySpecs": [
+        "Permite colocar una pizza arriba y bebidas o platos debajo",
+        "Diseño limpio y profesional para eventos corporativos",
+        "Apilable para almacenar varios soportes juntos"
+      ],
+      "pros": [
+        "Duplica la capacidad útil de una mesa de reuniones estándar.",
+        "Facilita coger porciones sin inclinar el cuerpo sobre otras cajas."
+      ],
+      "cons": [
+        "Requiere bandejas metálicas o cartones rígidos encima para mayor estabilidad."
+      ],
+      "analysis": "Las mesas de oficina rara vez tienen espacio para diez cajas abiertas en paralelo. Los elevadores <strong>New Star Foodservice Pizza Stand</strong> crean dos niveles de servicio ordenados, dejando hueco debajo para servilletas, platos y latas.",
+      "queryES": "soporte elevador pizza acero inoxidable mesa",
+      "queryUS": "New Star Foodservice pizza stand rack"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calculo-corporativo-empleados",
+      "heading": "Cálculo por empleado: por qué en la oficina se come distinto que en casa",
+      "level": 2,
+      "paragraphs": [
+        "En un entorno laboral la gente tiende a ser más moderada que en una cena entre amigos en casa. La media real en almuerzos de oficina (lunch & learn, hackathones o viernes de equipo) se sitúa entre 2,5 y 3 porciones de pizza familiar por asistente, lo que equivale a unos 450–550 cm² de pizza por cabeza.",
+        "Conviene ajustar ligeramente según la composición del equipo: en departamentos muy jóvenes o equipos técnicos tras jornadas intensas sube a 3–3,5 porciones, mientras que en reuniones ejecutivas con ensaladas o fruta de postre basta con 2,5 porciones. Para calcular plantillas exactas en segundos, utiliza nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ],
+      "table": {
+        "caption": "Guía de pedido corporativo según tamaño de equipo y presupuesto estimado",
+        "headers": [
+          "Empleados",
+          "Pizzas familiares (40 cm / 8 cortes)",
+          "Pizzas vegetarianas mínimas",
+          "Cajas sin gluten / veganas",
+          "Margen recomendado"
+        ],
+        "rows": [
+          [
+            "10 personas",
+            "4 familiares (32 porciones)",
+            "1 familiar",
+            "Según registro previo",
+            "+0,5 pizza si es almuerzo único"
+          ],
+          [
+            "20 personas",
+            "7 familiares (56 porciones)",
+            "2 familiares",
+            "1–2 medianas aparte",
+            "+1 familiar para turnos tardíos"
+          ],
+          [
+            "35 personas",
+            "12 familiares (96 porciones)",
+            "3 familiares",
+            "2–3 medianas aparte",
+            "+1–2 familiares de reserva"
+          ],
+          [
+            "50 personas",
+            "17 familiares (136 porciones)",
+            "4–5 familiares",
+            "3–4 medianas aparte",
+            "+2 familiares (cortadas en 10)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "proporcion-vegetariana-y-alergenos",
+      "heading": "La regla del 25 % vegetariano y gestión de alergias sin riesgos",
+      "level": 2,
+      "paragraphs": [
+        "En eventos de empresa siempre hay más variedad alimentaria de la que parece a simple vista. Un error clásico es pedir solo una pizza vegetariana para 25 personas: muchos omnívoros también cogen margarita o vegetal porque prefieren comer ligero antes de volver a trabajar, dejando sin opciones a quienes no comen carne.",
+        "Reserva al menos el 25 % del total para opciones vegetarianas (margarita, cuatro quesos, champiñones o verduras asadas). Para celíacos, intolerantes a la lactosa o veganos, envía un formulario rápido de 2 preguntas el día anterior y pide sus pizzas en tamaño individual o mediano en cajas selladas y etiquetadas con rotulador."
+      ],
+      "callout": {
+        "label": "Protocolo de etiquetado en mesa",
+        "text": "Deja un rotulador grueso junto a la pila o escribe el sabor y los alérgenos en grande en la solapa frontal de cada caja abierta. Evitarás que la gente abra y cierre diez tapas con las manos buscando qué lleva cada pizza."
+      }
+    },
+    {
+      "id": "cortes-limpios-y-etiqueta-oficina",
+      "heading": "Cortes limpios, pizzas menos aceitosas y logística de mesa",
+      "level": 2,
+      "paragraphs": [
+        "Comer pizza con camisa de trabajo o delante del portátil exige evitar ingredientes que goteen grasa o manchen en exceso. Las pizzas con exceso de aceite picante, huevo líquido o salsas muy sueltas generan incomodidad en eventos profesionales.",
+        "Pide a la pizzería el corte doble o en 10 porciones si las pizzas son de 40–45 cm: los trozos más estrechos se doblan mejor con una sola mano y se comen de forma mucho más limpia."
+      ],
+      "bullets": [
+        "<strong>Sabores recomendados para oficina:</strong> Margarita, Jamón y champiñones, Pollo a la parrilla, Cuatro quesos suave y Vegetal.",
+        "<strong>Sabores a limitar:</strong> Exceso de cebolla cruda, ajo intenso, anchoas o picantes extremos que incomodan en reuniones posteriores.",
+        "<strong>Suministros obligatorios:</strong> 3 servilletas por persona, platos de cartón rígido (el papel fino se dobla con el calor) y toallitas húmedas."
+      ]
+    },
+    {
+      "id": "presupuesto-y-coordinacion-entrega",
+      "heading": "Cómo optimizar el presupuesto y coordinar la entrega en recepción",
+      "level": 2,
+      "paragraphs": [
+        "Los pedidos superiores a 8 o 10 pizzas suelen colapsar los repartidores estándar si se solicitan a las 13:30 sin aviso. Haz el encargo con al menos 24 horas de antelación (o a primera hora de la mañana) para asegurar que el horno de la pizzería las saque todas en una horquilla de 10 minutos.",
+        "Si el restaurante ofrece packs corporativos o si recogéis el pedido en el local cercano con <a href=\"/mejores-bolsas-termicas-transporte-pizza/\">bolsas térmicas para transporte</a>, puedes ahorrar entre un 20 % y un 30 % frente a las plataformas de delivery con comisión. Consulta más guías prácticas en nuestro hub de <a href=\"/eventos-y-servicio-pizza/\">eventos y servicio de pizza</a>."
+      ]
+    },
+    {
+      "id": "bebidas-y-gestion-sobras",
+      "heading": "Bebidas corporativas y qué hacer con las cajas sobrantes",
+      "level": 2,
+      "paragraphs": [
+        "Calcula 1,5 latas o botellas individuales por empleado (aproximadamente un 40 % agua con y sin gas, 40 % refrescos zero/light y 20 % refrescos clásicos). Evita botellas de 2 litros en eventos formales porque obligan a repartir decenas de vasos plásticos que se derraman con facilidad. Si sobran 2 o 3 cajas intactas, déjalas en la cocina común etiquetadas con la hora de entrega para el turno de tarde."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas pizzas familiares pido para 25 personas en la oficina?",
+      "answer": "Para 25 empleados pide entre 8 y 9 pizzas familiares de 40 cm (unos 70–72 cortes en total). Incluye al menos 2 vegetarianas y confirma aparte si hay celíacos o veganos."
+    },
+    {
+      "question": "¿Con cuánta antelación conviene encargar un pedido grande para empresa?",
+      "answer": "Para pedidos de 8 o más pizzas, encarga el día anterior o antes de las 10:30 de la mañana. Así garantizas disponibilidad de masa, puntualidad en recepción y facturación correcta para contabilidad."
+    },
+    {
+      "question": "¿Es mejor pedir pizzas medianas o familiares para un equipo?",
+      "answer": "Las familiares de 40 cm son más rentables y ocupan menos superficie por porción en la mesa de reuniones. Reserva el tamaño mediano exclusivamente para alergias o dietas especiales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-exteriores-hornos-pizza",
+    "mejores-bolsas-termicas-transporte-pizza",
+    "keter-unity-xl-mesa-exterior-horno-pizza",
+    "ooni-pizza-topping-station-analisis"
+  ]
+}

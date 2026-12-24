@@ -1,0 +1,199 @@
+{
+  "id": 54,
+  "slug": "por-que-masa-pizza-se-pega-a-la-pala",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "palas-y-accesorios-horno",
+  "title": "Por Qué la Masa Se Pega a la Pala: 5 Soluciones Infalibles",
+  "metaDescription": "El truco del soplido bajo la masa (hovercraft), límite de 60 segundos cargada, sémola justa y por qué usar pala de madera para lanzar.",
+  "primaryKeyword": "por que se pega la masa de pizza a la pala",
+  "secondaryKeywords": [
+    "por que se pega la masa de pizza a la pala guia",
+    "por que se pega la masa de pizza a la pala tabla",
+    "consejos palas y accesorios horno"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"por que se pega la masa de pizza a la pala\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Ooni Bamboo Peel",
+    "Ooni Perforated Peel 12"
+  ],
+  "specsBadge": {
+    "tempSpec": "Límite máximo cargada: 60 segundos antes de lanzar",
+    "sizeSpec": "Sémola fina (semolina rimacinata) en capa ligera",
+    "fuelOrMaterialSpec": "Madera/bambú para lanzar vs aluminio perforado",
+    "keyAlert": "Si la masa no baila al sacudir la pala antes de entrar al horno, NO la lances"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1194,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La masa se pega a la pala por <strong>condensación de humedad sobre el metal frío</strong>, por dejar la pizza cargada más de <strong>60 segundos</strong> antes de hornear o por usar harina blanca común en lugar de sémola. Para evitarlo, usa pala de madera o bambú para lanzar, espolvorea sémola fina, agita la pala antes de entrar al horno y aplica el <strong>truco del soplido</strong>.",
+  "products": [
+    {
+      "name": "Ooni Bamboo Peel",
+      "badge": "La más segura para lanzar",
+      "bestFor": "Evitar que la masa se pegue mientras añades tomate y mozzarella",
+      "tempSpec": "Superficie fría de preparación y lanzamiento",
+      "sizeSpec": "30 cm (12 pulgadas) con borde biselado",
+      "fuelOrMaterialSpec": "Bambú natural de grano fino",
+      "priceRange": "30–39 €",
+      "keySpecs": [
+        "La madera absorbe microhumedad en lugar de condensarla",
+        "Borde rebajado para recoger la masa de la encimera",
+        "Ligera y fácil de limpiar en seco con un paño"
+      ],
+      "pros": [
+        "Da mucho más margen de tiempo que una pala metálica antes de pegarse.",
+        "Sirve también como tabla de corte o presentación."
+      ],
+      "cons": [
+        "No debe quedarse dentro del horno caliente ni lavarse en lavavajillas."
+      ],
+      "analysis": "Si estás empezando o trabajas con masas de hidratación media-alta (63–68 %), cambiar a una pala de bambú como la <strong>Ooni Bamboo Peel</strong> elimina el 80 % de los accidentes al lanzar. A diferencia del aluminio, el bambú no condensa vapor bajo la masa tibia.",
+      "queryES": "Ooni Bamboo Peel pala pizza",
+      "queryUS": "Ooni 12 Bamboo Pizza Peel"
+    },
+    {
+      "name": "Ooni Perforated Peel 12",
+      "badge": "Cero exceso de harina quemada",
+      "bestFor": "Pizzeros ágiles que montan en la mesa y recogen la pizza justo antes de hornear",
+      "tempSpec": "Aluminio anodizado resistente a altas temperaturas",
+      "sizeSpec": "30,5 cm (12 pulgadas) con perforaciones",
+      "fuelOrMaterialSpec": "Aluminio anodizado rígido y ligero",
+      "priceRange": "55–69 €",
+      "keySpecs": [
+        "Ranuras perforadas que dejan caer la sémola sobrante antes de entrar al horno",
+        "Pala ultradelgada para deslizar bajo la pizza en un solo movimiento",
+        "Menor superficie de contacto directo con la masa"
+      ],
+      "pros": [
+        "Reduce drásticamente la harina quemada y el sabor amargo en la piedra.",
+        "Permite sacar la pizza del horno con precisión."
+      ],
+      "cons": [
+        "Si montas la pizza directamente encima y tardas más de 45 s, la masa se cuela ligeramente por los agujeros."
+      ],
+      "analysis": "La <strong>Ooni Perforated Peel 12</strong> brilla cuando montas la pizza sobre la encimera enharinada con sémola y la recoges en un golpe seco justo en el último segundo. Las perforaciones evacuan el exceso de polvo para que la piedra del horno permanezca limpia.",
+      "queryES": "Ooni Perforated Pizza Peel 12",
+      "queryUS": "Ooni 12 Perforated Pizza Peel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "causas-fisicas-condensacion-y-tiempo",
+      "heading": "Por qué se pega la masa: humedad, tiempo y efecto ventosa",
+      "level": 2,
+      "paragraphs": [
+        "Una masa de pizza fermentada está viva, tibia (22–24 °C) y contiene más de un 60 % de agua. Cuando apoyas ese disco fino sobre una superficie fría y no porosa —como el aluminio sólido— el contraste térmico genera condensación microscópica justo debajo de la masa. En cuestión de segundos, la harina que habías puesto se convierte en pegamento húmedo.",
+        "El segundo culpable es el tiempo: cada segundo que pasa desde que extiendes el tomate hasta que lanzas la pizza, la humedad de la salsa y de la masa ablanda la capa antiadherente. Si superas el minuto con la pizza montada encima de la pala, el peso de los ingredientes aplasta la sémola y sella la base contra la superficie."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-soluciones-antiadherentes",
+      "heading": "Qué espolvorear debajo: sémola vs harina 00 vs polenta",
+      "level": 2,
+      "paragraphs": [
+        "No todas las harinas deslizan igual. La harina blanca fina se empapa rápido y se carboniza en el horno creando humo negro; los granos gruesos actúan como micro-rodamientos."
+      ],
+      "table": {
+        "caption": "Comparativa de antiadherentes para la pala de pizza",
+        "headers": [
+          "Material en la pala",
+          "Capacidad de deslizamiento",
+          "Resistencia al quemado (>400 °C)",
+          "Recomendación de uso"
+        ],
+        "rows": [
+          [
+            "Sémola de trigo duro (Semolina rimacinata)",
+            "Excelente (efecto rodamiento)",
+            "Alta (tarda más en carbonizar)",
+            "La opción número 1 para cualquier estilo."
+          ],
+          [
+            "Harina 00 o de trigo común",
+            "Media-baja (absorbe humedad rápido)",
+            "Baja (se quema en 20 s y amarga)",
+            "Usar solo para estirar, sacudiendo el sobrante."
+          ],
+          [
+            "Harina de maíz / Polenta fina",
+            "Muy alta (grano duro)",
+            "Media (puede dejar textura arenosa)",
+            "Útil en estilos americanos a 250–320 °C."
+          ],
+          [
+            "Papel de horno recortado",
+            "Total (cero fricción)",
+            "Solo hasta 260 °C (arde a 450 °C)",
+            "Solo válido en horno doméstico; retirar a los 90 s."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cinco-soluciones-infalibles-lanzamiento",
+      "heading": "5 soluciones infalibles para que la pizza salga volando de la pala",
+      "level": 2,
+      "paragraphs": [
+        "Aplica estos cinco controles en orden y no volverás a doblar una pizza en acordeón dentro del horno:"
+      ],
+      "bullets": [
+        "<strong>1. Límite estricto de 60 segundos cargada:</strong> ten el tomate, la mozzarella y el horno listos antes de subir la masa a la pala. Si necesitas pensar los ingredientes, monta en la encimera y recoge al final.",
+        "<strong>2. Usa sémola fina, no harina blanca:</strong> espolvorea una capa muy fina sobre la pala y frota ligeramente con la mano para que quede una película uniforme sin montones.",
+        "<strong>3. Haz la prueba del meneo antes de ir al horno:</strong> mueve la pala hacia delante y atrás con golpes cortos en la cocina. Si toda la pizza baila suelta, puedes lanzar. Si una esquina se queda anclada, no entres al horno todavía.",
+        "<strong>4. El truco del soplido (hovercraft):</strong> si notas una zona frenada, levanta suavemente el borde cercano con los dedos y sopla un chorro de aire firme por debajo de la masa. El aire separa la masa de la pala al instante como un aerodeslizador; aprovecha ese segundo para deslizar un pellizco de sémola justo en el punto húmedo.",
+        "<strong>5. Vigila los microagujeros por tomate:</strong> una sola gota de salsa que atraviese un poro de la masa actúa como cemento. Revisa las manos y la pala antes de empezar cada pizza."
+      ],
+      "callout": {
+        "label": "Nunca lances una pizza pegada",
+        "text": "Si sacudes la pala y la masa no se mueve, detenerte 10 segundos en la cocina para soplar por debajo y añadir sémola salva la cena. Lanzarla a la fuerza solo consigue que los ingredientes caigan en la piedra ardiente mientras la masa se queda doblada en la pala."
+      }
+    },
+    {
+      "id": "madera-vs-aluminio-perforado",
+      "heading": "Pala de madera/bambú vs aluminio perforado: cuál elegir",
+      "level": 2,
+      "paragraphs": [
+        "En muchas pizzerías profesionales trabajan con dos herramientas distintas por una razón puramente práctica: una pala de madera o bambú para preparar y lanzar, y una pala metálica (o palín redondo) exclusivamente para girar y sacar la pizza ya cocida.",
+        "La madera perdona los tiempos lentos y evita la condensación; el aluminio perforado exige rapidez (<45 segundos), pero a cambio elimina casi toda la sémola sobrante antes de tocar la piedra y resiste el calor del horno sin deformarse. Si tienes un presupuesto ajustado, empieza por madera para lanzar o domina la técnica de montar en encimera y recoger con aluminio perforado."
+      ]
+    },
+    {
+      "id": "protocolo-rescate-si-ya-se-pego",
+      "heading": "Cómo rescatar la situación si ya se quedó pegada en la pala",
+      "level": 2,
+      "paragraphs": [
+        "Si la pizza ya está cargada y se resiste en la mitad trasera de la pala, usa el truco del soplido o desliza una espátula fina de metal por debajo del punto trabado añadiendo sémola. Si el desastre ya ocurrió dentro del horno y parte del queso cayó en la piedra, abre el gas al máximo 10 minutos al terminar para pirolizar los restos y cepilla con cerdas de latón antes de la siguiente tanda.",
+        "Puedes profundizar en nuestra comparativa de <a href=\"/mejores-palas-para-pizza-aluminio-madera/\">mejores palas para pizza de aluminio y madera</a>, revisar el análisis de la <a href=\"/ooni-perforated-pizza-peel-analisis/\">Ooni Perforated Peel</a> o la <a href=\"/ooni-bamboo-pizza-peel-analisis/\">Ooni Bamboo Peel</a> en nuestra categoría de <a href=\"/palas-y-accesorios-horno/\">palas y accesorios de horno</a>. Y si estás organizando una pizza party, calcula las cantidades exactas en nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner aceite en la pala para que la masa no se pegue?",
+      "answer": "No es buena idea. El aceite en una pala plana no hace que la masa deslice en crudo; al contrario, crea efecto ventosa y genera humo y hollín al entrar en una piedra a 400–450 °C. Usa siempre sémola fina seca."
+    },
+    {
+      "question": "¿Es mejor la sémola o la harina de maíz (polenta) para la pala?",
+      "answer": "La sémola de trigo duro (semolina rimacinata) es superior porque tiene el grano redondo ideal para deslizar, aporta un ligero crujiente agradable y no deja sabor ni textura arenosa excesiva como ocurre con la polenta gruesa."
+    },
+    {
+      "question": "¿Por qué se me pega la masa incluso en una pala perforada?",
+      "answer": "Porque la pala perforada tiene menos superficie metálica, pero si dejas la masa húmeda encima más de 45–60 segundos, la gravedad empuja la masa blanda hacia dentro de los agujeros y la traba. Monta en la encimera y recoge la pizza justo antes de lanzar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-palas-para-pizza-aluminio-madera",
+    "mejores-palines-giro-turning-peel-pizza",
+    "ooni-perforated-pizza-peel-analisis",
+    "ooni-bamboo-pizza-peel-analisis"
+  ]
+}

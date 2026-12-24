@@ -1,0 +1,203 @@
+{
+  "id": 166,
+  "slug": "cuantas-pizzas-pedir-para-100-personas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eventos-y-servicio-pizza",
+  "title": "Cuántas Pizzas Pedir para 100 Personas: Catering y Graduación",
+  "metaDescription": "Planificación integral para 100 invitados: número exacto de cajas familiares, horarios de llegada, estaciones de corte y control de presupuesto.",
+  "primaryKeyword": "cuantas pizzas pedir para 100 personas",
+  "secondaryKeywords": [
+    "cuantas pizzas pedir para 100 personas guia",
+    "cuantas pizzas pedir para 100 personas tabla",
+    "consejos eventos y servicio pizza"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"cuantas pizzas pedir para 100 personas\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Winco BGPZ-18",
+    "New Star Foodservice Pizza Stand"
+  ],
+  "specsBadge": {
+    "tempSpec": "Entrega escalonada en 2 tandas (separadas 25–30 min) para que lleguen calientes",
+    "sizeSpec": "35 a 45 pizzas familiares (38–40 cm, 8–10 porciones) según tipo de evento",
+    "fuelOrMaterialSpec": "Regla base: 3 porciones por adulto como plato principal (2 si hay entrantes)",
+    "keyAlert": "Nunca pidas 40 pizzas a la misma hora sin bolsas térmicas o mesas de servicio amplias"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1257,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para <strong>100 personas</strong> necesitas entre <strong>35 y 45 pizzas familiares de 38–40 cm</strong> (8 porciones por caja) si la pizza es el plato principal (unos 3 trozos por adulto), o <strong>25 a 30 pizzas</strong> si es recena de boda o hay entrantes previos. Divide el pedido en <strong>dos entregas escalonadas</strong> y mezcla 60% clásicas, 25% especiales y 15% vegetarianas.",
+  "products": [
+    {
+      "name": "Winco BGPZ-18",
+      "badge": "Transporte caliente en eventos",
+      "bestFor": "Mantener calientes las cajas de pizza mientras llegan las tandas o se monta el bufé",
+      "tempSpec": "Aislamiento térmico de espuma gruesa con interior lavable",
+      "sizeSpec": "Capacidad para 4–5 cajas grandes de hasta 45 x 45 cm",
+      "fuelOrMaterialSpec": "Nylon balístico resistente con velcro industrial",
+      "priceRange": "32–45 €",
+      "keySpecs": [
+        "Mantiene las pizzas por encima de 65 °C durante más de 40 minutos",
+        "Asas reforzadas para transportar pilas pesadas con seguridad",
+        "Plegable tras el evento"
+      ],
+      "pros": [
+        "Evita que las primeras 20 cajas se queden frías mientras se vacía la primera mesa.",
+        "Coste muy bajo frente al desperdicio de comida fría."
+      ],
+      "cons": [
+        "Si dejas las cajas cerradas demasiado tiempo dentro, el vapor ablanda la corteza."
+      ],
+      "analysis": "En un evento de 100 personas, el mayor enemigo es la temperatura: si el repartidor descarga 40 cajas sobre una mesa y los invitados tardan 25 minutos en servirse, la mitad comerá pizza tibia. Tener dos o tres bolsas térmicas profesionales como la <strong>Winco BGPZ-18</strong> te permite guardar la segunda tanda caliente hasta reponer el bufé. Puedes ver más modelos en nuestra guía de <a href=\"/mejores-bolsas-termicas-transporte-pizza/\">mejores bolsas térmicas para transporte de pizza</a>.",
+      "queryES": "Winco bolsa termica pizza 18 pulgadas",
+      "queryUS": "Winco BGPZ-18 Insulated Pizza Bag"
+    },
+    {
+      "name": "New Star Foodservice Pizza Stand",
+      "badge": "Bufé ordenado en dos alturas",
+      "bestFor": "Ahorrar espacio en las mesas de catering elevando las bandejas y facilitando el servicio",
+      "tempSpec": "Acero cromado resistente al calor",
+      "sizeSpec": "Elevador de 18–20 cm de altura",
+      "fuelOrMaterialSpec": "Acero cromado con gomas antideslizantes",
+      "priceRange": "15–22 €",
+      "keySpecs": [
+        "Permite colocar platos y servilletas debajo del soporte de la pizza",
+        "Evita que los invitados abran y cierren 20 cajas de cartón apiladas",
+        "Muy estable para bandejas de 35 a 45 cm"
+      ],
+      "pros": [
+        "Duplica la capacidad visual de una mesa larga de catering.",
+        "Mantiene el bufé limpio y ágil, evitando colas."
+      ],
+      "cons": [
+        "Solo sirve para exposición abierta; requiere ir reponiendo desde las bolsas térmicas."
+      ],
+      "analysis": "Apilar 40 cajas de cartón una encima de otra genera atascos gigantes en la mesa porque todo el mundo abre las de arriba para buscar su sabor. Colocar las pizzas abiertas sobre elevadores <strong>New Star Foodservice</strong> agiliza la fila al triple de velocidad. Si también estás organizando estaciones exteriores de preparación, revisa nuestra guía de <a href=\"/mejores-mesas-exteriores-hornos-pizza/\">mejores mesas exteriores</a> y análisis como el de <a href=\"/keter-unity-xl-mesa-exterior-horno-pizza/\">Keter Unity XL</a>.",
+      "queryES": "New Star Foodservice soporte pizza mesa",
+      "queryUS": "New Star Foodservice Chrome Pizza Stand"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calculo-exacto-para-100-invitados",
+      "heading": "Cálculo exacto de cajas para 100 personas según el tipo de evento",
+      "level": 2,
+      "paragraphs": [
+        "No come igual un grupo de estudiantes universitarios en una fiesta de graduación que los invitados de una boda a las dos de la madrugada después de un banquete de tres platos. Para no quedarte corto ni tirar 15 cajas enteras al final de la noche, ajusta el pedido al perfil de tu evento con esta tabla de referencia (basada en pizzas familiares de 38–40 cm cortadas en 8 porciones)."
+      ],
+      "table": {
+        "caption": "Número de pizzas familiares (8 porciones) necesarias para 100 invitados",
+        "headers": [
+          "Tipo de evento",
+          "Porciones por persona",
+          "Total porciones",
+          "Pizzas familiares (38–40 cm)",
+          "Margen recomendado"
+        ],
+        "rows": [
+          [
+            "Graduación / Evento joven (plato único)",
+            "3,5 porciones",
+            "350 porciones",
+            "44 pizzas",
+            "+3 pizzas de margen (47 total)"
+          ],
+          [
+            "Catering corporativo / Cena adultos",
+            "2,8–3 porciones",
+            "280–300 porciones",
+            "35–38 pizzas",
+            "+2 pizzas sin gluten / veganas"
+          ],
+          [
+            "Recena de boda / Post-cóctel con picoteo",
+            "2 porciones",
+            "200 porciones",
+            "25 pizzas",
+            "Ideal cortarlas en 10–12 trozos más pequeños"
+          ],
+          [
+            "Fiesta mixta (50 adultos + 50 niños)",
+            "2,5 porciones media",
+            "250 porciones",
+            "31–32 pizzas",
+            "Pedir mitad margarita/jamón suave"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "distribucion-de-sabores-sin-sobras",
+      "heading": "Distribución inteligente de sabores para que no sobre la mitad",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más caro en pedidos grandes es comprar demasiadas pizzas \"raras\" o muy cargadas (anchoas, gorgonzola fuerte, picante extremo o piña) y quedarse corto de las básicas. Cuando hay 100 personas, el gusto medio se concentra en sabores universales.",
+        "Para un pedido estándar de <strong>40 pizzas</strong>, aplica la regla <strong>60 / 25 / 15</strong>: 24 pizzas clásicas (12 Margarita, 6 Jamón y queso/Prosciutto, 6 Pepperoni), 10 pizzas de especialidades populares (Barbacoa, Cuatro Quesos o Champiñones) y 6 pizzas vegetarianas o adaptadas (verduras asadas y opciones veganas/sin gluten bien etiquetadas). Para ajustar cualquier variante de invitados, apóyate siempre en nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ]
+    },
+    {
+      "id": "logistica-de-entrega-en-dos-tandas",
+      "heading": "Por qué debes dividir el pedido en dos entregas (y cómo negociarlo)",
+      "level": 2,
+      "paragraphs": [
+        "Ninguna pizzería de barrio puede hornear 40 pizzas familiares a la vez y entregarlas todas hirviendo en el minuto exacto. Si pides las 40 juntas, las primeras 15 llevarán casi 40 minutos en el horno o dentro de bolsas antes de salir hacia tu local.",
+        "La solución profesional es pactar con la pizzería <strong>dos entregas separadas por 25 minutos</strong>: una primera tanda de 22 pizzas para la hora de apertura del bufé, y una segunda tanda de 18 pizzas recién horneadas 25 minutos después para quienes repiten o llegan más tarde. Llama con al menos <strong>48 a 72 horas de antelación</strong> para reservar horno y repartidor."
+      ],
+      "callout": {
+        "label": "Pide corte doble (10 o 12 porciones) en recenas",
+        "text": "En bodas o eventos de pie donde la gente come con una mano y lleva una copa en la otra, pide a la pizzería que corte las pizzas en 10 o 12 porciones estrechas (o en cuadrados estilo fiesta) en lugar de 8 triángulos anchos. Cunden mucho más y reducen los trozos mordidos a medias."
+      }
+    },
+    {
+      "id": "montaje-de-estaciones-y-etiquetado",
+      "heading": "Montaje de dos mesas de servicio y control de colas",
+      "level": 2,
+      "paragraphs": [
+        "Si colocas todas las pizzas en una sola mesa de 2 metros contra la pared, formarás un tapón de 40 personas esperando 20 minutos para coger dos trozos. Monta <strong>dos mesas tipo isla</strong> accesibles por ambos lados (cuatro flujos de servicio simultáneos) y separa las pizzas sin gluten o veganas en una esquina aparte con pinzas dedicadas.",
+        "Coloca carteles grandes y legibles frente a cada soporte (\"Margarita\", \"Pepperoni\", \"Vegetariana\", \"Sin Gluten\") para que nadie tenga que preguntar ni abrir cajas por curiosidad. Si quieres equipar una zona de toppings extra como orégano, aceite picante y queso rallado, echa un vistazo a soluciones prácticas como la <a href=\"/ooni-pizza-topping-station-analisis/\">Ooni Pizza Topping Station</a>."
+      ]
+    },
+    {
+      "id": "presupuesto-y-bebida-acompanante",
+      "heading": "Presupuesto orientativo y cálculo rápido de bebidas y servilletas",
+      "level": 2,
+      "paragraphs": [
+        "En pedidos de 35 a 45 pizzas, casi todas las pizzerías locales aplican descuentos por volumen del 15% al 25% si pagas por adelantado o recoges en local. Calcula un presupuesto orientativo de entre <strong>450 € y 650 €</strong> para 100 personas (unos 4,50–6,50 € por invitado), lo que lo convierte en uno de los caterings más económicos posibles.",
+        "No olvides los consumibles invisibles que siempre faltan en eventos masivos:"
+      ],
+      "bullets": [
+        "<strong>Servilletas de papel grueso:</strong> calcula al menos 300 unidades (3 por persona).",
+        "<strong>Platos de cartón resistente:</strong> 150 unidades (muchos invitados cogen un segundo plato limpio al repetir).",
+        "<strong>Bebidas frías:</strong> 1,5 litros de refresco/cerveza o agua por cada 2 invitados durante 2 horas de comida, más abundante hielo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas cajas de pizza caben en el maletero de un coche normal si voy a recogerlas?",
+      "answer": "En un maletero estándar caben cómodamente entre 16 y 20 cajas de 40 cm divididas en dos pilas de 8–10 cajas (no apiles más de 10 cajas juntas o el peso aplastará las pizzas inferiores). Para 40 pizzas necesitarás dos viajes o dos coches."
+    },
+    {
+      "question": "¿Cómo mantengo calientes las pizzas si el local no tiene horno?",
+      "answer": "Usa bolsas térmicas profesionales de nylon aislado (como las de reparto de 4–5 cajas) y mantén las cajas cerradas dentro hasta el momento exacto de sacarlas a la mesa de servicio."
+    },
+    {
+      "question": "¿Con cuánta antelación debo encargar 40 pizzas a una pizzería?",
+      "answer": "Mínimo 48 horas antes si es entre semana, y entre 4 y 7 días antes si el evento cae en viernes o sábado por la noche, ya que necesitan preparar masa extra de fermentación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-exteriores-hornos-pizza",
+    "mejores-bolsas-termicas-transporte-pizza",
+    "keter-unity-xl-mesa-exterior-horno-pizza",
+    "ooni-pizza-topping-station-analisis"
+  ]
+}

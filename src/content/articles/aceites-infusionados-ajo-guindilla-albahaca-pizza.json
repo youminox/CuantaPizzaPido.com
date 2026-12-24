@@ -1,0 +1,197 @@
+{
+  "id": 263,
+  "slug": "aceites-infusionados-ajo-guindilla-albahaca-pizza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utensilios-masa-y-corte",
+  "title": "Aceites Infusionados para Pizza: Ajo Confitado, Chili y Albahaca",
+  "metaDescription": "Cómo infusionar aceite de oliva virgen extra con seguridad alimentaria (prevención de humedad en ajo) para elevar cualquier pizza.",
+  "primaryKeyword": "aceite picante y de ajo para pizza casera",
+  "secondaryKeywords": [
+    "aceite picante y de ajo para pizza casera guia",
+    "aceite picante y de ajo para pizza casera tabla",
+    "consejos utensilios masa y corte"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"aceite picante y de ajo para pizza casera\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Ooni Pizza Topping Station",
+    "OXO Good Grips 4 Pizza Wheel"
+  ],
+  "specsBadge": {
+    "tempSpec": "Infusión en caliente: 75–85 °C (sin freír)",
+    "sizeSpec": "Rinde ~250 ml (25–30 pizzas)",
+    "fuelOrMaterialSpec": "AOVE suave + ingredientes deshidratados o confitados",
+    "keyAlert": "Nunca dejes ajo fresco crudo en aceite fuera de la nevera más de 2–3 días (riesgo botulismo)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1223,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar <strong>aceite picante y de ajo para pizza</strong> con seguridad alimentaria, usa <strong>copos de guindilla seca</strong> en aceite de oliva virgen extra templado a 75 °C (dura meses en despensa), o bien <strong>confita el ajo</strong> hasta eliminar su humedad y consérvalo en nevera hasta 2 semanas; con albahaca fresca es mejor triturarla y colar en frío.",
+  "products": [
+    {
+      "name": "Ooni Pizza Topping Station",
+      "badge": "Zona de montaje y acabado ordenada",
+      "bestFor": "Tener listos los ingredientes y botes de acabado junto al horno sin manchar la mesa",
+      "tempSpec": "6 cubetas de acero inoxidable con tapa",
+      "sizeSpec": "Modular de sobremesa",
+      "fuelOrMaterialSpec": "Acero inoxidable y aluminio",
+      "priceRange": "79–99 €",
+      "keySpecs": [
+        "Cubetas herméticas para guardar ingredientes frescos tras la cena",
+        "Superficie fácil de limpiar frente a gotas de aceite aromático",
+        "Ideal para organizar sesiones de pizza con invitados"
+      ],
+      "pros": [
+        "Mantiene separados los ingredientes de base y los remates finales.",
+        "Las cubetas pasan directo al lavavajillas."
+      ],
+      "cons": [
+        "Los aceites conviene guardarlos aparte en aceiteras opacas de cristal."
+      ],
+      "analysis": "Un buen aceite infusionado se disfruta en la estación de salida. Combinar la <strong>Ooni Pizza Topping Station</strong> con un par de aceiteras dosificadoras te permite montar y rematar cada pizza en segundos.",
+      "queryES": "Ooni Pizza Topping Station",
+      "queryUS": "Ooni Pizza Topping Station"
+    },
+    {
+      "name": "OXO Good Grips 4 Pizza Wheel",
+      "badge": "Corte preciso antes del aceite",
+      "bestFor": "Porcionar la pizza limpia antes de añadir el hilo de aceite picante o de albahaca",
+      "tempSpec": "Rueda de acero inoxidable de 10 cm",
+      "sizeSpec": "4 pulgadas",
+      "fuelOrMaterialSpec": "Acero inoxidable + mango antideslizante",
+      "priceRange": "18–25 €",
+      "keySpecs": [
+        "Corta bordes crujientes sin arrastrar la mozzarella",
+        "Protector de pulgar integrado para mayor fuerza",
+        "Apta para lavavajillas"
+      ],
+      "pros": [
+        "Evita que la rueda se impregne de aceite picante al cortar primero en seco.",
+        "Muy duradera incluso cortando masas finas crujientes."
+      ],
+      "cons": [
+        "No incluye funda para el filo."
+      ],
+      "analysis": "Si echas el aceite picante antes de cortar, la rueda arrastra el picante por toda la tabla. Corta primero con el <a href=\"/oxo-good-grips-cortador-pizza-4-pulgadas/\"><strong>OXO Good Grips 4\"</strong></a> y rocía el aceite justo al servir.",
+      "queryES": "OXO Good Grips cortador pizza 4 pulgadas",
+      "queryUS": "OXO Good Grips 4 Inch Pizza Wheel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-tres-aceites-pizza",
+      "heading": "Proporciones exactas y conservación segura de los 3 aceites esenciales",
+      "level": 2,
+      "paragraphs": [
+        "Un hilo de aceite aromático al sacar la pizza del horno transforma una Margarita sencilla o una Diavola en un plato de pizzería artesanal. Sin embargo, cada ingrediente —guindilla seca, ajo o albahaca fresca— tiene una humedad distinta y exige un método específico para que no amargue ni genere riesgos microbiológicos.",
+        "Revisa esta tabla de proporciones para 250 ml de aceite de oliva virgen extra (suficiente para unas 25–30 pizzas que puedes planificar con nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>):"
+      ],
+      "table": {
+        "caption": "Receta, temperatura y vida útil de aceites infusionados para pizza",
+        "headers": [
+          "Tipo de aceite",
+          "Proporción en 250 ml AOVE",
+          "Método / Temperatura",
+          "Conservación segura",
+          "Pizzas ideales"
+        ],
+        "rows": [
+          [
+            "Chili / Peperoncino (picante)",
+            "10–15 g guindilla seca machacada + 1 pizca orégano",
+            "Calentar a 75 °C durante 10 min y dejar macerar",
+            "3–6 meses en despensa oscura",
+            "Diavola, pepperoni, marinara, 4 quesos"
+          ],
+          [
+            "Ajo confitado y romero",
+            "6–8 dientes de ajo laminados + 1 rama romero",
+            "Confitar a 85–90 °C (20 min) hasta dorar suave",
+            "Máximo 10–14 días en nevera (colado)",
+            "Pizza bianca, champiñones, marinara"
+          ],
+          [
+            "Albahaca verde brillante",
+            "35 g hojas de albahaca fresca blanqueadas",
+            "Escaldar 10 s, enfriar en hielo, secar y triturar con AOVE",
+            "7–10 días en nevera o congelado en cubitos",
+            "Margarita, burrata, verduras asadas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "seguridad-alimentaria-ajo-en-aceite",
+      "heading": "Seguridad alimentaria: por qué el ajo crudo en aceite nunca debe quedar fuera de la nevera",
+      "level": 2,
+      "paragraphs": [
+        "Este es el punto más importante de toda la guía. El ajo es un bulbo que crece bajo tierra y puede contener esporas de <em>Clostridium botulinum</em>. Cuando sumerges ajo crudo y húmedo en aceite (un entorno sin oxígeno) y lo dejas a temperatura ambiente durante semanas, creas las condiciones ideales para que la bacteria produzca toxina botulínica sin que el aceite huela mal ni cambie de aspecto.",
+        "Para preparar aceite de ajo en casa con total tranquilidad tienes dos caminos seguros: <strong>confitarlo suavemente</strong> a 85–90 °C hasta que pierda el agua y colar los dientes antes de guardarlo en la <strong>nevera máximo 10–14 días</strong>, o bien utilizar <strong>ajo deshidratado en láminas secas</strong> (sin nada de humedad) si quieres conservarlo en despensa."
+      ],
+      "callout": {
+        "label": "Nunca uses botella transparente al sol",
+        "text": "La luz directa oxida los polifenoles del aceite de oliva virgen extra y enrancia los aromas en pocos días. Guarda tus aceites infusionados en botellas de cristal oscuro o envases opacos."
+      }
+    },
+    {
+      "id": "aceite-picante-sin-quemar-guindilla",
+      "heading": "Aceite picante de pizzería: cómo extraer color y picor sin amargar",
+      "level": 2,
+      "paragraphs": [
+        "Muchos aceites picantes caseros saben a quemado porque la gente echa la guindilla en aceite humeante. Las semillas y la piel seca del chile se carbonizan por encima de 120 °C en cuestión de segundos.",
+        "El método limpio es calentar el aceite de oliva virgen extra suave (arbequina o picual joven poco amargo) hasta unos <strong>75–80 °C</strong> (cuando apenas notes calor al acercar la mano, sin humo), retirar del fuego y añadir entonces la guindilla seca machacada junto con un par de granos de pimienta negra. Deja que enfríe por completo antes de embotellar. Si dejas las semillas dentro, seguirá ganando intensidad las primeras dos semanas."
+      ]
+    },
+    {
+      "id": "aceite-verde-de-albahaca",
+      "heading": "Aceite verde esmeralda de albahaca que no se oxida",
+      "level": 2,
+      "paragraphs": [
+        "Si simplemente metes hojas de albahaca cruda en una botella de aceite, a los tres días se pondrán negras y soltarán agua en el fondo. Para lograr ese aceite verde brillante de restaurante, haz un <strong>escaldado exprés</strong>:",
+        "Sumerge las hojas de albahaca en agua hirviendo durante 10 segundos exactos, pásalas de inmediato a un bol con agua y hielo, escúrrelas y sécalas muy bien con papel de cocina. Tritúralas con el aceite en batidora durante 1 minuto y fíltralo por un colador fino o filtro de café. El escaldado desactiva la enzima que oscurece la clorofila y mantiene el verde vibrante."
+      ],
+      "bullets": [
+        "<strong>Truco de aprovechamiento:</strong> Congela el aceite de albahaca sobrante en cubiteras pequeñas y saca un cubito por noche de pizza.",
+        "<strong>Dosis por pizza:</strong> Basta una cucharadita (5 ml) repartida en espiral tras el corte.",
+        "<strong>Aceite de ajo rápido para el día:</strong> Ralla medio diente de ajo en 3 cucharadas de AOVE, deja reposar 20 minutos y úsalo entero esa misma noche."
+      ]
+    },
+    {
+      "id": "cuando-aplicar-y-como-cortar",
+      "heading": "Antes o después del horno: dónde rinde mejor cada aceite",
+      "level": 2,
+      "paragraphs": [
+        "Los aceites infusionados con hierbas frescas (albahaca) o ajo deben añadirse <strong>siempre después de hornear</strong>: a 400–500 °C las partículas aromáticas se queman al instante. El aceite picante de guindilla colado también brilla mucho más al salir, manteniendo su aroma limpio y permitiendo que cada comensal se sirva a su gusto.",
+        "Para servir sin manchar la mesa, corta primero la pizza sobre una tabla con un cortador afilado de la sección de <a href=\"/mejores-cortadores-de-pizza-profesionales/\">mejores cortadores profesionales</a> (o con unas tijeras <a href=\"/dreamfarm-scizza-tijeras-pizza-analisis/\">Dreamfarm Scizza</a>) y pasa después el biberón dosificador. Explora más trucos y accesorios en el hub de <a href=\"/utensilios-masa-y-corte/\">utensilios de masa y corte</a> y en la guía de <a href=\"/mejores-cajas-fermentacion-masa-pizza/\">cajas de fermentación</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto dura el aceite picante casero con guindilla seca?",
+      "answer": "Si utilizas guindilla completamente seca (sin humedad) y lo guardas en un bote de cristal opaco o en un armario oscuro lejos de fuentes de calor, dura entre 3 y 6 meses en perfecto estado."
+    },
+    {
+      "question": "¿Puedo usar aceite de girasol en vez de aceite de oliva?",
+      "answer": "Sí, aunque el aceite de oliva virgen extra suave (como arbequina) aporta mejor sabor y resiste mejor la oxidación. El aceite de girasol neutro se usa a veces para aceites muy picantes de estilo asiático."
+    },
+    {
+      "question": "¿Para qué sirve pintar el borde (cornicione) con aceite de ajo al salir?",
+      "answer": "Pintar suavemente el borde recién salido del horno con un pincel mojado en aceite de ajo confitado da brillo, aroma a pan de ajo y mantiene la corteza tierna por dentro en pizzas estilo americano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cortadores-de-pizza-profesionales",
+    "mejores-cajas-fermentacion-masa-pizza",
+    "oxo-good-grips-cortador-pizza-4-pulgadas",
+    "dreamfarm-scizza-tijeras-pizza-analisis"
+  ]
+}

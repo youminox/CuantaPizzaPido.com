@@ -1,0 +1,196 @@
+{
+  "id": 235,
+  "slug": "masa-pizza-integral-espelta-centeno-hidratacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utensilios-masa-y-corte",
+  "title": "Masa de Pizza Integral y de Espelta Sin que Quede Dura",
+  "metaDescription": "Cómo aumentar la hidratación y hacer autólisis con salvado para lograr pizzas 50% o 100% integrales sabrosas y flexibles.",
+  "primaryKeyword": "masa de pizza integral crujiente receta",
+  "secondaryKeywords": [
+    "masa de pizza integral crujiente receta guia",
+    "masa de pizza integral crujiente receta tabla",
+    "consejos utensilios masa y corte"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"masa de pizza integral crujiente receta\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Ooni Dual Platform Scales",
+    "Unicook Cordierita 38x30"
+  ],
+  "specsBadge": {
+    "tempSpec": "Autólisis previa de 45–60 min · Horneado 250–400 °C",
+    "sizeSpec": "Hidratación objetivo: 68 % a 75 % (según % de salvado)",
+    "fuelOrMaterialSpec": "Harina integral trigo, espelta o mezcla 50/50 con fuerza",
+    "keyAlert": "Nunca uses la misma hidratación (60 %) que con harina blanca 00 o quedará seca y como cartón"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1197,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr una <strong>masa de pizza integral o de espelta crujiente sin que quede dura</strong>, debes subir la hidratación al <strong>68–75 %</strong> y realizar una autólisis de 45 minutos mezclando solo harina y agua antes de añadir sal y levadura. Así el salvado se hidrata, se ablanda y no corta la red de gluten.",
+  "products": [
+    {
+      "name": "Ooni Dual Platform Scales",
+      "badge": "Precisión al gramo y décima",
+      "bestFor": "Pesar con exactitud harinas integrales, agua extra de hidratación y décimas de gramo de levadura seca",
+      "tempSpec": "Doble plataforma digital retroiluminada",
+      "sizeSpec": "Capacidad 10 kg (plato grande) + 200 g (0,1 g precisión)",
+      "fuelOrMaterialSpec": "Acero inoxidable cepillado",
+      "priceRange": "45–55 €",
+      "keySpecs": [
+        "Plataforma principal de 1 g para harina y agua + microplataforma de 0,1 g para levadura y sal",
+        "Permite medir simultáneamente sin vaciar boles",
+        "Fácil de limpiar tras trabajar con harinas integrales"
+      ],
+      "pros": [
+        "Imprescindible para clavar hidrataciones altas del 70–75 % sin pasarse.",
+        "Evita errores de levadura en fermentaciones largas en nevera."
+      ],
+      "cons": [
+        "Más cara que una báscula de cocina básica si no horneas con frecuencia."
+      ],
+      "analysis": "En masas integrales o de espelta, variar 20 ml de agua o 1 gramo de levadura cambia por completo la fermentación. La <strong>Ooni Dual Platform Scales</strong> te permite pesar la mezcla de harinas en la bandeja grande y los 1,5 g exactos de levadura en la pequeña en un solo paso.",
+      "queryES": "Ooni bascula digital doble plataforma",
+      "queryUS": "Ooni Dual Platform Digital Scales"
+    },
+    {
+      "name": "Unicook Cordierita 38x30",
+      "badge": "Base crujiente en horno doméstico",
+      "bestFor": "Cocer masas integrales de alta hidratación en horno eléctrico de casa a 250 °C sin que queden blandas",
+      "tempSpec": "Resistente hasta 780 °C",
+      "sizeSpec": "38 × 30 × 1,5 cm",
+      "fuelOrMaterialSpec": "Piedra de cordierita térmica de 15 mm",
+      "priceRange": "32–42 €",
+      "keySpecs": [
+        "Transfiere calor directo a la base para evaporar el exceso de agua de masas integrales",
+        "Grosor de 1,5 cm equilibrado entre rapidez de precalentamiento y retención",
+        "Incluye rasqueta plástica de limpieza"
+      ],
+      "pros": [
+        "Transforma un horno doméstico normal en una base capaz de dejar crujiente la masa integral.",
+        "Fácil de manejar y compatible con casi cualquier horno estándar."
+      ],
+      "cons": [
+        "Requiere 40 minutos de precalentamiento al máximo antes de hornear."
+      ],
+      "analysis": "Las masas integrales necesitan más agua para no quedar secas, y esa agua extra cuesta más evaporarla en bandeja normal. Con una piedra de cordierita como la <strong>Unicook 38×30 cm</strong> precalentada al máximo, consigues una base firme y crujiente.",
+      "queryES": "Unicook piedra pizza cordierita 38x30",
+      "queryUS": "Unicook Pizza Stone 15x12 Cordierite"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-masa-integral-queda-dura",
+      "heading": "Por qué la masa integral suele quedar dura y apelmazada",
+      "level": 2,
+      "paragraphs": [
+        "Cuando sustituyes la harina blanca 00 por harina integral (de trigo, espelta o centeno) manteniendo la misma receta del 60 % de agua, ocurren dos problemas físicos inmediatos. Primero, el salvado absorbe mucha más agua que el endospermo blanco, robando humedad a la masa y dejándola reseca tras el horneado.",
+        "Segundo, las partículas duras de salvado actúan como microcuchillas que cortan las hebras elásticas del gluten mientras amasas. Si intentas forzar un amasado largo desde el minuto uno, terminas con una masa quebradiza que no retiene el aire y sale plana como una galleta dura."
+      ]
+    },
+    {
+      "id": "regla-hidratacion-y-proporciones",
+      "heading": "Tabla de hidratación recomendada según el tipo de cereal",
+      "level": 2,
+      "paragraphs": [
+        "Cada cereal tiene una fuerza de gluten distinta. El trigo integral de fuerza tolera hasta el 100 % integral si se hidrata bien; la <strong>espelta</strong> tiene un gluten más extensible y delicado (se estira muy fácil pero se desgarra si te pasas de agua); y el <strong>centeno</strong> apenas forma gluten, por lo que en pizza conviene limitarlo al 15–25 % de la mezcla total."
+      ],
+      "table": {
+        "caption": "Hidratación y mezcla recomendada para masas integrales flexibles",
+        "headers": [
+          "Mezcla de harinas",
+          "Hidratación ideal",
+          "Autólisis previa",
+          "Resultado en textura"
+        ],
+        "rows": [
+          [
+            "50 % Integral + 50 % Fuerza blanca",
+            "66–68 %",
+            "30–45 min",
+            "Muy esponjosa, sabor a cereal suave"
+          ],
+          [
+            "100 % Trigo integral molido fino",
+            "72–75 %",
+            "45–60 min",
+            "Aroma intenso a pan rústico, flexible"
+          ],
+          [
+            "70 % Espelta integral + 30 % Fuerza",
+            "65–68 %",
+            "30 min",
+            "Digestiva, fácil de estirar, corteza fina"
+          ],
+          [
+            "20 % Centeno + 80 % Trigo fuerza",
+            "68–70 %",
+            "30 min",
+            "Toque ácido aromático, borde muy tostado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-secreto-de-la-autolisis",
+      "heading": "La autólisis: el paso obligatorio que suaviza el salvado",
+      "level": 2,
+      "paragraphs": [
+        "La técnica más efectiva para que una masa integral quede tierna por dentro y crujiente por fuera es la <strong>autólisis</strong>. Consiste simplemente en mezclar el total de la harina con casi toda el agua (dejando un 5 % aparte para disolver la sal y la levadura luego) y dejar reposar la mezcla tapada durante <strong>45 minutos</strong> antes de amasar.",
+        "Durante ese reposo, el salvado se empapa de agua, se vuelve blando y flexible, y las proteínas empiezan a unirse solas sin fricción mecánica. Cuando añades la sal, la levadura y un chorrito de aceite de oliva virgen extra (15–20 g por kilo de harina ayuda mucho en integrales), apenas necesitarás 3 o 4 minutos de amasado suave o un par de pliegues."
+      ],
+      "callout": {
+        "label": "Usa aceite de oliva en masas integrales",
+        "text": "Aunque la pizza napolitana pura no lleva grasa, añadir un 2 % de aceite de oliva virgen extra en masas 100 % integrales lubrica la miga y evita que la corteza se reseque al enfriarse."
+      }
+    },
+    {
+      "id": "fermentacion-y-boleo-sin-desgarros",
+      "heading": "Fermentación más rápida y cuidado al estirar",
+      "level": 2,
+      "paragraphs": [
+        "Las harinas integrales contienen más minerales y enzimas naturales que aceleran la actividad de las levaduras. Esto significa que fermentan entre un <strong>25 % y un 35 % más rápido</strong> que una harina blanca 00 refinada. Si normalmente fermentas 48 horas en nevera, con masa integral quédate en 18–24 horas en tus <a href=\"/mejores-cajas-fermentacion-masa-pizza/\">cajas de fermentación</a> para no sobrefermentar.",
+        "Al estirar sobre la mesa, ten delicadeza: presiona con las yemas de los dedos sin estirar en exceso los bordes. Si vas a preparar varias pizzas para una reunión, calcula tus gramos totales con nuestra <a href=\"/calculadora/\">calculadora de pizzas</a> y corta las porciones limpiamente usando alguno de los <a href=\"/mejores-cortadores-de-pizza-profesionales/\">mejores cortadores de pizza profesionales</a>."
+      ],
+      "bullets": [
+        "<strong>Temperatura de horneado:</strong> entre 250 °C (horno de casa con piedra) y 380–400 °C (horno exterior).",
+        "<strong>Precaución a 500 °C:</strong> el salvado integral se quema rápido; baja la llama respecto a una harina blanca."
+      ]
+    },
+    {
+      "id": "receta-base-equilibrada",
+      "heading": "Fórmula base probada (50 % integral / 50 % fuerza) para 4 pizzas",
+      "level": 2,
+      "paragraphs": [
+        "Para empezar con éxito asegurado antes de pasar al 100 % integral, prueba esta mezcla para 4 bollos de 250 g: 300 g de harina integral de trigo molida a la piedra, 300 g de harina de fuerza blanca (W 260–300), 405 ml de agua fría (67,5 %), 15 g de sal fina, 12 g de aceite de oliva virgen extra y 2 g de levadura seca de panadero. Mezcla harinas y 380 ml de agua 45 minutos, incorpora el resto, haz dos pliegues cada 20 minutos y fermenta 18 horas en frigorífico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer masa de pizza 100 % de espelta integral?",
+      "answer": "Sí, pero requiere bajar un poco la hidratación respecto al trigo integral (alrededor del 63–65 %), hacer autólisis de 30 minutos y amasar muy poco, con pliegues suaves cada 20 minutos, porque el gluten de la espelta es más frágil."
+    },
+    {
+      "question": "¿Por qué no sube tanto el borde de una pizza integral como el de una blanca?",
+      "answer": "El peso físico del salvado y su efecto de corte parcial sobre el gluten reducen la expansión máxima del alveolo. Es normal obtener un borde algo más bajo pero muy aromático y crujiente."
+    },
+    {
+      "question": "¿Qué diferencia hay entre harina integral real y harina blanca con salvado añadido?",
+      "answer": "La harina integral molida a la piedra conserva el germen del cereal además del salvado, aportando mejor sabor y nutrientes. Muchas harinas integrales baratas de supermercado son harina refinada mezclada de nuevo con salvado grueso, que rasga más la masa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cortadores-de-pizza-profesionales",
+    "mejores-cajas-fermentacion-masa-pizza",
+    "oxo-good-grips-cortador-pizza-4-pulgadas",
+    "dreamfarm-scizza-tijeras-pizza-analisis"
+  ]
+}

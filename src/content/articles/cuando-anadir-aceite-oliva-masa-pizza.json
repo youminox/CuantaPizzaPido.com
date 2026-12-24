@@ -1,0 +1,198 @@
+{
+  "id": 270,
+  "slug": "cuando-anadir-aceite-oliva-masa-pizza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utensilios-masa-y-corte",
+  "title": "Cuándo Añadir Aceite a la Masa de Pizza (y Cuándo NO Usarlo)",
+  "metaDescription": "Por qué la napolitana a 485 °C prescinde de grasa y por qué en hornos caseros de 250 °C un 2–3% de AOVE al final evita masa acartonada.",
+  "primaryKeyword": "lleva aceite de oliva la masa de pizza cuando anadirlo",
+  "secondaryKeywords": [
+    "lleva aceite de oliva la masa de pizza cuando anadirlo guia",
+    "lleva aceite de oliva la masa de pizza cuando anadirlo tabla",
+    "consejos utensilios masa y corte"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"lleva aceite de oliva la masa de pizza cuando anadirlo\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Ooni Dual Platform Scales",
+    "Unicook Cordierita 38x30"
+  ],
+  "specsBadge": {
+    "tempSpec": "Sin aceite: hornos 430–485 °C (60–90 s) | Con 2–3% AOVE: hornos 240–320 °C (5–10 min)",
+    "sizeSpec": "Dosis recomendada en casa: 10–18 g de aceite por cada 600 g de harina",
+    "fuelOrMaterialSpec": "Aceite de oliva virgen extra (AOVE) incorporado al final del amasado",
+    "keyAlert": "Echar el aceite al principio impermeabiliza la harina y frena la formación del gluten"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1226,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La masa napolitana clásica a 485 °C <strong>no lleva aceite de oliva</strong> porque se hornea en 90 segundos y no llega a resecarse. En cambio, en <strong>hornos caseros de 250 °C</strong> sí conviene añadir un <strong>2–3% de AOVE al final del amasado</strong>, cuando el gluten ya está formado, para mantener la miga tierna y evitar una corteza acartonada.",
+  "products": [
+    {
+      "name": "Ooni Dual Platform Scales",
+      "badge": "Dosifica el 2–3% de aceite exacto",
+      "bestFor": "Pesar entre 10 g y 20 g de aceite de oliva sin pasarse con el chorro a ojo",
+      "tempSpec": "Precisión 0,1 g / 1 g",
+      "sizeSpec": "Doble plataforma inoxidable",
+      "fuelOrMaterialSpec": "Báscula digital para panadería y pizza",
+      "priceRange": "45–55 €",
+      "keySpecs": [
+        "Permite tarar el bol y verter el aceite gramo a gramo",
+        "Evita excesos grasos que vuelven la masa pesada",
+        "Útil también para microdosis de levadura y sal"
+      ],
+      "pros": [
+        "Controlas el porcentaje real (2% vs 5% cambia por completo la corteza).",
+        "Fácil de limpiar si cae una gota de aceite sobre el acero."
+      ],
+      "cons": [
+        "No incluye recipiente propio, se usa con tu bol."
+      ],
+      "analysis": "Echar «un chorrito de aceite» a ojo suele convertirse en un 6% o 7% de grasa, suficiente para volver la pizza quebradiza como una galleta. Con la <strong>Ooni Dual Platform Scales</strong> pesas exactamente el 2% o 3% sobre el peso de la harina. Si luego fermentas los bollos en frío, protégelos en recipientes herméticos de nuestra guía de <a href=\"/mejores-cajas-fermentacion-masa-pizza/\">mejores cajas de fermentación para masa de pizza</a>.",
+      "queryES": "Ooni bascula digital doble plataforma",
+      "queryUS": "Ooni Dual Platform Digital Scales"
+    },
+    {
+      "name": "Unicook Cordierita 38x30",
+      "badge": "Cocción rápida en horno doméstico",
+      "bestFor": "Reducir el tiempo de horneado a 7–8 min para que la masa con AOVE quede tierna y crujiente",
+      "tempSpec": "Hasta 780 °C",
+      "sizeSpec": "38 x 30 x 1,5 cm",
+      "fuelOrMaterialSpec": "Piedra refractaria de cordierita",
+      "priceRange": "32–42 €",
+      "keySpecs": [
+        "Sella la base al instante incluso en hornos de 250 °C",
+        "Reduce la pérdida de humedad durante la cocción",
+        "Compatible con pala de madera o aluminio"
+      ],
+      "pros": [
+        "Combina genial con masas al 2–3% de aceite de oliva.",
+        "Evita que el fondo quede pálido o blando."
+      ],
+      "cons": [
+        "Requiere precalentamiento de 40 minutos."
+      ],
+      "analysis": "El aceite ayuda a retener ternura en hornos lentos, pero el verdadero salto de calidad llega cuando horneas sobre una piedra precalentada como la <strong>Unicook Cordierita 38x30</strong>. Así acortas el tiempo total dentro del horno y consigues un contraste limpio entre base crujiente y miga suave. Al sacarla, córtala sin aplastar el borde con un buen disco de nuestra guía de <a href=\"/mejores-cortadores-de-pizza-profesionales/\">mejores cortadores de pizza profesionales</a>.",
+      "queryES": "Unicook piedra pizza cordierita 38x30",
+      "queryUS": "Unicook Heavy Duty Cordierite Pizza Stone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-napolitana-sin-aceite-y-casera-con-aceite",
+      "heading": "Por qué la pizza napolitana no lleva aceite y tu horno de casa sí lo agradece",
+      "level": 2,
+      "paragraphs": [
+        "El reglamento de la Vera Pizza Napoletana prohíbe cualquier grasa en la masa: solo harina, agua, sal y levadura. Tiene todo el sentido físico en un horno de leña o gas a <strong>450–485 °C</strong>, porque la pizza se cuece en apenas 60–90 segundos y el agua interior no tiene tiempo de evaporarse.",
+        "En un horno eléctrico doméstico limitado a <strong>250 °C</strong>, la misma pizza tarda entre 7 y 10 minutos en cocerse. Durante esos minutos extra la masa pierde mucha más humedad; sin un pequeño porcentaje de grasa, el borde termina duro y acartonado en cuanto se enfría dos minutos en el plato."
+      ]
+    },
+    {
+      "id": "momento-exacto-para-anadir-aceite",
+      "heading": "El momento exacto: por qué añadir el aceite al final del amasado",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes vierten el aceite junto con el agua y la harina desde el minuto cero. Cuando haces eso, la grasa recubre las partículas de harina antes de que puedan hidratarse, dificultando que la gliadina y la glutenina se enlacen para formar la red de gluten.",
+        "La técnica correcta consiste en amasar primero harina, agua, sal y levadura durante 5–7 minutos hasta que la masa esté ligada y relativamente lisa. Solo entonces incorporas el aceite de oliva virgen extra poco a poco (en dos veces), dejando que la masa lo absorba por completo mediante pliegues o amasado suave."
+      ],
+      "callout": {
+        "label": "Señal visual de absorción",
+        "text": "Al echar el aceite al final, la masa parecerá resbaladiza y desestructurada durante 45 segundos. No añadas harina: sigue amasando o doblando un par de minutos y volverá a quedar sedosa y brillante."
+      }
+    },
+    {
+      "id": "tabla-porcentaje-aceite-segun-estilo",
+      "heading": "Cuánto aceite añadir según tu horno y estilo de pizza",
+      "level": 2,
+      "paragraphs": [
+        "El porcentaje de aceite siempre se expresa en <strong>porcentaje panadero</strong> sobre el peso total de la harina. Por ejemplo, para 600 g de harina, un 2% equivale a 12 g de aceite. Si quieres calcular automáticamente los gramos para 2, 6 o 12 pizzas, entra en nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>.",
+        "Esta tabla resume cuándo prescindir de la grasa y qué dosis exacta usar en cada estilo:"
+      ],
+      "table": {
+        "caption": "Porcentaje recomendado de aceite de oliva según estilo de pizza y temperatura de horno",
+        "headers": [
+          "Estilo / Horno",
+          "Temperatura horneado",
+          "% Aceite sobre harina",
+          "Efecto en textura y corteza"
+        ],
+        "rows": [
+          [
+            "Napolitana tradicional (Ooni, Gozney, leña)",
+            "430–485 °C",
+            "0%",
+            "Borde muy ligero, alveolos altos y mordida suave sin grasa añadida."
+          ],
+          [
+            "Estilo contemporáneo en horno doméstico",
+            "250–275 °C",
+            "2% – 2,5%",
+            "Miga tierna por dentro, corteza fina crujiente y mejor conservación al enfriar."
+          ],
+          [
+            "New York Style (piedra o acero)",
+            "260–290 °C",
+            "2,5% – 3,5%",
+            "Porción flexible que se dobla sin quebrarse y borde dorado uniforme."
+          ],
+          [
+            "Pizza en bandeja / Romana in teglia / Detroit",
+            "230–260 °C",
+            "3% – 5% (+ aceite en molde)",
+            "Base casi frita muy crujiente y miga esponjosa que aguanta rellenos pesados."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "aceite-en-la-masa-vs-en-el-bol",
+      "heading": "Aceite dentro de la masa vs. aceite para engrasar el bol o el molde",
+      "level": 2,
+      "paragraphs": [
+        "Conviene distinguir entre el aceite que forma parte de la fórmula y la película fina que untas en el bol o en la caja de fermentación. Para evitar que la masa se pegue al recipiente durante 24 horas en nevera basta una gota mínima extendida con papel de cocina.",
+        "Si untas demasiado aceite por fuera de los bollos antes de bolearlos, luego costará cerrar la costura inferior y los bordes no sellarán bien. En cambio, el 2% integrado dentro de la masa queda emulsionado de forma uniforme y no molesta en absoluto al estirar. Al servir, puedes rematar con herramientas como el <a href=\"/oxo-good-grips-cortador-pizza-4-pulgadas/\">cortador OXO Good Grips</a> o unas <a href=\"/dreamfarm-scizza-tijeras-pizza-analisis/\">tijeras Dreamfarm Scizza</a> para no arrastrar el queso."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-con-el-aceite",
+      "heading": "Tres errores comunes al usar aceite en la masa de pizza",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el aceite de oliva virgen extra mejora muchísimo las masas de horno casero, pasarse de dosis o elegir un aceite inadecuado arruina el resultado. Vigila estos tres puntos antes de tu próxima horneada:"
+      ],
+      "bullets": [
+        "<strong>Superar el 5% en pizzas redondas finas:</strong> convierte la masa en una base tipo galleta quebradiza y tapa el sabor de la fermentación.",
+        "<strong>Usar aceites refinados de sabor neutro cuando buscas carácter:</strong> un buen AOVE suave o medio aporta aroma mediterráneo sin amargar.",
+        "<strong>Echar aceite encima del borde antes de hornear a 400 °C+:</strong> a esas temperaturas el aceite humea y quema el borde antes de tiempo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo sustituir el aceite de oliva por aceite de girasol o mantequilla?",
+      "answer": "Sí funciona técnicamente, pero el aceite de girasol no aporta sabor y la mantequilla endurece la masa al enfriarse. El aceite de oliva virgen extra sigue siendo la mejor opción para pizza."
+    },
+    {
+      "question": "¿Si pongo aceite en la masa tengo que cambiar la cantidad de agua?",
+      "answer": "En dosis del 2–3% no hace falta reducir el agua. Solo si subes al 4–5% en masas de bandeja puedes notar la masa ligeramente más blanda y ajustar un 1% menos de hidratación si lo prefieres."
+    },
+    {
+      "question": "¿El aceite de oliva retrasa la fermentación de la levadura?",
+      "answer": "Un 2–3% añadido al final del amasado apenas ralentiza la fermentación. Solo porcentajes altos de grasa (>8%, como en brioche) frenan de forma notable la actividad de la levadura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cortadores-de-pizza-profesionales",
+    "mejores-cajas-fermentacion-masa-pizza",
+    "oxo-good-grips-cortador-pizza-4-pulgadas",
+    "dreamfarm-scizza-tijeras-pizza-analisis"
+  ]
+}

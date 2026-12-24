@@ -1,0 +1,262 @@
+{
+  "id": 243,
+  "slug": "hornos-pizza-exterior-baratos-menos-250",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "hornos-pizza-exterior",
+  "title": "Mejores Hornos de Pizza Exterior Baratos (Menos de 250 €)",
+  "metaDescription": "Selección probada de hornos portátiles económicos de gas y pellets que realmente superan los 430 °C sin vaciar tu presupuesto: Cozze, Vevor y Big Horn.",
+  "primaryKeyword": "hornos de pizza exterior baratos menos de 250 euros",
+  "secondaryKeywords": [
+    "hornos de pizza exterior baratos menos de 250 euros amazon",
+    "hornos de pizza exterior baratos menos de 250 euros espana",
+    "cozze 13 gas opiniones",
+    "vevor horno pizza gas 12"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar \"hornos de pizza exterior baratos menos de 250 euros\" con análisis técnico real en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Cozze 13 Gas",
+    "Vevor Horno Pizza Gas 12",
+    "Big Horn Outdoors",
+    "Mimiuo 12"
+  ],
+  "specsBadge": {
+    "tempSpec": "430–480 °C reales en piedra de cordierita",
+    "sizeSpec": "Pizzas de 12\" a 13\" (30–34 cm)",
+    "fuelOrMaterialSpec": "Gas propano/butano o pellets de madera · Acero inoxidable / lacado",
+    "keyAlert": "Comprueba siempre si incluye regulador de gas compatible con tu país (30/37 mbar)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "9 min de lectura",
+  "wordCount": 1756,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No necesitas gastar 400 € para hornear pizza napolitana en el jardín o terraza. Por menos de 250 €, el <strong>Cozze 13 Gas</strong> destaca por su piedra amplia de 34 cm y construcción sólida, mientras que el <strong>Vevor Horno Pizza Gas 12</strong> ofrece la mejor relación precio-prestaciones con piedra giratoria o fija. Si prefieres leña o pellets, el <strong>Big Horn Outdoors</strong> y el <strong>Mimiuo 12</strong> superan los 450 °C por poco dinero.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores hornos de pizza de exterior por menos de 250 € en Amazon",
+    "headers": [
+      "Modelo",
+      "Combustible",
+      "Piedra",
+      "Temp. máx.",
+      "Tiempo cocción",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Cozze 13 Gas",
+        "Gas (propano/butano)",
+        "34 × 34 cm (13\")",
+        "450 °C",
+        "90–120 s",
+        "219–249 €"
+      ],
+      [
+        "Vevor Horno Pizza Gas 12",
+        "Gas (propano)",
+        "30,5 × 30,5 cm (12\")",
+        "450–480 °C",
+        "60–90 s",
+        "149–189 €"
+      ],
+      [
+        "Big Horn Outdoors",
+        "Pellets de madera",
+        "30,5 × 30,5 cm (12\")",
+        "460 °C",
+        "60–90 s",
+        "159–199 €"
+      ],
+      [
+        "Mimiuo 12",
+        "Pellets / Leña (según kit)",
+        "30,5 × 30,5 cm (12\")",
+        "450–480 °C",
+        "60–90 s",
+        "169–219 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cozze 13 Gas",
+      "badge": "Mejor calidad general bajo 250 €",
+      "bestFor": "Quienes buscan un horno de gas espacioso (34 cm), estable y con marca europea consolidada",
+      "tempSpec": "450 °C en 20 min",
+      "sizeSpec": "Piedra cordierita 34 × 34 cm · Boca 36,5 × 8 cm",
+      "fuelOrMaterialSpec": "Gas 5,0 kW · Acero galvanizado lacado en polvo",
+      "priceRange": "219–249 €",
+      "keySpecs": [
+        "Quemador en U de 5 kW que rodea tres lados de la piedra",
+        "Termómetro analógico integrado en la parte superior",
+        "Encendido piezoeléctrico integrado en la rueda frontal",
+        "Piedra de cordierita de 1 cm de grosor y 34 cm de ancho"
+      ],
+      "pros": [
+        "Su boca de 36,5 cm da mucho más margen para girar la pizza que los hornos de 12 pulgadas.",
+        "El quemador en U reparte el calor de forma homogénea sin quemar un solo lado tan rápido.",
+        "Excelente disponibilidad de fundas y mesas compatibles en Europa."
+      ],
+      "cons": [
+        "En algunos packs de Amazon España el regulador y la manguera de gas se venden aparte.",
+        "La carcasa no lleva aislamiento grueso de doble pared como un Gozney Roccbox."
+      ],
+      "analysis": "El <strong>Cozze 13 Gas</strong> es la compra más equilibrada si tu techo de presupuesto son 250 €. Frente a clones genéricos de 12 pulgadas, esos 4 cm extra de anchura en la piedra (34 × 34 cm) se notan muchísimo al meter la pala y girar una pizza de 30–32 cm sin rozar las paredes. Su quemador en forma de U ofrece una cocción más permisiva para principiantes que un quemador único trasero.",
+      "queryES": "Cozze 13 gas horno pizza",
+      "queryUS": "Cozze 13 Gas Pizza Oven"
+    },
+    {
+      "name": "Vevor Horno Pizza Gas 12",
+      "badge": "Mejor precio en gas",
+      "bestFor": "Presupuestos ajustados que quieren la comodidad del encendido a gas y precalentamiento en 15 minutos",
+      "tempSpec": "450–480 °C en 15–18 min",
+      "sizeSpec": "Piedra de 12\" (30,5 × 30,5 cm)",
+      "fuelOrMaterialSpec": "Gas propano/butano · Acero inoxidable 430",
+      "priceRange": "149–189 €",
+      "keySpecs": [
+        "Patas plegables y peso ligero (alrededor de 11–12 kg)",
+        "Quemador trasero de alta potencia con llama envolvente",
+        "Piedra de cordierita extraíble incluida (algunas versiones incluyen rotación manual)"
+      ],
+      "pros": [
+        "Cuesta casi la mitad que un Ooni Koda 12 ofreciendo temperaturas muy similares.",
+        "Fácil de transportar en el maletero para escapadas o casas rurales."
+      ],
+      "cons": [
+        "El quemador trasero exige girar la pizza cada 20 segundos para no carbonizar el borde.",
+        "Acabados metálicos algo más finos y bordes cortantes si no se manipula con cuidado."
+      ],
+      "analysis": "El <strong>Vevor Horno Pizza Gas 12</strong> demuestra que la barrera de entrada al gas portátil ha caído en picado. Calienta rápido, alcanza sin problemas los 450 °C en el centro de la piedra y permite sacar pizzas napolitanas en unos 75 segundos. No tiene el refinamiento ni el servicio posventa de Ooni, pero por debajo de 190 € cumple con creces para fines de semana.",
+      "queryES": "Vevor horno pizza gas 12 pulgadas",
+      "queryUS": "Vevor outdoor gas pizza oven 12 inch"
+    },
+    {
+      "name": "Big Horn Outdoors",
+      "badge": "Mejor barato de pellets",
+      "bestFor": "Amantes del ritual de la llama viva y el aroma suave a madera con presupuesto contenido",
+      "tempSpec": "460 °C en 18–20 min",
+      "sizeSpec": "12\" (30,5 × 30,5 cm)",
+      "fuelOrMaterialSpec": "Pellets de madera dura · Acero inoxidable cepillado",
+      "priceRange": "159–199 €",
+      "keySpecs": [
+        "Tolva trasera de alimentación por gravedad para pellets",
+        "Chimenea desmontable con tiro regulable",
+        "Cuerpo de acero inoxidable con patas plegables"
+      ],
+      "pros": [
+        "No dependes de bombonas ni mangueras de gas; solo una bolsa de pellets de encina o haya.",
+        "Alcanza temperaturas muy altas gracias al tiro de la chimenea."
+      ],
+      "cons": [
+        "Exige vigilar la tolva cada 10–15 minutos para que no baje la llama entre pizza y pizza.",
+        "Genera humo y ceniza, por lo que solo sirve para jardines o patios abiertos."
+      ],
+      "analysis": "El <strong>Big Horn Outdoors</strong> es un clásico económico de pellets inspirado en los primeros hornos portátiles con chimenea. Si te gusta encender fuego real y no te importa rellenar la tolva durante la velada, entrega calor de sobra para lograr bordes moteados. Eso sí, úsalo siempre con pellets alimentarios 100 % madera natural, nunca pellets de calefacción con resinas.",
+      "queryES": "Big Horn Outdoors horno pizza pellets",
+      "queryUS": "Big Horn Outdoors Pizza Oven wood pellet"
+    },
+    {
+      "name": "Mimiuo 12",
+      "badge": "Kit completo con accesorios",
+      "bestFor": "Quienes quieren comprar horno + pala + funda en una sola caja sin gastar más",
+      "tempSpec": "450–480 °C en 15–20 min",
+      "sizeSpec": "12\" (30,5 × 30,5 cm)",
+      "fuelOrMaterialSpec": "Pellets / Gas (según versión) · Acero inoxidable",
+      "priceRange": "169–219 €",
+      "keySpecs": [
+        "Suele venderse en pack con pala de aluminio de 12\" y piedra",
+        "Versión de pellets con piedra giratoria manual en algunos lotes",
+        "Estructura compacta de 11 kg fácil de guardar"
+      ],
+      "pros": [
+        "Ahorra los 30–40 € extra que suele costar una pala básica por separado.",
+        "Buen tiro térmico y recuperación aceptable para grupos de 4 a 6 personas."
+      ],
+      "cons": [
+        "La calidad de la pala incluida es básica; conviene enharinarla bien para que no se pegue la masa."
+      ],
+      "analysis": "El <strong>Mimiuo 12</strong> compite directamente con Big Horn y Vevor jugando la baza de los packs completos. En Amazon suele incluir pala y accesorios listos para estrenarlo el mismo día. Su versión de pellets ofrece gran potencia calorífica, aunque si buscas comodidad máxima en sesiones largas de más de 8 pizzas, la versión a gas o el Cozze 13 resultan mucho más constantes.",
+      "queryES": "Mimiuo horno pizza exterior 12",
+      "queryUS": "Mimiuo outdoor pizza oven 12 inch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-recortan-hornos-baratos",
+      "heading": "Qué recortan los hornos de menos de 250 € frente a Ooni o Gozney",
+      "level": 2,
+      "paragraphs": [
+        "Para bajar el precio de 400–600 € a menos de 250 €, los fabricantes económicos no suelen recortar en la temperatura máxima —casi todos superan los 430 °C—, sino en el <strong>aislamiento térmico</strong>, el <strong>grosor de la piedra</strong> y los <strong>acabados</strong>.",
+        "Mientras un horno premium usa piedra de 15–19 mm y doble carcasa aislada, un horno económico monta cordierita de 10–12 mm y chapa simple. En la práctica, esto significa que el exterior quema más (ten cuidado si hay niños cerca) y la piedra pierde calor un poco antes al hornear cuatro pizzas seguidas, obligándote a esperar 3 minutos entre una y otra."
+      ]
+    },
+    {
+      "id": "gas-vs-pellets-baratos",
+      "heading": "Gas o pellets en gama económica: cuál te dará menos dolores de cabeza",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a hacer pizza con frecuencia entre semana o para grupos de más de 6 personas, el <strong>gas</strong> (como el Cozze 13 o el Vevor) es infinitamente más cómodo: giras el mando, esperas 18 minutos y la llama se mantiene estable todo el tiempo que quieras.",
+        "Los hornos económicos de <strong>pellets</strong> (Big Horn, Mimiuo) son divertidos y algo más baratos de entrada porque no requieren manguera ni bombona, pero tienen curva de aprendizaje: si echas demasiados pellets de golpe ahogas la combustión y sale humo negro; si te olvidas de añadirlos, la temperatura cae de 450 °C a 320 °C justo cuando vas a meter la tercera pizza. Para profundizar en el catálogo portátil a gas, consulta nuestra guía de <a href=\"/mejores-hornos-pizza-gas-portatiles/\">mejores hornos de pizza de gas portátiles</a>."
+      ],
+      "bullets": [
+        "<strong>Elige gas si:</strong> horneas en terraza amplia, buscas repetir la misma temperatura siempre o haces más de 5 pizzas por sesión.",
+        "<strong>Elige pellets si:</strong> tienes jardín abierto, disfrutas gestionando el fuego y sueles hacer 2–4 pizzas por tanda."
+      ]
+    },
+    {
+      "id": "regulador-gas-y-piedra",
+      "heading": "Dos comprobaciones obligatorias antes de pulsar comprar en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "El fallo número uno al comprar un horno de gas económico en Amazon España es la <strong>conexión de gas</strong>. Algunos modelos vienen con racor francés, alemán (50 mbar) o directamente sin manguera ni alcachofa para la bombona naranja española de 28–30 mbar (butano) o 37 mbar (propano).",
+        "Lee siempre la ficha del vendedor para saber si necesitas comprar aparte un kit regulador + manguera de 30 mbar con boquilla compatible. El segundo punto clave es la <strong>pala</strong>: si el horno es de 12 pulgadas (30,5 cm), compra una pala de 30 cm perforada, nunca de 35 cm porque no entrará por la boca."
+      ],
+      "callout": {
+        "label": "Usa propano en invierno si horneas fuera",
+        "text": "Si vives en una zona fría y haces pizza en el jardín en otoño o invierno, usa bombona de propano en lugar de butano: el butano deja de gasificar bien por debajo de 4–5 °C y la llama pierde fuerza."
+      }
+    },
+    {
+      "id": "cuanto-dura-piedra-y-mantenimiento",
+      "heading": "Cuánto duran y cómo cuidar la piedra para que no se parta",
+      "level": 2,
+      "paragraphs": [
+        "Un horno de menos de 250 € bien cuidado dura muchos años, pero tiene dos enemigos mortales: la <strong>humedad en la piedra</strong> y la <strong>lluvia directa</strong>. Nunca dejes un horno económico a la intemperie sin funda impermeable; el óxido aparece rápido en tornillos y quemadores si duerme bajo la lluvia.",
+        "Además, jamás mojes la piedra de cordierita para limpiarla. Quema los restos subiendo el horno al máximo 10 minutos, deja que enfríe por completo y pasa un cepillo seco o rasqueta metálica. Si más adelante quieres dar el salto a modelos superiores con mayor retención térmica, puedes comparar estos modelos con los análisis del <a href=\"/ooni-koda-16-analisis-opiniones/\">Ooni Koda 16</a> y el <a href=\"/gozney-roccbox-analisis-opiniones/\">Gozney Roccbox</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Qué horno barato de menos de 250 € deberías elegir?",
+    "paragraphs": [
+      "Si puedes estirar el presupuesto hasta los 220–249 €, el <strong>Cozze 13 Gas</strong> es la opción más cómoda gracias a su piedra de 34 cm y su quemador en U, que perdona mucho más los despistes al girar la masa. Si buscas gastar lo mínimo posible en gas (150–185 €), el <strong>Vevor 12</strong> cumple perfectamente para iniciarte.",
+      "Para los amantes del fuego de madera, el <strong>Big Horn Outdoors</strong> y el <strong>Mimiuo 12</strong> alcanzan temperaturas de pizzería napolitana por menos de 200 €. Explora todas las alternativas y comparativas de tamaño en nuestro hub de <a href=\"/hornos-pizza-exterior/\">hornos de pizza de exterior</a>."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un horno barato de 160 € hace la misma pizza napolitana que un Ooni?",
+      "answer": "En la primera o segunda pizza la diferencia es mínima porque ambos alcanzan 450 °C y cuecen en 60–90 segundos. La diferencia se nota a partir de la cuarta pizza seguida (los modelos caros recuperan antes el calor de la piedra) y en la durabilidad de materiales al cabo de los años."
+    },
+    {
+      "question": "¿Se pueden usar estos hornos de gas o pellets en un balcón pequeño?",
+      "answer": "Los de pellets no, porque generan humo y chispas. Los de gas solo si tu comunidad de vecinos permite bombonas en el balcón y tienes espacio despejado lejos de toldos, barandillas de plástico o paredes inflamables; si no, es mejor un horno eléctrico."
+    },
+    {
+      "question": "¿Necesito un termómetro infrarrojo aunque el horno traiga reloj analógico?",
+      "answer": "Sí, es muy recomendable. El termómetro de la carcasa mide el aire de la bóveda, no la piedra. Un pirómetro infrarrojo de 15 € te confirma que el centro de la piedra está a 400–430 °C antes de lanzar la masa para que la base no salga cruda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-exterior",
+    "mejores-hornos-pizza-gas-portatiles",
+    "ooni-koda-16-analisis-opiniones",
+    "gozney-roccbox-analisis-opiniones"
+  ]
+}

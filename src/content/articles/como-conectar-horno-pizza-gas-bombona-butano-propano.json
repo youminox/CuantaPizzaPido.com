@@ -1,0 +1,205 @@
+{
+  "id": 64,
+  "slug": "como-conectar-horno-pizza-gas-bombona-butano-propano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hornos-pizza-exterior",
+  "title": "Conectar Horno de Pizza a Bombona (Butano vs Propano ES/Latam)",
+  "metaDescription": "Guía esencial de reguladores (28–30 mbar vs 37/50 mbar), abrazaderas, prueba de fugas con agua jabonosa y por qué el propano rinde mejor en invierno.",
+  "primaryKeyword": "regulador gas 30 mbar 37 mbar horno pizza ooni",
+  "secondaryKeywords": [
+    "regulador gas 30 mbar 37 mbar horno pizza ooni guia",
+    "regulador gas 30 mbar 37 mbar horno pizza ooni tabla",
+    "consejos hornos pizza exterior"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"regulador gas 30 mbar 37 mbar horno pizza ooni\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Ooni Koda 16",
+    "Cozze 17 Gas"
+  ],
+  "specsBadge": {
+    "tempSpec": "Presión estándar: 28–30 mbar (ES) / 37 mbar",
+    "sizeSpec": "Manguera homologada máx. 1,5 m",
+    "fuelOrMaterialSpec": "Propano (invierno y verano) vs Butano",
+    "keyAlert": "Haz siempre prueba de fugas con agua jabonosa antes del primer encendido"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1373,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conectar un horno de pizza a una bombona de gas sin perder potencia ni correr riesgos, comprueba primero la etiqueta trasera del horno (habitualmente <strong>28–30 mbar en España y Latinoamérica</strong> o 37/50 mbar en otros mercados europeos), usa un regulador específico para esa presión, fija la manguera con doble abrazadera metálica y realiza una <strong>prueba de fugas con agua jabonosa</strong> antes de encender.",
+  "products": [
+    {
+      "name": "Ooni Koda 16",
+      "badge": "Compatibilidad multi-región",
+      "bestFor": "Quienes buscan un horno de 16\" con versiones específicas de 30 mbar y 37 mbar",
+      "tempSpec": "500 °C con quemador en L de 8,49 kW",
+      "sizeSpec": "Hasta 40 cm",
+      "fuelOrMaterialSpec": "Gas propano/butano (según regulador regional)",
+      "priceRange": "550–599 €",
+      "keySpecs": [
+        "Versión 30 mbar para España, Portugal y gran parte de Europa",
+        "Entrada estándar con espiga o rosca según kit",
+        "Válvula de seguridad por fallo de llama (FSD)"
+      ],
+      "pros": [
+        "Disponible en versiones adaptadas a la presión exacta de cada país.",
+        "Sistema de corte automático de gas si el viento apaga la llama."
+      ],
+      "cons": [
+        "En algunos distribuidores el regulador y la manguera se venden por separado."
+      ],
+      "analysis": "Al comprar un <strong>Ooni Koda 16</strong> es fundamental revisar en la ficha técnica que la versión coincida con la presión de tu país (30 mbar en España; 28–30 mbar o regulador QCC1 en América). Con el regulador adecuado alcanza los 500 °C en 20 minutos de forma estable.",
+      "queryES": "Ooni Koda 16 30 mbar",
+      "queryUS": "Ooni Koda 16 Gas Pizza Oven"
+    },
+    {
+      "name": "Cozze 17 Gas",
+      "badge": "Excelente relación calidad-precio",
+      "bestFor": "Terrazas que buscan gran formato con conexión sencilla a bombona doméstica",
+      "tempSpec": "450 °C con quemador en U de 8 kW",
+      "sizeSpec": "Hasta 42,5 cm",
+      "fuelOrMaterialSpec": "Gas propano o butano",
+      "priceRange": "320–399 €",
+      "keySpecs": [
+        "Compatible con reguladores domésticos de 30 mbar",
+        "Espiga trasera accesible para manguera de 8–10 mm",
+        "Encendido piezoeléctrico rápido"
+      ],
+      "pros": [
+        "Muy fácil de conectar con kits estándar de ferretería.",
+        "Estable en consumo y presión continua."
+      ],
+      "cons": [
+        "El kit de regulador europeo no siempre viene incluido en el paquete base."
+      ],
+      "analysis": "El <strong>Cozze 17 Gas</strong> funciona con un quemador en U de 8 kW que agradece especialmente el uso de bombona de propano en meses fríos para mantener la llama alta sin caídas de presión. Puedes compararlo con otros modelos en nuestra guía de <a href=\"/mejores-hornos-pizza-exterior/\">mejores hornos de pizza para exterior</a>.",
+      "queryES": "Cozze 17 horno pizza gas 30 mbar",
+      "queryUS": "Cozze 17 Gas Pizza Oven"
+    }
+  ],
+  "sections": [
+    {
+      "id": "presion-reguladores-es-latam",
+      "heading": "Presión del regulador: 28–30 mbar vs 37 mbar y 50 mbar (España y Latam)",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al estrenar un horno de pizza a gas ocurre por conectar un regulador con la presión equivocada. Cada horno lleva inyectores calibrados de fábrica para una presión concreta: si usas un regulador de 50 mbar en un horno diseñado para 30 mbar, la llama será excesiva, amarilla y peligrosa; si haces lo contrario, el horno no pasará de 320 °C y tus pizzas quedarán pálidas.",
+        "En España, la normativa doméstica estándar para GLP envasado es de <strong>28–30 mbar</strong> (con cabezal de acople rápido tipo click-on para bombona Repsol/Cepsa de 11–12,5 kg). En Latinoamérica la mayoría de países operan en rangos equivalentes de baja presión (28–30 mbar o ~11\" WC en reguladores tipo POL/QCC1). En cambio, países como Alemania o Austria usan 50 mbar y Reino Unido/Francia suelen trabajar a 37 mbar con propano."
+      ],
+      "table": {
+        "caption": "Tabla de compatibilidad de reguladores de gas por país y tipo de bombona",
+        "headers": [
+          "Región / País",
+          "Presión estándar",
+          "Tipo de válvula / acople",
+          "Nota técnica clave"
+        ],
+        "rows": [
+          [
+            "España / Portugal",
+            "28–30 mbar",
+            "Cabezal rápido (click-on 35 mm)",
+            "Válido para butano y propano doméstico; usa 30 mbar exactos."
+          ],
+          [
+            "México / Colombia / Chile / EE. UU.",
+            "28–30 mbar (11\" WC)",
+            "Rosca POL o QCC1 (Tipo 1)",
+            "Comprueba si el horno trae rosca americana 3/8\" Flare."
+          ],
+          [
+            "Argentina / Uruguay",
+            "28–30 mbar",
+            "Rosca izquierda garrafa 10–15 kg",
+            "Verificar diámetro de espiga de manguera (8–10 mm)."
+          ],
+          [
+            "Francia / Reino Unido",
+            "37 mbar (propano)",
+            "Clip-on o rosca G1/2 / POL",
+            "No intercambiar hornos de 37 mbar con reguladores de 50 mbar."
+          ],
+          [
+            "Alemania / Austria / Suiza",
+            "50 mbar",
+            "Rosca KLF (W21.8 izquierda)",
+            "Si importas un horno de Amazon DE, revisa la placa trasera."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "propano-vs-butano",
+      "heading": "Butano vs propano: por qué el propano gana en hornos de pizza",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos gases funcionan con el mismo regulador de 30 mbar en España, su comportamiento físico cambia radicalmente según la temperatura ambiente. El <strong>butano</strong> deja de gasificar por debajo de 0 °C y ya por debajo de 6–8 °C pierde mucha presión de salida cuando el horno exige 8 kW de potencia continua.",
+        "El <strong>propano</strong> sigue gasificando hasta los -42 °C. Esto significa que en otoño e invierno —o en cenas largas donde la bombona se enfría por la propia evaporación del gas— una bombona de propano mantendrá la llama azul y vigorosa a 500 °C sin ahogarse. Si tienes que elegir en la estación de servicio, pide siempre propano."
+      ],
+      "callout": {
+        "label": "Evita la bombona azul pequeña (Campingaz)",
+        "text": "Las botellas azules de 2,8 kg tienen poca superficie de evaporación para quemadores de 8 kW: se enfrían rápido y la llama cae a los 15 minutos. Usa siempre bombonas de 6 kg o 11–12,5 kg."
+      }
+    },
+    {
+      "id": "paso-a-paso-conexion",
+      "heading": "Paso a paso para conectar manguera, espiga y abrazaderas con seguridad",
+      "level": 2,
+      "paragraphs": [
+        "Antes de empezar, asegúrate de que el dial del horno está en posición OFF y la válvula de la bombona cerrada. Utiliza una manguera naranja homologada para GLP dentro de su fecha de caducidad (impresa en el lateral de la goma) y con una longitud máxima recomendada de 1,5 metros para evitar caídas de presión.",
+        "Si el extremo del horno es una espiga estriada sin rosca, desliza primero una abrazadera sin fin de acero inoxidable sobre la manguera, humedece ligeramente la punta de la goma con agua (nunca aceite ni grasa) para insertarla hasta el tope de la espiga y aprieta la abrazadera firme sin llegar a cortar la goma. Repite exactamente el mismo proceso en la espiga del regulador."
+      ],
+      "bullets": [
+        "<strong>No dobles la manguera:</strong> evita radios cerrados o contacto con la parte trasera caliente del horno.",
+        "<strong>Revisa juntas tóricas:</strong> en conexiones roscadas (como QCC1 o POL), verifica que la junta de goma negra no esté agrietada.",
+        "<strong>Explora más equipos:</strong> consulta toda nuestra categoría de <a href=\"/hornos-pizza-exterior/\">hornos de pizza para exterior</a> si aún estás eligiendo modelo."
+      ]
+    },
+    {
+      "id": "prueba-fugas-agua-jabonosa",
+      "heading": "Cómo hacer la prueba de fugas con agua jabonosa (obligatoria)",
+      "level": 2,
+      "paragraphs": [
+        "Nunca compruebes una fuga acercando un mechero o cerilla. Mezcla en un vaso o pulverizador agua con un buen chorro de lavavajillas líquido hasta formar espuma ligera.",
+        "Con el horno apagado, abre la llave de paso de la bombona o del regulador para presurizar el circuito y aplica la mezcla jabonosa en todas las uniones: salida del regulador, entrada al horno y a lo largo de la manguera. Si ves crecer burbujas continuas en algún punto, cierra de inmediato la bombona, aprieta la abrazadera o sustituye la junta defectuosa y repite la prueba hasta que no aparezca ni una sola burbuja."
+      ]
+    },
+    {
+      "id": "primer-encendido-y-resolucion-fallos",
+      "heading": "Primer encendido y qué hacer si el quemador no prende o se apaga",
+      "level": 2,
+      "paragraphs": [
+        "Al conectar una bombona nueva, la manguera está llena de aire. Gira el dial del horno lentamente hasta la posición de chispa, mantén pulsado 5 segundos para purgar el aire y escucha el clic del piezoeléctrico. Una vez prenda la llama, mantén el botón pulsado otros 5 segundos para que el termopar de seguridad alcance temperatura y no corte el flujo de gas.",
+        "Si el horno enciende pero la llama es baja, amarilla y produce hollín negro en la cúpula, suele deberse a una obstrucción por telarañas en el tubo Venturi (muy habitual tras guardar el horno en invierno) o a un regulador defectuoso. Desmonta o limpia la entrada de aire con aire comprimido antes de volver a usarlo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un regulador doméstico normal de estufa o barbacoa en mi horno de pizza?",
+      "answer": "Sí, siempre que coincida exactamente con la presión indicada en la placa trasera del horno (en España 28–30 mbar). Nunca uses reguladores de salida libre o de alta presión regulable diseñados para paelleros industriales porque pueden dañar el quemador."
+    },
+    {
+      "question": "¿Qué pasa si conecto un horno de 37 mbar a un regulador de 30 mbar?",
+      "answer": "El horno funcionará de forma segura pero perderá alrededor de un 15–20 % de potencia pico, tardando más en alcanzar los 450–500 °C y recuperando peor la temperatura entre pizza y pizza. Lo recomendable es montar siempre el regulador exacto que marca el fabricante."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar la manguera de gas?",
+      "answer": "Por seguridad, revisa la goma antes de cada temporada buscando grietas por el sol y sustitúyela cada 4 o 5 años como máximo, respetando la fecha de caducidad impresa en la propia manguera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-exterior",
+    "mejores-hornos-pizza-gas-portatiles",
+    "ooni-koda-16-analisis-opiniones",
+    "gozney-roccbox-analisis-opiniones"
+  ]
+}

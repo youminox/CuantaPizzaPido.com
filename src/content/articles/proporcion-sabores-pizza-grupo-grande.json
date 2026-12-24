@@ -1,0 +1,205 @@
+{
+  "id": 172,
+  "slug": "proporcion-sabores-pizza-grupo-grande",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eventos-y-servicio-pizza",
+  "title": "Qué Sabores de Pizza Pedir para un Grupo Grande (Regla 40/30/20)",
+  "metaDescription": "Aplica la proporción probada de pizzas clásicas, carnívoras, vegetarianas y opciones sin lactosa/gluten para que todas las cajas acaben vacías.",
+  "primaryKeyword": "que sabores de pizza pedir para un grupo grande",
+  "secondaryKeywords": [
+    "que sabores de pizza pedir para un grupo grande guia",
+    "que sabores de pizza pedir para un grupo grande tabla",
+    "consejos eventos y servicio pizza"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"que sabores de pizza pedir para un grupo grande\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Ooni Pizza Topping Station",
+    "Tabla Bambú Ranurada"
+  ],
+  "specsBadge": {
+    "tempSpec": "Regla 40 / 30 / 20 / 10 según perfil de comensales",
+    "sizeSpec": "Cajas familiares (36–40 cm) o medianas (30–32 cm)",
+    "fuelOrMaterialSpec": "Clásicas + Carnívoras + Vegetarianas + Alérgenos",
+    "keyAlert": "Evita pedir más de un 10 % de sabores picantes o con piña sin consenso"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1369,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para acertar con los <strong>sabores de pizza en un grupo grande</strong>, aplica la <strong>regla 40/30/20/10</strong>: destina un <strong>40 % a clásicas seguras</strong> (Margarita, Cuatro Quesos, Jamón y Queso), un <strong>30 % a carnívoras</strong> (Pepperoni, Barbacoa), un <strong>20 % a vegetarianas</strong> y un <strong>10 % a opciones sin gluten o sin lactosa</strong> si hay intolerancias confirmadas.",
+  "products": [
+    {
+      "name": "Ooni Pizza Topping Station",
+      "badge": "Organización de sabores en casa",
+      "bestFor": "Preparar pizzas de múltiples sabores en cadena cuando cocinas para 10 o más invitados",
+      "tempSpec": "Contenedores aptos para frío y exterior",
+      "sizeSpec": "6 cubetas (2 de 1,6 L + 4 de 0,8 L)",
+      "fuelOrMaterialSpec": "Acero inoxidable con tapas herméticas",
+      "priceRange": "99–119 €",
+      "keySpecs": [
+        "Estructura metálica estable con cubierta protectora",
+        "Cubetas extraíbles aptas para frigorífico",
+        "Ideal para separar ingredientes sin gluten o veganos"
+      ],
+      "pros": [
+        "Evita la contaminación cruzada entre toppings carnívoros y vegetarianos.",
+        "Agiliza el montaje cuando el grupo pide sabores variados."
+      ],
+      "cons": [
+        "Ocupa espacio en la encimera si tu cocina es muy estrecha."
+      ],
+      "analysis": "Si en lugar de pedir a domicilio decides hornear en casa para un grupo grande, tener los ingredientes clasificados por bandejas evita cuellos de botella y errores con alergias. En nuestro análisis de la <a href=\"/ooni-pizza-topping-station-analisis/\">Ooni Pizza Topping Station</a> detallamos cómo organizar las cubetas para servir tandas rápidas sin mezclar sabores.",
+      "queryES": "Ooni Pizza Topping Station ingredientes",
+      "queryUS": "Ooni Pizza Topping Station"
+    },
+    {
+      "name": "Tabla Bambú Ranurada",
+      "badge": "Servicio limpio en mesa",
+      "bestFor": "Cortar y presentar porciones iguales de distintos sabores sin que se mezclen las salsas",
+      "tempSpec": "Superficie resistente al corte diario",
+      "sizeSpec": "35–40 cm con guías para 6 u 8 porciones",
+      "fuelOrMaterialSpec": "Bambú natural prensado",
+      "priceRange": "18–26 €",
+      "keySpecs": [
+        "Surcos guía para obtener 8 triángulos idénticos",
+        "Borde perimetral que recoge migas y aceite",
+        "Ligera y fácil de lavar a mano"
+      ],
+      "pros": [
+        "Garantiza porciones uniformes cuando todos quieren probar varios sabores.",
+        "Protege el filo del cortapizzas frente a bandejas metálicas."
+      ],
+      "cons": [
+        "No debe meterse en el lavavajillas para evitar que se agriete."
+      ],
+      "analysis": "Cuando pides 8 o 10 pizzas para un cumpleaños o reunión de oficina, la clave para que nadie se quede sin probar la suya es cortar todas en 8 porciones exactas. Una tabla ranurada acelera el reparto y evita que las porciones de pepperoni manchen la pizza vegetariana.",
+      "queryES": "tabla cortar pizza bambu ranurada 35 cm",
+      "queryUS": "bamboo pizza cutting board grooves"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-40-30-20-10",
+      "heading": "La regla 40/30/20/10: por qué funciona en grupos de 10 a 40 personas",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al encargarse del pedido de un grupo grande es preguntar en el chat qué quiere cada uno. En cuestión de minutos aparecen diez peticiones incompatibles, ingredientes exóticos que nadie más toca y cajas que terminan medio llenas al final de la noche. La solución profesional de catering y pizzerías es trabajar por <strong>bloques de probabilidad</strong>.",
+        "La fórmula <strong>40/30/20/10</strong> parte de un patrón observado en cientos de eventos: incluso los invitados que dicen querer sabores atrevidos acaban cogiendo primero una porción de Margarita o Pepperoni. Si reservas el <strong>40 % del pedido a clásicas universales</strong> (Margarita, Jamón y Queso, Cuatro Quesos suave), aseguras un colchón que gusta tanto a niños como a adultos.",
+        "El segundo bloque, un <strong>30 % de sabores carnívoros intensos</strong> (Pepperoni, Barbacoa con pollo o carne, Carbonara o Bacon), cubre a quienes buscan una pizza más contundente. El <strong>20 % vegetariano</strong> (Champiñones, Verduras asadas, Pesto con tomate cherry) no solo satisface a vegetarianos, sino que alivia a quienes prefieren algo más ligero en la segunda ronda. Antes de elegir sabores, calcula el volumen total exacto con nuestra <a href=\"/calculadora/\">calculadora de pizzas por persona</a>."
+      ]
+    },
+    {
+      "id": "tabla-combinaciones-segun-tamano",
+      "heading": "Tabla práctica de sabores según el número de pizzas del pedido",
+      "level": 2,
+      "paragraphs": [
+        "Para que no tengas que hacer divisiones mentales mientras hablas por teléfono o rellenas el carrito en la app, aquí tienes el reparto exacto para pedidos de 5, 10, 15 y 20 pizzas medianas o familiares. Mantén siempre la proporción aunque cambies el tamaño de la caja."
+      ],
+      "table": {
+        "caption": "Distribución recomendada de sabores por volumen total de pizzas",
+        "headers": [
+          "Total de pizzas",
+          "Clásicas (40 %)",
+          "Carnívoras (30 %)",
+          "Vegetarianas (20 %)",
+          "Especiales / Alérgenos (10 %)"
+        ],
+        "rows": [
+          [
+            "5 pizzas (8–10 personas)",
+            "2 (Margarita + Jamón y Queso)",
+            "2 (Pepperoni + Barbacoa)",
+            "1 (Verduras o Champiñones)",
+            "0–1 (solo si hay celíacos/veganos)"
+          ],
+          [
+            "10 pizzas (18–20 personas)",
+            "4 (2 Margarita, 1 Jamón, 1 4 Quesos)",
+            "3 (2 Pepperoni, 1 Barbacoa)",
+            "2 (1 Vegetal, 1 Cabra y cebolla)",
+            "1 (Sin gluten o sin lactosa)"
+          ],
+          [
+            "15 pizzas (28–32 personas)",
+            "6 (3 Margarita, 2 Jamón, 1 4 Quesos)",
+            "5 (3 Pepperoni, 2 Barbacoa)",
+            "3 (2 Vegetales, 1 Funghi)",
+            "1–2 (Sin gluten / Vegana)"
+          ],
+          [
+            "20 pizzas (38–42 personas)",
+            "8 (4 Margarita, 2 Jamón, 2 4 Quesos)",
+            "6 (3 Pepperoni, 2 Barbacoa, 1 Carbonara)",
+            "4 (2 Vegetales, 1 Funghi, 1 Caprese)",
+            "2 (Sin gluten + Sin lactosa)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-ajustar-por-tipo-de-evento",
+      "heading": "Cómo adaptar la proporción en cumpleaños infantiles, oficina o partido",
+      "level": 2,
+      "paragraphs": [
+        "No todos los grupos comen igual. La regla 40/30/20/10 es el punto de partida neutro para reuniones mixtas de adultos, pero conviene desplazar un 10 % o 15 % según el perfil del evento:",
+        "En <strong>cumpleaños infantiles</strong>, sube las clásicas suaves hasta el <strong>60–70 %</strong> (Margarita, Jamón dulce y queso, o Atún suave) y elimina por completo picantes, aceitunas negras enteras o quesos azules intensos. Los niños rechazan trozos de cebolla cruda o pimiento grande; pide ingredientes sencillos y bien fundidos.",
+        "En <strong>cenas de fútbol o fiestas nocturnas</strong>, las carnívoras suben al <strong>40 %</strong> (Pepperoni, Barbacoa, Diavola suave). Si vas a recoger tú mismo el pedido para ahorrar comisiones de reparto, revisa nuestra guía de <a href=\"/mejores-bolsas-termicas-transporte-pizza/\">mejores bolsas térmicas para transporte de pizza</a> para que lleguen calientes y crujientes."
+      ],
+      "bullets": [
+        "<strong>Eventos de empresa u oficina:</strong> prioriza un 25–30 % de opciones vegetarianas y etiqueta cada caja con rotulador grueso antes de abrirlas.",
+        "<strong>Grupos con varios alérgicos:</strong> pide las cajas sin gluten o veganas en un pedido separado o con precinto cerrado y sírvelas en una mesa auxiliar aparte.",
+        "<strong>Pedidos mitad y mitad:</strong> si la pizzería permite mitades, úsalas solo en pedidos pequeños (3–5 pizzas); en pedidos grandes complica el corte y ralentiza la cocina."
+      ]
+    },
+    {
+      "id": "sabores-que-sobran-siempre",
+      "heading": "Los 4 sabores que suelen sobrar (y cómo evitarlos)",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con buena intención, hay combinaciones que generan rechazo silencioso en grupos grandes porque dividen a la sala en dos bandos irreconciliables. Si nadie las ha pedido expresamente con antelación, déjalas fuera del pedido general:",
+        "La <strong>pizza hawaiana (jamón y piña)</strong>, las pizzas con <strong>anchoas</strong>, las <strong>muy picantes con jalapeños o guindilla</strong> y las de <strong>queso azul muy fuerte (roquefort o gorgonzola dominante)</strong> tienen tasas altas de sobras. Si dos invitados insisten en piña o picante, pide una mediana individual para ellos y protege el presupuesto común del resto de cajas."
+      ],
+      "callout": {
+        "label": "Truco de servicio para que no se enfríen",
+        "text": "Abre primero las cajas de sabores especiales y vegetarianos junto a las clásicas de Margarita, y deja las de Pepperoni o Barbacoa apiladas cerradas hasta que empiece la segunda ronda. Así todos comen caliente y las opciones sin carne no desaparecen devoradas por error en los primeros cinco minutos."
+      }
+    },
+    {
+      "id": "logistica-de-corte-y-mesa",
+      "heading": "Corte en 8 porciones vs corte cuadrado en buffet de pie",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el grupo supera las 15 personas y no hay sillas para todos, el corte tradicional en 8 triángulos grandes obliga a coger servilleta doble y hace que la gente se llene tras dos sabores. Pide a la pizzería (o hazlo tú mismo en casa) un <strong>corte en 10–12 porciones estrechas</strong> o un <strong>corte cuadrado estilo fiesta (party cut)</strong> si las pizzas son rectangulares.",
+        "De ese modo cada invitado puede probar tres o cuatro sabores distintos sin desperdiciar bordes a medio comer. Si además quieres montar una zona exterior de apoyo para servir cajas, bebidas y platos sin saturar la cocina, consulta nuestras comparativas de <a href=\"/mejores-mesas-exteriores-hornos-pizza/\">mejores mesas exteriores para hornos de pizza</a> como la <a href=\"/keter-unity-xl-mesa-exterior-horno-pizza/\">Keter Unity XL</a>, y explora más ideas en nuestro hub de <a href=\"/eventos-y-servicio-pizza/\">eventos y servicio de pizza</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos sabores distintos conviene pedir para 20 personas?",
+      "answer": "Para unas 20 personas (alrededor de 10 pizzas medianas-grandes), lo ideal es elegir entre 4 y 5 sabores diferentes repetidos según la regla 40/30/20/10, en lugar de pedir 10 sabores distintos que complican el reparto."
+    },
+    {
+      "question": "¿Qué porcentaje de pizzas vegetarianas calculo si no conozco a todos los invitados?",
+      "answer": "Reserva un 20 % fijo de pizzas vegetarianas (por ejemplo, 2 de cada 10 pizzas). Incluso si solo hay una o dos personas vegetarianas, el resto de invitados suele coger porciones de verduras o champiñones para variar."
+    },
+    {
+      "question": "¿Cómo evito que los comensales sin restricciones se coman la pizza sin gluten?",
+      "answer": "Déjala cerrada en su caja original aparte, márcala claramente con el nombre de la persona intolerante y entrégasela directamente antes de abrir la barra general del resto de pizzas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-exteriores-hornos-pizza",
+    "mejores-bolsas-termicas-transporte-pizza",
+    "keter-unity-xl-mesa-exterior-horno-pizza",
+    "ooni-pizza-topping-station-analisis"
+  ]
+}

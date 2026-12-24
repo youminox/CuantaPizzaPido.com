@@ -1,0 +1,204 @@
+{
+  "id": 278,
+  "slug": "amasado-manual-bertinet-vs-amasadora-masa-pizza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utensilios-masa-y-corte",
+  "title": "Amasado Manual Francés (Bertinet) vs Amasadora en Pizza",
+  "metaDescription": "Cómo evitar que la amasadora planetaria sobrecaliente la masa por encima de 25 °C y técnica manual rápida para hidrataciones altas.",
+  "primaryKeyword": "como amasar masa de pizza a mano tecnica bertinet",
+  "secondaryKeywords": [
+    "como amasar masa de pizza a mano tecnica bertinet guia",
+    "como amasar masa de pizza a mano tecnica bertinet tabla",
+    "consejos utensilios masa y corte"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"como amasar masa de pizza a mano tecnica bertinet\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "OXO Multi-Purpose Scraper",
+    "ThermoPro TP30"
+  ],
+  "specsBadge": {
+    "tempSpec": "Límite de temperatura tras amasar: 24–25 °C máximo (vigila la fricción de la máquina)",
+    "sizeSpec": "Bertinet manual: 4–6 min en hidrataciones 65–75% | Amasadora: 8–10 min en vel. 1–2",
+    "fuelOrMaterialSpec": "Pliegues con aireación (slap & fold) vs. gancho espiral o planetaria",
+    "keyAlert": "No añadas harina extra si la masa se pega al principio: usa rasqueta y técnica Bertinet"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1209,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El <strong>amasado manual francés (técnica Bertinet o <em>slap &amp; fold</em>)</strong> desarrolla el gluten en 4–6 minutos atrapando aire sin recalentar la masa, siendo ideal para hidrataciones del <strong>65–75%</strong> sin añadir harina extra. La <strong>amasadora planetaria</strong> ahorra esfuerzo en lotes grandes, pero exige velocidad baja y agua fría para no superar los <strong>25 °C</strong> por fricción.",
+  "products": [
+    {
+      "name": "OXO Multi-Purpose Scraper",
+      "badge": "Aliada clave en técnica Bertinet",
+      "bestFor": "Recoger masa pegajosa de la encimera y dividir bollos exactos sin desgarrar el gluten",
+      "tempSpec": "Hoja de acero inoxidable rígida",
+      "sizeSpec": "15 cm de ancho con regla grabada",
+      "fuelOrMaterialSpec": "Acero inoxidable y mango antideslizante",
+      "priceRange": "12–18 €",
+      "keySpecs": [
+        "Despega masa al 70% de hidratación de la mesa en un solo pase",
+        "Permite hacer descansos limpios durante el amasado francés",
+        "Corta porciones limpias al bolear sin estirar la red"
+      ],
+      "pros": [
+        "Evita la tentación de echar harina extra sobre la mesa.",
+        "Ergonómica incluso con las manos manchadas de masa."
+      ],
+      "cons": [
+        "No usar directamente sobre encimeras de madera muy blanda con fuerza excesiva."
+      ],
+      "analysis": "En el amasado Bertinet, la primera vez que ves la masa pegada a la encimera sientes la tentación de espolvorear un puñado de harina, lo que arruina la hidratación calculada. Con la <strong>OXO Multi-Purpose Scraper</strong> recoges toda la masa de golpe cada minuto y sigues plegando limpio. Luego guarda tus bolas en cajas adecuadas de nuestra guía de <a href=\"/mejores-cajas-fermentacion-masa-pizza/\">mejores cajas de fermentación para masa de pizza</a>.",
+      "queryES": "OXO rasqueta panadero acero inoxidable",
+      "queryUS": "OXO Good Grips Multi-Purpose Stainless Steel Scraper"
+    },
+    {
+      "name": "ThermoPro TP30",
+      "badge": "Controla el calentamiento de la amasadora",
+      "bestFor": "Medir la temperatura de la masa al minuto 5 y minuto 10 en robot de cocina",
+      "tempSpec": "-50 °C a 550 °C",
+      "sizeSpec": "Termómetro láser infrarrojo",
+      "fuelOrMaterialSpec": "Lectura sin contacto en 0,5 s",
+      "priceRange": "20–28 €",
+      "keySpecs": [
+        "Detecta al instante si el gancho planetario está recalentando la masa",
+        "Permite calibrar la temperatura del agua fría previa",
+        "Útil también para piedra de horno y aceite"
+      ],
+      "pros": [
+        "Te avisa antes de que la masa pase de 25 °C y pierda fuerza.",
+        "Cero limpieza tras cada medición."
+      ],
+      "cons": [
+        "Mide la superficie del bol; conviene girar la masa un segundo."
+      ],
+      "analysis": "Las amasadoras planetarias domésticas transfieren mucho calor del motor y por fricción al trabajar masas de pizza densas. Apuntar con el <strong>ThermoPro TP30</strong> mientras amasas te permite parar a tiempo en 23–24 °C para hacer un descanso de 10 minutos en lugar de sobrecalentar el gluten. Al terminar tus pizzas, remata el corte con el <a href=\"/oxo-good-grips-cortador-pizza-4-pulgadas/\">cortador OXO Good Grips de 4 pulgadas</a>.",
+      "queryES": "ThermoPro TP30 termometro infrarrojos",
+      "queryUS": "ThermoPro TP30 Digital Laser Infrared Thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-hacer-tecnica-bertinet",
+      "heading": "Cómo hacer el amasado francés (Bertinet) paso a paso sin ensuciar toda la cocina",
+      "level": 2,
+      "paragraphs": [
+        "Popularizada por el maestro panadero Richard Bertinet, esta técnica sustituye el clásico amasado de restregar la masa contra la mesa por un movimiento rítmico de <strong>golpear, levantar y doblar (<em>slap &amp; fold</em>)</strong>. Funciona espectacularmente bien en masas de pizza al 65–72% de hidratación que resultarían imposibles de amasar al estilo tradicional.",
+        "Empieza mezclando los ingredientes en un bol hasta que no quede harina seca y vuelca la masa sobre una encimera completamente limpia (sin harina ni aceite). Mete los dedos por debajo de los laterales de la masa, levántala, golpea la parte delantera contra la mesa y pliega el resto encima hacia ti en un movimiento fluido. Repite girando 90° cada vez."
+      ],
+      "callout": {
+        "label": "El secreto de los primeros 2 minutos",
+        "text": "Al principio la masa se pegará a tus manos y a la mesa. No añadas harina: mantén el ritmo rápido y seco. En 3–4 minutos el gluten se organiza y la masa empieza a despegarse sola en una bola lisa."
+      }
+    },
+    {
+      "id": "tabla-bertinet-vs-amasadora",
+      "heading": "Amasado manual Bertinet vs. amasadora planetaria vs. amasadora de espiral",
+      "level": 2,
+      "paragraphs": [
+        "Cada método brilla en un tamaño de lote y nivel de hidratación. Calcula primero los gramos de tu tanda en nuestra <a href=\"/calculadora/\">calculadora de pizzas</a> y elige el método más eficiente según cuántas pizzas vayas a hacer:"
+      ],
+      "table": {
+        "caption": "Comparativa real entre amasado manual francés, planetaria doméstica y espiral",
+        "headers": [
+          "Método",
+          "Lote ideal (harina)",
+          "Hidratación cómoda",
+          "Riesgo de calentar masa",
+          "Tiempo de trabajo"
+        ],
+        "rows": [
+          [
+            "Manual Bertinet (Slap & Fold)",
+            "300 g – 1 kg (2 a 6 pizzas)",
+            "62% – 75%",
+            "Muy bajo (+1 °C)",
+            "4–6 minutos"
+          ],
+          [
+            "Pliegues en bol (sin amasado)",
+            "300 g – 1,5 kg",
+            "65% – 78%",
+            "Nulo",
+            "3 series de 30 s cada 20 min"
+          ],
+          [
+            "Amasadora planetaria (gancho)",
+            "600 g – 1,5 kg",
+            "58% – 68%",
+            "Alto (+4 a +7 °C)",
+            "8–12 minutos (vel. 1–2)"
+          ],
+          [
+            "Amasadora de espiral",
+            "1 kg – 5 kg+",
+            "55% – 80%",
+            "Bajo (+1,5 a +2,5 °C)",
+            "8–10 minutos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "evitar-sobrecalentar-planetaria",
+      "heading": "Cómo evitar que tu amasadora planetaria recaliente la masa por encima de 25 °C",
+      "level": 2,
+      "paragraphs": [
+        "Las amasadoras planetarias de cocina (tipo KitchenAid o similares) tienen un gancho que empuja la masa contra las paredes del bol y suele hacer que la masa trepe por el eje. Si las pones a velocidad media-alta durante 10 minutos seguidos, la fricción dispara la temperatura por encima de 26–28 °C, dañando la extensibilidad del gluten y acelerando la levadura antes de tiempo.",
+        "Para usarlas con éxito en pizza, aplica estas cuatro reglas:"
+      ],
+      "bullets": [
+        "<strong>Agua fría de base:</strong> usa agua a 6–10 °C para tener margen térmico frente a la fricción del motor.",
+        "<strong>Velocidad 1 o 2 máximo:</strong> nunca pases al nivel 4 o 6 con masas de pan o pizza.",
+        "<strong>Autólisis previa de 25 min:</strong> mezcla harina y agua solo 2 minutos, apaga y deja reposar; luego necesitarás la mitad de tiempo de máquina.",
+        "<strong>Pausa intermedia de 10 min:</strong> si al minuto 6 ves la masa a 24 °C, apaga, deja descansar 10 minutos tapada y da 2 minutos finales."
+      ]
+    },
+    {
+      "id": "metodo-pliegues-cero-esfuerzo",
+      "heading": "La alternativa sin esfuerzo: autólisis + pliegues (<em>stretch &amp; fold</em>)",
+      "level": 2,
+      "paragraphs": [
+        "Si no tienes amasadora y el amasado Bertinet te parece intenso para 1,5 kg de masa, el método de <strong>reposos y pliegues</strong> consigue exactamente la misma red de gluten con apenas 2 minutos de trabajo activo.",
+        "Mezcla los ingredientes hasta hidratar bien la harina, tapa el bol 20 minutos y haz 4 pliegues rápidos llevando los bordes hacia el centro. Repite 2 o 3 veces cada 20 minutos: el tiempo y el agua hacen el trabajo por ti sin calentar ni un grado la masa."
+      ]
+    },
+    {
+      "id": "cuando-parar-y-fermentacion",
+      "heading": "Cuándo parar de amasar y cómo conservar los bollos",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta llegar a una masa perfecta de concurso desde el minuto cero si vas a fermentar 24 o 48 horas en frío: durante el reposo en nevera el gluten sigue organizándose solo. Basta con lograr una superficie lisa y elástica que no se desgarre.",
+        "Guarda después los bollos en cajas cerradas de nuestra guía de <a href=\"/mejores-cajas-fermentacion-masa-pizza/\">mejores cajas de fermentación</a>, y al salir del horno disfruta un corte limpio con herramientas como las <a href=\"/dreamfarm-scizza-tijeras-pizza-analisis/\">tijeras Dreamfarm Scizza</a> o revisa más opciones en <a href=\"/mejores-cortadores-de-pizza-profesionales/\">mejores cortadores profesionales</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo debo hacer el amasado Bertinet?",
+      "answer": "Normalmente entre 4 y 6 minutos son suficientes para una masa de 600–800 g de harina al 65% de hidratación. Si notas que se resiste, deja reposar la masa 10 minutos tapada con el bol boca abajo y retoma 2 minutos más."
+    },
+    {
+      "question": "¿Sirve el amasado Bertinet para masas secas del 55–58% de hidratación?",
+      "answer": "No es el más cómodo para masas muy duras porque apenas se pegan a la mesa y rebotan. Para hidrataciones por debajo del 60% funciona mejor el amasado clásico presionando con el talón de la mano."
+    },
+    {
+      "question": "¿Por qué mi masa trepa por el gancho de la amasadora planetaria?",
+      "answer": "Ocurre cuando la masa es demasiado pequeña o firme para el tamaño del bol. Bajar ligeramente la velocidad, añadir el último 5% de agua poco a poco (bassinage) o parar a bajar la masa con la rasqueta lo soluciona."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cortadores-de-pizza-profesionales",
+    "mejores-cajas-fermentacion-masa-pizza",
+    "oxo-good-grips-cortador-pizza-4-pulgadas",
+    "dreamfarm-scizza-tijeras-pizza-analisis"
+  ]
+}

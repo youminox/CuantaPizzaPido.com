@@ -1,0 +1,233 @@
+{
+  "id": 232,
+  "slug": "rasquetas-espatulas-acero-bolear-masa",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "utensilios-masa-y-corte",
+  "title": "Mejores Rasquetas y Espátulas para Dividir y Bolear Masa",
+  "metaDescription": "Herramientas esenciales para cortar bollos con peso exacto y levantar masa de alta hidratación de la caja sin desgasificar.",
+  "primaryKeyword": "rasqueta acero inoxidable masa pizza",
+  "secondaryKeywords": [
+    "rasqueta acero inoxidable masa pizza amazon",
+    "rasqueta acero inoxidable masa pizza espana",
+    "oxo multi-purpose scraper opiniones",
+    "gi.metal espátula masa"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar \"rasqueta acero inoxidable masa pizza\" con análisis técnico real en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "OXO Multi-Purpose Scraper",
+    "Gi.Metal Espátula Masa",
+    "Babadoh Rasqueta"
+  ],
+  "specsBadge": {
+    "tempSpec": "Aptas para limpieza en lavavajillas (acero / silicona)",
+    "sizeSpec": "Hoja de 10 a 15 cm para corte limpio de bollos",
+    "fuelOrMaterialSpec": "Acero inoxidable AISI 304/420 o polímero rígido alimentario",
+    "keyAlert": "Evita hojas demasiado flexibles si cortas masa fría de nevera recién fermentada"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1455,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una buena <strong>rasqueta de acero inoxidable</strong> evita que desgarres la red de gluten al porcionar la masa y te permite sacar los bollos fermentados de la caja sin desgasificar los bordes. La <strong>OXO Good Grips Multi-Purpose Scraper</strong> es la mejor opción ergonómica para dividir y raspar encimeras, la <strong>Gi.Metal Espátula Masa</strong> (10–12 cm) es el estándar profesional italiano para levantar bollos de alta hidratación en cajas, y la <strong>Babadoh Rasqueta</strong> destaca por su diseño curvo y suave.",
+  "comparisonTable": {
+    "caption": "Comparativa de rasquetas y espátulas para masa de pizza en Amazon",
+    "headers": [
+      "Modelo",
+      "Material",
+      "Forma de hoja",
+      "Uso principal",
+      "Escala grabada",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "OXO Multi-Purpose Scraper",
+        "Acero inox + mango santopreno",
+        "Recta (15 cm)",
+        "Dividir masa, limpiar encimera",
+        "Sí (pulgadas y cm)",
+        "13–17 €"
+      ],
+      [
+        "Gi.Metal Espátula Masa",
+        "Acero inox flexible + polímero",
+        "Trapezoidal (10–12 cm)",
+        "Levantar bollos de cajas de fermentación",
+        "No",
+        "15–22 €"
+      ],
+      [
+        "Babadoh Rasqueta",
+        "Silicona rígida / polímero sin BPA",
+        "Curva en D (13 cm)",
+        "Vaciar boles y manejar masas >70% hidratación",
+        "No",
+        "10–14 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "OXO Multi-Purpose Scraper",
+      "badge": "Mejor todo-terreno para encimera",
+      "bestFor": "Cortar bloques de masa en bollos exactos de 250 g y raspar harina seca de la mesa",
+      "tempSpec": "Apta para lavavajillas",
+      "sizeSpec": "Hoja de acero de 15 cm × 10 cm",
+      "fuelOrMaterialSpec": "Acero inoxidable rígido con mango antideslizante",
+      "priceRange": "13–17 €",
+      "keySpecs": [
+        "Mango contorneado antideslizante incluso con manos enharinadas o húmedas",
+        "Regla grabada en relieve en centímetros y pulgadas a lo largo del filo",
+        "Hoja rígida con borde biselado que corta limpio sin arrastrar el gluten",
+        "Construcción sólida sin holguras entre el mango y la lámina"
+      ],
+      "pros": [
+        "Ergonomía sobresaliente: no resbala ni cansa la muñeca al cortar 10 o 12 bollos.",
+        "La hoja ancha de 15 cm permite levantar masas medianas directamente hacia la báscula.",
+        "Muy fácil de limpiar y prácticamente indestructible."
+      ],
+      "cons": [
+        "Demasiado ancha para maniobrar dentro de cajas de fermentación estrechas con varios bollos juntos.",
+        "El borde recto rígido puede rayar superficies delicadas de madera blanda o silicona."
+      ],
+      "analysis": "La <strong>OXO Good Grips Multi-Purpose Scraper</strong> es la herramienta que cualquier aficionado debería comprar antes que un rodillo o una báscula secundaria. Cuando haces el <em>staglio</em> (división del bloque de masa), usar un cuchillo de cocina estira y rasga las hebras de gluten; en cambio, un golpe firme vertical con la hoja de acero de OXO sella ligeramente el corte y te permite ajustar cada bollo al gramo exacto en la báscula.",
+      "queryES": "OXO Good Grips rasqueta masa acero",
+      "queryUS": "OXO Good Grips Multi-purpose Stainless Steel Scraper"
+    },
+    {
+      "name": "Gi.Metal Espátula Masa",
+      "badge": "Estándar profesional pizzería",
+      "bestFor": "Extraer bollos fermentados de cajas de fermentación (como las de 60×40 cm) manteniendo la forma redonda",
+      "tempSpec": "Resistente a uso intensivo y lavavajillas",
+      "sizeSpec": "Hoja de 10 cm o 12 cm",
+      "fuelOrMaterialSpec": "Acero inoxidable italiano semiflexible + mango azul ergonómico",
+      "priceRange": "15–22 €",
+      "keySpecs": [
+        "Ángulo y flexibilidad calibrados para deslizarse bajo el bollo sin romper su base",
+        "Tamaño estrecho (10–12 cm) pensado para entrar entre dos bollos dentro de una bandeja",
+        "Mango de polímero resistente al calor y golpes con orificio para colgar",
+        "Bordes redondeados en las esquinas para no arañar cajas de plástico PEHD"
+      ],
+      "pros": [
+        "Imprescindible si usas cajas de fermentación estándar de 60×40 cm o 40×30 cm.",
+        "El punto justo de flexibilidad permite despegar masas del 70 % de hidratación en un solo movimiento.",
+        "Calidad italiana contrastada en pizzerías profesionales."
+      ],
+      "cons": [
+        "No tiene regla grabada ni es tan rígida para cortar bloques grandes de masa fría.",
+        "Algo más cara que una rasqueta genérica de ferretería."
+      ],
+      "analysis": "Si alguna vez has intentado sacar un bollo bien fermentado de una bandeja con las manos y se ha deformado en un rectángulo pegajoso, entenderás por qué existe la <strong>espátula Gi.Metal</strong>. Su lámina estrecha de acero se cuela por debajo del bollo con un golpe seco de muñeca sobre sémola, preservando intactas las burbujas de fermentación para que luego puedas estirar una pizza perfectamente circular.",
+      "queryES": "Gi Metal espatula masa pizza acero",
+      "queryUS": "Gi Metal Pizza Dough Spatula"
+    },
+    {
+      "name": "Babadoh Rasqueta",
+      "badge": "Ideal para boles y masa hidratada",
+      "bestFor": "Vaciar boles curvos sin desperdiciar masa y trabajar masas muy húmedas (70–75 % hidratación)",
+      "tempSpec": "Silicona alimentaria libre de BPA",
+      "sizeSpec": "13 × 9,5 cm con borde curvo",
+      "fuelOrMaterialSpec": "Polímero/silicona semirrígida antiadherente",
+      "priceRange": "10–14 €",
+      "keySpecs": [
+        "Borde curvo en forma de D que se adapta al radio de cualquier bol mezclador",
+        "Superficie antiadherente a la que se pega menos la masa húmeda que al acero frío",
+        "Segura sobre tapetes de silicona, encimeras de madera y cajas plásticas",
+        "Ligera y muy económica"
+      ],
+      "pros": [
+        "No raya absolutamente ninguna superficie ni recipiente.",
+        "Aprovecha hasta el último gramo de masa pegada en el bol durante el amasado.",
+        "Muy cómoda para hacer pliegues (<em>stretch and fold</em>) en masas tipo romana o Detroit."
+      ],
+      "cons": [
+        "No sirve para cortar bloques firmes de masa recién sacada de la nevera.",
+        "Con el paso de los años el filo plástico puede mellar ligeramente."
+      ],
+      "analysis": "La <strong>rasqueta curva Babadoh</strong> es el complemento perfecto de una rasqueta metálica. Mientras el acero corta y levanta sobre la mesa o caja, el plástico curvo limpia las paredes del bol sin dejar rastro y ayuda a plegar masas muy hidratadas sin añadir exceso de harina.",
+      "queryES": "rasqueta masa curva plastico silicona panaderia",
+      "queryUS": "flexible dough bowl scraper curved"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-necesitas-dos-tipos-de-rasqueta",
+      "heading": "Por qué los pizzeros profesionales usan acero y plástico a la vez",
+      "level": 2,
+      "paragraphs": [
+        "Aunque a simple vista parezcan lo mismo, una rasqueta de corte recta (como la OXO) y una espátula de extracción (como la Gi.Metal) cumplen funciones distintas en el flujo de trabajo de la masa.",
+        "Durante el amasado y la fermentación en bloque dentro de un bol, una rasqueta curva de polímero evita rayar el recipiente y recoge toda la masa sin desgarrarla. Cuando llega el momento de dividir en bolas y colocarlas en <a href=\"/mejores-cajas-fermentacion-masa-pizza/\">cajas de fermentación</a>, el acero rígido realiza cortes limpios que facilitan el boleado."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-dividir-masa",
+      "heading": "3 errores al dividir y levantar bollos que arruinan la forma redonda",
+      "level": 2,
+      "paragraphs": [
+        "La forma circular de una pizza empieza mucho antes de abrirla con los dedos: nace en cómo cortas y levantas el bollo. Si tiras de la masa con las manos al dividirla, rompes la estructura del gluten y el bollo fermentará torcido.",
+        "Del mismo modo, al sacar el bollo de la caja tras 24 horas en frío, clavar los dedos en el lateral desgasifica un lado y provoca que la pizza salga ovalada en el horno."
+      ],
+      "bullets": [
+        "<strong>No arrastres la rasqueta:</strong> presiona en vertical con un golpe limpio hacia abajo y separa los trozos.",
+        "<strong>Espolvorea la espátula, no solo la masa:</strong> pasa la hoja de acero brevemente por sémola fina antes de deslizarla bajo el bollo en la caja.",
+        "<strong>Pesa siempre cada bollo:</strong> ajusta trozos pequeños metiéndolos por la base antes de bolear para que todas tus pizzas tengan el mismo diámetro."
+      ]
+    },
+    {
+      "id": "acero-rigido-vs-flexible",
+      "heading": "Acero rígido vs acero semiflexible: qué grosor buscar",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a comprar una sola herramienta metálica, fíjate en el grosor de la lámina. Una hoja rígida (1,2–1,5 mm) como la de la OXO es fantástica para cortar masa fría a 4 °C y raspar costras de masa seca en la encimera de granito o acero.",
+        "En cambio, para levantar bollos ya relajados a temperatura ambiente dentro de una bandeja, necesitas una espátula ligeramente flexible (como la Gi.Metal) con las esquinas romas para no clavar el metal en el plástico de la caja. Una vez horneada la pizza, completa tu equipo con alguno de los <a href=\"/mejores-cortadores-de-pizza-profesionales/\">mejores cortadores de pizza profesionales</a>."
+      ],
+      "callout": {
+        "label": "Truco de limpieza rápida",
+        "text": "Nunca metas una rasqueta llena de masa cruda directamente en agua caliente: el almidón se gelatiniza y se pega como pegamento. Raspa primero en seco o lava con agua fría."
+      }
+    },
+    {
+      "id": "calculo-exacto-de-bollos",
+      "heading": "Cómo organizar el corte según el número de comensales",
+      "level": 2,
+      "paragraphs": [
+        "Antes de sacar el bloque de masa a la mesa, ten claro el peso objetivo de cada porción (por ejemplo, 250 g para estilo napolitano de 30 cm o 180 g para mini-pizzas). Si preparas una reunión numerosa, calcula primero el total de pizzas y gramos de harina necesarios con nuestra <a href=\"/calculadora/\">calculadora de pizzas</a> y ten la báscula lista junto a tu rasqueta de acero."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Qué rasqueta comprar según tu nivel?",
+    "paragraphs": [
+      "Si estás montando tu kit básico de pizza casera, compra la <strong>OXO Multi-Purpose Scraper</strong>: es robusta, cómoda, lleva regla para medir porciones y te durará toda la vida tanto para pizza como para panadería.",
+      "Si ya fermentas tus bollos en cajas de pizzería y trabajas con hidrataciones del 65 % al 72 %, añade la <strong>Gi.Metal Espátula Masa</strong> de 10 o 12 cm a tu cajón: notarás desde el primer día que los bollos salen perfectamente redondos hacia la sémola."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar una rasqueta de acero sobre encimeras de silestone o mármol?",
+      "answer": "Sí, aunque conviene evitar arrastrar las esquinas con ángulo muy inclinado para no dejar marcas metálicas superficiales. Mantén la hoja plana al raspar restos y utiliza movimientos suaves."
+    },
+    {
+      "question": "¿Qué medida de espátula Gi.Metal es mejor: 10 cm o 12 cm?",
+      "answer": "La de 10 cm es ideal si pones 6 bollos juntos en una caja estándar de 60×40 cm porque cabe mejor entre bola y bola. La de 12 cm da algo más de soporte si haces bollos grandes de 300–350 g estilo New York."
+    },
+    {
+      "question": "¿Sirve un cuchillo de chef en lugar de una rasqueta para dividir la masa?",
+      "answer": "No es recomendable. El filo estrecho de un cuchillo arrastra y desgarra la red de gluten y además puede estropear el filo contra la encimera. Una rasqueta plana corta por presión vertical limpia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cortadores-de-pizza-profesionales",
+    "mejores-cajas-fermentacion-masa-pizza",
+    "como-cortar-pizza-porciones-iguales-6-8-10-12-cuadrados",
+    "cuanto-queso-mozzarella-y-salsa-lleva-una-pizza"
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "id": 86,
+  "slug": "sage-smart-oven-pizzaiolo-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hornos-pizza-electricos",
+  "title": "Sage The Smart Oven Pizzaiolo (BPZ820): Análisis Pro",
+  "metaDescription": "Analizamos el horno eléctrico de encimera más preciso (Breville / Sage Pizzaiolo): sistema Element iQ, modos preprogramados y comparativa con Ooni Volt 12.",
+  "primaryKeyword": "sage smart oven pizzaiolo opiniones",
+  "secondaryKeywords": [
+    "sage smart oven pizzaiolo opiniones amazon",
+    "sage smart oven pizzaiolo opiniones espana",
+    "sage smart oven pizzaiolo opiniones",
+    "ooni volt 12"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar \"sage smart oven pizzaiolo opiniones\" con análisis técnico real en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Sage Smart Oven Pizzaiolo",
+    "Ooni Volt 12",
+    "Unold Luigi 68816"
+  ],
+  "specsBadge": {
+    "tempSpec": "400 °C reales · Element iQ inteligente",
+    "sizeSpec": "Piedra de cordierita 30 cm (pizzas 12\")",
+    "fuelOrMaterialSpec": "Eléctrico 2100 W · Acero inoxidable cepillado",
+    "keyAlert": "7 modos preprogramados + modo manual; comercializado como Breville en USA/Latam"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1303,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El <strong>Sage The Smart Oven Pizzaiolo (BPZ820)</strong> —llamado Breville Pizzaiolo en América— es el horno eléctrico de encimera más refinado e intuitivo para interiores: alcanza 400 °C con el sistema <strong>Element iQ</strong>, reparte el calor por zonas según el estilo elegido (horno de leña, New York, fina o sartén) y saca una pizza en 2 minutos. Frente al <strong>Ooni Volt 12</strong> es más compacto y automático; frente al <strong>Unold Luigi 68816</strong> ofrece mejores materiales y un control térmico mucho más preciso, aunque a un precio bastante más alto.",
+  "comparisonTable": {
+    "caption": "Sage Smart Oven Pizzaiolo frente a Ooni Volt 12 y Unold Luigi 68816",
+    "headers": [
+      "Modelo",
+      "Temp. máx.",
+      "Potencia",
+      "Control térmico",
+      "Tamaño pizza",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Sage Smart Oven Pizzaiolo",
+        "400 °C",
+        "2100 W",
+        "Element iQ (7 modos + manual)",
+        "30 cm (12\")",
+        "720–830 €"
+      ],
+      [
+        "Ooni Volt 12",
+        "450 °C",
+        "1600 W",
+        "Dial manual + balance techo/suelo",
+        "33 cm (13\")",
+        "799–899 €"
+      ],
+      [
+        "Unold Luigi 68816",
+        "400–450 °C",
+        "1700 W",
+        "Digital independiente techo/suelo",
+        "32 cm (12,5\")",
+        "210–250 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sage Smart Oven Pizzaiolo",
+      "badge": "Modelo analizado · Máxima precisión automática",
+      "bestFor": "Cocinas interiores donde se busca pizza napolitana, New York o en molde con resultados repetibles sin curvas de aprendizaje",
+      "tempSpec": "400 °C en ~15 minutos",
+      "sizeSpec": "Piedra de 30 cm · Cuerpo compacto de encimera",
+      "fuelOrMaterialSpec": "Eléctrico 2100 W · Acero inoxidable + puerta doble cristal",
+      "priceRange": "720–830 €",
+      "keySpecs": [
+        "Sistema Element iQ con resistencias dinámicas en techo y base",
+        "7 modos preajustados (Wood Fired, New York, Pan, Thin & Crispy, Frozen, etc.)",
+        "Piedra móvil integrada en la puerta que sale hacia fuera al abrirla",
+        "Incluye pala metálica y bandeja honda antiadherente para pizza en molde"
+      ],
+      "pros": [
+        "La resistencia superior circular concentra más calor en el borde que en el centro, logrando cornicione dorado sin quemar el queso.",
+        "La piedra se desliza automáticamente hacia ti al abrir la puerta, reduciendo el riesgo de quemaduras.",
+        "Aislamiento exterior excelente: apenas calienta la encimera."
+      ],
+      "cons": [
+        "Precio elevado cercano a los 800 €.",
+        "Cámara limitada a 30 cm justos; una pizza de 32 cm toca los bordes."
+      ],
+      "analysis": "El <strong>Sage Smart Oven Pizzaiolo</strong> está diseñado con mentalidad de electrodoméstico premium de cocina más que de horno industrial. Su gran baza es el algoritmo <strong>Element iQ</strong>: cuando seleccionas el modo Wood Fired (2 minutos), concentra el grueso de los 2100 W en la resistencia perimetral del techo y en la base para imitar la radiación de un horno de leña; si cambias a estilo New York o Pan, redistribuye la potencia para hornear durante 5–7 minutos sin arrebatar la superficie.",
+      "queryES": "Sage Smart Oven Pizzaiolo BPZ820",
+      "queryUS": "Breville Smart Oven Pizzaiolo"
+    },
+    {
+      "name": "Ooni Volt 12",
+      "badge": "Rival para interior y exterior (450 °C)",
+      "bestFor": "Quienes quieren 450 °C reales, cámara más amplia de 33 cm y posibilidad de usarlo también en terraza",
+      "tempSpec": "450 °C en 20 min",
+      "sizeSpec": "Piedra de 33 x 33 cm",
+      "fuelOrMaterialSpec": "Eléctrico 1600 W · Certificado interior/exterior",
+      "priceRange": "799–899 €",
+      "keySpecs": [
+        "Alcanza 450 °C reales para napolitana en 90 segundos",
+        "Dial de balance para priorizar techo o suelo",
+        "Luz interior y resistencia al agua IPX4"
+      ],
+      "pros": [
+        "50 °C más de temperatura máxima que el Sage.",
+        "Más ancho útil en la piedra (33 cm frente a 30 cm)."
+      ],
+      "cons": [
+        "Ocupa bastante más fondo sobre la encimera.",
+        "No tiene programas automáticos ni bandeja deslizante en la puerta."
+      ],
+      "analysis": "El <strong>Ooni Volt 12</strong> es el competidor natural del Sage Pizzaiolo en el segmento alto. Gana en temperatura bruta (450 °C) y tamaño de piedra, mientras que el Sage gana en compacidad, programas guiados para distintos estilos de masa y comodidad de carga.",
+      "queryES": "Ooni Volt 12 horno pizza electrico",
+      "queryUS": "Ooni Volt 12 electric pizza oven"
+    },
+    {
+      "name": "Unold Luigi 68816",
+      "badge": "Alternativa económica con control dual",
+      "bestFor": "Quienes buscan resultados de 400–450 °C en cocina gastando menos de un tercio del presupuesto",
+      "tempSpec": "400–450 °C",
+      "sizeSpec": "Piedra de 32 x 32 cm",
+      "fuelOrMaterialSpec": "Eléctrico 1700 W · Acero inoxidable",
+      "priceRange": "210–250 €",
+      "keySpecs": [
+        "Regulación digital independiente de techo y suelo",
+        "Incluye piedra de cordierita extraíble",
+        "Precio muy competitivo frente a marcas premium"
+      ],
+      "pros": [
+        "Relación prestaciones-precio difícil de igualar.",
+        "Permite ajustar temperaturas por separado."
+      ],
+      "cons": [
+        "Aislamiento y acabados más modestos; la carcasa se calienta más.",
+        "Recuperación térmica algo más lenta entre tandas."
+      ],
+      "analysis": "El <strong>Unold Luigi</strong> demuestra que hoy no hace falta gastar 800 € para hornear a más de 400 °C en casa. Aun así, el Sage Pizzaiolo mantiene ventaja en uniformidad de tueste, calidad de aislamiento y facilidad de uso diario.",
+      "queryES": "Unold Luigi horno pizza 68816",
+      "queryUS": "Unold Luigi electric pizza oven"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sistema-element-iq-y-modos-preprogramados",
+      "heading": "Cómo funciona Element iQ y sus 7 modos de horneado",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un horno eléctrico básico que simplemente enciende dos resistencias a tope hasta que salta un termostato mecánico, el <strong>Sage Smart Oven Pizzaiolo</strong> monitoriza de forma continua la temperatura de la piedra y del aire superior. Su dial de estilos adapta tanto la potencia radiante del techo como el calor conductivo de la base.",
+        "En modo <strong>Wood Fired</strong> (400 °C), la resistencia interior atenúa su centro para no quemar la mozzarella mientras el anillo exterior dispara el calor sobre el borde de la masa, logrando motas tostadas en unos 2 minutos. En modo <strong>New York</strong> o <strong>Thin & Crispy</strong>, equilibra ambos elementos a menor temperatura para que la base quede firme y crujiente sin arrebatar el queso. Si quieres comparar este enfoque con opciones más sencillas, consulta nuestra guía de <a href=\"/mejores-hornos-pizza-electricos-casa/\">mejores hornos de pizza eléctricos para casa</a>."
+      ]
+    },
+    {
+      "id": "diseno-puerta-deslizante-y-seguridad",
+      "heading": "La piedra deslizante en la puerta y el aislamiento en encimera",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los detalles más agradecidos del BPZ820 es el mecanismo mecánico de la puerta: al abrirla hacia abajo, un brazo articulado desliza la piedra de cordierita unos centímetros hacia el exterior. Esto permite cargar y retirar la pizza con mucha menos probabilidad de tocar la resistencia superior o la boca caliente con los nudillos.",
+        "Además, el cristal doble y el flujo de refrigeración interno mantienen la carcasa exterior dentro de márgenes seguros para cocinas pequeñas, muebles altos y encimeras de madera o Silestone. Si vienes de un horno tipo concha como el <a href=\"/g3-ferrari-delizia-g10006-analisis/\">G3 Ferrari Delizia G10006</a> o el <a href=\"/ariete-909-horno-pizza-analisis/\">Ariete 909</a>, la diferencia en estabilidad térmica y limpieza de la cámara se nota desde la primera cena."
+      ],
+      "callout": {
+        "label": "Modo manual oculto para expertos",
+        "text": "Aunque los programas automáticos funcionan muy bien, el Sage Pizzaiolo permite activar un modo manual (manteniendo pulsado el botón de encendido/selector según el manual) para fijar temperaturas específicas de techo y suelo si trabajas masas de hidratación extrema o estilos experimentales."
+      }
+    },
+    {
+      "id": "diferencias-con-hornos-sobremesa-economicos",
+      "heading": "¿Compensa pagar 750 € frente a modelos de 100–250 €?",
+      "level": 2,
+      "paragraphs": [
+        "Un horno económico de sobremesa (90–120 €) de nuestra comparativa de <a href=\"/mejores-hornos-pizza-sobremesa-calidad-precio/\">hornos de pizza de sobremesa calidad-precio</a> ya saca buenas pizzas en 4 minutos. Lo que pagas en el Sage Pizzaiolo es consistencia repetible, mayor velocidad de horneado (2 minutos en napolitana), bandeja profunda incluida para estilo Detroit/Pan y una estética de acero inoxidable diseñada para quedarse fija en la encimera.",
+        "Eso sí, conviene tener claro su límite: la piedra mide 30 cm, así que está pensado para pizzas individuales de <strong>26 a 29 cm</strong> (bollos de 220–250 g). Para reuniones con mucha gente, tendrás que hornear en cadena cada 3 minutos; calcula exactamente cuántas bolas amasar con nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Comprar el Sage Smart Oven Pizzaiolo o el Ooni Volt 12?",
+    "paragraphs": [
+      "Elige el <strong>Sage Smart Oven Pizzaiolo</strong> si quieres un electrodoméstico compacto, elegante y casi infalible para usar exclusivamente dentro de la cocina, con programas automáticos para cambiar de napolitana a pizza en molde con un giro de rueda.",
+      "Quédate con el <strong>Ooni Volt 12</strong> si priorizas llegar a 450 °C reales, necesitas esos 3 cm extra de piedra para pizzas algo más grandes o quieres poder sacar el horno a la terraza en verano."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sage Smart Oven Pizzaiolo y Breville Pizzaiolo son el mismo horno?",
+      "answer": "Sí, exactamente el mismo producto (referencia BPZ820). Se comercializa bajo la marca Sage en Europa (220–240 V) y bajo la marca Breville en Estados Unidos, Canadá y Australia."
+    },
+    {
+      "question": "¿Hace humo dentro de la cocina al llegar a 400 °C?",
+      "answer": "Si sacudes el exceso de harina de la base antes de lanzarla y no dejas caer queso sobre la piedra caliente, apenas genera humo. Aun así, es recomendable usarlo cerca de la campana extractora o con ventilación normal."
+    },
+    {
+      "question": "¿Se puede usar la piedra del Sage Pizzaiolo con agua y jabón?",
+      "answer": "No. La piedra de cordierita es porosa y nunca debe mojarse con detergente; basta rascar suavemente los restos carbonizados en frío con un cepillo seco o espátula de madera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-electricos-casa",
+    "mejores-hornos-pizza-sobremesa-calidad-precio",
+    "g3-ferrari-delizia-g10006-analisis",
+    "ariete-909-horno-pizza-analisis"
+  ]
+}

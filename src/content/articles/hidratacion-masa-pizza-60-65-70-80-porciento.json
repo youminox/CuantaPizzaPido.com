@@ -1,0 +1,204 @@
+{
+  "id": 69,
+  "slug": "hidratacion-masa-pizza-60-65-70-80-porciento",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utensilios-masa-y-corte",
+  "title": "Hidratación en la Masa de Pizza: del 55% al 80% Explicado",
+  "metaDescription": "Qué porcentaje de agua elegir según la fuerza de tu harina y si horneas a 250 °C en casa o a 485 °C en un horno de piedra.",
+  "primaryKeyword": "hidratacion masa de pizza porcentaje ideal",
+  "secondaryKeywords": [
+    "hidratacion masa de pizza porcentaje ideal guia",
+    "hidratacion masa de pizza porcentaje ideal tabla",
+    "consejos utensilios masa y corte"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"hidratacion masa de pizza porcentaje ideal\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Caputo Pizzeria 00",
+    "Ooni Dual Platform Scales"
+  ],
+  "specsBadge": {
+    "tempSpec": "450–485 °C: 58–63% agua | 250 °C casa: 65–70% | Pala/molde: 72–80%",
+    "sizeSpec": "Báscula de precisión 0,1 g imprescindible para levadura y sal",
+    "fuelOrMaterialSpec": "Fórmula panadera: (Gramos de agua ÷ Gramos de harina) × 100",
+    "keyAlert": "Subir del 68% sin harina de fuerza (W >= 280) produce masa pegajosa e imposible de estirar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1239,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El <strong>porcentaje ideal de hidratación en masa de pizza</strong> depende de tu horno y harina: usa <strong>60–62%</strong> en hornos de piedra a 450 °C (estilo napolitano), <strong>65–68%</strong> en hornos domésticos de 250 °C para evitar que se seque, y <strong>72–80%</strong> solo para pizza al corte o en bandeja con harinas de gran fuerza (W 300+).",
+  "products": [
+    {
+      "name": "Caputo Pizzeria 00",
+      "badge": "Estándar de fuerza equilibrada (W 260–270)",
+      "bestFor": "Masas entre 60% y 65% de hidratación con fermentaciones de 12 a 24 horas",
+      "tempSpec": "Óptima tanto a 250 °C con aceite como a 450 °C napolitano",
+      "sizeSpec": "Sacos de 1 kg o 5 kg",
+      "fuelOrMaterialSpec": "Harina tipo 00 de trigo blando, 12,5% proteína",
+      "priceRange": "3,50–5 € / kg",
+      "keySpecs": [
+        "Fuerza W 260–270 que absorbe sin problemas hasta un 65% de agua",
+        "Elasticidad suave para estirar bollos sin que se rompan en el centro",
+        "Molienda ultrafina para bordes alveolados y ligeros"
+      ],
+      "pros": [
+        "Muy predecible tanto para principiantes como para aficionados avanzados.",
+        "No requiere amasadora industrial para desarrollar el gluten."
+      ],
+      "cons": [
+        "Por encima del 70% de agua pierde firmeza frente a harinas Manitoba o W 320."
+      ],
+      "analysis": "La harina <strong>Caputo Pizzeria 00</strong> es el punto de partida más fiable para entender cómo responde una masa al cambiar del 60% al 65% de agua. Una vez horneada la masa alta y crujiente, necesitarás buenos utensilios de corte: echa un vistazo a nuestra comparativa de <a href=\"/mejores-cortadores-de-pizza-profesionales/\">mejores cortadores de pizza profesionales</a> o al <a href=\"/oxo-good-grips-cortador-pizza-4-pulgadas/\">análisis del cortador OXO Good Grips</a>.",
+      "queryES": "Caputo Pizzeria harina 00 pizza 1 kg",
+      "queryUS": "Caputo Tipo 00 Pizzeria Flour"
+    },
+    {
+      "name": "Ooni Dual Platform Scales",
+      "badge": "Precisión de 0,1 g para porcentajes exactos",
+      "bestFor": "Pesar agua, harina y microdosis de levadura sin errores de cálculo",
+      "tempSpec": "Acero inoxidable cepillado fácil de limpiar",
+      "sizeSpec": "Doble plataforma (hasta 10 kg y 200 g)",
+      "fuelOrMaterialSpec": "Precisión 1 g en base grande / 0,1 g en base pequeña",
+      "priceRange": "45–55 €",
+      "keySpecs": [
+        "Plataforma principal para harina/agua y microplataforma para levadura y sal",
+        "Pantalla LCD retroiluminada dual para leer ambos pesos a la vez",
+        "Evita errores al calcular hidrataciones del 62%, 65% o 70%"
+      ],
+      "pros": [
+        "Sustituye tener dos básculas distintas en la encimera.",
+        "Imprescindible si fermentas 24–48 horas con 1–2 g de levadura."
+      ],
+      "cons": [
+        "Ocupa algo más de espacio que una báscula de bolsillo simple."
+      ],
+      "analysis": "A partir del 65% de hidratación, un error de 15 ml de agua o de 1 g de levadura cambia por completo la textura de la masa. La <strong>Ooni Dual Platform Scales</strong> te da exactitud milimétrica en un solo paso. Y para controlar el levado de esas masas hidratadas sin que se resequen, revisa las <a href=\"/mejores-cajas-fermentacion-masa-pizza/\">mejores cajas de fermentación</a> o las tijeras <a href=\"/dreamfarm-scizza-tijeras-pizza-analisis/\">Dreamfarm Scizza</a>.",
+      "queryES": "Ooni Dual Platform Scales bascula pizza",
+      "queryUS": "Ooni Dual Platform Digital Scales"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-se-calcula-la-hidratacion",
+      "heading": "Cómo se calcula el porcentaje de hidratación (sin líos matemáticos)",
+      "level": 2,
+      "paragraphs": [
+        "En panadería y pizzería nunca se mide el agua respecto al peso total de la masa, sino siempre respecto al <strong>peso total de la harina</strong>, que representa el 100%. Es el llamado porcentaje panadero.",
+        "La fórmula es directa: <strong>Hidratación (%) = (gramos de agua ÷ gramos de harina) × 100</strong>. Por ejemplo, si mezclas <strong>1.000 g de harina</strong> con <strong>650 g de agua</strong>, tienes una masa al <strong>65% de hidratación</strong>. Si usas 500 g de harina y 300 g de agua, estás en un 60%. Para evitar hacer cuentas cada vez que invitas a amigos, introduce tus comensales en nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ]
+    },
+    {
+      "id": "tabla-rangos-hidratacion",
+      "heading": "Del 55% al 80%: qué hace cada nivel de agua en tu masa y qué harina exige",
+      "level": 2,
+      "paragraphs": [
+        "Más agua no significa automáticamente mejor pizza. Cuanto más subes el porcentaje de hidratación, más ligera y alveolada queda la miga, pero también se vuelve más pegajosa y difícil de despegar de la pala. Esta tabla resume el rango exacto para cada estilo:"
+      ],
+      "table": {
+        "caption": "Guía de hidratación según estilo de pizza, horno y fuerza de harina (W)",
+        "headers": [
+          "Hidratación",
+          "Estilo / Horno ideal",
+          "Harina mínima (W)",
+          "Dificultad de manejo"
+        ],
+        "rows": [
+          [
+            "55 – 58%",
+            "Romana tonda muy fina / New York clásica",
+            "W 220 – 250 (10,5–11,5% proteína)",
+            "Muy fácil: masa firme, ideal con rodillo o a mano"
+          ],
+          [
+            "60 – 63%",
+            "Napolitana tradicional (430–485 °C en 90 s)",
+            "W 250 – 280 (12–12,5% proteína)",
+            "Fácil-media: equilibrio óptimo para lanzar con pala"
+          ],
+          [
+            "65 – 68%",
+            "Horno doméstico 250 °C (piedra o acero) / Canotto",
+            "W 270 – 300 (12,5–13,5% proteína)",
+            "Media: necesita pliegues y reposos en el amasado"
+          ],
+          [
+            "70 – 75%",
+            "Napolitana contemporánea / Detroit Style",
+            "W 300 – 340 (13,5–14% proteína)",
+            "Alta: requiere frío de 24–48 h y mucha sémola al estirar"
+          ],
+          [
+            "76 – 80%+",
+            "Pizza in teglia (al corte romana en bandeja)",
+            "W 340+ / Manitoba",
+            "Experta: masa casi líquida, solo apta para bandeja aceitada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-importa-temperatura-horno",
+      "heading": "La relación directa entre hidratación y temperatura del horno",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente es copiar una receta de 70% pensada para 450 °C o viceversa. Cuanto más lento cuece el horno, más agua se evapora.",
+        "A 250 °C en casa la pizza tarda 5–8 minutos: con un <strong>65–68% de hidratación</strong> el borde sigue tierno tras perder humedad. En cambio, a 480 °C (75 segundos), una masa al 75% puede quedar gomosa por dentro si no controlas el grosor."
+      ],
+      "callout": {
+        "label": "Regla práctica para principiantes",
+        "text": "Si nunca has trabajado masas muy húmedas, empieza en el 62% (horno pizzero) o 65% (horno de casa). Sube solo un 2% por cada tanda que domines sin que la masa se te pegue a la pala."
+      }
+    },
+    {
+      "id": "tecnicas-para-manejar-alta-hidratacion",
+      "heading": "Cómo amasar masas del 70% al 80% sin añadir harina extra",
+      "level": 2,
+      "paragraphs": [
+        "Cuando ves una masa al 72% pegada a tus dedos, la tentación inmediata es espolvorear puñados de harina sobre la mesa. Si haces eso, estás bajando la hidratación real a ciegas y endureciendo el resultado. En su lugar, aplica estas técnicas profesionales:"
+      ],
+      "bullets": [
+        "<strong>Autólisis de 30 minutos:</strong> mezcla harina y agua sin sal ni levadura y deja reposar media hora antes de amasar.",
+        "<strong>Pliegues en bol:</strong> haz 3 series de pliegues suaves cada 20 minutos para tensar el gluten sin calentar la masa.",
+        "<strong>Agua fría:</strong> usa agua de nevera en verano para mantener la masa por debajo de 24 °C.",
+        "<strong>Sémola rimacinata:</strong> estira sobre sémola fina y sacude el exceso antes de hornear."
+      ]
+    },
+    {
+      "id": "biga-y-poolish-en-hidratacion",
+      "heading": "Qué pasa con la hidratación si usas prefermentos (Biga o Poolish)",
+      "level": 2,
+      "paragraphs": [
+        "Si preparas una biga (prefermento seco al 45–50% de agua) o un poolish (prefermento líquido al 100% de agua), recuerda sumar <strong>toda la harina y toda el agua</strong> —tanto del prefermento como del refresco final— para conocer la hidratación real de tu receta.",
+        "Por ejemplo, un poolish de 200 g de harina + 200 g de agua mezclado al día siguiente con 800 g de harina + 450 g de agua da un total de 1.000 g de harina y 650 g de agua: exactamente un 65% de hidratación final, pero con una extensibilidad y aroma mucho mayores. Puedes descubrir más herramientas para dominar estas masas en <a href=\"/utensilios-masa-y-corte/\">utensilios de masa y corte</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer masa al 75% de hidratación con harina común de supermercado?",
+      "answer": "No es recomendable. La harina todo uso de supermercado suele tener entre 9% y 10,5% de proteína (W 150–180) y no tiene fuerza suficiente para retener tanta agua; obtendrás una papilla inmanejable que no sube en el horno. Con harina común, quédate entre el 58% y el 62%."
+    },
+    {
+      "question": "¿El aceite de oliva cuenta dentro del porcentaje de hidratación?",
+      "answer": "Técnicamente no se suma al porcentaje de agua (se expresa aparte como 2% o 3% de grasa sobre la harina), pero sí aporta fluidez y suavidad a la masa. Si añades un 3% de aceite, la masa se sentirá ligeramente más húmeda y manejable."
+    },
+    {
+      "question": "¿Por qué mi masa al 65% se encoge como un chicle al intentar estirarla?",
+      "answer": "No es culpa del agua, sino de falta de reposo. Tras formar los bollos, la masa necesita entre 3 y 6 horas a temperatura ambiente (o atemperar 2–3 horas si viene de la nevera) para que el gluten se relaje y ceda con suavidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cortadores-de-pizza-profesionales",
+    "mejores-cajas-fermentacion-masa-pizza",
+    "oxo-good-grips-cortador-pizza-4-pulgadas",
+    "dreamfarm-scizza-tijeras-pizza-analisis"
+  ]
+}

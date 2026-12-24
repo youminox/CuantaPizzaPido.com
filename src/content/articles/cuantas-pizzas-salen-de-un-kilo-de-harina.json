@@ -1,0 +1,223 @@
+{
+  "id": 40,
+  "slug": "cuantas-pizzas-salen-de-un-kilo-de-harina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utensilios-masa-y-corte",
+  "title": "Cuántas Pizzas Salen de 1 Kilo de Harina (Tabla por Estilo)",
+  "metaDescription": "Rendimiento exacto de 1 kg de harina con agua y sal: cuántas bolas de 200 g, 250 g, 280 g o 550 g obtienes según el estilo de pizza.",
+  "primaryKeyword": "cuantas pizzas salen de 1 kilo de harina",
+  "secondaryKeywords": [
+    "cuantas pizzas salen de 1 kilo de harina guia",
+    "cuantas pizzas salen de 1 kilo de harina tabla",
+    "consejos utensilios masa y corte"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"cuantas pizzas salen de 1 kilo de harina\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Ooni Dual Platform Scales",
+    "Caputo Pizzeria 00"
+  ],
+  "specsBadge": {
+    "tempSpec": "1 kg harina + 62 % agua + 2,8 % sal = 1.650 g masa total",
+    "sizeSpec": "Napolitana (250–270 g): 6 pizzas de 30–32 cm",
+    "fuelOrMaterialSpec": "Fina casera (200 g): 8 pizzas de 26–28 cm",
+    "keyAlert": "La hidratación (58 % a 75 %) cambia el peso total de masa obtenido"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1246,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "De <strong>1 kilo de harina</strong> salen entre <strong>6 y 8 pizzas medianas</strong> según la hidratación y el peso de cada bollo. Con una hidratación estándar del 62–65 % obtienes unos <strong>1.650 a 1.680 gramos de masa total</strong>: eso rinde <strong>6 pizzas napolitanas de 270 g</strong> (30–32 cm), 8 pizzas finas de 205 g, o 3 pizzas rectangulares de bandeja de 550 g.",
+  "products": [
+    {
+      "name": "Ooni Dual Platform Scales",
+      "badge": "División exacta de bollos",
+      "bestFor": "Pesar el kilo de harina, el agua, la sal y dividir los 6 u 8 bollos con el mismo peso",
+      "tempSpec": "Capacidad de 10 kg + microplataforma de 0,1 g",
+      "sizeSpec": "Plataforma amplia para boles grandes",
+      "fuelOrMaterialSpec": "Acero inoxidable con pantalla LCD dual",
+      "priceRange": "45–59 €",
+      "keySpecs": [
+        "Pesa 1.000 g de harina + 650 g de agua en un solo bol sin desbordar",
+        "Mide 1,5 g o 2 g exactos de levadura seca sin redondeos",
+        "Ideal para porcionar bollos de 250 g idénticos"
+      ],
+      "pros": [
+        "Garantiza que todas las pizzas tengan el mismo grosor y tiempo de cocción.",
+        "Evita errores al medir levadura con cucharillas."
+      ],
+      "cons": [
+        "Requiere pilas AAA (incluidas normalmente en el paquete)."
+      ],
+      "analysis": "Cuando amasas 1 kg de harina, dividir los bollos a ojo suele dejar uno de 310 g y otro de 210 g que se quema antes en el horno. La <strong>Ooni Dual Platform Scales</strong> resuelve tanto el pesado exacto de la levadura en décimas de gramo como el porcionado uniforme de cada bola.",
+      "queryES": "Ooni Dual Platform Scales bascula pizza",
+      "queryUS": "Ooni Dual Platform Digital Scales"
+    },
+    {
+      "name": "Caputo Pizzeria 00",
+      "badge": "Harina estándar napolitana",
+      "bestFor": "Sacar 6 bolas de 270 g elásticas, aireadas y fáciles de estirar a mano",
+      "tempSpec": "Fuerza W260–270, proteína 12,5 %",
+      "sizeSpec": "Paquete de 1 kg o saco de 5 kg",
+      "fuelOrMaterialSpec": "Trigo blando tipo 00 molido fino en Nápoles",
+      "priceRange": "3–5 € (1 kg)",
+      "keySpecs": [
+        "Soporta fermentaciones de 8 a 24 horas con gran estabilidad",
+        "Elasticidad equilibrada que no se encoge al estirar",
+        "Ideal para hidrataciones del 60 % al 65 %"
+      ],
+      "pros": [
+        "Consigue bordes alveolados y base fina sin romperse.",
+        "Muy predecible tanto en horno doméstico como en horno de 450 °C."
+      ],
+      "cons": [
+        "Si fermentas más de 48 horas en nevera conviene pasar a Caputo Cuoco (roja)."
+      ],
+      "analysis": "No todas las harinas absorben igual el agua de 1 kilo. La <strong>Caputo Pizzeria 00</strong> (saco azul) es la referencia mundial para obtener 6 pizzas napolitanas perfectas de 1 kg de harina al 62–65 % de hidratación sin que la masa quede pegajosa.",
+      "queryES": "harina Caputo Pizzeria 00 1 kg",
+      "queryUS": "Caputo Tipo 00 Pizzeria Flour"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-1-kilo-harina-no-es-1-kilo-masa",
+      "heading": "Por qué 1 kg de harina se convierte en ~1.650 g de masa",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente calcula las raciones pensando que de 1 kilo de harina sale 1 kilo de masa, pero olvidan sumar el agua, la sal y (si la receta lleva) el aceite. En panadería y pizzería la harina es siempre el 100 % de referencia.",
+        "Si añades un 62 % de agua (620 ml = 620 g) y un 2,8 % de sal (28 g) más 2 g de levadura seca, el peso total de la masa asciende a <strong>1.650 gramos</strong>. Si subes la hidratación al 70 % para una pizza en bandeja, llegas a <strong>1.730 gramos</strong> de masa lista para dividir. Para calcular primero cuántas pizzas necesitas para tus comensales, usa nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ],
+      "table": {
+        "caption": "Rendimiento exacto de 1 kg de harina según estilo de pizza e hidratación",
+        "headers": [
+          "Estilo de pizza",
+          "Hidratación típica",
+          "Masa total obtenida",
+          "Peso por bollo",
+          "Pizzas resultantes",
+          "Diámetro aprox."
+        ],
+        "rows": [
+          [
+            "Fina / Infantil",
+            "60 % (600 g agua)",
+            "~1.630 g",
+            "200 g",
+            "8 pizzas",
+            "26–28 cm"
+          ],
+          [
+            "Napolitana clásica",
+            "62 % (620 g agua)",
+            "~1.650 g",
+            "250–270 g",
+            "6 pizzas",
+            "30–32 cm"
+          ],
+          [
+            "Contemporánea / Canotto",
+            "68 % (680 g agua)",
+            "~1.710 g",
+            "280 g",
+            "6 pizzas",
+            "30–32 cm (borde alto)"
+          ],
+          [
+            "New York Style",
+            "62 % + 3 % aceite",
+            "~1.680 g",
+            "335 g",
+            "5 pizzas",
+            "35–36 cm"
+          ],
+          [
+            "Familiar XL",
+            "62 % (620 g agua)",
+            "~1.650 g",
+            "410 g",
+            "4 pizzas",
+            "40 cm"
+          ],
+          [
+            "Romana en bandeja (Teglia)",
+            "75 % + 2,5 % aceite",
+            "~1.805 g",
+            "600 g",
+            "3 bandejas",
+            "30 x 40 cm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "receta-base-1-kilo-harina",
+      "heading": "Receta exacta para 1 kilo de harina (6 pizzas de 275 g)",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas una fórmula equilibrada que funcione tanto en piedra para horno doméstico a 250 °C como en horno portátil a 430 °C, esta proporción te da exactamente 6 bolas de 275 gramos (1.650 g en total) con margen mínimo de merma en el bol:",
+        "Mezcla 1.000 g de harina de fuerza media (W260–280), 620 ml de agua fría o templada, 28 g de sal fina y 2 g de levadura seca instantánea (o 6 g de levadura fresca) para fermentar 24 horas en nevera. Si necesitas escalar esta fórmula para cualquier cantidad de harina, aplica el porcentaje de panadero sobre el peso base."
+      ],
+      "callout": {
+        "label": "Cuenta con una pequeña merma",
+        "text": "Al pasar la masa de la encimera a los recipientes siempre se quedan entre 10 y 20 gramos pegados en manos o bol. Si divides 1.650 g entre 6, te saldrán 6 bolas reales de unos 270–272 g cada una."
+      }
+    },
+    {
+      "id": "como-dividir-y-fermentar-las-bolas",
+      "heading": "Cómo dividir y fermentar los bollos para que no se peguen entre sí",
+      "level": 2,
+      "paragraphs": [
+        "Una vez amasado el kilo de harina y tras un breve reposo en bloque, llega el momento de bolear (staglio). Corta porciones con una rasqueta metálica y pésalas una a una en la báscula para que todas tengan el mismo gramaje.",
+        "Guarda las 6 u 8 bolas con suficiente separación porque duplicarán su volumen durante la fermentación. Las cajas apilables específicas mantienen la humedad justa sin formar costra seca; puedes ver los mejores modelos en nuestra guía de <a href=\"/mejores-cajas-fermentacion-masa-pizza/\">mejores cajas de fermentación para masa de pizza</a> y otros accesorios en <a href=\"/utensilios-masa-y-corte/\">utensilios de masa y corte</a>."
+      ],
+      "bullets": [
+        "<strong>En táperes individuales:</strong> usa recipientes redondos de 750 ml–1 L ligeramente aceitados.",
+        "<strong>En bandeja de fermentación (60x40 cm):</strong> caben cómodamente 6 bolas de 270 g sin tocarse.",
+        "<strong>Congelación de sobras:</strong> si solo horneas 4 pizzas de las 6, congela los 2 bollos restantes en bolsas herméticas tras la fermentación."
+      ]
+    },
+    {
+      "id": "elegir-peso-bollo-segun-tu-horno",
+      "heading": "Qué peso de bollo elegir según el tamaño de tu pala y tu horno",
+      "level": 2,
+      "paragraphs": [
+        "Antes de decidir si sacar 5, 6 u 8 pizzas de tu kilo de harina, mide el ancho de tu pala o piedra. Si tienes un horno portátil de 12 pulgadas (30 cm de boca), nunca prepares bollos de 350 g porque al estirarlos superarán el tamaño de la pala y se doblarán al entrar. Quédate en 240–260 g (6–7 pizzas por kilo). Si usas horno de cocina con piedra rectangular grande o acero de 38 cm, puedes estirar bolas de 320 g (5 pizzas por kilo) sin problema."
+      ]
+    },
+    {
+      "id": "cuanta-harina-para-grupos",
+      "heading": "Referencia rápida: cuánta harina amasar según invitados",
+      "level": 2,
+      "paragraphs": [
+        "Como orientación práctica para cenas en casa: <strong>500 g de harina</strong> alcanzan para 3 pizzas napolitanas (ideal para 2–3 adultos); <strong>1 kg de harina</strong> alimenta perfectamente a 5–6 adultos (6 pizzas de 270 g); y <strong>1,5 kg de harina</strong> cubren una reunión de 8–10 personas con 9 pizzas variadas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas pizzas medianas salen de 1 kilo de harina?",
+      "answer": "Salen 6 pizzas medianas/napolitanas de 30–32 cm (bollos de 260–275 g) o hasta 8 pizzas finas de 26–28 cm (bollos de 200 g) usando un 62 % de hidratación."
+    },
+    {
+      "question": "¿Cuántos gramos de masa pesa una pizza mediana de pizzería?",
+      "answer": "Una pizza mediana estándar de 30 cm pesa entre 240 y 270 gramos en crudo si es de masa fina/napolitana, y entre 290 y 330 gramos si es de masa más gruesa o estilo americano."
+    },
+    {
+      "question": "¿Puedo usar harina normal de trigo todo uso en lugar de harina 00?",
+      "answer": "Sí, para fermentaciones cortas de 3 a 6 horas o pizzas el mismo día funciona bien bajando la hidratación al 58–60 % (580–600 ml de agua por kilo). Para fermentaciones de 24 horas en nevera necesitas harina de fuerza o 00 con al menos 11,5–12,5 % de proteína."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cortadores-de-pizza-profesionales",
+    "mejores-cajas-fermentacion-masa-pizza",
+    "oxo-good-grips-cortador-pizza-4-pulgadas",
+    "dreamfarm-scizza-tijeras-pizza-analisis"
+  ]
+}

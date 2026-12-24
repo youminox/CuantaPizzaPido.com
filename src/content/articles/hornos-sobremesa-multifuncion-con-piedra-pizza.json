@@ -1,0 +1,232 @@
+{
+  "id": 192,
+  "slug": "hornos-sobremesa-multifuncion-con-piedra-pizza",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "hornos-pizza-electricos",
+  "title": "Mejores Hornos de Sobremesa Multifunción con Piedra Pizza",
+  "metaDescription": "Si buscas un horno compacto para tostar, asar, airfry y hornear pizzas crujientes: Sage Smart Oven Air Fryer Pro, Ninja Foodi y Cecotec Bake&Toast.",
+  "primaryKeyword": "hornos de sobremesa multifuncion con funcion pizza",
+  "secondaryKeywords": [
+    "hornos de sobremesa multifuncion con funcion pizza amazon",
+    "hornos de sobremesa multifuncion con funcion pizza espana",
+    "sage smart oven air fryer pro opiniones",
+    "ninja woodfire oo101eu"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar \"hornos de sobremesa multifuncion con funcion pizza\" con análisis técnico real en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Sage Smart Oven Air Fryer Pro",
+    "Ninja Woodfire OO101EU",
+    "Cuisinart CPZ-120"
+  ],
+  "specsBadge": {
+    "tempSpec": "230 °C a 370 °C según modelo",
+    "sizeSpec": "30–33 cm (12–13 pulgadas)",
+    "fuelOrMaterialSpec": "Eléctricos 1800–2400 W · Convección + piedra/bandeja",
+    "keyAlert": "Un multifunción clásico no llega a 400 °C; si quieres napolitana en 3 min necesitas modelos como Ninja Woodfire o Cuisinart CPZ-120"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "9 min de lectura",
+  "wordCount": 1698,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los <strong>hornos de sobremesa multifunción con función pizza</strong> permiten tostar, asar, freír con aire y hornear pizzas de 30–33 cm sin encender el horno grande de la cocina. Si buscas un electrodoméstico polivalente para cocina diaria que además saque buenas pizzas estilo americano o romana en 7–10 minutos, el <strong>Sage Smart Oven Air Fryer Pro</strong> es el rey por precisión térmica; si priorizas alta temperatura (370 °C) en terraza o jardín, destaca el <strong>Ninja Woodfire OO101EU</strong>.",
+  "comparisonTable": {
+    "caption": "Comparativa de hornos de sobremesa multifunción con función pizza",
+    "headers": [
+      "Modelo",
+      "Temp. máx.",
+      "Capacidad pizza",
+      "Funciones clave",
+      "Uso interior/exterior",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Sage Smart Oven Air Fryer Pro",
+        "230 °C (convección PID)",
+        "33 cm (13 pulgadas)",
+        "10 programas: Pizza, Air Fry, Asar, Fermentar",
+        "Interior (encimera)",
+        "349–429 €"
+      ],
+      [
+        "Ninja Woodfire OO101EU",
+        "370 °C",
+        "30 cm (12 pulgadas)",
+        "8 en 1: Pizza, Ahumador, Asador, Deshidratador",
+        "Solo exterior",
+        "329–399 €"
+      ],
+      [
+        "Cuisinart CPZ-120",
+        "370 °C",
+        "30 cm (12 pulgadas)",
+        "Pizza artesanal, Detroit, New York, Calzone",
+        "Interior (encimera)",
+        "240–320 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sage Smart Oven Air Fryer Pro",
+      "badge": "Mejor multifunción de cocina diaria",
+      "bestFor": "Quienes quieren un horno de encimera que sustituya al horno grande entre semana y hornee pizzas de 33 cm",
+      "tempSpec": "230 °C con control PID Element IQ",
+      "sizeSpec": "33 cm (13 pulgadas)",
+      "fuelOrMaterialSpec": "Eléctrico 2400 W · Acero inoxidable cepillado",
+      "priceRange": "349–429 €",
+      "keySpecs": [
+        "Sistema Element IQ con 5 resistencias de cuarzo independientes",
+        "Programa específico Pizza (para fresca y congelada) + bandeja antiadherente de 33 cm",
+        "Función Super Convection para freidora de aire y gratinados",
+        "Caben moldes de 23 x 33 cm, pollos enteros o pizzas familiares medianas"
+      ],
+      "pros": [
+        "Precalienta en menos de 4 minutos frente a los 20 minutos de un horno empotrado.",
+        "Estabilidad térmica excepcional para hornear pizzas estilo New York, romana en bandeja o Detroit.",
+        "Sirve absolutamente para todo: tostar pan, asar verduras, fermentar masa a 30 °C y freír con aire."
+      ],
+      "cons": [
+        "Alcanza 230 °C, por lo que no hace pizza napolitana de 90 segundos.",
+        "Ocupa bastante fondo en la encimera."
+      ],
+      "analysis": "El <strong>Sage Smart Oven Air Fryer Pro</strong> (equivalente al Breville Smart Oven en América) es el estándar de oro cuando buscas un verdadero horno multifunción de interior. Su secreto está en las 5 resistencias de cuarzo controladas por algoritmo PID: en el modo Pizza concentra más potencia en las barras inferiores para dejar la base crujiente y reparte aire caliente arriba para fundir el queso sin resecarlo. Si colocas además una piedra de cordierita fina o un acero precalentado dentro de su cavidad, consigues resultados sorprendentes en estilos de horno doméstico en 7–9 minutos, gastando la mitad de electricidad que el horno grande de 60 cm. Es la alternativa más versátil frente a los hornos dedicados de <a href=\"/mejores-hornos-pizza-electricos-casa/\">nuestra guía de hornos eléctricos para casa</a>.",
+      "queryES": "Sage Smart Oven Air Fryer Pro horno sobremesa",
+      "queryUS": "Breville Smart Oven Air Fryer Pro"
+    },
+    {
+      "name": "Ninja Woodfire OO101EU",
+      "badge": "Multifunción de alta temperatura (370 °C)",
+      "bestFor": "Quienes tienen terraza o patio y quieren 370 °C reales para pizza en 3 minutos más función ahumador y asador",
+      "tempSpec": "Hasta 370 °C",
+      "sizeSpec": "30 cm (piedra incluida)",
+      "fuelOrMaterialSpec": "Eléctrico 2400 W + pellets de madera para aroma",
+      "priceRange": "329–399 €",
+      "keySpecs": [
+        "8 modos de cocción: Pizza (Artesanal, Fina, New York, Pan), Asar, Hornear, Ahumar",
+        "Incluye piedra de pizza, bandeja pro y pala",
+        "Caja lateral para quemar pellets reales y dar toque ahumado",
+        "Certificación resistente a la intemperie IPX4"
+      ],
+      "pros": [
+        "Sus 370 °C reales permiten hornear pizzas en unos 3 minutos con base tostada.",
+        "El aroma a leña real con un puñado de pellets es un plus único frente a eléctricos puros.",
+        "Control digital exacto sin bombonas de gas."
+      ],
+      "cons": [
+        "Solo apto para exterior por el humo del cajón de pellets y el calor residual.",
+        "Bastante voluminoso y pesado (18 kg)."
+      ],
+      "analysis": "El <strong>Ninja Woodfire OO101EU</strong> rompe la barrera térmica de los hornos multifunción convencionales al subir hasta los <strong>370 °C</strong>. No es un aparato para tener bajo los muebles altos de la cocina, pero si dispones de un balcón amplio o jardín con enchufe, sustituye a la barbacoa de carne, al horno de asados y al horno pizzero de una sola tacada. Con su piedra refractaria incluida y los programas preconfigurados para masa fina o Deep Pan, cualquiera saca una pizza redonda y bien horneada sin necesidad de girar la masa cada 20 segundos.",
+      "queryES": "Ninja Woodfire horno exterior OO101EU",
+      "queryUS": "Ninja Woodfire Outdoor Oven"
+    },
+    {
+      "name": "Cuisinart CPZ-120",
+      "badge": "Especializado de interior (370 °C)",
+      "bestFor": "Quienes quieren un horno de encimera de interior que sí alcance 370 °C con piedra de 30 cm",
+      "tempSpec": "180 °C a 370 °C",
+      "sizeSpec": "30 cm (12 pulgadas)",
+      "fuelOrMaterialSpec": "Eléctrico 1800 W · Acero inoxidable con filtro de carbón",
+      "priceRange": "240–320 €",
+      "keySpecs": [
+        "Alcanza 370 °C dentro de la cocina gracias a su filtro activo de humos",
+        "Incluye piedra de cordierita de 30 cm, molde Deep Dish y pala plegable",
+        "Ventana panorámica de doble vidrio con luz interior"
+      ],
+      "pros": [
+        "Combina alta temperatura pizzera con uso seguro en interior.",
+        "El molde Deep Dish incluido permite hacer pizza estilo Detroit o Chicago."
+      ],
+      "cons": [
+        "Menos polivalente como freidora de aire o tostador diario que el Sage.",
+        "Stock más intermitente en Amazon España frente a USA."
+      ],
+      "analysis": "El <strong>Cuisinart CPZ-120</strong> ocupa el punto medio exacto entre un hornillo pizzero como el <a href=\"/ariete-909-horno-pizza-analisis/\">Ariete 909</a> y un horno multifunción clásico. Aunque su fuerte es la pizza (llega a 370 °C y saca masas artesanales en 5 minutos), su cavidad permite hornear en bandeja profunda, calentar focaccias o gratinar platos de pasta sin ocupar el horno grande.",
+      "queryES": "Cuisinart horno pizza interior 370",
+      "queryUS": "Cuisinart Indoor Pizza Oven CPZ-120"
+    }
+  ],
+  "sections": [
+    {
+      "id": "limites-horno-multifuncion-vs-horno-pizza",
+      "heading": "La verdad sobre la temperatura: 230 °C frente a 370–450 °C",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un horno de sobremesa multifunción hay que alinear expectativas con física térmica. La mayoría de minihornos con función «Air Fry» y programa de pizza del mercado (como los Sage, Cecotec Bake&Toast o Moulinex Optimo) tienen un tope legal de aislamiento doméstico en torno a los <strong>230–250 °C</strong>. A esa temperatura no puedes hacer una pizza napolitana de bordes aireados en 90 segundos, porque la masa necesita al menos 380–400 °C para sufrir ese choque térmico.",
+        "¿Significa eso que no sirvan para pizza? En absoluto. A 230 °C con convección potente y una bandeja metálica o piedra fina precalentada se hacen pizzas estilo New York crujientes, pizzas romanas en bandeja (in teglia), focaccias y pizzas congeladas mucho mejor y más rápido que en un horno empotrado grande. Si lo que buscas es bajar de los 4 minutos en interior, necesitas un modelo específico de 370–400 °C como los de nuestra guía de <a href=\"/mejores-hornos-pizza-sobremesa-calidad-precio/\">hornos de sobremesa calidad-precio</a>."
+      ],
+      "callout": {
+        "label": "Truco para minihornos de 230 °C",
+        "text": "Precalienta el minihorno durante 20 minutos con una piedra fina de cordierita o chapa de acero dentro a máxima potencia. Así compensas la pérdida de temperatura al abrir la puerta y consigues una base tostada sin resecar el queso."
+      }
+    },
+    {
+      "id": "que-mirar-antes-de-elegir",
+      "heading": "Qué especificaciones importan de verdad en un multifunción",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a usar el aparato todos los días del año y los fines de semana para cenar pizza, fíjate en cuatro puntos clave de ficha técnica:"
+      ],
+      "bullets": [
+        "<strong>Potencia mínima de 1800–2400 W:</strong> evita minihornos baratos de 1200 W y gran volumen interior, porque tardan demasiado en recuperar calor al meter una masa fría.",
+        "<strong>Diámetro interior real (mínimo 32 x 32 cm):</strong> comprueba la profundidad útil de la rejilla, no solo las medidas exteriores, para que entre una pizza de 30 cm con la puerta cerrada.",
+        "<strong>Resistencia inferior independiente o modo Pizza:</strong> fundamental para que el calor ataque desde abajo y no solo desde el ventilador superior.",
+        "<strong>Ventilador con velocidad regulable o apagado:</strong> en masas frescas, un flujo de aire excesivo al principio puede resecar la salsa antes de que suba el borde."
+      ]
+    },
+    {
+      "id": "estilos-de-pizza-compatibles",
+      "heading": "Estilos de pizza que salen mejor en cada tipo de horno",
+      "level": 2,
+      "paragraphs": [
+        "Cada aparato brilla en un estilo concreto. En el <strong>Sage Smart Oven Air Fryer Pro</strong>, las pizzas en molde rectangular estilo Detroit, las romanas con 75 % de hidratación y las estilo New York de 32 cm quedan espectaculares porque la distribución de calor es uniforme de esquina a esquina. En cambio, en el <strong>Ninja Woodfire OO101EU</strong> o en el <strong>Cuisinart CPZ-120</strong>, los 370 °C te abren la puerta a masas napolitanas rápidas en 3–5 minutos.",
+        "Si estás dudando entre un multifunción de 230 °C y un hornillo pizzero económico de 400 °C como el <a href=\"/g3-ferrari-delizia-g10006-analisis/\">G3 Ferrari Delizia G10006</a>, piensa en cuántas veces a la semana asarás patatas, tostarás pan o harás alitas frente a cuántas veces harás pizza."
+      ]
+    },
+    {
+      "id": "consumo-electrico-y-espacio",
+      "heading": "Consumo eléctrico frente al horno empotrado y tamaño en cocina",
+      "level": 2,
+      "paragraphs": [
+        "Una ventaja clara de los hornos de sobremesa es el ahorro energético: su cámara de 22 a 30 litros necesita menos de la mitad de energía para alcanzar 230 °C que un horno convencional de 70 litros. Para una sola pizza mediana entre semana, el ahorro en factura eléctrica ronda el 40–50 % por sesión.",
+        "Calcula siempre dejar al menos 10 cm libres por detrás y por arriba respecto a muebles altos de madera, especialmente en modelos de 370 °C. Y para no quedarte corto ni hacer masa de más en tus cenas, ajusta las raciones con nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Qué horno de sobremesa multifunción elegir?",
+    "paragraphs": [
+      "Compra el <strong>Sage Smart Oven Air Fryer Pro</strong> si quieres el mejor electrodoméstico todoterreno de cocina: sustituye al tostador, a la freidora de aire y al horno grande en el 90 % de tus recetas diarias, y hornea pizzas de 33 cm muy dignas en bandeja o piedra fina.",
+      "Elige el <strong>Ninja Woodfire OO101EU</strong> si el aparato va a vivir en tu terraza o patio y quieres combinar pizzas a 370 °C con asados y ahumados reales con pellets. Y quédate con el <strong>Cuisinart CPZ-120</strong> si buscas específicamente llegar a 370 °C dentro de la cocina sin renunciar al formato rectangular de sobremesa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo meter una piedra de cordierita en un horno multifunción de sobremesa?",
+      "answer": "Sí, siempre que dejes al menos 2 cm libres alrededor de la piedra para que circule el aire caliente y no sobrepases el peso máximo de la rejilla. Una piedra fina de 1 a 1,2 cm precalienta mucho más rápido que una de 2 cm en hornos compactos."
+    },
+    {
+      "question": "¿Un horno multifunción con función Air Fry sustituye a un G3 Ferrari o Ariete?",
+      "answer": "No para pizza napolitana rápida. Los multifunción convencionales llegan a 230–250 °C (tardan 8–10 minutos), mientras que un horno eléctrico de pizza como el G3 Ferrari o Ariete llega a 400 °C (4 minutos). En cambio, el multifunción te sirve para asar, tostar y hornear moldes rectangulares."
+    },
+    {
+      "question": "¿Qué diámetro de pizza cabe en un horno de sobremesa estándar?",
+      "answer": "En modelos de 22–28 litros suele caber una pizza de 28 a 30 cm (12 pulgadas). Modelos más amplios como el Sage Smart Oven Air Fryer Pro admiten moldes y bandejas de hasta 33 cm (13 pulgadas)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-electricos-casa",
+    "mejores-hornos-pizza-sobremesa-calidad-precio",
+    "g3-ferrari-delizia-g10006-analisis",
+    "ariete-909-horno-pizza-analisis"
+  ]
+}

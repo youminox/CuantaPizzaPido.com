@@ -1,0 +1,297 @@
+{
+  "id": 267,
+  "slug": "glosario-pizzaiolo-cornicione-staglio-appretto-leoparding",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utensilios-masa-y-corte",
+  "title": "Glosario del Pizzaiolo: Cornicione, Staglio, Puntata y Más",
+  "metaDescription": "Diccionario claro en español de los 25 términos italianos y técnicos que verás en recetas avanzadas y manuales de hornos.",
+  "primaryKeyword": "glosario pizza cornicione staglio appretto puntata",
+  "secondaryKeywords": [
+    "glosario pizza cornicione staglio appretto puntata guia",
+    "glosario pizza cornicione staglio appretto puntata tabla",
+    "consejos utensilios masa y corte"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"glosario pizza cornicione staglio appretto puntata\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Caputo Pizzeria 00",
+    "Ooni Perforated Peel 12"
+  ],
+  "specsBadge": {
+    "tempSpec": "25 términos esenciales explicados sin rodeos",
+    "sizeSpec": "Masa, fermentación, estirado y horneado",
+    "fuelOrMaterialSpec": "Fuerza W, hidratación %, biga, poolish, stesura",
+    "keyAlert": "Entender qué es puntata, staglio y appretto cambia por completo tus recetas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "8 min de lectura",
+  "wordCount": 1536,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En el vocabulario pizzero italiano, la <strong>puntata</strong> es la primera fermentación de la masa en bloque, el <strong>staglio</strong> es el corte y boleado en porciones, el <strong>appretto</strong> es el reposo final de cada bola antes de estirar, el <strong>cornicione</strong> es el borde aireado y el <strong>leoparding</strong> son las motas tostadas características del horneado a 450–500 °C.",
+  "products": [
+    {
+      "name": "Caputo Pizzeria 00",
+      "badge": "Harina de referencia en recetas técnicas",
+      "bestFor": "Aplicar conceptos como fuerza W 260–270, hidratación 62 % y fermentación de 24 h",
+      "tempSpec": "Fuerza W 260–270 · P/L 0,50–0,60",
+      "sizeSpec": "Paquetes de 1 kg o sacos de 5 kg",
+      "fuelOrMaterialSpec": "Harina de trigo blando tipo 00",
+      "priceRange": "3,50–4,50 € / kg",
+      "keySpecs": [
+        "Cumple con los estándares de la pizza napolitana artesanal",
+        "Equilibrio ideal entre elasticidad y extensibilidad (P/L bajo)",
+        "Gran absorción en amasados directos o con prefermento corto"
+      ],
+      "pros": [
+        "Permite seguir al pie de la letra las recetas de pizzaiolos italianos.",
+        "Muy fácil de estirar (stesura) sin que se encoja."
+      ],
+      "cons": [
+        "En hornos domésticos a 250 °C necesita un punto extra de hidratación o aceite para no quedar pálida."
+      ],
+      "analysis": "Cuando lees sobre <em>fuerza W</em> o <em>relación P/L</em> en recetas avanzadas, casi siempre toman como referencia la <strong>Caputo Pizzeria 00</strong>. Tener un paquete en casa te permite practicar todo este glosario con resultados predecibles.",
+      "queryES": "harina Caputo Pizzeria 00",
+      "queryUS": "Caputo 00 Pizzeria Flour"
+    },
+    {
+      "name": "Ooni Perforated Peel 12",
+      "badge": "Dominar la stesura y el lanzamiento",
+      "bestFor": "Lanzar la pizza sin quemar el exceso de sémola o harina en la piedra",
+      "tempSpec": "Aluminio anodizado ligero",
+      "sizeSpec": "12 pulgadas (30 cm)",
+      "fuelOrMaterialSpec": "Pala perforada con borde biselado",
+      "priceRange": "55–69 €",
+      "keySpecs": [
+        "Las perforaciones dejan caer el exceso de sémola antes de entrar al horno",
+        "Borde cónico ultrafino que desliza limpio bajo el disco",
+        "Reduce el humo y el sabor amargo en la base"
+      ],
+      "pros": [
+        "Evita el clásico fallo de la base quemada por harina suelta.",
+        "Muy ligera para girar y sacar pizzas a 450 °C."
+      ],
+      "cons": [
+        "Con masas muy húmedas (>70 %) exige rapidez al cargar y lanzar."
+      ],
+      "analysis": "Parte de lograr un buen <em>leoparding</em> sin amargor está en la pala. La <strong>Ooni Perforated Peel 12</strong> tamiza la sémola sobrante justo antes de lanzar la pizza a la piedra.",
+      "queryES": "Ooni pala perforada 12",
+      "queryUS": "Ooni 12 Perforated Pizza Peel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-25-terminos-pizzaiolo",
+      "heading": "Los 25 términos imprescindibles del pizzaiolo en una sola tabla",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez has abierto una receta avanzada de pizza o el manual de un horno de 500 °C y te has perdido entre palabras italianas e inglesas, guarda esta guía rápida. Incluye los 25 conceptos clave ordenados por fase del proceso (y recuerda calcular tus raciones antes de empezar con nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>):"
+      ],
+      "table": {
+        "caption": "Diccionario rápido de 25 términos técnicos de masa, estirado y horneado",
+        "headers": [
+          "Término",
+          "Fase",
+          "Qué significa exactamente"
+        ],
+        "rows": [
+          [
+            "1. Fuerza W",
+            "Harina",
+            "Índice Chopin que mide la capacidad de la harina para absorber agua y aguantar fermentaciones largas (W 180 floja; W 260–300 media-fuerte; W 350+ muy fuerte)."
+          ],
+          [
+            "2. Relación P/L",
+            "Harina",
+            "Equilibrio entre tenacidad (P) y extensibilidad (L). Para pizza suele buscarse un P/L entre 0,50 y 0,65."
+          ],
+          [
+            "3. Hidratación (%)",
+            "Receta",
+            "Proporción de agua respecto al peso total de harina (ej. 650 g agua en 1.000 g harina = 65 %)."
+          ],
+          [
+            "4. Autólisis",
+            "Amasado",
+            "Reposar solo harina y agua (30–60 min) antes de añadir sal y levadura para formar gluten sin esfuerzo."
+          ],
+          [
+            "5. Biga",
+            "Prefermento",
+            "Prefermento sólido italiano (45–50 % de hidratación) fermentado 16–24 h que aporta aroma complejo y gran volumen."
+          ],
+          [
+            "6. Poolish",
+            "Prefermento",
+            "Prefermento líquido (100 % hidratación: partes iguales de harina y agua) que da masas muy ligeras y crujientes."
+          ],
+          [
+            "7. Masa madre (Lievito madre)",
+            "Fermento",
+            "Fermento natural vivo de harina y agua sin levadura comercial; aporta acidez suave y conservación."
+          ],
+          [
+            "8. Puntata",
+            "Fermentación",
+            "Primera fermentación de toda la masa junta en bloque tras terminar el amasado."
+          ],
+          [
+            "9. Staglio",
+            "Porcionado",
+            "Acción de cortar el bloque de masa y bolearlo en porciones individuales (panetti)."
+          ],
+          [
+            "10. Panetto",
+            "Porcionado",
+            "Cada bola o bollo individual de masa ya boleado (ej. un panetto de 250 g)."
+          ],
+          [
+            "11. Appretto",
+            "Fermentación",
+            "Segunda fermentación o reposo final de los panetti individuales antes de estirarlos."
+          ],
+          [
+            "12. Maduración",
+            "Fermentación",
+            "Descomposición enzimática de almidones y proteínas en frío (24–72 h) que hace la masa más ligera y digestiva."
+          ],
+          [
+            "13. Punto corda",
+            "Amasado",
+            "Momento en que el gluten está bien desarrollado y la masa queda lisa, elástica y se despega del bol."
+          ],
+          [
+            "14. Pliegues (Stretch & Fold)",
+            "Amasado",
+            "Doblar la masa sobre sí misma cada 20–30 minutos para darle estructura sin usar amasadora."
+          ],
+          [
+            "15. Semola rimacinata",
+            "Estirado",
+            "Sémola de trigo duro molida dos veces; no se quema tan rápido como la harina blanca y ayuda a deslizar."
+          ],
+          [
+            "16. Stesura",
+            "Estirado",
+            "Técnica de estirado manual del panetto desde el centro hacia fuera empujando el aire hacia el borde."
+          ],
+          [
+            "17. Slap / Schiaffo",
+            "Estirado",
+            "Giro y golpe suave clásico del pizzaiolo napolitano sobre la mesa para agrandar el disco y sacudir harina."
+          ],
+          [
+            "18. Cornicione",
+            "Pizza",
+            "El borde exterior elevado y alveolado de la pizza napolitana (la «corteza»)."
+          ],
+          [
+            "19. Canotto",
+            "Estilo",
+            "Pizza napolitana contemporánea de cornicione muy alto e inflado (parecido a un bote neumático)."
+          ],
+          [
+            "20. STG (Specialità Tradizionale Garantita)",
+            "Estilo",
+            "Pizza napolitana tradicional certificada: masa directa, hidratación 55–62 %, borde moderado y horno a 485 °C."
+          ],
+          [
+            "21. Fior di latte",
+            "Ingrediente",
+            "Mozzarella fresca elaborada con leche de vaca (con menos agua libre que la de búfala)."
+          ],
+          [
+            "22. Baking Steel",
+            "Equipo",
+            "Plancha gruesa de acero al carbono para horno doméstico; transfiere el calor mucho más rápido que la piedra."
+          ],
+          [
+            "23. Turning peel (Palín)",
+            "Equipo",
+            "Pala redonda pequeña (18–20 cm) usada para girar la pizza dentro del horno y sacarla."
+          ],
+          [
+            "24. Leoparding",
+            "Horneado",
+            "Patrón de pequeñas motas negras y tostadas (como piel de leopardo) en el cornicione por el calor extremo."
+          ],
+          [
+            "25. Oven spring",
+            "Horneado",
+            "Expansión rápida del volumen de la masa en los primeros 20–30 segundos al tocar la piedra caliente."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-fermentacion-vs-maduracion",
+      "heading": "El concepto que más se confunde: fermentación vs maduración",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente usa ambos términos como sinónimos, pero ocurren a ritmos distintos. La <strong>fermentación</strong> es el trabajo de las levaduras consumiendo azúcares para producir gas carbónico (el volumen que hincha la masa). La <strong>maduración</strong> es el trabajo de las enzimas propias de la harina rompiendo cadenas complejas de almidón y proteínas.",
+        "Cuando metes una masa en la nevera a 4 °C durante 48 horas, la fermentación casi se congela, pero la maduración sigue avanzando despacio. Por eso una masa madurada en frío resulta tan ligera en el estómago y se dora mucho mejor en el horno gracias a los azúcares simples liberados."
+      ],
+      "callout": {
+        "label": "Por qué no usar rodillo en pizza napolitana",
+        "text": "Si pasas un rodillo durante la stesura, aplastas las burbujas acumuladas durante el appretto y te quedas sin cornicione. Reserva el rodillo solo para estilos planos muy crujientes como la tarte flambée o la pizza romana tonda."
+      }
+    },
+    {
+      "id": "puntata-staglio-appretto-en-practica",
+      "heading": "Cómo encajan puntata, staglio y appretto en un horario real",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta complicarse la vida para aplicar el flujo italiano en casa. En una receta clásica de 24 horas para cenar el sábado, harías el amasado el viernes por la tarde, dejarías 1 hora de <em>puntata</em> a temperatura ambiente y pasarías el bloque a la nevera toda la noche.",
+        "El sábado a mediodía harías el <em>staglio</em> (cortar y bolear en panetti de 250 g) y guardarías las bolas en cajas herméticas durante 5–6 horas de <em>appretto</em> hasta la hora de estirar. Es exactamente el orden que siguen las pizzerías artesanales."
+      ],
+      "bullets": [
+        "<strong>Más puntata en frío = mejor conservación:</strong> Ideal cuando preparas mucha masa en un solo táper.",
+        "<strong>Más appretto en bola = disco más extensible:</strong> Si tu masa suele encogerse al estirar, dale 1 hora extra de appretto."
+      ]
+    },
+    {
+      "id": "biga-vs-poolish-cuando-elegir",
+      "heading": "Biga vs Poolish: qué prefermento probar primero",
+      "level": 2,
+      "paragraphs": [
+        "Si ya dominas la masa directa y quieres dar un salto de aroma y ligereza, empieza por el <strong>poolish</strong>. Al ser líquido (100 % agua y harina) se mezcla con una simple cuchara en 30 segundos y se integra muy fácil en el amasado final del día siguiente.",
+        "La <strong>biga</strong> (45–50 % de agua) queda suelta en grumos y exige más fuerza de amasado al incorporarla, pero regala un cornicione espectacular en estilos contemporáneos (<em>canotto</em>). Para controlar ambos sin desastres, apóyate en buenas cajas de nuestra guía de <a href=\"/mejores-cajas-fermentacion-masa-pizza/\">mejores cajas de fermentación</a>."
+      ]
+    },
+    {
+      "id": "herramientas-para-aplicar-el-glosario",
+      "heading": "Equipamiento básico para poner en práctica estos términos",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas un laboratorio para hacer pizza de nivel, pero sí tres aliados que hacen justicia a una buena masa: una báscula con precisión de 0,1 g para ajustar la hidratación y levadura, una caja cerrada para que el appretto no haga costra, y un corte limpio para no aplastar el cornicione recién salido.",
+        "Puedes explorar todo el equipamiento recomendado en el hub de <a href=\"/utensilios-masa-y-corte/\">utensilios de masa y corte</a>, comparar <a href=\"/mejores-cortadores-de-pizza-profesionales/\">mejores cortadores profesionales</a> o revisar análisis concretos como el <a href=\"/oxo-good-grips-cortador-pizza-4-pulgadas/\">OXO Good Grips de 4 pulgadas</a> y las tijeras <a href=\"/dreamfarm-scizza-tijeras-pizza-analisis/\">Dreamfarm Scizza</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué significa W 260 en la harina de pizza?",
+      "answer": "La W mide la fuerza de la harina (cantidad y calidad de gluten). Una harina W 260 es de fuerza media-alta, capaz de absorber entre 60–65 % de agua y soportar fermentaciones de 12 a 24 horas."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre cornicione y canotto?",
+      "answer": "Cornicione es simplemente el nombre italiano para cualquier borde de pizza. Canotto hace referencia a un estilo moderno donde el cornicione es exageradamente alto, ancho y aireado como una balsa neumática."
+    },
+    {
+      "question": "¿Se puede hacer leoparding en un horno doméstico de casa?",
+      "answer": "Un leoparding auténtico con motas negras rápidas exige 430–500 °C. En horno doméstico a 250 °C (con acero de hornear y grill) conseguirás un dorado bonito y algunas ampollas tostadas, pero más lento y uniforme."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cortadores-de-pizza-profesionales",
+    "mejores-cajas-fermentacion-masa-pizza",
+    "oxo-good-grips-cortador-pizza-4-pulgadas",
+    "dreamfarm-scizza-tijeras-pizza-analisis"
+  ]
+}

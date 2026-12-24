@@ -1,0 +1,192 @@
+{
+  "id": 55,
+  "slug": "por-que-base-pizza-se-quema-y-queso-queda-crudo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hornos-pizza-exterior",
+  "title": "Por Qué la Base Se Quema y el Queso Queda Pálido",
+  "metaDescription": "Equilibrio entre temperatura de piedra (>450 °C) y llama superior, harina quemada en el suelo y técnica del 'doming' con la pala.",
+  "primaryKeyword": "por que se quema la base de la pizza y arriba queda cruda",
+  "secondaryKeywords": [
+    "por que se quema la base de la pizza y arriba queda cruda guia",
+    "por que se quema la base de la pizza y arriba queda cruda tabla",
+    "consejos hornos pizza exterior"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"por que se quema la base de la pizza y arriba queda cruda\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Etekcity Lasergrip 1080",
+    "Ooni Turning Peel 7"
+  ],
+  "specsBadge": {
+    "tempSpec": "Piedra óptima: 390–430 °C (nunca >460 °C al lanzar)",
+    "sizeSpec": "Doming: elevar la pizza 5–8 cm hacia la bóveda 10 s",
+    "fuelOrMaterialSpec": "Equilibrio conducción (suelo) vs radiación (llama)",
+    "keyAlert": "Mide el centro de la piedra con pirómetro láser y barre la harina negra entre pizzas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1318,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando la base de la pizza se carboniza y el queso queda pálido o crudo existe un <strong>desequilibrio térmico</strong>: la piedra supera los 450–470 °C mientras falta calor radiante arriba, o hay harina quemada acumulada en el suelo. Mide la piedra para lanzar a <strong>400–430 °C</strong>, limpia los restos negros y aplica la técnica del <strong><em>doming</em></strong> acercando la pizza al techo.",
+  "products": [
+    {
+      "name": "Etekcity Lasergrip 1080",
+      "badge": "Diagnóstico instantáneo",
+      "bestFor": "Evitar lanzar sobre una piedra pasada de temperatura (>450 °C)",
+      "tempSpec": "Medición infrarroja hasta 550 °C",
+      "sizeSpec": "Puntero láser de precisión 12:1",
+      "fuelOrMaterialSpec": "Sensor óptico IR digital",
+      "priceRange": "20–28 €",
+      "keySpecs": [
+        "Lee el punto exacto del centro de la piedra en 0,5 segundos",
+        "Evita quemaduras por exceso de precalentamiento",
+        "Pantalla retroiluminada visible en terraza nocturna"
+      ],
+      "pros": [
+        "Elimina las conjeturas al decidir cuándo lanzar la primera pizza.",
+        "Imprescindible en hornos de gas y leña de alta potencia."
+      ],
+      "cons": [
+        "Solo mide temperatura superficial, no del aire interior."
+      ],
+      "analysis": "La mayoría de pizzas con suelo negro ocurren porque el usuario precalienta 35 minutos al máximo sin medir y lanza sobre una piedra a 490 °C. Con un pirómetro como el <strong>Etekcity Lasergrip 1080</strong> sabes con exactitud cuándo el centro de la piedra está en el rango dulce de 400–430 °C.",
+      "queryES": "Etekcity Lasergrip 1080 termometro infrarrojo",
+      "queryUS": "Etekcity Lasergrip 1080 Infrared Thermometer"
+    },
+    {
+      "name": "Ooni Turning Peel 7",
+      "badge": "Clave para la técnica doming",
+      "bestFor": "Girar la pizza cada 20 s y elevarla al techo caliente (doming) cuando el suelo ya está hecho",
+      "tempSpec": "Acero inoxidable resistente a llama directa",
+      "sizeSpec": "Cabeza redonda de 18 cm (7 pulgadas)",
+      "fuelOrMaterialSpec": "Acero inoxidable con mango ergonómico largo",
+      "priceRange": "45–59 €",
+      "keySpecs": [
+        "Cabezal pequeño que entra y gira sin sacar la pizza del horno",
+        "Permite levantar la pizza del suelo en los últimos 10 segundos",
+        "Borde fino para deslizar bajo masas de 60–90 s sin romper"
+      ],
+      "pros": [
+        "Salva pizzas cuyo suelo ya está listo pero aún les falta gratinado arriba.",
+        "Acelera el ritmo en cenas con varias pizzas seguidas."
+      ],
+      "cons": [
+        "Requiere un par de sesiones de práctica para deslizarla con suavidad."
+      ],
+      "analysis": "Un palín de giro como el <strong>Ooni Turning Peel 7</strong> no solo sirve para rotar la pizza sin enfriarla fuera del horno: es la herramienta exacta para hacer <em>doming</em>, es decir, levantar la pizza 5 centímetros del suelo y acercarla a la cúpula caliente durante 10 segundos para terminar de fundir la mozzarella.",
+      "queryES": "Ooni Turning Peel pala giro",
+      "queryUS": "Ooni Turning Peel 7"
+    }
+  ],
+  "sections": [
+    {
+      "id": "desequilibrio-conduccion-vs-radiacion",
+      "heading": "Conducción vs radiación: la física detrás de la base quemada",
+      "level": 2,
+      "paragraphs": [
+        "Una pizza se cuece por dos vías simultáneas: <strong>conducción térmica</strong> desde la piedra hacia la base y <strong>radiación + convección</strong> desde la llama o resistencia superior hacia el tomate, el queso y el borde. Para que ambos lados terminen al mismo tiempo en 60–90 segundos (o en 6 minutos en un horno doméstico), las dos energías deben ir sincronizadas.",
+        "Si la piedra está demasiado caliente respecto al aire superior —por ejemplo, a 475 °C con la llama apagada o muy baja— el suelo se carboniza en 40 segundos mientras la mozzarella sigue blanca y fría. Lo mismo ocurre en un horno eléctrico convencional si pones la bandeja en la ranura inferior cerca de la resistencia de abajo sin activar el grill superior."
+      ]
+    },
+    {
+      "id": "tabla-diagnostico-piedra-vs-cupula",
+      "heading": "Ajustes exactos según tu tipo de horno para igualar suelo y queso",
+      "level": 2,
+      "paragraphs": [
+        "Cada horno tiene una relación distinta entre calor inferior y superior. Ajusta estos parámetros antes de lanzar la siguiente pizza:"
+      ],
+      "table": {
+        "caption": "Equilibrio entre temperatura de piedra y calor superior por tipo de horno",
+        "headers": [
+          "Tipo de horno",
+          "Temp. ideal de piedra",
+          "Control superior / llama",
+          "Qué hacer si la base se quema antes"
+        ],
+        "rows": [
+          [
+            "Horno portátil de gas (Ooni / Gozney / Cozze)",
+            "400–430 °C",
+            "Llama al máximo al precalentar; bajar al 60–70 % al lanzar",
+            "No bajes el gas al mínimo; mantén llama viva arriba o haz doming."
+          ],
+          [
+            "Horno eléctrico sobremesa (400–450 °C)",
+            "380–410 °C",
+            "Resistencia superior al máximo los últimos 45 s",
+            "Lanza con el termostato en punto 2,5–3 y sube a máx. al cerrar."
+          ],
+          [
+            "Horno doméstico empotrado (250–275 °C)",
+            "260–275 °C (en rejilla alta)",
+            "Precalentar 45 min y activar grill superior al meter la pizza",
+            "Sube la piedra a la segunda guía desde arriba, lejos del suelo."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-del-doming-y-control-de-llama",
+      "heading": "La técnica del 'doming' y el error de bajar demasiado el gas",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy extendido en hornos de gas portátiles es bajar el dial al mínimo absoluto nada más lanzar la pizza para «no quemarla». Si haces eso, apagas la llama que envuelve la bóveda y dejas la pizza cocinándose únicamente sobre una piedra a más de 400 °C. Resultado inevitable: suelo tostado y queso pálido.",
+        "En su lugar, si ves que la base ya tiene el moteado marrón perfecto a los 50 segundos pero el queso aún necesita calor, desliza el palín redondo debajo de la pizza y <strong>levántala unos 5 a 8 centímetros hacia el techo del horno durante 8–12 segundos</strong>. Al separarla de la piedra detienes la cocción inferior al instante y expones el queso a la máxima radiación de la cúpula. Esa maniobra se llama <em>doming</em> y salva cualquier pizza en segundos."
+      ],
+      "callout": {
+        "label": "Cuidado con el azúcar en la masa",
+        "text": "Si tu receta lleva miel, malta o azúcar añadido para un horno doméstico de 250 °C y luego la metes en un horno de 430 °C, la base se caramelizará y se volverá negra en menos de 40 segundos. Para hornos de más de 380 °C, usa solo harina, agua, sal y levadura."
+      }
+    },
+    {
+      "id": "harina-quemada-y-queso-muy-frio",
+      "heading": "Harina quemada en la piedra y temperatura de los ingredientes",
+      "level": 2,
+      "paragraphs": [
+        "A veces el problema no está en la temperatura de la piedra, sino en lo que hay encima de ella o en lo fría que entra la cobertura."
+      ],
+      "bullets": [
+        "<strong>Barre la harina quemada entre pizzas:</strong> la sémola o harina que cae en la piedra se convierte en carbón negro tras la primera horneada. Si lanzas la segunda pizza encima de ese polvo negro, la base sabrá amarga y parecerá quemada aunque la masa esté cruda por dentro. Pasa un cepillo de cerdas de latón antes de cada lanzamiento.",
+        "<strong>No uses queso ni tomate recién salidos de la nevera a 3 °C:</strong> unos ingredientes helados roban energía arriba durante los primeros 40 segundos críticos. Sácalos 30 minutos antes.",
+        "<strong>Corta la mozzarella en tiras gruesas, no en bloques gigantes:</strong> los trozos enormes tardan el doble en fundir que el tiempo que tarda la masa en cocer.",
+        "<strong>Planifica tus tandas:</strong> si cocinas para un grupo grande, calcula el número exacto de bollos en nuestra <a href=\"/calculadora/\">calculadora de pizzas</a> para no precipitar los tiempos de recuperación de la piedra."
+      ]
+    },
+    {
+      "id": "ajuste-para-tu-horno-exterior",
+      "heading": "Cómo calibrar tu horno portátil para bordar cada tanda",
+      "level": 2,
+      "paragraphs": [
+        "Dedica la primera sesión con un pirómetro láser a anotar cuántos minutos exactos tarda tu horno en llevar el centro de la piedra a 410 °C. En la mayoría de hornos portátiles de gas son unos 18 a 22 minutos a máxima potencia.",
+        "Si estás buscando un horno con piedra más gruesa y mejor retención de calor superior para evitar estos saltos térmicos, consulta nuestra guía de <a href=\"/mejores-hornos-pizza-exterior/\">mejores hornos de pizza para exterior</a>, los <a href=\"/mejores-hornos-pizza-gas-portatiles/\">mejores hornos de gas portátiles</a>, o compara equipos estables como el <a href=\"/gozney-roccbox-analisis-opiniones/\">Gozney Roccbox</a> y el <a href=\"/ooni-koda-16-analisis-opiniones/\">Ooni Koda 16</a> dentro de la sección de <a href=\"/hornos-pizza-exterior/\">hornos de pizza exterior</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la temperatura ideal de la piedra para que no se queme la base?",
+      "answer": "Para pizza napolitana en horno de 450–500 °C, el punto óptimo en el centro de la piedra al lanzar es de 400 °C a 430 °C. Por encima de 460 °C es muy fácil quemar la base antes de que funda el queso."
+    },
+    {
+      "question": "¿Por qué se quema la base en mi horno eléctrico de cocina a 250 °C?",
+      "answer": "Probablemente estás colocando la piedra o bandeja demasiado cerca de la resistencia inferior, o usando papel/bandeja oscura sin activar el grill superior. Coloca la piedra en el tercio superior del horno, precalienta 45 minutos y activa el grill al meter la pizza."
+    },
+    {
+      "question": "¿Debo bajar el gas al mínimo al meter la pizza en un Ooni o Gozney?",
+      "answer": "No hasta el mínimo absoluto si quieres gratinado arriba. Baja la llama aproximadamente a un 60–70 % de potencia para suavizar el borde más cercano al quemador mientras mantienes suficiente radiación en la cúpula para fundir la mozzarella."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-exterior",
+    "mejores-hornos-pizza-gas-portatiles",
+    "ooni-koda-16-analisis-opiniones",
+    "gozney-roccbox-analisis-opiniones"
+  ]
+}

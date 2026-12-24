@@ -1,0 +1,264 @@
+{
+  "id": 224,
+  "slug": "hornos-pizza-cozze-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "hornos-pizza-exterior",
+  "title": "Hornos de Pizza Cozze: Gama 13\", 17\", Giratorio y Eléctrico",
+  "metaDescription": "Analizamos todos los hornos Cozze de exterior e interior: relación calidad-precio frente a Ooni y qué modelo elegir según el tamaño de tu familia.",
+  "primaryKeyword": "hornos de pizza cozze comparativa",
+  "secondaryKeywords": [
+    "hornos de pizza cozze comparativa amazon",
+    "hornos de pizza cozze comparativa espana",
+    "cozze 13 gas opiniones",
+    "cozze 17 gas"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) para posicionar \"hornos de pizza cozze comparativa\" con análisis técnico real en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Cozze 13 Gas",
+    "Cozze 17 Gas",
+    "Cozze 13 Giratorio",
+    "Cozze 13 Eléctrico"
+  ],
+  "specsBadge": {
+    "tempSpec": "450 °C (todos los modelos de gas y eléctrico)",
+    "sizeSpec": "34 cm (13\") y 42,5 cm (17\")",
+    "fuelOrMaterialSpec": "Gas propano/butano (5–8 kW) o Eléctrico 2200 W",
+    "keyAlert": "Marca danesa con la mejor relación tamaño-precio en 13\" y 17\"; incluye termómetro frontal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "9 min de lectura",
+  "wordCount": 1724,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La marca danesa <strong>Cozze</strong> ofrece la alternativa más competitiva en precio frente a Ooni y Gozney, con termómetro integrado de serie y piedras ligeramente más amplias (34 cm en lugar de 30 cm). El <strong>Cozze 13 Gas</strong> es el modelo económico para parejas; el <strong>Cozze 13 Giratorio</strong> añade piedra motorizada; el <strong>Cozze 17 Gas</strong> permite hornear pizzas familiares de 42 cm; y el <strong>Cozze 13 Eléctrico</strong> resuelve balcones donde no permiten gas.",
+  "comparisonTable": {
+    "caption": "Comparativa completa de la gama de hornos Cozze",
+    "headers": [
+      "Modelo",
+      "Combustible",
+      "Piedra",
+      "Potencia",
+      "Diferencial clave",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Cozze 13 Gas",
+        "Gas",
+        "34 x 34 cm (10 mm)",
+        "5,0 kW",
+        "Precio muy ajustado + termómetro frontal",
+        "210–260 €"
+      ],
+      [
+        "Cozze 17 Gas",
+        "Gas",
+        "42,5 x 42,5 cm",
+        "8,0 kW",
+        "Quemador en U + tamaño familiar XL",
+        "330–399 €"
+      ],
+      [
+        "Cozze 13 Giratorio",
+        "Gas",
+        "34 cm redonda giratoria",
+        "5,0 kW",
+        "Motor a pilas/USB que gira la piedra sola",
+        "340–399 €"
+      ],
+      [
+        "Cozze 13 Eléctrico",
+        "Eléctrico",
+        "34 x 34 cm",
+        "2200 W",
+        "Sin gas para balcones + display digital",
+        "250–320 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cozze 13 Gas",
+      "badge": "Mejor precio de entrada en gas",
+      "bestFor": "Quienes quieren un horno de gas de 450 °C con 34 cm de piedra por unos 230 €",
+      "tempSpec": "450 °C en 20 min",
+      "sizeSpec": "34 x 34 cm (13\")",
+      "fuelOrMaterialSpec": "Gas 5,0 kW · Acero zincado pintado al polvo",
+      "priceRange": "210–260 €",
+      "keySpecs": [
+        "Termómetro analógico integrado en la parte superior",
+        "Quemador en forma de U que envuelve fondo y laterales",
+        "Boca de 8 cm de altura para pizzas y pan plano",
+        "Piedra de cordierita de 34 x 34 cm incluida"
+      ],
+      "pros": [
+        "Cuesta alrededor de 120–150 € menos que un Ooni Koda 12 teniendo piedra más ancha.",
+        "El quemador en U reparte el calor por tres lados y reduce los giros."
+      ],
+      "cons": [
+        "Las patas no son plegables: ocupa más espacio fijo al guardarlo.",
+        "No incluye tapa frontal de serie en todas las versiones."
+      ],
+      "analysis": "El <strong>Cozze 13 Gas</strong> es probablemente el horno con mejor relación pulgadas-precio del mercado europeo. Mientras otros modelos de entrada se quedan en 30–33 cm con quemador lineal trasero, Cozze monta una piedra de 34 cm y un quemador en forma de U que calienta los tres lados de la cámara. En 20 minutos alcanza los 430–450 °C y saca pizzas napolitanas en unos 2 minutos por mucho menos dinero que la competencia.",
+      "queryES": "Cozze 13 horno pizza gas",
+      "queryUS": "Cozze 13 Gas Pizza Oven"
+    },
+    {
+      "name": "Cozze 17 Gas",
+      "badge": "Gigante familiar a mitad de precio",
+      "bestFor": "Familias y cenas de amigos que buscan 17 pulgadas sin pagar 600 €",
+      "tempSpec": "450 °C en 20–25 min",
+      "sizeSpec": "42,5 x 42,5 cm (17\")",
+      "fuelOrMaterialSpec": "Gas 8,0 kW · 3 quemadores en U",
+      "priceRange": "330–399 €",
+      "keySpecs": [
+        "Potencia masiva de 8,0 kW para recuperar rápido entre pizzas XL",
+        "Piedra de 42,5 cm apta para pizzas de 40 cm",
+        "Termómetro integrado y encendido eléctrico a pilas",
+        "Amplia boca frontal de 44,5 cm"
+      ],
+      "pros": [
+        "Más grande que un Ooni Koda 16 costando unos 200 € menos.",
+        "Sus 8 kW compensan muy bien el tamaño de la cámara."
+      ],
+      "cons": [
+        "Cuerpo voluminoso (60 x 60 cm) y pesado (unos 21 kg) que requiere mesa amplia.",
+        "Consumo de gas elevado si se deja al máximo mucho rato."
+      ],
+      "analysis": "Si quieres hornear pizzas familiares de 38–40 cm pero el presupuesto de un <a href=\"/ooni-koda-16-analisis-opiniones/\">Ooni Koda 16</a> o un Gozney Arc XL se te dispara, el <strong>Cozze 17 Gas</strong> es la alternativa lógica. Su cámara enorme de 42,5 cm te permite lanzar pizzas estilo Nueva York o napolitanas grandes y girarlas con total holgura gracias a sus 8 kW de potencia.",
+      "queryES": "Cozze 17 horno pizza gas",
+      "queryUS": "Cozze 17 Gas Pizza Oven"
+    },
+    {
+      "name": "Cozze 13 Giratorio",
+      "badge": "Cocción automática sin palín de giro",
+      "bestFor": "Principiantes o anfitriones que quieren hornear sin estar pendientes de girar cada 20 s",
+      "tempSpec": "450 °C en 20 min",
+      "sizeSpec": "Piedra redonda giratoria de 34 cm",
+      "fuelOrMaterialSpec": "Gas 5,0 kW + motor giratorio (pilas AA o adaptador)",
+      "priceRange": "340–399 €",
+      "keySpecs": [
+        "Plato giratorio motorizado con interruptor lateral",
+        "Cocción uniforme de 360° sin tocar la pizza dentro del horno",
+        "Termómetro integrado y quemador en U",
+        "Piedra redonda extraíble"
+      ],
+      "pros": [
+        "Elimina el mayor miedo del principiante: quemar un borde por girar tarde.",
+        "Te deja las manos libres para preparar la siguiente masa mientras se hornea la actual."
+      ],
+      "cons": [
+        "El mecanismo añade una pieza móvil que conviene mantener limpia de sémola.",
+        "Solo funciona en formato 13\" (también existe variante de 17\" más cara)."
+      ],
+      "analysis": "El <strong>Cozze 13 Giratorio</strong> democratiza una función que antes solo existía en hornos de más de 700 € (como el Witt ETNA Rotante). Pulsas un botón lateral y la piedra de 34 cm rota suavemente frente a la llama mientras la masa sube de forma homogénea. Para cenas con varios invitados donde estás hablando y estirando la siguiente bola, evita quemaduras tontas.",
+      "queryES": "Cozze 13 giratorio horno pizza",
+      "queryUS": "Cozze 13 Rotating Pizza Oven"
+    },
+    {
+      "name": "Cozze 13 Eléctrico",
+      "badge": "Solución para balcones sin gas",
+      "bestFor": "Terrazas y balcones urbanos donde la normativa prohíbe bombonas de gas",
+      "tempSpec": "450 °C en 20 min",
+      "sizeSpec": "34 x 34 cm",
+      "fuelOrMaterialSpec": "Eléctrico 2200 W · Display digital + tapa",
+      "priceRange": "250–320 €",
+      "keySpecs": [
+        "2200 W de potencia en toma doméstica de 230 V",
+        "Pantalla digital frontal con temperatura exacta",
+        "Incluye tapa metálica para precalentamiento rápido",
+        "Cero bombonas ni reguladores"
+      ],
+      "pros": [
+        "Precio muy por debajo del Ooni Volt 12 ofreciendo los mismos 450 °C en exterior.",
+        "Estabilidad térmica muy buena gracias a la tapa."
+      ],
+      "cons": [
+        "Pensado para exterior o balcón ventilado, no para cocina cerrada."
+      ],
+      "analysis": "El <strong>Cozze 13 Eléctrico</strong> cierra el catálogo ofreciendo 450 °C reales a cualquiera que tenga un enchufe en el balcón y no quiera cargar con bombonas de propano. Su pantalla digital facilita mucho saber cuándo ha llegado a punto, aunque recuerda siempre colocar la tapa durante los 20 minutos previos y entre tandas.",
+      "queryES": "Cozze 13 horno pizza electrico",
+      "queryUS": "Cozze 13 Electric Pizza Oven"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cozze-vs-ooni-y-gozney",
+      "heading": "En qué compite Cozze frente a Ooni y Gozney (y dónde recorta)",
+      "level": 2,
+      "paragraphs": [
+        "Cozze es una marca danesa que ha ganado muchísimo terreno en Amazon España porque ofrece <strong>más centímetros de piedra por cada euro invertido</strong>. Por el precio de un Ooni Koda 12 (33 cm) puedes comprar casi un Cozze 17 Gas (42,5 cm), y el Cozze 13 Gas cuesta unos 120 € menos que sus rivales directos.",
+        "¿Dónde está el recorte para lograr ese precio? Principalmente en los materiales de acabado y portabilidad: los Cozze utilizan acero zincado pintado al polvo (muy resistente a la intemperie, pero menos sofisticado que el aluminio o la silicona del <a href=\"/gozney-roccbox-analisis-opiniones/\">Gozney Roccbox</a>), sus patas son fijas y su temperatura pico real ronda los 440–460 °C frente a los 500 °C de Ooni. En el plato, una diferencia de 30 °C solo alarga la cocción unos 20–30 segundos. Puedes ver cómo encajan frente al resto del mercado en <a href=\"/mejores-hornos-pizza-exterior/\">mejores hornos de pizza de exterior</a>."
+      ]
+    },
+    {
+      "id": "quemador-en-u-y-piedra-34cm",
+      "heading": "La ventaja práctica del quemador en U y los 34 cm",
+      "level": 2,
+      "paragraphs": [
+        "Ese centímetro y medio extra respecto a los hornos de 12 pulgadas (34 cm frente a 30–33 cm) se nota más de lo que parece sobre papel. Te da aire a ambos lados de la pala de 30 cm para lanzar sin golpear las paredes y te permite hacer pizzas de 31–32 cm reales.",
+        "Además, el quemador en forma de U envuelve el fondo y los dos laterales de la piedra, lo que reduce el número de giros necesarios respecto a un quemador trasero recto. Si quieres comparar esta arquitectura frente a otras marcas de gas, consulta nuestra guía de <a href=\"/mejores-hornos-pizza-gas-portatiles/\">mejores hornos de pizza de gas portátiles</a>."
+      ],
+      "callout": {
+        "label": "Revisa el regulador de gas antes de estrenar",
+        "text": "Muchos modelos Cozze vendidos en Amazon Europa no incluyen la manguera ni el regulador de gas en la caja (o traen conector específico alemán de 50 mbar en ciertos lotes). Comprueba siempre qué incluye el anuncio y ten a mano un kit homologado de 30 mbar para bombona española si no viene."
+      }
+    },
+    {
+      "id": "vale-la-pena-el-modelo-giratorio",
+      "heading": "Cozze 13 Giratorio: ¿comodidad real o pieza innecesaria?",
+      "level": 2,
+      "paragraphs": [
+        "Girar una pizza dentro de un horno de 450 °C requiere cierta práctica durante las tres primeras cenas: si entras demasiado pronto con el palín, la base aún está blanda y se arruga; si tardas 10 segundos de más, se quema el borde trasero. El <strong>Cozze 13 Giratorio</strong> elimina por completo esa curva de aprendizaje.",
+        "Mientras la piedra rota de forma constante, el borde recibe el calor de la llama en U por todo el perímetro a la vez. Es ideal si cocinas para invitados y quieres conversar sin estar pegado a la boca del horno, aunque exige limpiar con un cepillo la sémola caída bajo el plato al enfriarse."
+      ]
+    },
+    {
+      "id": "como-planificar-capacidad-13-vs-17",
+      "heading": "Cómo elegir entre 13\" y 17\" según tus invitados",
+      "level": 2,
+      "paragraphs": [
+        "Para cenas habituales de 2 a 4 personas con pizzas individuales de 250 g, el formato de 13 pulgadas calienta más rápido, gasta menos gas y ocupa menos mesa. Si en cambio haces reuniones frecuentes de 6 a 12 personas donde quieres sacar pizzas familiares de 40 cm para cortar en 8 porciones al centro, el Cozze 17 te ahorrará la mitad de lanzamientos.",
+        "Antes de decidir tamaño, calcula cuántas pizzas necesita tu grupo real en nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ],
+      "bullets": [
+        "<strong>Cozze 13 (Gas o Eléctrico):</strong> ideal para mesas auxiliares de 70–80 cm de ancho.",
+        "<strong>Cozze 17 Gas:</strong> necesita una mesa exterior sólida de al menos 75 cm de fondo y una pala de 14\" o 16\"."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Qué horno Cozze comprar?",
+    "paragraphs": [
+      "Si buscas gastar lo mínimo posible en un horno de gas solvente y fiable para terraza, el <strong>Cozze 13 Gas</strong> es imbatible en precio. Si tienes jardín, familia numerosa o haces fiestas a menudo, el <strong>Cozze 17 Gas</strong> te da tamaño XXL por el precio de un horno pequeño de otras marcas.",
+      "Elige el <strong>Cozze 13 Giratorio</strong> si priorizas cero estrés y bordes uniformes sin dominar el palín de giro, y quédate con el <strong>Cozze 13 Eléctrico</strong> si vives en un piso con balcón donde el gas está prohibido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los hornos Cozze traen funda protectora o pala incluida?",
+      "answer": "Por defecto la caja básica incluye únicamente el horno y la piedra de cordierita (y la tapa frontal en el modelo eléctrico). Tanto la pala de aluminio como la funda impermeable y, en muchos casos, el kit de regulador de gas se venden por separado o en packs específicos."
+    },
+    {
+      "question": "¿Cuánto tarda en hacerse una pizza en un horno Cozze?",
+      "answer": "Tras 20 minutos de precalentamiento con la piedra entre 420 y 450 °C, una pizza napolitana fresca tarda entre 90 segundos y 2 minutos y medio según el grosor y la cantidad de ingredientes."
+    },
+    {
+      "question": "¿Se puede usar el Cozze 13 Giratorio si se agotan las pilas a mitad de la cena?",
+      "answer": "Sí. Aunque el motor se pare, la piedra sigue funcionando como una base refractaria normal de 34 cm y puedes girar la pizza manualmente con una pala o palín redondo sin problema."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-exterior",
+    "mejores-hornos-pizza-gas-portatiles",
+    "ooni-koda-16-analisis-opiniones",
+    "gozney-roccbox-analisis-opiniones"
+  ]
+}

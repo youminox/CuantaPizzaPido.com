@@ -1,0 +1,224 @@
+{
+  "id": 134,
+  "slug": "tabla-temperaturas-y-tiempos-horneado-por-estilo-pizza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hornos-pizza-exterior",
+  "title": "Tabla de Temperaturas y Tiempos por Estilo (230 °C a 485 °C)",
+  "metaDescription": "Referencia rápida desde los 220–230 °C de una Chicago Deep Dish (30 min) hasta los 485 °C de una Napolitana en 60 segundos.",
+  "primaryKeyword": "temperatura y tiempo horneado pizza segun estilo",
+  "secondaryKeywords": [
+    "temperatura y tiempo horneado pizza segun estilo guia",
+    "temperatura y tiempo horneado pizza segun estilo tabla",
+    "consejos hornos pizza exterior"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"temperatura y tiempo horneado pizza segun estilo\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Etekcity Lasergrip 1080",
+    "Ooni Koda 16"
+  ],
+  "specsBadge": {
+    "tempSpec": "Rango completo: 220 °C (Deep Dish) a 485 °C (Napolitana)",
+    "sizeSpec": "Tiempos de 60 segundos a 35 minutos según hidratación y grosor",
+    "fuelOrMaterialSpec": "Horno eléctrico doméstico, piedra/acero y horno exterior de gas",
+    "keyAlert": "Mide siempre la temperatura de la piedra, no solo la del aire del horno"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1380,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cada estilo de pizza exige su propio equilibrio entre calor de suelo y radiación superior: la <strong>Napolitana</strong> se hornea a <strong>450–485 °C en 60–90 segundos</strong>, la <strong>New York</strong> a <strong>270–330 °C en 5–7 minutos</strong>, la <strong>Romana al taglio</strong> a <strong>250–280 °C en 12–15 minutos</strong> y la <strong>Chicago Deep Dish</strong> a <strong>220–230 °C en 28–35 minutos</strong>.",
+  "products": [
+    {
+      "name": "Etekcity Lasergrip 1080",
+      "badge": "Herramienta imprescindible de control",
+      "bestFor": "Medir con precisión la temperatura real de la piedra o el acero antes de lanzar la pizza",
+      "tempSpec": "Rango de -50 °C a 550 °C con puntero láser",
+      "sizeSpec": "Compacto de mano",
+      "fuelOrMaterialSpec": "Termómetro infrarrojo digital con pila de 9V",
+      "priceRange": "18–26 €",
+      "keySpecs": [
+        "Lectura instantánea en menos de 1 segundo sin tocar la piedra",
+        "Cubre desde el frío de la nevera hasta los 485 °C de un horno napolitano",
+        "Pantalla retroiluminada para sesiones nocturnas en terraza"
+      ],
+      "pros": [
+        "Evita lanzar la pizza cuando la piedra aún está tibia o demasiado caliente.",
+        "Muy barato frente a lo que ahorra en pizzas quemadas."
+      ],
+      "cons": [
+        "Mide temperatura superficial; en aceros brillantes conviene apuntar a una zona mate o sémola."
+      ],
+      "analysis": "El dial del horno de cocina o la llama de un horno de gas nunca te dicen a qué temperatura exacta está el centro de la piedra. Con el <strong>Etekcity Lasergrip 1080</strong> apuntas al centro de la solera y sabes en medio segundo si estás a 310 °C para una estilo New York o a 440 °C para una napolitana auténtica.",
+      "queryES": "Etekcity Lasergrip 1080 termometro infrarrojo",
+      "queryUS": "Etekcity Lasergrip 1080 Infrared Thermometer"
+    },
+    {
+      "name": "Ooni Koda 16",
+      "badge": "Versatilidad de 280 °C a 500 °C",
+      "bestFor": "Alternar entre napolitana de 60 segundos y pizzas New York de 320 °C bajando la llama",
+      "tempSpec": "Hasta 500 °C con dial regulable de llama en L",
+      "sizeSpec": "Pizzas de hasta 40 cm (16 pulgadas)",
+      "fuelOrMaterialSpec": "Gas propano/butano con piedra de cordierita de 15 mm",
+      "priceRange": "549–599 €",
+      "keySpecs": [
+        "Quemador en L que permite controlar la llama desde muy baja hasta máxima",
+        "Boca ancha para pizzas familiares o sartenes Detroit",
+        "Alcanza 450 °C en unos 20 minutos"
+      ],
+      "pros": [
+        "Cubre prácticamente todos los estilos rápidos e intermedios en un solo aparato.",
+        "Gran superficie para girar sin quemar los bordes."
+      ],
+      "cons": [
+        "Uso exclusivo en exteriores bien ventilados."
+      ],
+      "analysis": "Si quieres un equipo capaz de pasar de los 485 °C de una napolitana a los 310 °C de una New York o tonda romana en el mismo fin de semana, el <strong>Ooni Koda 16</strong> es una de las plataformas más versátiles del mercado, como detallamos en nuestro <a href=\"/ooni-koda-16-analisis-opiniones/\">análisis del Ooni Koda 16</a>.",
+      "queryES": "Ooni Koda 16 horno pizza gas",
+      "queryUS": "Ooni Koda 16 Gas Powered Pizza Oven"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-maestra-temperaturas-tiempos",
+      "heading": "Tabla maestra de temperaturas y tiempos por estilo de pizza",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al hacer pizza en casa es aplicar la misma receta y el mismo tiempo a estilos que funcionan con físicas opuestas. Una masa con aceite y azúcar pensada para horno doméstico se carboniza en veinte segundos dentro de un horno a 480 °C, mientras que una masa napolitana sin grasa ni azúcar queda pálida y correosa si se hornea 12 minutos a 230 °C.",
+        "En esta tabla tienes la referencia exacta de temperatura objetivo en la piedra o molde, tiempo medio de horneado, hidratación recomendada y tipo de equipo ideal. Antes de preparar la masa, recuerda ajustar el peso por ración en nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ],
+      "table": {
+        "caption": "Temperaturas de piedra/horno y tiempos de cocción por estilo de pizza",
+        "headers": [
+          "Estilo de pizza",
+          "Temperatura objetivo",
+          "Tiempo de horneado",
+          "Hidratación habitual",
+          "Horno / Superficie ideal"
+        ],
+        "rows": [
+          [
+            "Napolitana tradicional",
+            "450–485 °C",
+            "60–90 segundos",
+            "60–65 %",
+            "Horno exterior gas/leña (piedra biscotto o cordierita)"
+          ],
+          [
+            "Napolitana contemporánea (Canotto)",
+            "420–450 °C",
+            "90–110 segundos",
+            "68–75 %",
+            "Horno exterior gas o eléctrico 450 °C"
+          ],
+          [
+            "Tonda Romana (Scrocchiarella)",
+            "330–360 °C",
+            "2,5–3,5 minutos",
+            "55–60 %",
+            "Horno exterior a llama baja o eléctrico potente"
+          ],
+          [
+            "New York Style",
+            "270–320 °C",
+            "5–7 minutos",
+            "60–64 %",
+            "Horno doméstico con Baking Steel o piedra 15 mm"
+          ],
+          [
+            "Romana al Taglio / Pinsa en bandeja",
+            "250–280 °C",
+            "12–16 minutos",
+            "75–82 %",
+            "Horno doméstico + bandeja de acero azul"
+          ],
+          [
+            "Detroit Style (molde hondo)",
+            "240–260 °C",
+            "14–18 minutos",
+            "70–75 %",
+            "Horno doméstico + molde anodizado negro"
+          ],
+          [
+            "Chicago Deep Dish",
+            "220–230 °C",
+            "28–35 minutos",
+            "55–60 % (con grasa)",
+            "Horno doméstico + molde hondo o hierro fundido"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hornos-alta-temperatura-400-485",
+      "heading": "Zona alta (400 °C – 485 °C): Napolitana y cocción ultrarrápida",
+      "level": 2,
+      "paragraphs": [
+        "Por encima de los 420 °C el agua de la superficie de la masa hierve casi de forma instantánea, generando un salto de horno explosivo que infla el cornicione mientras el centro permanece jugoso y la mozzarella apenas suelta suero.",
+        "En este rango trabajan los hornos de gas, leña o pellets de la guía de <a href=\"/mejores-hornos-pizza-exterior/\">mejores hornos de pizza exterior</a> y los <a href=\"/mejores-hornos-pizza-gas-portatiles/\">mejores hornos de pizza de gas portátiles</a>. Si tu horno supera los 460 °C, vigila el punto de la piedra: con cordierita estándar por encima de 460 °C la base puede quemarse antes de que el borde termine de dorarse si no giras la pizza cada 15–20 segundos."
+      ],
+      "callout": {
+        "label": "Regla de la harina 00 sin azúcar",
+        "text": "Nunca añadas azúcar, miel ni malta diastásica a una masa que vaya a entrar en un horno a más de 400 °C. A esa temperatura los azúcares caramelizan demasiado rápido y te dejarán la corteza negra antes de que la miga esté cocida."
+      }
+    },
+    {
+      "id": "zona-media-270-360",
+      "heading": "Zona media (270 °C – 360 °C): New York Style y Tonda Romana",
+      "level": 2,
+      "paragraphs": [
+        "Es el rango favorito para lograr bases firmes que se sostienen rectas al coger una porción con la mano. Al hornear entre 3 y 7 minutos, la masa pierde más humedad superficial y desarrolla una corteza crujiente y tostada de lado a lado.",
+        "Si usas un horno portátil de gas como el Ooni Koda 16 o el <a href=\"/gozney-roccbox-analisis-opiniones/\">Gozney Roccbox</a> para hacer una New York, el truco profesional es precalentar la piedra a 330 °C, lanzar la pizza y bajar inmediatamente la rueda del quemador al mínimo (o incluso apagarla 60 segundos si la llama es muy fuerte) para que la base se dore sin quemar el queso."
+      ],
+      "bullets": [
+        "<strong>En horno doméstico de 250–280 °C:</strong> usa una plancha de acero (Baking Steel) en la balda superior y activa el grill los últimos 2 minutos para imitar los 310 °C de una pizzería neoyorquina.",
+        "<strong>Aceite en la masa:</strong> un 2 % o 3 % de aceite de oliva ayuda a que la miga siga tierna durante cocciones de 5 a 7 minutos."
+      ]
+    },
+    {
+      "id": "zona-baja-220-260",
+      "heading": "Zona baja (220 °C – 260 °C): Bandejas, Detroit y Chicago Deep Dish",
+      "level": 2,
+      "paragraphs": [
+        "Cuando trabajas con masas gruesas, bordes altos o capas dobles de queso y salsa como en Chicago o Detroit, hornear a demasiada temperatura es un desastre: el queso se quema arriba mientras el centro de la masa queda crudo y pastoso.",
+        "Entre 220 °C y 250 °C el calor penetra despacio hasta el corazón del molde. En pizza romana en bandeja o focaccia conviene colocar la chapa en la parte baja del horno durante los primeros 10 minutos para fijar la base crujiente y subirla después a la zona media para gratinar el queso."
+      ]
+    },
+    {
+      "id": "como-ajustar-si-tu-horno-no-llega",
+      "heading": "Qué hacer si tu horno doméstico solo llega a 250 °C",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas un horno de 500 °C para hacer pizzas memorables, pero sí adaptar la técnica. Si tu horno eléctrico de cocina tiene un tope real de 250 °C, precalienta una piedra o acero durante 45–60 minutos, utiliza una hidratación algo más alta (65–68 %) para compensar la pérdida de agua en 7 minutos de cocción y añade un 2 % de aceite de oliva y un 1 % de azúcar o miel para favorecer el dorado.",
+        "Y si quieres dar el salto a cocciones de 60–90 segundos en terraza o balcón, repasa las opciones disponibles en la categoría de <a href=\"/hornos-pizza-exterior/\">hornos de pizza exterior</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se quema la base de mi pizza antes de que se funda el queso?",
+      "answer": "Ocurre por exceso de temperatura en la piedra respecto al calor superior, o por exceso de harina/sémola quemada debajo de la masa. Baja ligeramente la piedra en el horno doméstico, activa el grill superior o reduce la llama del quemador justo tras lanzar la pizza."
+    },
+    {
+      "question": "¿Cuál es la temperatura mínima para que una pizza quede bien en horno eléctrico?",
+      "answer": "Con 250 °C reales sobre una piedra refractaria o plancha de acero precalentada durante 45 minutos puedes sacar excelentes pizzas estilo New York, romana en bandeja o Detroit. Por debajo de 220 °C la masa tiende a secarse como galleta."
+    },
+    {
+      "question": "¿Cuánto tiempo debo esperar entre pizza y pizza en un horno exterior?",
+      "answer": "En hornos portátiles a 450 °C conviene esperar entre 2 y 4 minutos con la llama al máximo tras sacar una pizza para que la piedra recupere los 400–430 °C perdidos al transferir calor a la masa fría."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-exterior",
+    "mejores-hornos-pizza-gas-portatiles",
+    "ooni-koda-16-analisis-opiniones",
+    "gozney-roccbox-analisis-opiniones"
+  ]
+}

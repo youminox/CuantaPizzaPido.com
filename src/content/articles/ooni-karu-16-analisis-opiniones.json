@@ -1,0 +1,225 @@
+{
+  "id": 85,
+  "slug": "ooni-karu-16-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hornos-pizza-exterior",
+  "title": "Ooni Karu 16: Análisis del Horno Multicombustible XL",
+  "metaDescription": "Análisis a fondo del Ooni Karu 16 recomendado por la AVPN: puerta con bisagra, termómetro digital, cocción con leña o gas y comparativa frente a Koda 16.",
+  "primaryKeyword": "ooni karu 16 analisis",
+  "secondaryKeywords": [
+    "ooni karu 16 analisis amazon",
+    "ooni karu 16 analisis espana",
+    "ooni karu 16 opiniones",
+    "ooni koda 16"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar \"ooni karu 16 analisis\" con análisis técnico real en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Ooni Karu 16",
+    "Ooni Koda 16",
+    "Gozney Arc XL"
+  ],
+  "specsBadge": {
+    "tempSpec": "500 °C en 15 min · Termómetro digital integrado",
+    "sizeSpec": "Piedra cordierita 42 cm (pizzas de hasta 40 cm)",
+    "fuelOrMaterialSpec": "Multicombustible: leña, carbón o gas (quemador opcional)",
+    "keyAlert": "Certificado por la AVPN; quemador de gas se vende por separado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1462,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El <strong>Ooni Karu 16</strong> es el horno portátil más completo de Ooni gracias a su cámara amplia de 16 pulgadas, su puerta abatible con cristal ViewFlame, su termómetro digital frontal y el respaldo oficial de la AVPN para pizza napolitana. Frente al <strong>Ooni Koda 16</strong> ofrece puerta cerrada, mejor retención térmica con viento y opción de leña real; frente al <strong>Gozney Arc XL</strong> aporta versatilidad multicombustible a un precio algo inferior, aunque exige comprar el módulo de gas aparte.",
+  "comparisonTable": {
+    "caption": "Ooni Karu 16 frente a Ooni Koda 16 y Gozney Arc XL",
+    "headers": [
+      "Modelo",
+      "Combustible",
+      "Diámetro útil",
+      "Puerta y termómetro",
+      "Peso aprox.",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Ooni Karu 16",
+        "Leña, carbón y gas (accesorio)",
+        "40 cm (16\")",
+        "Puerta con bisagra + digital",
+        "28,4 kg",
+        "799–849 € (+ gas)"
+      ],
+      [
+        "Ooni Koda 16",
+        "Solo gas propano/butano",
+        "40 cm (16\")",
+        "Boca abierta · Sin termómetro",
+        "18,2 kg",
+        "599–649 €"
+      ],
+      [
+        "Gozney Arc XL",
+        "Solo gas propano/butano",
+        "40 cm (16\")",
+        "Boca abierta · Termómetro digital",
+        "26,5 kg",
+        "799–899 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ooni Karu 16",
+      "badge": "Modelo analizado · Certificado AVPN",
+      "bestFor": "Quienes quieren cocinar con leña o gas indistintamente en un horno de 16 pulgadas con puerta aislante",
+      "tempSpec": "500 °C en 15–18 minutos",
+      "sizeSpec": "Piedra de 42,4 x 42,4 cm (15 mm de grosor)",
+      "fuelOrMaterialSpec": "Acero al carbono recubierto + aislamiento cerámico · Leña/carbón/gas",
+      "priceRange": "799–849 €",
+      "keySpecs": [
+        "Puerta abatible con tecnología ViewFlame para reducir hollín en el cristal",
+        "Termómetro digital frontal conectado a sonda interna de ambiente",
+        "Chimenea regulable con deflector para controlar el tiro de aire",
+        "Piedra de cordierita de 15 mm con gran inercia térmica"
+      ],
+      "pros": [
+        "La puerta cerrada acelera el precalentamiento y protege el horno de rachas de viento en terraza o jardín.",
+        "Puedes hornear pizzas de 40 cm estilo New York o napolitanas de 32 cm con margen cómodo para girarlas.",
+        "Calidad de aislamiento superior que reduce la pérdida de calor entre tandas seguidas."
+      ],
+      "cons": [
+        "El quemador de gas se vende por separado (~100–120 €), encareciendo el conjunto si no solo usas leña.",
+        "Sus 28,4 kg lo hacen menos portátil que un horno de 12 pulgadas."
+      ],
+      "analysis": "El <strong>Ooni Karu 16</strong> supuso un salto generacional respecto a los hornos abiertos de la propia marca. Al cerrar la boca con una puerta acristalada durante el precalentamiento, la piedra de 15 mm alcanza 450–500 °C de manera mucho más homogénea y el consumo de combustible baja notablemente. Además, su cámara alta permite controlar tanto fuego vivo de madera de encina o haya para napolitana en 60 segundos como fuego bajo con gas para estilos más crujientes de 3–4 minutos.",
+      "queryES": "Ooni Karu 16 horno pizza",
+      "queryUS": "Ooni Karu 16 multi-fuel pizza oven"
+    },
+    {
+      "name": "Ooni Koda 16",
+      "badge": "Rival solo gas más ligero",
+      "bestFor": "Quienes solo quieren encender el gas con un clic y hornear sin gestionar leña ni chimenea",
+      "tempSpec": "500 °C en 20 min",
+      "sizeSpec": "Piedra de 40,6 cm (16\")",
+      "fuelOrMaterialSpec": "Solo gas · Quemador en L",
+      "priceRange": "599–649 €",
+      "keySpecs": [
+        "Quemador en forma de L que calienta fondo y un lateral a la vez",
+        "Peso contenido de 18,2 kg con patas plegables",
+        "Sin chimenea ni cenizas que limpiar"
+      ],
+      "pros": [
+        "Aproximadamente 200 € más barato que el Karu 16.",
+        "Listo para funcionar en segundos sin montaje de puerta ni tubo."
+      ],
+      "cons": [
+        "Sin puerta ni termómetro integrado.",
+        "Más sensible al viento lateral en jardines expuestos."
+      ],
+      "analysis": "El <strong>Ooni Koda 16</strong> sigue siendo el favorito de quienes priorizan comodidad pura con gas y menor peso. No tiene la puerta ni el aislamiento reforzado del Karu 16, pero su quemador en L facilita muchísimo el giro de la pizza.",
+      "queryES": "Ooni Koda 16 horno pizza gas",
+      "queryUS": "Ooni Koda 16 gas pizza oven"
+    },
+    {
+      "name": "Gozney Arc XL",
+      "badge": "Rival de diseño y llama lateral",
+      "bestFor": "Amantes del gas que buscan una llama rodante lateral uniforme y estética de horno profesional",
+      "tempSpec": "500 °C",
+      "sizeSpec": "Piedra de 40 cm (16\")",
+      "fuelOrMaterialSpec": "Solo gas · Quemador lateral curvo",
+      "priceRange": "799–899 €",
+      "keySpecs": [
+        "Llama lateral que imita la bóveda de un horno de leña",
+        "Piedra extraíble de 20 mm de grosor",
+        "Termómetro digital integrado en la base"
+      ],
+      "pros": [
+        "Piedra más gruesa (20 mm) que retiene aún más calor en tandas largas.",
+        "Acabado exterior muy cuidado y compacto para ser 16 pulgadas."
+      ],
+      "cons": [
+        "No admite leña ni carbón.",
+        "Precio elevado y sin puerta frontal."
+      ],
+      "analysis": "El <strong>Gozney Arc XL</strong> compite cara a cara con el Karu 16 en presupuesto. Si sabes al 100 % que nunca vas a encender leña, el Arc XL ofrece una piedra más gruesa y una llama lateral muy dócil; si quieres fuego real de madera los fines de semana, gana el Karu 16.",
+      "queryES": "Gozney Arc XL horno pizza",
+      "queryUS": "Gozney Arc XL pizza oven"
+    }
+  ],
+  "sections": [
+    {
+      "id": "puerta-viewflame-y-termometro-digital",
+      "heading": "La puerta con bisagra y el termómetro digital: cambios reales en el uso",
+      "level": 2,
+      "paragraphs": [
+        "En hornos abiertos como el Koda, una racha de viento frío en otoño puede alargar el precalentamiento 10 minutos extra y enfriar la boca de entrada. El <strong>Ooni Karu 16</strong> resuelve esto de raíz con una puerta abatible de vidrio borosilicato equipada con el sistema ViewFlame, que dirige una fina cortina de aire para frenar la acumulación de hollín sobre el cristal.",
+        "En la parte frontal inferior integra un termómetro digital alimentado por pilas conectado a una sonda situada en la zona superior de la cámara. Aunque nunca sustituye a un pirómetro láser para saber la temperatura exacta de la piedra, te da una referencia inmediata de la temperatura ambiente y de cuándo el fuego necesita otro tronco o subir el regulador."
+      ]
+    },
+    {
+      "id": "lena-carbon-o-gas-como-rinde-cada-combustible",
+      "heading": "Leña, carbón o quemador de gas: rendimiento con cada combustible",
+      "level": 2,
+      "paragraphs": [
+        "Con <strong>leña seca de encina, haya o roble</strong> (cortada en tacos de unos 15–20 cm) y una cama inicial de carbón vegetal para estabilizar la brasa, el Karu 16 ofrece un espectáculo de llama rodante que envuelve toda la bóveda y cocina una napolitana en 60–75 segundos. El inconveniente es que exige atención cada 2 o 3 pizzas para reponer un tronco pequeño y esperar a que vuelva a prender.",
+        "Si instalas el <strong>quemador de gas oficial</strong> (tardas menos de 5 minutos con dos tornillos), el Karu 16 se convierte en un horno extremadamente cómodo para cenas entre semana o reuniones con diez invitados donde no quieres vigilar brasas. Puedes profundizar en opciones portátiles revisando nuestra guía de <a href=\"/mejores-hornos-pizza-gas-portatiles/\">mejores hornos de pizza a gas portátiles</a> o compararlo con la competencia en <a href=\"/mejores-hornos-pizza-exterior/\">mejores hornos de pizza para exterior</a>."
+      ],
+      "callout": {
+        "label": "Ojo con la puerta y el gas",
+        "text": "Según las instrucciones de seguridad de Ooni, cuando utilices el Karu 16 con el quemador de gas debes mantener la puerta abierta o seguir estrictamente la posición de chimenea indicada en el manual de tu versión, y encender siempre el gas con la puerta completamente abierta para evitar acumulaciones."
+      }
+    },
+    {
+      "id": "karu-16-vs-koda-16-y-roccbox",
+      "heading": "Ooni Karu 16 frente a Ooni Koda 16 y Gozney Roccbox",
+      "level": 2,
+      "paragraphs": [
+        "La pregunta del millón dentro del catálogo de la marca es si compensa pagar la diferencia frente al <a href=\"/ooni-koda-16-analisis-opiniones/\">Ooni Koda 16</a>. Si vives en un piso con terraza abierta donde sopla aire o si te ilusiona cocinar pan, carnes en hierro fundido y pizzas con fuego de leña real, el Karu 16 justifica cada euro extra gracias a su puerta y mayor altura de boca.",
+        "Si en cambio buscas algo más compacto de 12 pulgadas para llevar en el maletero del coche o gastar menos manteniendo la doble opción de gas y leña, merece la pena revisar nuestro análisis del <a href=\"/gozney-roccbox-analisis-opiniones/\">Gozney Roccbox</a> antes de decidirte."
+      ]
+    },
+    {
+      "id": "espacio-mesa-y-tamano-de-pizzas",
+      "heading": "Dimensiones, mesa recomendada y ritmo en fiestas",
+      "level": 2,
+      "paragraphs": [
+        "Con 50 cm de ancho y más de 81 cm de fondo (incluyendo la bandeja trasera de combustible), el Karu 16 no cabe en cualquier mesita plegable. Necesitas una mesa exterior robusta capaz de soportar 30 kg con margen para apoyar ingredientes y palas de 35–40 cm.",
+        "Su piedra de 42 cm permite hornear pizzas gigantes de 40 cm para compartir, aunque en la práctica resulta más cómodo trabajar pizzas de 30–33 cm para tener espacio de sobra al girarlas. Si vas a organizar una reunión grande en el jardín, calcula primero cuántas bolas preparar usando nuestra <a href=\"/calculadora/\">calculadora de pizzas por persona</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Es el Ooni Karu 16 el horno adecuado para ti?",
+    "paragraphs": [
+      "Elige el <strong>Ooni Karu 16</strong> si quieres el horno doméstico más versátil de 16 pulgadas del mercado, cocinas en exteriores expuestos al viento donde la puerta marca la diferencia y valoras poder alternar entre la tradición de la leña y la comodidad del gas.",
+      "Descarta este modelo y compra el <strong>Ooni Koda 16</strong> si tienes claro que nunca vas a usar leña ni carbón, quieres ahorrar unos 200–300 € sumando el quemador opcional y necesitas mover el horno con frecuencia gracias a sus 10 kg menos de peso."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Ooni Karu 16 incluye el quemador de gas en la caja?",
+      "answer": "No. De serie viene preparado para funcionar con leña y carbón. El quemador de gas (compatible con propano/butano de 30 mbar o 37 mbar según país) se compra como accesorio independiente."
+    },
+    {
+      "question": "¿Qué tamaño máximo de pizza cabe en el Ooni Karu 16?",
+      "answer": "Admite pizzas de hasta 40 cm (16 pulgadas) de diámetro, aunque para pizza napolitana a 480 °C lo más cómodo y seguro al girar es trabajar discos de 30 a 34 cm."
+    },
+    {
+      "question": "¿Se puede usar el Ooni Karu 16 dentro de casa o en un garaje cerrado?",
+      "answer": "Nunca. Tanto con leña como con gas, el Ooni Karu 16 está homologado exclusivamente para uso en exteriores bien ventilados debido al calor radiante y las emisiones de monóxido de carbono."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-exterior",
+    "mejores-hornos-pizza-gas-portatiles",
+    "ooni-koda-16-analisis-opiniones",
+    "gozney-roccbox-analisis-opiniones"
+  ]
+}

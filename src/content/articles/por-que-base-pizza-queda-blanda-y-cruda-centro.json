@@ -1,0 +1,189 @@
+{
+  "id": 94,
+  "slug": "por-que-base-pizza-queda-blanda-y-cruda-centro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "piedras-y-aceros-pizza",
+  "title": "Por Qué la Base Queda Blanda (Soggy Bottom) y Solución",
+  "metaDescription": "Las 4 causas reales: piedra fría, exceso de salsa/queso húmedo, horneado sobre bandeja fría y no usar rejilla de enfriado al salir.",
+  "primaryKeyword": "por que la base de la pizza queda blanda y cruda",
+  "secondaryKeywords": [
+    "por que la base de la pizza queda blanda y cruda guia",
+    "por que la base de la pizza queda blanda y cruda tabla",
+    "consejos piedras y aceros pizza"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"por que la base de la pizza queda blanda y cruda\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Baking Steel Original",
+    "American Metalcraft Pizza Screen"
+  ],
+  "specsBadge": {
+    "tempSpec": "Precalentamiento real: 45–60 min a 250–275 °C",
+    "sizeSpec": "Máx. 70–90 g salsa y 90 g queso escurrido",
+    "fuelOrMaterialSpec": "Acero conductivo (Baking Steel) o piedra cordierita",
+    "keyAlert": "Reposa la pizza 1–2 min en rejilla metálica al salir para evitar condensación"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1208,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una base de pizza queda blanda y cruda en el centro por cuatro fallos concretos: <strong>superficie de horneado sin precalentar</strong> (o usar bandeja metálica fría), <strong>exceso de salsa o mozzarella sin escurrir</strong>, estirar el disco demasiado fino en el centro respecto al borde y apoyar la pizza recién salida sobre un plato plano que atrapa el vapor.",
+  "products": [
+    {
+      "name": "Baking Steel Original",
+      "badge": "Solución definitiva en horno doméstico",
+      "bestFor": "Horno eléctrico de cocina que no supera los 250–275 °C y necesita transferencia térmica agresiva",
+      "tempSpec": "Conductividad 18× superior a la piedra",
+      "sizeSpec": "40,6 × 35,5 cm (6 mm de grosor)",
+      "fuelOrMaterialSpec": "Acero al carbono A36 precurado",
+      "priceRange": "125–155 €",
+      "keySpecs": [
+        "18 veces más conductivo que la cerámica o cordierita",
+        "Peso aproximado de 7 kg que retiene enorme masa térmica",
+        "Prácticamente indestructible frente a choques térmicos"
+      ],
+      "pros": [
+        "Cocina la base en 4–5 minutos dentro de un horno doméstico convencional.",
+        "Elimina por completo el centro crudo y blando cuando se precalienta 45 minutos."
+      ],
+      "cons": [
+        "Es pesado para manipularlo y requiere un curado ligero ocasional con aceite."
+      ],
+      "analysis": "El <strong>Baking Steel Original</strong> transforma un horno convencional de cocina en un equipo capaz de dar un golpe de calor inmediato a la base de la masa antes de que la humedad del tomate cale hacia abajo. Es la mejora más efectiva contra el temido soggy bottom.",
+      "queryES": "Baking Steel Original acero pizza",
+      "queryUS": "Baking Steel Original 16x14"
+    },
+    {
+      "name": "American Metalcraft Pizza Screen",
+      "badge": "Malla perforada económica",
+      "bestFor": "Evitar que la masa se pegue y mejorar el flujo de aire inferior en pizzas finas",
+      "tempSpec": "Hasta 300 °C en horno doméstico",
+      "sizeSpec": "30 a 40 cm (12\"–16\")",
+      "fuelOrMaterialSpec": "Aluminio anodizado perforado",
+      "priceRange": "12–22 €",
+      "keySpecs": [
+        "Malla abierta que deja escapar el vapor por debajo",
+        "Borde sin costuras muy resistente",
+        "Apta también como rejilla de reposo tras hornear"
+      ],
+      "pros": [
+        "Muy económica y facilita pasar la pizza al horno sin pala profesional.",
+        "Permite terminar la base directamente sobre piedra o acero los últimos 2 minutos."
+      ],
+      "cons": [
+        "Por sí sola no almacena calor; rinde mucho mejor combinada con piedra o acero."
+      ],
+      "analysis": "Una <strong>rejilla perforada American Metalcraft</strong> cumple una doble función brillante: sirve para lanzar masas blandas sobre piedra caliente y, sobre todo, funciona como rejilla de enfriado al sacar la pizza para que la base no sude.",
+      "queryES": "American Metalcraft rejilla pizza perforada",
+      "queryUS": "American Metalcraft Pizza Screen 14"
+    }
+  ],
+  "sections": [
+    {
+      "id": "causa-1-piedra-fria-bandeja",
+      "heading": "Causa 1: Piedra sin precalentar o uso de bandeja metálica fría",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno en casa es encender el horno, esperar 10 minutos hasta que se apague el piloto de 250 °C y meter la pizza inmediatamente. Aunque el aire interior esté a 250 °C, una piedra de cordierita tarda entre <strong>45 y 60 minutos</strong> en saturarse de calor hasta su núcleo.",
+        "Si lanzas la masa sobre una piedra tibia o sobre la bandeja esmaltada fría que trae el horno, la parte superior (queso y bordes) se cocinará por convección mientras la base permanece pálida y pastosa. Para resolverlo, precalienta tu <a href=\"/unicook-piedra-cordierita-38x30-analisis/\">piedra de cordierita</a> o plancha de acero un mínimo de 45 minutos en la balda superior o media-alta."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido: por qué falla tu base y cómo corregirlo hoy mismo",
+        "headers": [
+          "Síntoma en la porción",
+          "Causa principal",
+          "Solución inmediata"
+        ],
+        "rows": [
+          [
+            "Base blanca, blanda y húmeda al centro",
+            "Piedra fría o exceso de agua en salsa/queso",
+            "Precalentar 45–60 min + escurrir mozzarella"
+          ],
+          [
+            "Borde quemado pero centro crudo",
+            "Demasiado calor arriba o centro estirado muy fino/húmedo",
+            "Bajar grill hasta los últimos 90 s y reducir salsa"
+          ],
+          [
+            "Sale crujiente pero se ablanda a los 2 minutos",
+            "Se dejó reposar sobre plato plano o tabla cerrada",
+            "Reposar 90 s en rejilla metálica antes de cortar"
+          ],
+          [
+            "Centro apelmazado tipo galleta cruda",
+            "Masa fría recién salida de la nevera",
+            "Atemperar las bolas 2–3 horas antes de estirar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "causa-2-exceso-salsa-y-queso",
+      "heading": "Causa 2: Exceso de tomate líquido y mozzarella sin escurrir",
+      "level": 2,
+      "paragraphs": [
+        "En un horno doméstico que tarda 6–8 minutos en cocer una pizza, el agua contenida en los ingredientes tiene tiempo de sobra para hervir, filtrarse por la masa y convertir el centro en una sopa. Una pizza de 30 cm solo necesita entre <strong>70 y 85 gramos de tomate triturado</strong> escurrido (nunca salsa cocinada muy líquida).",
+        "Lo mismo ocurre con la mozzarella fresca en bola: viene conservada en suero y contiene más del 50 % de agua. Córtala en dados o tiras al menos 2 horas antes y déjala escurrir sobre papel absorbente o un colador en la nevera. Si prefieres no esperar, combina mozzarella rallada de baja humedad (tipo pizza) con pocos trozos de fresca."
+      ],
+      "callout": {
+        "label": "La regla de la transparencia",
+        "text": "Al extender el tomate con el dorso de la cuchara, debes seguir intuyendo ligeramente el tono blanco de la masa debajo en algunos puntos. Si ves un charco rojo opaco, sobra tomate."
+      }
+    },
+    {
+      "id": "causa-3-estirado-desigual-y-temperatura-masa",
+      "heading": "Causa 3: Centro demasiado fino y masa fría de nevera",
+      "level": 2,
+      "paragraphs": [
+        "Cuando estiramos la masa con rodillo o tirando desde el centro sin cuidado, es habitual dejar la zona central con menos de 1 mm de espesor mientras el perímetro acumula masa gruesa. Esa membrana central no tiene estructura para soportar el peso del queso y se rasga o empapa al instante.",
+        "Respeta también la temperatura de la masa: una bola sacada de la nevera a 4 °C roba muchísima energía a la piedra en el primer minuto. Déjala atemperar en su caja entre 2 y 3 horas a temperatura ambiente antes de estirar."
+      ]
+    },
+    {
+      "id": "causa-4-condensacion-al-salir-del-horno",
+      "heading": "Causa 4: Condensación al apoyar la pizza caliente en un plato",
+      "level": 2,
+      "paragraphs": [
+        "Incluso si lograste una base perfecta dentro del horno, puedes arruinarla en 60 segundos al sacarla. Si apoyas la pizza recién horneada directamente sobre un plato de cerámica o una tabla de madera sellada, el vapor que sigue saliendo de la masa queda atrapado debajo, se condensa en agua y ablanda la corteza.",
+        "La técnica profesional consiste en pasar la pizza recién salida a una <strong>rejilla metálica elevada</strong> durante 60–90 segundos antes de cortarla. Ese breve respiro deja escapar el vapor inferior y sella el crujido de la base."
+      ]
+    },
+    {
+      "id": "piedra-vs-acero-horno-domestico",
+      "heading": "Piedra de cordierita vs acero para pizza: cuál resuelve mejor el problema",
+      "level": 2,
+      "paragraphs": [
+        "Si ya controlas la cantidad de salsa y sigues sufriendo bases blandas en tu horno de cocina (limitado a 250 °C), el cuello de botella es el material de la superficie. Una piedra refractaria transmite calor de forma más lenta y pausada; en cambio, una plancha de acero libera su energía térmica mucho más rápido.",
+        "Puedes comparar modelos probados en nuestras guías de <a href=\"/mejores-aceros-para-pizza-baking-steel/\">mejores aceros para pizza (Baking Steel)</a> y <a href=\"/mejores-piedras-refractarias-pizza-cordierita/\">mejores piedras de cordierita</a>, ver nuestro análisis del kit <a href=\"/hans-grill-piedra-pizza-pala-analisis/\">Hans Grill piedra y pala</a> o explorar todo el hub de <a href=\"/piedras-y-aceros-pizza/\">piedras y aceros para pizza</a>. Y si preparas varias pizzas seguidas, calcula tus masas con la <a href=\"/calculadora/\">calculadora de pizzas</a> para no saturar la piedra sin darle 5 minutos de recuperación entre tandas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve prehornear la base 3 minutos sin queso para que no quede blanda?",
+      "answer": "Sí, es un truco válido en hornos domésticos poco potentes sin piedra ni acero: hornea el disco solo con una capa fina de tomate durante 3–4 minutos, saca, añade el queso y hornea otros 4 minutos."
+    },
+    {
+      "question": "¿Es mejor usar papel de horno debajo de la pizza?",
+      "answer": "El papel de horno facilita deslizar la masa, pero retiene humedad bajo la base durante los primeros minutos. Si lo usas sobre piedra o acero caliente, retíralo tirando suavemente a los 2 minutos de cocción."
+    },
+    {
+      "question": "¿Por qué la segunda pizza siempre sale más blanda que la primera?",
+      "answer": "Porque la primera pizza absorbe gran parte del calor superficial de la piedra. Deja el horno cerrado entre 5 y 8 minutos entre pizza y pizza para que la piedra o el acero recuperen temperatura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-piedras-refractarias-pizza-cordierita",
+    "mejores-aceros-para-pizza-baking-steel",
+    "unicook-piedra-cordierita-38x30-analisis",
+    "hans-grill-piedra-pizza-pala-analisis"
+  ]
+}

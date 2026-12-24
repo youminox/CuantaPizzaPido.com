@@ -1,0 +1,205 @@
+{
+  "id": 266,
+  "slug": "como-congelar-y-descongelar-masa-pizza-cruda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utensilios-masa-y-corte",
+  "title": "Cómo Congelar y Descongelar Bolas de Masa de Pizza Cruda",
+  "metaDescription": "En qué punto exacto del levado congelar, cuánto aguanta (hasta 90 días) y cómo atemperarla en nevera para que suba igual que fresca.",
+  "primaryKeyword": "como congelar masa de pizza cruda",
+  "secondaryKeywords": [
+    "como congelar masa de pizza cruda guia",
+    "como congelar masa de pizza cruda tabla",
+    "consejos utensilios masa y corte"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"como congelar masa de pizza cruda\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Babadoh Silicona",
+    "Ooni Pizza Dough Proofing Trays"
+  ],
+  "specsBadge": {
+    "tempSpec": "Congelar a -18 °C tras el primer levado (puntata)",
+    "sizeSpec": "Duración óptima: hasta 90 días",
+    "fuelOrMaterialSpec": "Descongelación lenta en nevera (12–18 h) + 2–3 h ambiente",
+    "keyAlert": "Engrasa ligeramente cada bola para evitar que se forme costra seca en el congelador"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1241,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para <strong>congelar masa de pizza cruda</strong> y que suba como recién hecha, congela las bolas justo después de bolearlas (al terminar el primer levado, sin esperar a que sobrefermenten), úntalas ligeramente con aceite y guárdalas herméticas hasta <strong>90 días</strong>. Descongélalas <strong>12–18 horas en nevera</strong> y atempéralas 2–3 horas antes de estirar.",
+  "products": [
+    {
+      "name": "Babadoh Silicona",
+      "badge": "Recipientes individuales ideales para congelar",
+      "bestFor": "Congelar y descongelar bolas individuales de 250 g sin usar film ni bolsas desechables",
+      "tempSpec": "Silicona alimentaria de -40 °C a 230 °C",
+      "sizeSpec": "Diámetro exacto para 1 bollo de 230–280 g",
+      "fuelOrMaterialSpec": "Silicona platino libre de BPA con tapa hermética",
+      "priceRange": "24–32 € (pack)",
+      "keySpecs": [
+        "Se meten directos del congelador a la nevera sin cambiar de envase",
+        "Evitan quemaduras por frío y que los bollos cojan olores del congelador",
+        "Desmoldado rápido apretando la base flexible de silicona"
+      ],
+      "pros": [
+        "Cero desperdicio de plástico film cada vez que congelas bollos sueltos.",
+        "Apilables tanto en el cajón del congelador como en la nevera."
+      ],
+      "cons": [
+        "Solo cabe un bollo por recipiente; para tandas grandes sale más caro que usar bolsas zip."
+      ],
+      "analysis": "Si sueles hacer masa para 8 pizzas y congelas 4 para otro día, los botes de <strong>Babadoh Silicona</strong> mantienen cada bola redonda, protegida del aire seco del congelador y lista para sacar de una en una.",
+      "queryES": "Babadoh silicona masa pizza",
+      "queryUS": "Babadoh Silicone Dough Containers"
+    },
+    {
+      "name": "Ooni Pizza Dough Proofing Trays",
+      "badge": "Atemperado cómodo tras descongelar",
+      "bestFor": "Dejar crecer varias bolas descongeladas juntas las últimas 3 horas antes de hornear",
+      "tempSpec": "Plástico alimentario resistente al frío",
+      "sizeSpec": "Capacidad para 6 bollos por bandeja",
+      "fuelOrMaterialSpec": "Bandejas apilables con tapa",
+      "priceRange": "49–65 €",
+      "keySpecs": [
+        "Tapa hermética que evita que la masa descongelada haga costra",
+        "Espacio suficiente para que los bollos dupliquen su volumen sin tocarse",
+        "Fácil extracción con rasqueta"
+      ],
+      "pros": [
+        "Perfectas para organizar el atemperado final de 4 o 6 pizzas descongeladas.",
+        "Se limpian en segundos."
+      ],
+      "cons": [
+        "Por tamaño, no caben en congeladores de cajón estrecho; úsalas para la fase de nevera y ambiente."
+      ],
+      "analysis": "Una vez descongeladas en nevera, las bolas necesitan espacio para expandirse a temperatura ambiente sin resecarse. Las <strong>Ooni Pizza Dough Proofing Trays</strong> son el complemento ideal para esa fase final.",
+      "queryES": "Ooni cajas fermentacion masa pizza",
+      "queryUS": "Ooni Pizza Dough Proofing Boxes"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-congelar-y-tiempos",
+      "heading": "En qué momento exacto congelar y cuánto aguanta la masa en el congelador",
+      "level": 2,
+      "paragraphs": [
+        "El error más común es esperar a que los bollos estén completamente fermentados al 100 % y listos para el horno, y entonces meter lo que sobra al congelador. Cuando haces eso, los cristales de hielo rompen parte de la red de gluten ya estirada y al descongelar la masa colapsa.",
+        "El punto óptimo es <strong>justo tras la primera fermentación en bloque (puntata) y el boleado</strong>, cuando la bola está tensa, lisa y apenas ha empezado su segundo levado. Planifica cuántas bolas harás de más usando nuestra <a href=\"/calculadora/\">calculadora de pizzas</a> y sigue estos tiempos:"
+      ],
+      "table": {
+        "caption": "Ciclo completo de congelación y descongelación de bolas de masa cruda",
+        "headers": [
+          "Fase del proceso",
+          "Tiempo recomendado",
+          "Temperatura",
+          "Objetivo técnico"
+        ],
+        "rows": [
+          [
+            "1. Amasado + primer levado",
+            "1–2 horas (o 12 h en frío)",
+            "22–24 °C (o 4 °C)",
+            "Desarrollar gluten y activar suavemente la levadura"
+          ],
+          [
+            "2. Boleado y engrasado",
+            "10 minutos",
+            "Ambiente",
+            "Formar bolas de 250 g con fina película de AOVE"
+          ],
+          [
+            "3. Congelación rápida",
+            "Hasta 90 días",
+            "-18 °C",
+            "Fijar la estructura sin matar la levadura"
+          ],
+          [
+            "4. Descongelación lenta",
+            "12–18 horas",
+            "4 °C (nevera)",
+            "Evitar condensación exterior y deshielo desigual"
+          ],
+          [
+            "5. Atemperado final (appretto)",
+            "2–3 horas",
+            "22–25 °C",
+            "Despertar la levadura y doblar volumen antes de estirar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-del-aceite-y-bolsas",
+      "heading": "Cómo envolver las bolas para que no se peguen ni se resequen",
+      "level": 2,
+      "paragraphs": [
+        "El aire del congelador es extremadamente seco y quema la superficie de cualquier masa descubierta, creando una costra blanca que luego no estira. Por eso debes proteger cada bollo de forma individual.",
+        "Unta tus manos con apenas unas gotas de aceite de oliva virgen extra y acaricia cada bola formada hasta cubrirla con una capa microscópica. Métela en un recipiente individual de silicona o en una bolsa hermética tipo zip sacando todo el aire posible. Si congelas varias en una bandeja grande, ponlas separadas primero 2 horas hasta que estén duras por fuera y pásalas luego a una bolsa grande."
+      ],
+      "callout": {
+        "label": "Sube un 15 % la levadura si vas a congelar",
+        "text": "La congelación prolongada (más de 4 semanas) inactiva aproximadamente un 10–15 % de las células de levadura. Si preparas un lote pensado específicamente para congelar, añade un poquito más de levadura de lo habitual en la receta base."
+      }
+    },
+    {
+      "id": "descongelar-sin-prisas-ni-microondas",
+      "heading": "Cómo descongelar correctamente (y por qué el microondas arruina la masa)",
+      "level": 2,
+      "paragraphs": [
+        "La paciencia lo es todo en el deshielo. Pasa las bolas congeladas del congelador a la nevera la noche anterior (entre 12 y 18 horas antes de cenar). Así el núcleo y la superficie se descongelan al mismo ritmo sin generar charcos de agua ni fermentar por fuera mientras el centro sigue helado.",
+        "Dos o tres horas antes de encender el horno, saca las bolas de la nevera, colócalas en una caja cerrada o bajo un bol invertido ligeramente enharinado y deja que cojan temperatura ambiente (22–25 °C). Verás cómo vuelven a inflarse suaves y llenas de aire. Nunca uses la función descongelar del microondas: cocería los bordes de la masa y mataría la levadura."
+      ],
+      "bullets": [
+        "<strong>¿Y si tengo prisa? (descongelado rápido en 3–4 horas):</strong> Deja la bola en su bolsa cerrada a temperatura ambiente o sobre una encimera templada; tardará unas 3–4 horas, aunque quedará algo menos uniforme que en nevera.",
+        "<strong>Etiqueta siempre la fecha:</strong> Apunta con rotulador el día de congelación y el peso del bollo (250 g, 280 g).",
+        "<strong>Alternativa precocida:</strong> Si quieres pizzas en 5 minutos sin esperar 15 horas de deshielo, hornea la base solo con tomate 2 minutos y congela la base precocida."
+      ]
+    },
+    {
+      "id": "estirado-y-horneado-masa-descongelada",
+      "heading": "Diferencias al estirar y hornear una masa descongelada",
+      "level": 2,
+      "paragraphs": [
+        "Una bola bien congelada y descongelada en nevera se estira sorprendentemente parecida a una fresca, aunque suele ser ligeramente más extensible y algo más delicada en el centro. Usa sémola rimacinata en la mesa para que deslice sin pegarse y evita presionar demasiado el centro con los nudillos.",
+        "Si notas que tras las 3 horas a temperatura ambiente le cuesta un poco mantener la tensión, dale un reposo de 15 minutos más tapada antes de lanzar. Para organizar mejor todo tu flujo de fermentación, consulta nuestras <a href=\"/mejores-cajas-fermentacion-masa-pizza/\">mejores cajas de fermentación</a> y completa tu mesa de trabajo en el hub de <a href=\"/utensilios-masa-y-corte/\">utensilios de masa y corte</a>."
+      ]
+    },
+    {
+      "id": "errores-que-estropean-masa-congelada",
+      "heading": "Tres errores que arruinan la masa congelada",
+      "level": 2,
+      "paragraphs": [
+        "El primero es <strong>volver a congelar</strong> una masa que ya descongelaste: tras dos ciclos de hielo, el gluten queda destrozado y no subirá en el horno. El segundo es dejar la masa más de 4–6 meses en el congelador, donde pierde fuerza fermentativa y absorbe olores.",
+        "El tercero es intentar estirar la bola cuando aún tiene el centro frío (por debajo de 16 °C): la masa se encogerá como un chicle y se rasgará. Deja siempre que alcance temperatura ambiente, hornea y disfruta cortando limpio con herramientas fiables como los <a href=\"/mejores-cortadores-de-pizza-profesionales/\">cortadores profesionales</a>, el <a href=\"/oxo-good-grips-cortador-pizza-4-pulgadas/\">OXO Good Grips de 4 pulgadas</a> o las tijeras <a href=\"/dreamfarm-scizza-tijeras-pizza-analisis/\">Dreamfarm Scizza</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo dura la masa de pizza cruda en el congelador?",
+      "answer": "En condiciones óptimas (bien envuelta sin aire y a -18 °C), mantiene toda su capacidad de levado durante unos 60 a 90 días (hasta 3 meses)."
+    },
+    {
+      "question": "¿Se congela la masa en un bloque grande o ya dividida en bolas?",
+      "answer": "Siempre dividida en bolas individuales de su peso final (por ejemplo, 250 g). Un bloque de 1 kg tarda muchísimo en congelarse y descongelarse de forma pareja, y al dividirlo después perderás el gas acumulado."
+    },
+    {
+      "question": "¿Puedo congelar masa hecha con prefermento (biga o poolish)?",
+      "answer": "Sí, funciona perfectamente. Prepara la masa final, realiza la puntata corta, bolea y congela las bolas engrasadas antes de que completen la maduración final."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cortadores-de-pizza-profesionales",
+    "mejores-cajas-fermentacion-masa-pizza",
+    "oxo-good-grips-cortador-pizza-4-pulgadas",
+    "dreamfarm-scizza-tijeras-pizza-analisis"
+  ]
+}

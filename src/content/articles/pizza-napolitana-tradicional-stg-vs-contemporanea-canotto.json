@@ -1,0 +1,210 @@
+{
+  "id": 43,
+  "slug": "pizza-napolitana-tradicional-stg-vs-contemporanea-canotto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hornos-pizza-exterior",
+  "title": "Pizza Napolitana Tradicional vs Contemporánea (Canotto)",
+  "metaDescription": "Diferencias exactas de hidratación, harina, fermentación y horneado entre la STG clásica de borde moderado y el fenómeno viral Canotto.",
+  "primaryKeyword": "pizza napolitana tradicional vs contemporanea canotto",
+  "secondaryKeywords": [
+    "pizza napolitana tradicional vs contemporanea canotto guia",
+    "pizza napolitana tradicional vs contemporanea canotto tabla",
+    "consejos hornos pizza exterior"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"pizza napolitana tradicional vs contemporanea canotto\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Ooni Koda 16",
+    "Caputo Pizzeria 00"
+  ],
+  "specsBadge": {
+    "tempSpec": "STG: 450–485 °C (60–90 s) | Canotto: 430–450 °C (90–110 s)",
+    "sizeSpec": "Bollo: 250–280 g | Diámetro: 30–33 cm",
+    "fuelOrMaterialSpec": "STG: 58–62% agua directa | Canotto: 68–75% agua con biga/poolish",
+    "keyAlert": "La Canotto exige harinas de fuerza alta (W 300–340) para sostener los alvéolos"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1582,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La <strong>pizza napolitana tradicional (STG)</strong> usa masa directa al 58–62% de hidratación, harina W 260–290 y horneado de 60–90 segundos a 450–485 °C para un borde de 1–2 cm. La <strong>contemporánea (Canotto)</strong> sube al 68–75% de agua con biga o poolish, harina W 300–340 y 90–110 segundos a 430–450 °C para lograr un cornicione hueco de 3–4 cm.",
+  "products": [
+    {
+      "name": "Ooni Koda 16",
+      "badge": "Control de llama para ambos estilos",
+      "bestFor": "Hornear tanto STG a máxima potencia como Canotto modulando el quemador en L",
+      "tempSpec": "Hasta 500 °C en piedra de cordierita",
+      "sizeSpec": "Superficie útil de 40 cm",
+      "fuelOrMaterialSpec": "Gas propano/butano con quemador en L regulable",
+      "priceRange": "550–599 €",
+      "keySpecs": [
+        "Piedra de cordierita de 15 mm de espesor",
+        "Dial de llama progresivo para bajar de 485 °C a 430 °C",
+        "Boca ancha para girar bollos delicados de alta hidratación"
+      ],
+      "pros": [
+        "Permite bajar la llama tras el precalentamiento para evitar que la Canotto se queme antes de secar.",
+        "Alcanza 450 °C estables en 20 minutos."
+      ],
+      "cons": [
+        "Requiere girar la pizza con atención por la concentración de calor en la esquina en L."
+      ],
+      "analysis": "El <strong>Ooni Koda 16</strong> resuelve el mayor reto técnico de la Canotto: regular la llama superior para que un borde alto de 3–4 cm no se queme mientras el interior del alvéolo termina de cocinarse. Si quieres compararlo con otras opciones portátiles, revisa nuestra guía de <a href=\"/mejores-hornos-pizza-exterior/\">mejores hornos de pizza para exterior</a> o el análisis completo del <a href=\"/ooni-koda-16-analisis-opiniones/\">Ooni Koda 16</a>.",
+      "queryES": "Ooni Koda 16 horno pizza gas",
+      "queryUS": "Ooni Koda 16 Gas Pizza Oven"
+    },
+    {
+      "name": "Caputo Pizzeria 00",
+      "badge": "Estándar napolitano W 260–270",
+      "bestFor": "Elaborar pizza napolitana STG tradicional y fermentaciones de 8–24 horas",
+      "tempSpec": "Fuerza W 260–270 (P/L 0,50–0,60)",
+      "sizeSpec": "Saco de 1 kg, 5 kg o 25 kg",
+      "fuelOrMaterialSpec": "Harina de trigo blando tipo 00 sin aditivos",
+      "priceRange": "3,50–5,50 €/kg",
+      "keySpecs": [
+        "Proteína del 12,5% equilibrada para estirado manual sin encogimiento",
+        "Soporta hidrataciones del 58% al 64% sin perder tenacidad",
+        "Molienda ultrafina para base suave y elástica"
+      ],
+      "pros": [
+        "Extensibilidad predecible desde las 8 horas a temperatura ambiente.",
+        "Tostado uniforme y motas de leopardo limpias a 460 °C."
+      ],
+      "cons": [
+        "Para hidrataciones superiores al 70% con biga prolongada conviene mezclarla con una harina de mayor W (como Caputo Nuvola Super)."
+      ],
+      "analysis": "La <strong>Caputo Pizzeria 00</strong> es la referencia histórica para la pizza napolitana STG. Su equilibrio entre elasticidad y extensibilidad permite estirar bollos de 250 g en segundos sin desgarrar el centro, logrando la clásica textura flexible que se dobla «a libretto».",
+      "queryES": "harina Caputo Pizzeria 00 1 kg",
+      "queryUS": "Caputo 00 Pizzeria Flour"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-tecnicas-stg-canotto",
+      "heading": "Diferencias técnicas entre la napolitana STG y la Canotto",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas comparten raíz napolitana —harina tipo 00, agua, sal, levadura y cero grasa añadida en la receta base—, su comportamiento en la mesa y en el horno es opuesto. La <strong>napolitana tradicional STG</strong> (Specialità Tradizionale Garantita, regulada por la AVPN) busca ligereza en el centro, un borde bajo o moderado (<em>cornicione</em> de 1 a 2 cm) y un horneado violento que deje la masa tierna y elástica.",
+        "La <strong>napolitana contemporánea o Canotto</strong> («bote inflable» en italiano) nació en la región de Caserta y Campania para llevar la fermentación indirecta al límite. Al incorporar entre un 68% y un 75% de agua mediante prefermentos como biga o poolish, el vapor interno expande el borde hasta alcanzar 3 o 4 cm de altura con una estructura de panal muy aireada y una corteza exterior fina y ligeramente crujiente."
+      ],
+      "table": {
+        "caption": "Comparativa técnica: Pizza Napolitana STG vs Contemporánea (Canotto)",
+        "headers": [
+          "Parámetro",
+          "Napolitana Tradicional (STG)",
+          "Napolitana Contemporánea (Canotto)"
+        ],
+        "rows": [
+          [
+            "Fuerza de harina (W)",
+            "W 250–290 (11,5–12,5% proteína)",
+            "W 300–340 (13–14% proteína)"
+          ],
+          [
+            "Hidratación (porcentaje panadero)",
+            "58% – 62%",
+            "68% – 75%"
+          ],
+          [
+            "Método de amasado",
+            "Masa directa (todo junto desde el inicio)",
+            "Indirecto con biga (45–50% agua) o poolish (100% agua)"
+          ],
+          [
+            "Fermentación total",
+            "8 a 24 h a temperatura controlada (18–22 °C) o frío parcial",
+            "24 a 48 h con maduración en frío a 4 °C"
+          ],
+          [
+            "Peso del bollo",
+            "240–260 g para 30–32 cm",
+            "260–280 g para 30–32 cm"
+          ],
+          [
+            "Temperatura y tiempo de horno",
+            "450–485 °C durante 60–90 segundos",
+            "430–450 °C durante 90–110 segundos"
+          ],
+          [
+            "Perfil del borde (cornicione)",
+            "1–2 cm, miga suave y continua",
+            "3–4 cm, alvéolos grandes y capa exterior crujiente"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "porcentajes-panaderos-receta",
+      "heading": "Porcentajes panaderos exactos para 4 bollos de 260 gramos",
+      "level": 2,
+      "paragraphs": [
+        "Para comparar ambos estilos en igualdad de condiciones, conviene trabajar siempre con porcentajes panaderos sobre el peso total de la harina (100%). Si quieres ajustar la fórmula automáticamente para 6, 10 o 20 comensales, puedes apoyarte en nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>.",
+        "En la <strong>fórmula STG clásica</strong> (60% hidratación): 640 g de harina tipo 00 (100%), 384 g de agua fría o templada (60%), 18 g de sal fina marina (2,8%) y 1 g de levadura fresca (0,15%) o 0,35 g de levadura seca instantánea para una fermentación de 24 horas (18 h en bloque a 4 °C y 6 h en bollos a 21 °C).",
+        "En la <strong>fórmula Canotto con biga al 50%</strong> (72% hidratación total): prepara primero la biga con 300 g de harina W 320, 135 g de agua (45% sobre la harina de la biga) y 3 g de levadura fresca (1%), dejándola fermentar 18 horas a 18 °C. Al día siguiente, refresca en amasadora con otros 300 g de harina W 320, 297 g de agua muy fría (añadida poco a poco en hilo), 15 g de sal (2,5% del total) y 1 g extra de levadura fresca. Tras 4 horas de bloque en frío y 4–5 horas de atemperado en bollos a 22 °C, la malla estará lista."
+      ],
+      "callout": {
+        "label": "Regla de temperatura del agua en la Canotto",
+        "text": "Al refrescar una biga al 72% de hidratación, la fricción de la amasadora calienta la masa rápido. Usa agua entre 4 °C y 8 °C para cerrar el amasado por debajo de 24 °C y evitar que el gluten se degrade antes de tiempo."
+      }
+    },
+    {
+      "id": "estirado-y-gestion-del-aire",
+      "heading": "El estirado: por qué la Canotto exige más cuidado en el borde",
+      "level": 2,
+      "paragraphs": [
+        "En la napolitana tradicional puedes presionar desde el centro dejando un dedo libre alrededor del perímetro y aplicar la técnica clásica del <em>schiaffo</em> (bofetada suave entre manos) para sacudir el exceso de harina y abrir el disco hasta los 31 cm.",
+        "En la Canotto, ese movimiento brusco puede aplastar los gases acumulados en el borde o desgarrar un centro que ya lleva 72% de agua. Presiona con las yemas de los dedos únicamente el círculo interior, empujando el aire de forma deliberada hacia los últimos 2,5 cm exteriores sin tocar nunca el contorno. Estira levantando suavemente sobre los nudillos y pasa a la pala perforada con sémola rimacinata para no arrastrar harina quemada al horno."
+      ],
+      "bullets": [
+        "<strong>Sémola vs harina 00 en la mesa:</strong> usa semolina rimacinata para estirar la Canotto; resbala mejor en hidrataciones del 70%+ y no se carboniza tan rápido como la 00.",
+        "<strong>Control de la salsa:</strong> en ambos estilos usa tomate triturado a mano (San Marzano o pera) sin cocinar, pero en la Canotto dosifica 70–80 g como máximo para que el centro no colapse.",
+        "<strong>Secado de la mozzarella:</strong> escurre el fior di latte en colador durante al menos 2 horas en nevera; un exceso de suero impide que la base cierre bien."
+      ]
+    },
+    {
+      "id": "horneado-y-temperatura-de-piedra",
+      "heading": "Horneado: por qué la Canotto necesita 20–30 °C menos que la STG",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más comunes al hornear una Canotto es aplicar la misma temperatura extrema de la STG (485–500 °C). Con un borde de 3,5 cm de altura, la llama superior alcanza el cornicione mucho más cerca de la bóveda. A 490 °C, el exterior se carboniza en 45 segundos mientras el interior del borde queda gomoso y húmedo.",
+        "La solución en hornos de gas portátiles como el <a href=\"/gozney-roccbox-analisis-opiniones/\">Gozney Roccbox</a> o el Ooni Koda 16 es precalentar la piedra a 440–450 °C y, justo al lanzar la pizza, bajar el dial de la llama al mínimo o medio-bajo durante los primeros 40 segundos. Así el suelo de cordierita o biscotto sella la base mientras el borde sube progresivamente; en los últimos 30 segundos vuelves a subir la llama para dorar las motas de leopardo. Si buscas alternativas en esta categoría, consulta nuestra comparativa de <a href=\"/mejores-hornos-pizza-gas-portatiles/\">mejores hornos de pizza a gas portátiles</a>."
+      ]
+    },
+    {
+      "id": "cuando-elegir-cada-estilo",
+      "heading": "Qué estilo elegir según tu horno y tus invitados",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes un horno de leña tradicional o un horno de gas que alcanza 470 °C sin problemas y buscas una pizza rápida, fácil de bolear y fiel a la tradición de Nápoles, la <strong>STG</strong> es más agradecida y perdona mejor pequeños errores de temperatura ambiente. Además, se amasa a mano en 10 minutos sin necesidad de batidora planetaria ni espiral.",
+        "Si disfrutas controlando prefermentos, tienes amasadora para trabajar hidrataciones altas y buscas una pizza visualmente espectacular con borde gigante, ligera de digerir gracias a la fermentación larga con biga, la <strong>Canotto</strong> ofrece una experiencia de textura crujiente por fuera y nube por dentro difícil de igualar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer pizza Canotto en un horno doméstico de 250 °C?",
+      "answer": "No con su textura auténtica. A 250 °C la masa tarda 6–8 minutos en cocerse, pierde demasiada humedad y se convierte en pan seco antes de que el borde infle por choque térmico. En horno doméstico conviene usar piedra o acero a 250–280 °C con grill superior, pero el resultado será más cercano a una pizza casera crujiente que a una Canotto."
+    },
+    {
+      "question": "¿Es obligatorio usar biga para lograr el borde Canotto?",
+      "answer": "No es obligatorio, pero ayuda mucho. Un poolish al 100% de hidratación (30% de la harina total) o incluso una masa directa al 68–70% con buena harina W 320 y pliegues cada 30 minutos puede generar un borde alto, aunque la biga aporta mayor estructura vertical y un aroma láctico más complejo."
+    },
+    {
+      "question": "¿Qué diferencia hay entre piedra de cordierita y biscotto di Sorrento?",
+      "answer": "La cordierita estándar transfiere el calor muy rápido, ideal entre 400 °C y 440 °C. El biscotto di Sorrento es arcilla porosa más gruesa que libera el calor suavemente: permite hornear STG a 480–500 °C durante 75 segundos sin quemar la base."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-exterior",
+    "mejores-hornos-pizza-gas-portatiles",
+    "ooni-koda-16-analisis-opiniones",
+    "gozney-roccbox-analisis-opiniones"
+  ]
+}

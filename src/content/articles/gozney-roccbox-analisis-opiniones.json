@@ -1,0 +1,225 @@
+{
+  "id": 4,
+  "slug": "gozney-roccbox-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "hornos-pizza-exterior",
+  "title": "Gozney Roccbox: Análisis, Silicona Segura y Opiniones",
+  "metaDescription": "Todo sobre el Gozney Roccbox de gas y leña: piedra de 19 mm, carcasa Safe-Touch, temperatura real a 500 °C y duelo directo frente a Ooni Koda.",
+  "primaryKeyword": "gozney roccbox analisis",
+  "secondaryKeywords": [
+    "gozney roccbox analisis amazon",
+    "gozney roccbox analisis espana",
+    "gozney roccbox opiniones",
+    "ooni koda 12"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar \"gozney roccbox analisis\" con análisis técnico real en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Gozney Roccbox",
+    "Ooni Koda 12",
+    "Ooni Karu 12G"
+  ],
+  "specsBadge": {
+    "tempSpec": "500 °C · Piedra de 19 mm",
+    "sizeSpec": "Pizzas hasta 30 cm (12\")",
+    "fuelOrMaterialSpec": "Gas incluido (kit leña opcional) · Silicona Safe-Touch",
+    "keyAlert": "Pesa 20 kg pero incluye patas plegables y correa de transporte"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": true,
+  "image": "/images/articles/gozney-roccbox-analisis-opiniones.webp",
+  "imageAlt": "Horno Gozney Roccbox verde oliva con recubrimiento de silicona y termómetro analógico en terraza",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El <strong>Gozney Roccbox</strong> es el horno portátil de 12 pulgadas mejor aislado del mercado: combina una piedra de cordierita de 19 mm de grado comercial con una carcasa exterior de silicona Safe-Touch que reduce el riesgo de quemaduras accidentales. Alcanza 500 °C con el quemador de gas incluido (y admite quemador de leña opcional). Frente al <strong>Ooni Koda 12</strong> pesa más (20 kg frente a 9,25 kg), pero mantiene mucho mejor el calor entre pizzas seguidas.",
+  "comparisonTable": {
+    "caption": "Gozney Roccbox frente a sus principales rivales de 12 pulgadas",
+    "headers": [
+      "Modelo",
+      "Grosor piedra",
+      "Combustible",
+      "Peso",
+      "Termómetro",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Gozney Roccbox",
+        "19 mm",
+        "Gas (leña opcional)",
+        "20 kg",
+        "Analógico integrado",
+        "449–499 €"
+      ],
+      [
+        "Ooni Koda 12",
+        "10 mm",
+        "Solo gas",
+        "9,25 kg",
+        "No incluido",
+        "349–399 €"
+      ],
+      [
+        "Ooni Karu 12G",
+        "15 mm",
+        "Leña/carbón (gas opcional)",
+        "15,5 kg",
+        "Integrado en lateral",
+        "429–469 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gozney Roccbox",
+      "badge": "Modelo analizado · Máximo aislamiento",
+      "bestFor": "Quienes buscan retención térmica profesional de 19 mm, seguridad exterior y opción dual gas/leña",
+      "tempSpec": "500 °C en 25–30 min",
+      "sizeSpec": "Hasta 30 cm (12\")",
+      "fuelOrMaterialSpec": "Gas incluido (leña aparte) · Cordierita 19 mm",
+      "priceRange": "449–499 €",
+      "keySpecs": [
+        "Piedra comercial de 19 mm integrada",
+        "Recubrimiento de silicona Safe-Touch",
+        "Termómetro analógico integrado en la boca",
+        "Incluye pala profesional perforada y correa"
+      ],
+      "pros": [
+        "Inercia térmica sobresaliente: la piedra de 19 mm permite hornear pizzas en cadena sin caídas bruscas.",
+        "La funda de silicona reduce notablemente la temperatura superficial frente al acero desnudo.",
+        "Incluye quemador de gas desmontable y una excelente pala de aluminio en la caja."
+      ],
+      "cons": [
+        "Pesa 20 kg, el doble que un Ooni Koda 12.",
+        "Tarda entre 25 y 30 minutos en cargar por completo su piedra gruesa."
+      ],
+      "analysis": "El <strong>Gozney Roccbox</strong> nació como el primer horno portátil capaz de ofrecer un comportamiento similar al de un horno de ladrillo comercial. Su secreto está en dos piezas que rara vez coinciden en la gama doméstica: una piedra de cordierita de 19 mm de grosor y un grueso aislamiento de silicato cálcico envuelto en silicona Safe-Touch. Esa masa térmica hace que tarde algo más en precalentar (unos 25–30 minutos), pero una vez a 450–500 °C su estabilidad es asombrosa. Además, el paquete suele incluir el quemador de gas con regulador, el termómetro analógico en la parte superior y una pala perforada de alta calidad, lo que compensa parte de su precio frente a competidores que venden todo por separado.",
+      "queryES": "Gozney Roccbox horno pizza",
+      "queryUS": "Gozney Roccbox Pizza Oven"
+    },
+    {
+      "name": "Ooni Koda 12",
+      "badge": "Alternativa ultraligera",
+      "bestFor": "Usuarios que priorizan cargar el horno con una mano y precalentar en 15 min",
+      "tempSpec": "500 °C en 15 min",
+      "sizeSpec": "Hasta 33 cm (13\")",
+      "fuelOrMaterialSpec": "Solo gas · Cordierita de 10 mm",
+      "priceRange": "349–399 €",
+      "keySpecs": [
+        "Peso de solo 9,25 kg",
+        "Patas plegables compactas",
+        "Sin montaje previo"
+      ],
+      "pros": [
+        "Mucho más ligero y económico.",
+        "Precalentamiento más rápido."
+      ],
+      "cons": [
+        "Piedra de 10 mm con menor retención en tandas largas.",
+        "No incluye pala ni termómetro."
+      ],
+      "analysis": "El <strong>Ooni Koda 12</strong> gana por goleada en portabilidad pura gracias a sus 9,25 kg y a un precio unos 100 € inferior. Sin embargo, al no incluir pala ni termómetro y montar una piedra de 10 mm frente a los 19 mm del Roccbox, queda un escalón por debajo en retención de calor y solidez estructural.",
+      "queryES": "Ooni Koda 12 horno pizza gas",
+      "queryUS": "Ooni Koda 12 Gas Pizza Oven"
+    },
+    {
+      "name": "Ooni Karu 12G",
+      "badge": "Alternativa multicombustible con puerta",
+      "bestFor": "Quienes prefieren empezar con leña o carbón y puerta de vidrio abatible",
+      "tempSpec": "500 °C en 15–20 min",
+      "sizeSpec": "Hasta 33 cm (13\")",
+      "fuelOrMaterialSpec": "Leña y carbón de serie (gas opcional) · Cordierita 15 mm",
+      "priceRange": "429–469 €",
+      "keySpecs": [
+        "Puerta de vidrio borosilicato ClearView",
+        "Termómetro integrado",
+        "Peso de 15,5 kg"
+      ],
+      "pros": [
+        "Permite cocinar con leña desde el primer día y vigilar la pizza tras el cristal.",
+        "Más ligero que el Roccbox."
+      ],
+      "cons": [
+        "El quemador de gas se compra aparte.",
+        "Requiere gestionar chimenea y cenizas si usas madera."
+      ],
+      "analysis": "El <strong>Ooni Karu 12G</strong> es la alternativa natural si te atrae la versatilidad de combustible con un enfoque inverso: trae bandeja de leña de serie y el gas es opcional. Su puerta de cristal ayuda a conservar el calor en invierno, aunque si tu prioridad es el gas rápido y sin complicaciones, el Roccbox es más directo.",
+      "queryES": "Ooni Karu 12G horno pizza",
+      "queryUS": "Ooni Karu 12G Pizza Oven"
+    }
+  ],
+  "sections": [
+    {
+      "id": "silicona-safe-touch-aislamiento",
+      "heading": "Carcasa Safe-Touch y construcción de grado comercial",
+      "level": 2,
+      "paragraphs": [
+        "Lo primero que llama la atención al sacar el <strong>Gozney Roccbox</strong> de la caja es que no parece un electrodoméstico ligero de chapa fina. Bajo su característica cubierta de silicona verde oliva o gris oscuro se esconde una estructura de acero inoxidable con doble capa de aislamiento denso. Esta funda de silicona cumple una función práctica muy real en terrazas familiares: reduce drásticamente la temperatura de contacto en los laterales y la parte superior trasera.",
+        "Ojo con un matiz importante de seguridad: Safe-Touch significa que un roce accidental en la silicona no te abrasará al instante como ocurre con el acero desnudo a 300 °C, pero la zona frontal metálica de la boca y el suelo bajo el quemador siguen quemando muchísimo. Aun así, es el modelo de su categoría que más tranquilidad aporta cuando hay niños cerca o espacios estrechos."
+      ]
+    },
+    {
+      "id": "piedra-19mm-llama-rodante",
+      "heading": "Piedra de 19 mm y llama rodante: por qué apenas pierde calor",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de hornos portátiles montan losas de 10 a 15 mm para ahorrar peso y acelerar los primeros 15 minutos. Gozney apostó por una <strong>piedra de cordierita de 19 mm</strong> fijada a la base de acero. Eso explica sus 20 kg de peso y sus 25–30 minutos de precalentamiento, pero también explica por qué hornea tan bien la sexta pizza como la primera.",
+        "Su quemador trasero genera una llama ancha y densa que rueda por la cúpula redondeada hacia la boca frontal (lo que llaman rolling flame). Esa curva natural del techo concentra el calor radiante sobre la mozzarella y el borde sin necesidad de subir demasiado la abertura. Si estás comparando formatos de 12 y 16 pulgadas, te recomendamos leer nuestro ranking de <a href=\"/mejores-hornos-pizza-gas-portatiles/\">mejores hornos de pizza a gas portátiles</a> y la reseña del <a href=\"/ooni-koda-16-analisis-opiniones/\">Ooni Koda 16</a>."
+      ],
+      "callout": {
+        "label": "Lectura del termómetro integrado",
+        "text": "El dial analógico situado sobre la boca mide la temperatura del aire bajo la bóveda, que suele marcar unos 450–500 °C cuando el centro de la piedra ronda los 400–430 °C. Espera siempre unos minutos extra tras llegar a la zona verde para asegurar una base bien crujiente."
+      }
+    },
+    {
+      "id": "gas-de-serie-vs-kit-lena",
+      "heading": "Rendimiento con gas de serie y qué esperar del quemador de leña opcional",
+      "level": 2,
+      "paragraphs": [
+        "El Roccbox llega listo para usar con gas mediante un quemador tipo bayoneta que se encaja en la parte inferior trasera con un cuarto de vuelta. El encendido piezoeléctrico funciona de forma fiable y el dial ofrece un rango amplio desde llama máxima hasta un mínimo suave ideal para terminaciones o focaccias.",
+        "Si te apetece experimentar con madera, Gozney vende por separado un quemador de leña con tolva trasera que sustituye al de gas en segundos. En la práctica, el 90 % de los usuarios acaba usando el gas por comodidad y limpieza, reservando la leña para fines de semana tranquilos, ya que alimentar astillas pequeñas requiere atención constante cada pocos minutos."
+      ]
+    },
+    {
+      "id": "limpieza-boca-estrecha-pizzas-30cm",
+      "heading": "Limitaciones reales: boca de 30 cm y piedra no extraíble",
+      "level": 2,
+      "paragraphs": [
+        "No todo es perfecto en el Roccbox. Su principal limitación es el tamaño de la cámara: está diseñado para pizzas de <strong>hasta 30 cm (12 pulgadas)</strong> con una boca de 31,5 cm de ancho. Para cenas con amigos funciona genial sirviendo pizzas individuales variadas (puedes calcular las cantidades exactas en nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>), pero si buscas hacer discos familiares de 40 cm tendrás que mirar modelos más anchos como el <a href=\"/witt-etna-rotante-16-analisis/\">Witt ETNA Rotante 16</a> o el catálogo completo de <a href=\"/mejores-hornos-pizza-exterior/\">hornos de pizza para exterior</a>.",
+        "Además, la piedra va sellada internamente y no se puede sacar para lavarla fuera, por lo que cualquier derrame de queso se limpia únicamente mediante pirólisis dejando el horno al máximo 20 minutos tras terminar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Vale la pena el Gozney Roccbox frente a Ooni?",
+    "paragraphs": [
+      "El <strong>Gozney Roccbox</strong> merece muchísimo la pena si valoras la calidad de construcción sólida, horneas para 4–8 personas seguidas y quieres un paquete completo listo para estrenar (con pala perforada y termómetro incluidos) que además protege mejor frente a roces accidentales gracias a la silicona.",
+      "En cambio, si necesitas subir y bajar el horno por escaleras con frecuencia o prefieres hornear pizzas grandes de 35 a 40 cm, te sentirás más cómodo con un Ooni Koda 12 por ligereza o con un Ooni Koda 16 por amplitud de boca."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Gozney Roccbox viene con pala y manguera de gas incluidas?",
+      "answer": "Sí, de serie incluye el quemador de gas con su manguera y regulador adaptado a la región donde lo compres, además de una pala de aluminio perforada profesional y una correa de transporte."
+    },
+    {
+      "question": "¿Cuánto pesa y caben bien las patas en una mesa normal?",
+      "answer": "Pesa 20 kg exactos con el quemador montado. Sus patas retráctiles se despliegan en segundos y ocupan una huella de unos 41 × 53 cm, por lo que encaja sin problema en cualquier mesa auxiliar de jardín robusta."
+    },
+    {
+      "question": "¿Se puede usar bajo un porche o terraza con techo?",
+      "answer": "Al igual que cualquier horno de gas de alta potencia, debe usarse exclusivamente al aire libre en un espacio sin cerramientos laterales para garantizar la evacuación segura de gases y evitar sobrecalentamientos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-exterior",
+    "mejores-hornos-pizza-gas-portatiles",
+    "ooni-koda-16-analisis-opiniones",
+    "witt-etna-rotante-16-analisis"
+  ]
+}

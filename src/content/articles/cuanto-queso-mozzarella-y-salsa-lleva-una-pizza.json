@@ -1,0 +1,210 @@
+{
+  "id": 39,
+  "slug": "cuanto-queso-mozzarella-y-salsa-lleva-una-pizza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utensilios-masa-y-corte",
+  "title": "Cuánto Queso y Salsa de Tomate Lleva una Pizza (Tabla en Gramos)",
+  "metaDescription": "Evita pizzas aguadas en el centro: tabla exacta en gramos de salsa y mozzarella para diámetros de 25, 30, 36 y 40 cm.",
+  "primaryKeyword": "cuanto queso y salsa lleva una pizza segun tamano",
+  "secondaryKeywords": [
+    "cuanto queso y salsa lleva una pizza segun tamano guia",
+    "cuanto queso y salsa lleva una pizza segun tamano tabla",
+    "consejos utensilios masa y corte"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"cuanto queso y salsa lleva una pizza segun tamano\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Ooni Dual Platform Scales",
+    "Ooni Pizza Topping Station"
+  ],
+  "specsBadge": {
+    "tempSpec": "Pizza 30 cm: 70–85 g salsa + 85–100 g mozzarella",
+    "sizeSpec": "Proporción áurea: 0,10–0,12 g de salsa por cada cm²",
+    "fuelOrMaterialSpec": "Mozzarella fresca: escurrir al menos 2 horas antes",
+    "keyAlert": "Pasar de 100 g de salsa en 30 cm provoca centro aguado y masa pegada"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1242,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para una pizza mediana estándar de <strong>30 cm de diámetro</strong> necesitas entre <strong>70 y 85 gramos de salsa de tomate</strong> (unas 4 cucharadas soperas rasas) y entre <strong>85 y 100 gramos de mozzarella</strong> bien escurrida. Si la pizza es familiar de 40 cm, sube a 130–150 g de tomate y 160–190 g de queso para mantener el equilibrio sin empapar la masa.",
+  "products": [
+    {
+      "name": "Ooni Dual Platform Scales",
+      "badge": "Pesaje exacto al gramo",
+      "bestFor": "Pesar tanto los ingredientes de la masa como los gramos exactos de queso y tomate por pizza",
+      "tempSpec": "Doble plataforma (10 kg + 200 g precisión 0,1 g)",
+      "sizeSpec": "Acero inoxidable cepillado fácil de limpiar",
+      "fuelOrMaterialSpec": "Báscula digital dual con función tara instantánea",
+      "priceRange": "45–59 €",
+      "keySpecs": [
+        "Permite tarar un cuenco con salsa o mozzarella para dosificar cada pizza",
+        "Plataforma de 0,1 g ideal para sal, levadura y especias",
+        "Pantalla LCD retroiluminada legible con harina en el ambiente"
+      ],
+      "pros": [
+        "Enseña a calibrar la vista: tras pesar 3 veces 80 g de tomate, ya no fallas.",
+        "Evita desperdiciar mozzarella cara en tandas de 6 o 10 pizzas."
+      ],
+      "cons": [
+        "Inversión mayor que una báscula doméstica básica."
+      ],
+      "analysis": "La causa número uno de pizzas aguadas en casa es echar el tomate y la mozzarella «a ojo». Con la <strong>Ooni Dual Platform Scales</strong> puedes pesar rápidamente 80 g de tomate y 90 g de queso en cuencos individuales antes de montar, logrando una cocción uniforme en cada pizza.",
+      "queryES": "Ooni Dual Platform Scales bascula pizza",
+      "queryUS": "Ooni Dual Platform Digital Scales"
+    },
+    {
+      "name": "Ooni Pizza Topping Station",
+      "badge": "Estación de montaje ordenada",
+      "bestFor": "Tener la salsa, mozzarella escurrida y toppings porcionados y frescos al hornear varias pizzas",
+      "tempSpec": "6 recipientes independientes con tapa hermética",
+      "sizeSpec": "Estructura modular con cubetas extraíbles",
+      "fuelOrMaterialSpec": "Acero inoxidable con revestimiento en polvo resistente a la intemperie",
+      "priceRange": "75–99 €",
+      "keySpecs": [
+        "Incluye 2 cubetas grandes (1,6 L) para queso y tomate + 4 pequeñas (0,8 L)",
+        "Tapas transparentes que mantienen los ingredientes frescos",
+        "Se integra en mesas de jardín o encimeras de cocina"
+      ],
+      "pros": [
+        "Mantiene la mozzarella fresca y separada del suero si usas rejilla inferior.",
+        "Acelera el montaje en noches de pizza con amigos."
+      ],
+      "cons": [
+        "Ocupa espacio en nevera si guardas toda la estructura junta."
+      ],
+      "analysis": "Cuando preparas 6 o 8 pizzas seguidas, tener el tomate, la mozzarella fior di latte y los toppings desperdigados por la encimera ralentiza el proceso y humedece la masa. La <strong>Ooni Pizza Topping Station</strong> centraliza todos los ingredientes con cubetas lavables en lavavajillas.",
+      "queryES": "Ooni Pizza Topping Station",
+      "queryUS": "Ooni Pizza Topping Station"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-gramos-por-diametro",
+      "heading": "Tabla exacta de salsa y mozzarella según el diámetro de tu pizza",
+      "level": 2,
+      "paragraphs": [
+        "Muchos aficionados piensan que más queso y más tomate significa una pizza más sabrosa, pero ocurre justo lo contrario: el exceso de humedad impide que el calor del horno evapore el agua a tiempo, dejando el centro blando, pesado y difícil de despegar de la pala.",
+        "La regla técnica en pizzería es aplicar entre <strong>0,10 y 0,12 gramos de salsa por cm²</strong> de superficie útil (descontando los 2 cm de borde) y entre <strong>0,12 y 0,15 gramos de mozzarella por cm²</strong>. Si quieres calcular cuántas pizzas preparar según tus invitados, pásate por nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ],
+      "table": {
+        "caption": "Cantidad recomendada de salsa de tomate y queso mozzarella por tamaño",
+        "headers": [
+          "Diámetro (estilo)",
+          "Peso de masa aprox.",
+          "Salsa de tomate (g)",
+          "Mozzarella (g)",
+          "Cucharadas de salsa"
+        ],
+        "rows": [
+          [
+            "25 cm (Individual)",
+            "180–200 g",
+            "50–60 g",
+            "60–75 g",
+            "3 cucharadas soperas"
+          ],
+          [
+            "30–32 cm (Napolitana / Mediana)",
+            "250–270 g",
+            "70–85 g",
+            "85–100 g",
+            "4–4,5 cucharadas"
+          ],
+          [
+            "35–36 cm (Grande / NY)",
+            "320–360 g",
+            "100–115 g",
+            "125–145 g",
+            "6 cucharadas"
+          ],
+          [
+            "40 cm (Familiar / XXL)",
+            "420–480 g",
+            "130–150 g",
+            "160–190 g",
+            "8 cucharadas (1 cacillo)"
+          ],
+          [
+            "Bandeja 30x40 cm (Romana)",
+            "550–650 g",
+            "160–190 g",
+            "200–240 g",
+            "9–10 cucharadas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-se-agua-la-pizza",
+      "heading": "Por qué tu pizza sale con charco en el centro (y cómo evitarlo)",
+      "level": 2,
+      "paragraphs": [
+        "El agua en el centro de la pizza casi nunca viene solo de la cantidad, sino del <strong>tipo de tomate y de mozzarella</strong> que eliges. Un tomate triturado industrial con mucha agua o una mozzarella fresca en bolsa recién sacada del líquido sueltan suero en cuanto superan los 70 °C dentro del horno.",
+        "En hornos domésticos (250 °C, 8–10 minutos de cocción) el problema se agrava porque la masa tarda más en sellarse que en un horno de pizza a 450 °C. Por eso conviene adaptar el nivel de humedad de ambos ingredientes al horno que vayas a usar."
+      ],
+      "callout": {
+        "label": "Truco infalible para mozzarella fresca",
+        "text": "Corta la mozzarella fior di latte en tiras o dados 2–3 horas antes de hornear y déjala sobre un colador con papel absorbente dentro de la nevera. Perderá entre un 15 % y un 20 % de suero sin perder cremosidad."
+      }
+    },
+    {
+      "id": "fior-di-latte-vs-mozzarella-baja-humedad",
+      "heading": "Fior di latte vs. mozzarella de baja humedad: cuándo usar cada una",
+      "level": 2,
+      "paragraphs": [
+        "No todas las mozzarellas funden igual. Elegir el queso adecuado para tu temperatura de horneado marca una diferencia enorme en el resultado final:",
+        "Si horneas a alta temperatura (400–480 °C en 60–90 segundos), la <strong>mozzarella fior di latte o de búfala</strong> bien escurrida es ideal porque funde rápido sin quemarse. En cambio, en horno eléctrico casero (250 °C durante 8 minutos) o para estilo New York, funciona mucho mejor la <strong>mozzarella de baja humedad en bloque</strong> rallada gruesa, ya que dora de forma uniforme sin liberar agua."
+      ],
+      "bullets": [
+        "<strong>Tomate ideal:</strong> tomate entero pelado San Marzano o pera escurrido y chafado a mano (o passata espesa), nunca tomate frito con azúcar ni salsa muy líquida.",
+        "<strong>Orden de capa:</strong> extiende el tomate en espiral dejando 1,5–2 cm de borde limpio; añade albahaca y parmesano rallado debajo de la mozzarella para protegerlos del calor directo.",
+        "<strong>Si añades más ingredientes:</strong> reduce la mozzarella un 15 % cuando pongas champiñones, calabacín o embutidos grasos como pepperoni o bacon."
+      ]
+    },
+    {
+      "id": "ajuste-por-estilo-de-pizza",
+      "heading": "Cómo varía la proporción en pizza Romana, New York y Napolitana",
+      "level": 2,
+      "paragraphs": [
+        "En una <strong>pizza napolitana clásica</strong> de 30 cm el protagonismo lo tiene el tomate ligero (70–75 g) y unos 80–90 g de fior di latte repartidos dejando ver manchas rojas entre el queso. En cambio, una <strong>pizza estilo New York</strong> de 36 cm busca una capa continua de queso rallado (140 g) sobre una salsa ligeramente reducida y especiada (105 g).",
+        "Para calcular primero cuánta harina y masa necesitas antes de pesar los toppings, revisa las proporciones estándar por kilo de harina o explora todo el catálogo de <a href=\"/utensilios-masa-y-corte/\">utensilios de masa y corte</a>."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-repartir",
+      "heading": "3 errores rápidos que arruinan el reparto de queso y tomate",
+      "level": 2,
+      "paragraphs": [
+        "El primero es amontonar el queso justo en el centro geométrico de la masa: como la pizza se estira más fina por el medio, ese peso extra hace que el centro se hunda y se pegue a la piedra. Reparte la mozzarella de fuera hacia dentro dejando el centro algo más ligero. El segundo es usar la parte trasera de un cucharón presionando con fuerza sobre la masa cruda, lo que la pega a la mesa. Y el tercero es añadir queso rallado en bolsa con almidones antiapelmazantes que se queman y dejan textura arenosa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos gramos de mozzarella necesito para 4 pizzas medianas de 30 cm?",
+      "answer": "Necesitarás entre 360 y 400 gramos de mozzarella en total (unos 90–100 g por pizza), junto con unos 300–320 g de salsa de tomate triturado."
+    },
+    {
+      "question": "¿Se puede usar tomate frito de bote para la base de la pizza?",
+      "answer": "No es recomendable porque el tomate frito lleva cebolla, aceites y azúcares añadidos que se caramelizan rápido y enmascaran el sabor del queso. Usa tomate triturado natural o tomate entero pelado chafado con una pizca de sal."
+    },
+    {
+      "question": "¿Cuánta salsa lleva una pizza blanca (bianca) o cuatro quesos?",
+      "answer": "En pizzas sin tomate se sustituye la salsa por una base muy fina de nata líquida o ricotta (40–50 g para 30 cm), o simplemente un hilo de aceite de oliva virgen extra antes de repartir entre 100 y 120 g de mezcla de quesos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cortadores-de-pizza-profesionales",
+    "mejores-cajas-fermentacion-masa-pizza",
+    "oxo-good-grips-cortador-pizza-4-pulgadas",
+    "dreamfarm-scizza-tijeras-pizza-analisis"
+  ]
+}

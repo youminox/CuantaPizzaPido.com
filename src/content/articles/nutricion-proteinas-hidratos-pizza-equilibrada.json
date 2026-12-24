@@ -1,0 +1,204 @@
+{
+  "id": 236,
+  "slug": "nutricion-proteinas-hidratos-pizza-equilibrada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eventos-y-servicio-pizza",
+  "title": "Nutrición de la Pizza: Proteínas, Carbohidratos y Versión Fit",
+  "metaDescription": "Cómo transformar una noche de pizza en una cena saciante controlando fermentación larga, fibra, proteína magra y densidad de queso.",
+  "primaryKeyword": "valores nutricionales pizza equilibrada proteina",
+  "secondaryKeywords": [
+    "valores nutricionales pizza equilibrada proteina guia",
+    "valores nutricionales pizza equilibrada proteina tabla",
+    "consejos eventos y servicio pizza"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"valores nutricionales pizza equilibrada proteina\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Ooni Dual Platform Scales",
+    "Caputo Pizzeria 00"
+  ],
+  "specsBadge": {
+    "tempSpec": "Fermentación en frío 24–48 h (mejor digestibilidad)",
+    "sizeSpec": "Ración equilibrada: 1 pizza 240 g o 3 porciones + ensalada",
+    "fuelOrMaterialSpec": "28–38 g proteína · 550–700 kcal por pizza casera ajustada",
+    "keyAlert": "El exceso calórico de la pizza comercial viene de doblar queso graso y embutidos, no de la masa fina"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1146,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una pizza artesanal equilibrada aporta entre <strong>550 y 700 kcal</strong> y hasta <strong>35 gramos de proteína</strong> si controlas tres factores: bola de masa fina (220–240 g) con fermentación larga de 24–48 horas, dosis moderada de mozzarella fresca (70–80 g) y un aporte extra de proteína magra más vegetales.",
+  "products": [
+    {
+      "name": "Ooni Dual Platform Scales",
+      "badge": "Control exacto de macros",
+      "bestFor": "Pesar la harina, la mozzarella y los toppings proteicos para ajustar calorías sin perder sabor",
+      "tempSpec": "Lectura instantánea con doble sensor",
+      "sizeSpec": "Hasta 10 kg + microbáscula de 0,1 g",
+      "fuelOrMaterialSpec": "Acero inoxidable fácil de limpiar",
+      "priceRange": "45–55 €",
+      "keySpecs": [
+        "Permite medir exactamente 75 g de queso y 80 g de pechuga o atún sin pasarse a ojo",
+        "Microplataforma de 0,1 g ideal para fermentaciones largas con mínima levadura",
+        "Pantalla retroiluminada muy legible"
+      ],
+      "pros": [
+        "Evita el error clásico de echar 180 g de queso rallado por pizza sin darse cuenta.",
+        "Útil tanto para preparar la masa como para racionar ingredientes."
+      ],
+      "cons": [
+        "Inversión superior a una báscula simple de supermercado."
+      ],
+      "analysis": "La diferencia entre una pizza de 620 kcal y una bomba de 1.250 kcal suele estar en dos puñados de queso puestos a ojo. Usar la <strong>Ooni Dual Platform Scales</strong> te da control total sobre los macros de tu cena.",
+      "queryES": "Ooni bascula digital doble plataforma",
+      "queryUS": "Ooni Dual Platform Digital Scales"
+    },
+    {
+      "name": "Caputo Pizzeria 00",
+      "badge": "Base ligera de fermentación larga",
+      "bestFor": "Lograr masas finas, aireadas y muy digestivas con fermentaciones de 24 a 48 horas en nevera",
+      "tempSpec": "Fuerza W 260–270 · 12,5 % proteína",
+      "sizeSpec": "Sacos de 1 kg o 5 kg",
+      "fuelOrMaterialSpec": "Harina de trigo blando tipo 00 italiana",
+      "priceRange": "3–5 € (1 kg) / 14–18 € (5 kg)",
+      "keySpecs": [
+        "Alto contenido proteico natural (12,5 g / 100 g) que aporta estructura sin pesadez",
+        "Ideal para fermentación en frío de 24–48 horas",
+        "Molienda muy fina sin aditivos químicos"
+      ],
+      "pros": [
+        "La masa fermentada 48 h con poca levadura se digiere mucho mejor y no provoca hinchazón.",
+        "Se estira finísima con pocos gramos de masa por persona."
+      ],
+      "cons": [
+        "Al ser harina refinada tipo 00, tiene menos fibra que una harina integral."
+      ],
+      "analysis": "Una harina de fuerza media-alta como la <strong>Caputo Pizzeria 00</strong> permite fermentaciones lentas en frigorífico que predigieren parte de los almidones complejos y proteínas, haciendo que la cena siente ligera incluso por la noche.",
+      "queryES": "Caputo Pizzeria harina 00 1 kg",
+      "queryUS": "Caputo 00 Pizzeria Flour"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-pizza-casera-es-mas-equilibrada",
+      "heading": "Mito vs realidad: ¿la pizza engorda o depende de cómo se hace?",
+      "level": 2,
+      "paragraphs": [
+        "La pizza tiene fama de comida pesada porque la mayoría de las cadenas comerciales utilizan masas gruesas con aceites refinados y azúcares añadidos, fermentadas en apenas dos horas y cubiertas con 180–220 g de mezclas de quesos grasos y embutidos procesados. Una pizza familiar industrial supera fácilmente las 1.800–2.400 kcal.",
+        "En cambio, una pizza artesanal casera hecha solo con harina, agua, sal, tomate natural triturado, mozzarella fresca y buenos ingredientes es nutricionalmente muy parecida a un plato equilibrado de pan rústico, queso y proteína. El secreto está en la proporción entre hidratos, grasa y proteína."
+      ],
+      "table": {
+        "caption": "Comparativa nutricional aproximada por pizza entera individual (~30 cm)",
+        "headers": [
+          "Tipo de pizza (30 cm)",
+          "Calorías totales",
+          "Proteínas",
+          "Grasas",
+          "Carbohidratos"
+        ],
+        "rows": [
+          [
+            "Comercial pepperoni y extra queso",
+            "1.250–1.450 kcal",
+            "44 g",
+            "62 g",
+            "125 g"
+          ],
+          [
+            "Napolitana casera clásica (250 g masa)",
+            "720–780 kcal",
+            "30 g",
+            "20 g",
+            "105 g"
+          ],
+          [
+            "Versión equilibrada alta proteína (220 g masa)",
+            "600–670 kcal",
+            "38–42 g",
+            "15 g",
+            "86 g"
+          ],
+          [
+            "Base 50 % integral + pollo/atún + verduras",
+            "610–680 kcal",
+            "42–46 g",
+            "14 g",
+            "82 g (más fibra)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fermentacion-larga-y-digestibilidad",
+      "heading": "Por qué la fermentación de 24–48 horas cambia la digestión",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas sienten pesadez o sed intensa después de comer pizza rápida. Esto ocurre porque una masa fermentada con mucha levadura en 2 horas sigue fermentando dentro del estómago y sus almidones no se han descompuesto.",
+        "Cuando fermentas la masa en frío (4 °C) durante 24 a 48 horas con apenas 1–2 g de levadura por kilo de harina, las enzimas naturales de la harina y las bacterias lácticas descomponen parte del gluten y los azúcares complejos (FODMAPs). El resultado es una corteza ligera, fácil de digerir y que no genera pico glucémico tan brusco."
+      ]
+    },
+    {
+      "id": "como-subir-proteina-sin-disparar-grasas",
+      "heading": "Cómo alcanzar 40 g de proteína sin convertir la pizza en una bomba calórica",
+      "level": 2,
+      "paragraphs": [
+        "Si simplemente añades bacon, chorizo o doble ración de mozzarella curada para sumar proteína, dispararás las grasas saturadas por encima de los 50 gramos. La estrategia inteligente consiste en moderar el queso base a <strong>70–80 g de mozzarella light o fior di latte fresca bien escurrida</strong> (que ya aporta 15 g de proteína) y elegir un topping proteico magro.",
+        "Además, combinar una porción de pizza con un buen entrante de hojas verdes o verduras asadas ralentiza la absorción de los carbohidratos y aumenta la saciedad sin esfuerzo."
+      ],
+      "bullets": [
+        "<strong>Pechuga de pollo deshilachada o marinada:</strong> añade 22 g de proteína con apenas 2 g de grasa por cada 100 g.",
+        "<strong>Atún al natural bien escurrido + cebolla roja:</strong> clásico mediterráneo altísimo en proteína limpia.",
+        "<strong>Ricotta + espinacas + clara o huevo al centro:</strong> cremosidad con la mitad de grasa que el queso curado.",
+        "<strong>Jamón cocido extra (90 % carne) o bresaola tras hornear:</strong> sabor intenso con mínimo aporte calórico."
+      ]
+    },
+    {
+      "id": "truco-del-peso-de-bola-y-fibra",
+      "heading": "Bola de 210–220 g y truco de la fibra para mayor saciedad",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas un bollo de 280 g para disfrutar de una pizza de 29 cm. Si bajas el peso de la bola a <strong>210–220 g</strong> y la estiras fina, ahorras directamente unas 110–130 kcal de harina refinada por ración sin notar menos pizza en el plato.",
+        "Si además sustituyes un 30–50 % de la harina blanca por harina integral molida a la piedra o añades champiñones, calabacín fino, pimiento y rúcula fresca tras hornear, duplicas la fibra dietética de la cena."
+      ],
+      "callout": {
+        "label": "Calcula tus raciones antes de empezar",
+        "text": "En cenas de amigos es fácil comer de más por tener bandejas llenas delante. Calcula el número exacto de pizzas según el perfil de tus invitados en nuestra calculadora de pizzas para disfrutar sin excesos."
+      }
+    },
+    {
+      "id": "servicio-ordenado-en-casa-y-eventos",
+      "heading": "Cómo servir una noche de pizza equilibrada para invitados",
+      "level": 2,
+      "paragraphs": [
+        "Si organizas una noche de pizza en casa donde hay deportistas o personas que cuidan su alimentación, prepara una barra de ingredientes ordenada (por ejemplo en una <a href=\"/ooni-pizza-topping-station-analisis/\">estación de toppings</a> o sobre una <a href=\"/mejores-mesas-exteriores-hornos-pizza/\">mesa exterior de servicio</a>) separando quesos frescos, vegetales cortados finos y proteínas magras, y calcula las unidades exactas en la <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas calorías tiene una porción de pizza casera equilibrada?",
+      "answer": "Si una pizza individual de 30 cm con bola de 220 g y toppings magros ronda las 620–660 kcal y la cortas en 8 porciones, cada triángulo aporta entre 78 y 83 kcal con unos 5 gramos de proteína."
+    },
+    {
+      "question": "¿Es mejor la mozzarella fresca en bola o la rallada de bolsa para cuidar la dieta?",
+      "answer": "La mozzarella fresca en bola (o fior di latte) suele tener menos calorías por cada 100 gramos (unas 230–250 kcal frente a 300–330 kcal de la mozzarella seca rallada) porque conserva más agua y menos grasa concentrada, además de no llevar almidones antiaglomerantes."
+    },
+    {
+      "question": "¿Se puede comer pizza por la noche si estás haciendo déficit calórico?",
+      "answer": "Sí, perfectamente. Lo importante es el balance calórico diario y semanal: una pizza casera de 600–650 kcal con 35–40 g de proteína encaja sin problema en una cena saludable si acompañas con algo de verdura y evitas salsas comerciales muy aceitosas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-exteriores-hornos-pizza",
+    "mejores-bolsas-termicas-transporte-pizza",
+    "keter-unity-xl-mesa-exterior-horno-pizza",
+    "ooni-pizza-topping-station-analisis"
+  ]
+}

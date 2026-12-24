@@ -1,0 +1,199 @@
+{
+  "id": 92,
+  "slug": "se-puede-usar-horno-pizza-gas-balcon-terraza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hornos-pizza-exterior",
+  "title": "¿Se Puede Usar un Horno de Pizza a Gas en Balcón o Interior?",
+  "metaDescription": "Normativa real de ventilación, riesgo letal de monóxido de carbono, distancias a toldos y alternativas eléctricas seguras para pisos.",
+  "primaryKeyword": "se puede usar horno de pizza a gas en balcon o interior",
+  "secondaryKeywords": [
+    "se puede usar horno de pizza a gas en balcon o interior guia",
+    "se puede usar horno de pizza a gas en balcon o interior tabla",
+    "consejos hornos pizza exterior"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"se puede usar horno de pizza a gas en balcon o interior\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Ooni Volt 12",
+    "G3 Ferrari Delizia G10006"
+  ],
+  "specsBadge": {
+    "tempSpec": "500 °C exterior vs 400–450 °C interior",
+    "sizeSpec": "Distancia mínima: 1 m lateral y 1,5 m arriba",
+    "fuelOrMaterialSpec": "Gas GLP (prohibido interior) vs Eléctrico 230 V",
+    "keyAlert": "Nunca enciendas un horno de gas en interiores o balcones acristalados cerrados"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1220,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "<strong>Nunca debes usar un horno de pizza a gas en interior</strong> ni en balcones cerrados con cortinas de cristal: los quemadores de 5 a 8 kW generan monóxido de carbono letal en minutos. En un balcón abierto sí es viable si respetas <strong>1 metro de distancia lateral</strong>, 1,5 metros hasta toldos y la normativa de tu comunidad.",
+  "products": [
+    {
+      "name": "Ooni Volt 12",
+      "badge": "Alternativa eléctrica premium para interior",
+      "bestFor": "Pisos sin terraza abierta que buscan 450 °C reales dentro de la cocina",
+      "tempSpec": "450 °C en 20 minutos",
+      "sizeSpec": "Piedra de 33 cm (pizzas de 30–32 cm)",
+      "fuelOrMaterialSpec": "Eléctrico 1600 W · Acero con aislamiento triple",
+      "priceRange": "799–899 €",
+      "keySpecs": [
+        "Homologado para uso en interior y exterior",
+        "Control independiente de resistencia superior e inferior",
+        "Puerta de vidrio borosilicato triple"
+      ],
+      "pros": [
+        "Alcanza temperaturas napolitanas sin emitir monóxido de carbono ni requerir bombonas.",
+        "Filtro de humo integrado y carcasa fría al tacto en la base."
+      ],
+      "cons": [
+        "Precio elevado frente a un horno de gas portátil equivalente."
+      ],
+      "analysis": "Si tu balcón es estrecho, tiene techo bajo o la comunidad prohíbe bombonas, el <strong>Ooni Volt 12</strong> resuelve el problema sin renunciar a la pizza napolitana en 90 segundos. Puedes colocarlo bajo la campana extractora de la cocina o en una galería ventilada con total tranquilidad.",
+      "queryES": "Ooni Volt 12 horno pizza electrico",
+      "queryUS": "Ooni Volt 12 Electric Pizza Oven"
+    },
+    {
+      "name": "G3 Ferrari Delizia G10006",
+      "badge": "Opción económica para cocina",
+      "bestFor": "Balcones cerrados o cocinas pequeñas con presupuesto ajustado",
+      "tempSpec": "400 °C en 10 minutos",
+      "sizeSpec": "Piedra de 31 cm",
+      "fuelOrMaterialSpec": "Eléctrico 1200 W · Piedra refractaria",
+      "priceRange": "95–115 €",
+      "keySpecs": [
+        "Enchufe doméstico estándar de 230 V",
+        "Temporizador de 5 minutos con aviso",
+        "Peso ligero de 5,4 kg para guardar en armario"
+      ],
+      "pros": [
+        "Cero emisiones de combustión y mínimo desprendimiento de calor ambiental.",
+        "Ocupa lo mismo que una sartén grande."
+      ],
+      "cons": [
+        "No alcanza los 500 °C de un quemador de gas ni permite hornear piezas gruesas."
+      ],
+      "analysis": "Para pisos donde un horno de gas queda descartado por seguridad o espacio, el <strong>G3 Ferrari Delizia G10006</strong> ofrece resultados muy dignos en 4–5 minutos. Su consumo eléctrico es bajo y apenas calienta la estancia.",
+      "queryES": "G3 Ferrari Delizia G10006",
+      "queryUS": "G3 Ferrari Delizia Pizza Oven"
+    }
+  ],
+  "sections": [
+    {
+      "id": "riesgo-monoxido-interior",
+      "heading": "Por qué está prohibido usar un horno de pizza a gas en interior",
+      "level": 2,
+      "paragraphs": [
+        "Un horno de pizza portátil a gas —como los modelos de 12 o 16 pulgadas— monta un quemador abierto de entre <strong>4,5 y 8,5 kW</strong>. A diferencia de una cocina de gas doméstica con inyectores pequeños y llama azul controlada bajo una olla, estos hornos queman propano o butano a gran caudal en una cámara semicerrada para alcanzar 500 °C.",
+        "Cuando esa combustión se produce dentro de una cocina, un salón o un balcón cerrado con cortinas de cristal, el oxígeno disponible desciende rápidamente y la combustión se vuelve incompleta. El resultado es la acumulación silenciosa de <strong>monóxido de carbono (CO)</strong>, un gas inodoro que provoca mareos, pérdida de conocimiento y riesgo mortal en cuestión de minutos."
+      ],
+      "callout": {
+        "label": "Las campanas extractoras no bastan",
+        "text": "Una campana doméstica estándar mueve entre 400 y 700 m³/h, insuficientes para evacuar de forma segura los gases de un quemador de 8 kW ni el calor radiante que sale por la boca frontal del horno. Ningún fabricante homologa hornos de gas para interiores."
+      }
+    },
+    {
+      "id": "requisitos-balcon-terraza",
+      "heading": "Condiciones para usar gas en un balcón abierto sin incidentes",
+      "level": 2,
+      "paragraphs": [
+        "Si dispones de un balcón completamente abierto al exterior —sin cerramientos ni techo bajo de madera o PVC—, sí puedes plantear el uso de un horno a gas compacto siguiendo reglas estrictas de ventilación y despeje térmico. El aire caliente que escapa por la boca delantera supera los <strong>350 °C</strong> y asciende en vertical.",
+        "Antes de comprar el equipo, mide el fondo útil de tu balcón y comprueba qué hay justo encima y detrás del lugar donde apoyarás la mesa. Puedes revisar modelos compactos adecuados en nuestra comparativa de <a href=\"/mejores-hornos-pizza-gas-portatiles/\">mejores hornos de pizza a gas portátiles</a>."
+      ],
+      "table": {
+        "caption": "Distancias de seguridad y viabilidad según el tipo de espacio",
+        "headers": [
+          "Espacio",
+          "¿Gas permitido?",
+          "Distancia libre recomendada",
+          "Alternativa recomendada"
+        ],
+        "rows": [
+          [
+            "Cocina o galería cerrada",
+            "No (peligro mortal de CO)",
+            "No aplica",
+            "Horno eléctrico 400–450 °C"
+          ],
+          [
+            "Balcón estrecho (< 1,2 m fondo)",
+            "No recomendado",
+            "Falta margen trasero y frontal",
+            "Horno eléctrico de sobremesa"
+          ],
+          [
+            "Balcón abierto (> 1,5 m fondo)",
+            "Sí, con precaución",
+            "1 m lateral / 1,5 m superior",
+            "Gas 12\" o eléctrico"
+          ],
+          [
+            "Terraza o jardín descubierto",
+            "Sí (uso ideal)",
+            "1 m a toldos, setos o paredes",
+            "Gas 12\"–16\" o multicombustible"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "toldos-barandillas-y-bombonas",
+      "heading": "Toldos, barandillas, viento y almacenamiento de la bombona",
+      "level": 2,
+      "paragraphs": [
+        "El mayor enemigo en un balcón no es la piedra caliente sino el <strong>toldo de lona o acrílico</strong>. Si despliegas el toldo para darte sombra mientras cocinas, el penacho térmico del horno puede deformar o incendiar la tela en segundos. Recoge siempre el toldo por completo antes de encender el quemador.",
+        "Respecto a la bombona de propano o butano, mantenla siempre en posición vertical sobre el suelo, alejada de desagües y nunca expuesta al sol directo durante horas. En pisos, la normativa española de almacenamiento doméstico limita la cantidad de GLP por vivienda y exige ventilación natural en el lugar donde repose el envase."
+      ],
+      "bullets": [
+        "<strong>Superficie ignífuga:</strong> apoya el horno sobre acero inoxidable, piedra o tablero fenólico resistente, nunca sobre mesas de plástico fino o mantel.",
+        "<strong>Protección contra ráfagas:</strong> en pisos altos el viento puede apagar la llama; elige hornos con válvula de corte FSD como los que analizamos en el <a href=\"/gozney-roccbox-analisis-opiniones/\">análisis del Gozney Roccbox</a> o el <a href=\"/ooni-koda-16-analisis-opiniones/\">Ooni Koda 16</a>.",
+        "<strong>Extintor o manta ignífuga:</strong> ten a mano un pequeño extintor de polvo ABC o una manta apagafuegos cerca de la puerta del balcón."
+      ]
+    },
+    {
+      "id": "normativa-comunidad-vecinos",
+      "heading": "Qué dice la ley y los estatutos de la comunidad de vecinos",
+      "level": 2,
+      "paragraphs": [
+        "En España y en buena parte de Latinoamérica, la Ley de Propiedad Horizontal no prohíbe de forma genérica cocinar en balcones con gas, pero sí impide actividades molestas, insalubres o peligrosas, además de remitir a las <strong>ordenanzas municipales</strong> y a los estatutos de cada finca.",
+        "A diferencia de una barbacoa de carbón o pellets —que genera humo denso y pavesas que ensucian la ropa tendida de los vecinos—, un horno de pizza a gas bien regulado apenas produce humo salvo que se queme harina o queso en exceso en la piedra. Aun así, revisa los estatutos de tu comunidad antes de instalar un equipo fijo en fachada."
+      ]
+    },
+    {
+      "id": "alternativas-electricas-seguras",
+      "heading": "Cuándo conviene olvidarse del gas y pasar a un horno eléctrico",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en un piso con balcón pequeño, techo de madera, toldo fijo o vecinos sensibles a cualquier olor, la decisión más inteligente es optar por un horno eléctrico específico de alta temperatura. Modelos modernos de 1600 a 2000 W alcanzan los <strong>450 °C</strong> sin bombonas, sin reguladores ni riesgo de monóxido.",
+        "Además, en invierno cocinarás cómodo dentro de la cocina y podrás planificar cenas sin depender del clima. Explora todas las opciones seguras en nuestra guía de <a href=\"/hornos-pizza-exterior/\">hornos de pizza para exterior</a> o calcula cuántas masas necesitas con nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un horno de pizza a gas debajo de la campana extractora de la cocina?",
+      "answer": "No. Ninguna campana doméstica garantiza la evacuación total del monóxido de carbono producido por un quemador de 5–8 kW y existe riesgo real de intoxicación e incendio en los filtros de grasa."
+    },
+    {
+      "question": "¿Un balcón con cortinas de cristal abiertas cuenta como exterior?",
+      "answer": "Solo si las hojas están completamente plegadas y el flujo de aire es totalmente libre por todo el frente. Si queda parte acristalada o techo cerrado que atrape gases, evita el gas y usa un horno eléctrico."
+    },
+    {
+      "question": "¿Qué hace menos humo en un balcón: gas, pellets o eléctrico?",
+      "answer": "El eléctrico es el más limpio con diferencia, seguido muy de cerca por el gas propano. Los pellets y la leña generan humo abundante en el encendido y no son adecuados para balcones de edificios."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-exterior",
+    "mejores-hornos-pizza-gas-portatiles",
+    "ooni-koda-16-analisis-opiniones",
+    "gozney-roccbox-analisis-opiniones"
+  ]
+}

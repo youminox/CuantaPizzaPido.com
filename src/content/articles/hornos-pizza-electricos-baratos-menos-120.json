@@ -1,0 +1,263 @@
+{
+  "id": 180,
+  "slug": "hornos-pizza-electricos-baratos-menos-120",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "hornos-pizza-electricos",
+  "title": "Mejores Hornos de Pizza Eléctricos por Menos de 120 €",
+  "metaDescription": "Modelos económicos de sobremesa con piedra refractaria real para hacer pizza casera en 4 minutos: Ariete 909, G3 Ferrari Delizia y Spice Caliente.",
+  "primaryKeyword": "hornos de pizza electricos baratos menos de 120 euros",
+  "secondaryKeywords": [
+    "hornos de pizza electricos baratos menos de 120 euros amazon",
+    "hornos de pizza electricos baratos menos de 120 euros espana",
+    "ariete 909 opiniones",
+    "g3 ferrari delizia g10006"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar \"hornos de pizza electricos baratos menos de 120 euros\" con análisis técnico real en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Ariete 909",
+    "G3 Ferrari Delizia G10006",
+    "Spice Caliente 1200W",
+    "Cecotec Fun Pizza&Co"
+  ],
+  "specsBadge": {
+    "tempSpec": "390–400 °C en piedra refractaria de 31–32 cm",
+    "sizeSpec": "Compactos de sobremesa (4–5,4 kg) · 4–5 min/pizza",
+    "fuelOrMaterialSpec": "Eléctricos 1200 W · Formato almeja con doble resistencia",
+    "keyAlert": "Evita los modelos de 800 W o placas de teflón sin piedra real"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1432,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Por <strong>menos de 120 €</strong>, los mejores hornos de pizza eléctricos con piedra refractaria real de 400 °C son el <strong>Ariete 909</strong> (el más fácil de limpiar gracias a su piedra antiadherente de 32 cm), el <strong>G3 Ferrari Delizia G10006</strong> (piedra porosa natural y temporizador sonoro), el <strong>Spice Caliente 1200W</strong> (mejor acabado en acero y cúpula alta) y el <strong>Cecotec Fun Pizza&Co</strong> como opción económica de entrada.",
+  "comparisonTable": {
+    "caption": "Comparativa de hornos eléctricos económicos por debajo de 120 €",
+    "headers": [
+      "Modelo",
+      "Temp. máx.",
+      "Tipo de piedra",
+      "Extras clave",
+      "Palas incluidas",
+      "Precio habitual"
+    ],
+    "rows": [
+      [
+        "Ariete 909",
+        "400 °C (1200 W)",
+        "Antiadherente 32 cm",
+        "5 niveles de potencia",
+        "2 de madera",
+        "89–110 €"
+      ],
+      [
+        "G3 Ferrari Delizia G10006",
+        "400 °C (1200 W)",
+        "Porosa natural 31 cm",
+        "Temporizador 5 min con timbre",
+        "2 de aluminio",
+        "95–115 €"
+      ],
+      [
+        "Spice Caliente 1200W",
+        "400 °C (1200 W)",
+        "Porosa natural 32 cm",
+        "Cúpula alta + acero inox",
+        "2 de aluminio",
+        "105–119 €"
+      ],
+      [
+        "Cecotec Fun Pizza&Co",
+        "390–400 °C (1200 W)",
+        "Refractaria 31 cm",
+        "Temporizador + visor según lote",
+        "2 palas aluminio",
+        "75–95 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ariete 909",
+      "badge": "Más fácil de limpiar y usar",
+      "bestFor": "Principiantes que buscan 400 °C sin miedo a que la masa se pegue a la piedra",
+      "tempSpec": "400 °C en 10 minutos",
+      "sizeSpec": "32 cm de diámetro útil",
+      "fuelOrMaterialSpec": "1200 W · Piedra con tratamiento antiadherente",
+      "priceRange": "89–110 €",
+      "keySpecs": [
+        "Termostato escalonado en 5 niveles de temperatura",
+        "Piedra fija de 32 cm con recubrimiento antiadherente",
+        "Incluye dos palas de madera natural",
+        "Peso ligero de solo 4 kg"
+      ],
+      "pros": [
+        "Limpieza comodísima en frío con un paño húmedo si cae queso.",
+        "Las palas de madera deslizan mejor la masa cruda que las de aluminio liso.",
+        "Excelente relación precio-resultado por debajo de 100 € en oferta."
+      ],
+      "cons": [
+        "Sin temporizador acústico integrado.",
+        "La piedra antiadherente absorbe algo menos humedad en masas muy líquidas."
+      ],
+      "analysis": "El <strong>Ariete 909</strong> suele encontrarse entre 89 € y 105 € en Amazon España y es el modelo más agradecido para quien hornea pizza casera una vez por semana. Su piedra de 32 cm tratada evita que un descuido con la salsa arruine la superficie con manchas negras permanentes. Puedes leer todas nuestras pruebas en el <a href=\"/ariete-909-horno-pizza-analisis/\">análisis completo del Ariete 909</a>.",
+      "queryES": "Ariete 909 horno pizza",
+      "queryUS": "Ariete 909 Electric Pizza Oven"
+    },
+    {
+      "name": "G3 Ferrari Delizia G10006",
+      "badge": "El clásico italiano de piedra porosa",
+      "bestFor": "Quienes prefieren piedra refractaria natural sin recubrimiento y temporizador mecánico de 5 minutos",
+      "tempSpec": "400 °C en 10–12 minutos",
+      "sizeSpec": "31 cm de diámetro",
+      "fuelOrMaterialSpec": "1200 W · Piedra natural sin tratar",
+      "priceRange": "95–115 €",
+      "keySpecs": [
+        "Piedra refractaria microporosa que absorbe humedad de la base",
+        "Temporizador integrado con aviso sonoro",
+        "Construcción robusta de 5,4 kg",
+        "Recetario incluido y 2 palas de aluminio"
+      ],
+      "pros": [
+        "La piedra natural deja un suelo más seco y crujiente en masas de 62–65 % hidratación.",
+        "El timbre de 5 minutos evita despistes si estás preparando la siguiente pizza."
+      ],
+      "cons": [
+        "La piedra se oscurece con el uso y no se puede lavar bajo el grifo.",
+        "Las palas de aluminio incluidas requieren enharinarlas bien."
+      ],
+      "analysis": "El <strong>G3 Ferrari Delizia G10006</strong> lleva más de una década siendo el superventas de referencia bajo los 120 €. Su piedra porosa natural transfiere un calor muy seco a la base de la masa, logrando un punto crujiente difícil de igualar en este rango de precio. Revisa nuestro veredicto detallado en <a href=\"/g3-ferrari-delizia-g10006-analisis/\">G3 Ferrari Delizia G10006: análisis y opiniones</a>.",
+      "queryES": "G3 Ferrari Delizia G10006 horno pizza",
+      "queryUS": "G3 Ferrari Delizia Pizza Oven"
+    },
+    {
+      "name": "Spice Caliente 1200W",
+      "badge": "Cúpula alta en acero inoxidable",
+      "bestFor": "Quienes buscan algo más de altura interior para bordes altos y buena retención térmica en acero",
+      "tempSpec": "400 °C en 10 minutos",
+      "sizeSpec": "32 cm de diámetro",
+      "fuelOrMaterialSpec": "1200 W · Cúpula de acero inoxidable",
+      "priceRange": "105–119 €",
+      "keySpecs": [
+        "Resistencia superior circular bien separada de la piedra",
+        "Piedra refractaria de 32 cm",
+        "Termostato regulable y temporizador",
+        "Acabado exterior en acero fácil de limpiar"
+      ],
+      "pros": [
+        "Menor riesgo de que el queso o un borde alto toquen la resistencia superior.",
+        "Mantiene muy bien la temperatura en sesiones de 4 o 5 pizzas seguidas."
+      ],
+      "cons": [
+        "Suele rozar el techo de los 120 € fuera de promociones.",
+        "La carcasa exterior coge bastante temperatura."
+      ],
+      "analysis": "El <strong>Spice Caliente 1200W</strong> destaca frente a sus rivales directos por una cúpula ligeramente más alta y una resistencia superior muy bien distribuida. Si sueles preparar masas con borde generoso o calzones pequeños, ese margen extra de altura reduce el riesgo de quemar la parte superior antes de tiempo.",
+      "queryES": "Spice Caliente horno pizza 1200W",
+      "queryUS": "Spice Caliente Electric Pizza Oven"
+    },
+    {
+      "name": "Cecotec Fun Pizza&Co",
+      "badge": "El más económico",
+      "bestFor": "Presupuestos muy ajustados por debajo de 90 € que quieren probar un horno de piedra de 1200 W",
+      "tempSpec": "390–400 °C",
+      "sizeSpec": "31 cm de diámetro",
+      "fuelOrMaterialSpec": "1200 W · Piedra refractaria extraíble",
+      "priceRange": "75–95 €",
+      "keySpecs": [
+        "Potencia real de 1200 W con doble resistencia",
+        "Temporizador integrado",
+        "Piedra refractaria de 31 cm",
+        "Precio habitualmente inferior a 90 €"
+      ],
+      "pros": [
+        "El más barato de la comparativa con piedra refractaria real.",
+        "Saca pizzas caseras finas en 4–5 minutos."
+      ],
+      "cons": [
+        "Acabados plásticos y bisagra algo más sencillos que G3 Ferrari o Spice.",
+        "Control térmico menos fino en niveles intermedios."
+      ],
+      "analysis": "Para presupuestos estrictos que no quieren pasar de 85–90 €, el <strong>Cecotec Fun Pizza&Co</strong> cumple con lo esencial: 1200 W reales y piedra refractaria para superar ampliamente los 250 °C del horno convencional de casa.",
+      "queryES": "Cecotec Fun Pizza horno electrico",
+      "queryUS": "1200W Countertop Stone Pizza Maker"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-esperar-por-menos-de-120",
+      "heading": "Qué esperar realmente de un horno de menos de 120 € (y qué no)",
+      "level": 2,
+      "paragraphs": [
+        "Un horno eléctrico de sobremesa de 90–115 € logra una mejora abismal respecto al horno convencional de la cocina: en lugar de esperar 12 minutos a 250 °C secando la masa, horneas a <strong>390–400 °C en 4 minutos</strong> con base crujiente y queso burbujeante.",
+        "Ahora bien, conviene ajustar expectativas: estos modelos tipo almeja no son hornos de 450–500 °C en 60 segundos. Al abrir la tapa para meter la pizza se pierde parte del calor acumulado, por lo que necesitan entre <strong>3,5 y 5 minutos por pizza</strong> y unos 3 minutos de recuperación con la tapa cerrada entre tandas."
+      ]
+    },
+    {
+      "id": "trampas-que-debes-evitar",
+      "heading": "3 trampas comunes al buscar hornos de pizza baratos en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Cuando filtras por precio bajo aparecen muchas máquinas que imitan la estética de un horno italiano pero ofrecen resultados decepcionantes. Antes de comprar, comprueba estos tres puntos:",
+        "<strong>1. Potencia inferior a 1200 W:</strong> evita modelos de 800 W o 900 W; no logran recuperar temperatura y dejan la masa cocida como un bizcocho blando.",
+        "<strong>2. Placa metálica sin piedra refractaria:</strong> algunas 'pizzeras' eléctricas de 40–50 € son simples sartenes con tapa antiadherente. Sin piedra refractaria no hay absorción de humedad ni base crujiente.",
+        "<strong>3. Diámetro inferior a 30 cm:</strong> una piedra de 26 cm obliga a hacer pizzas minúsculas difíciles de manipular con las palas."
+      ],
+      "callout": {
+        "label": "Truco para mejorar cualquier horno de 1200 W",
+        "text": "Precalienta al máximo durante 10–12 minutos con la tapa cerrada hasta que el piloto se apague. Abre lo mínimo imprescindible (menos de 10 segundos) para deslizar la masa con las dos palas y vuelve a cerrar de inmediato para no perder el calor de la cúpula."
+      }
+    },
+    {
+      "id": "tamano-de-bola-y-hidratacion",
+      "heading": "Peso de masa e hidratación ideales para hornos de 400 °C",
+      "level": 2,
+      "paragraphs": [
+        "Para que la masa no toque las resistencias ni se pegue al lanzar con las palas medias lunas incluidas, trabaja con bolas de <strong>210 a 230 g</strong> estiradas a un máximo de <strong>28–29 cm</strong>. En cuanto a hidratación, quédate entre el <strong>58 % y el 62 %</strong>: una masa del 70 % es demasiado pegajosa para lanzarla cómoda con palas pequeñas de madera o aluminio.",
+        "Si vas a preparar una cena de fin de semana para varios amigos y quieres saber cuántas bolas amasar, utiliza nuestra <a href=\"/calculadora/\">calculadora de pizzas por persona</a>."
+      ]
+    },
+    {
+      "id": "guia-completa-hornos-electricos",
+      "heading": "Cuándo merece la pena subir de presupuesto",
+      "level": 2,
+      "paragraphs": [
+        "Si ya has probado un modelo económico y buscas dar el salto a cámara cerrada con puerta frontal de 450 °C (como el Unold Luigi alrededor de 200 €), consulta nuestra comparativa de <a href=\"/mejores-hornos-pizza-sobremesa-calidad-precio/\">hornos de sobremesa calidad-precio</a> y la guía general de <a href=\"/mejores-hornos-pizza-electricos-casa/\">mejores hornos de pizza eléctricos para casa</a>."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Cuál elegir por menos de 120 €?",
+    "paragraphs": [
+      "Elige el <strong>Ariete 909</strong> si es tu primer horno de pizza, quieres limpieza sin complicaciones gracias a su piedra antiadherente y prefieres palas de madera que no atasquen la masa al deslizarla.",
+      "Elige el <strong>G3 Ferrari Delizia G10006</strong> si valoras la piedra refractaria natural porosa para masas más crujientes y quieres el temporizador sonoro integrado; o sube al <strong>Spice Caliente 1200W</strong> si buscas un acabado en acero inoxidable con algo más de altura interior."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia real entre el Ariete 909 y el G3 Ferrari Delizia?",
+      "answer": "Ambos tienen 1200 W y llegan a 400 °C. El Ariete 909 tiene piedra antiadherente de 32 cm, 5 niveles y palas de madera; el G3 Ferrari Delizia tiene piedra porosa natural de 31 cm, temporizador sonoro y palas de aluminio."
+    },
+    {
+      "question": "¿Sirven estos hornos de menos de 120 € para pizzas congeladas del supermercado?",
+      "answer": "Sí, pero conviene bajar el termostato al nivel 3 (unos 260–280 °C) durante 4–5 minutos para que el centro se descongele y funda sin quemar los bordes."
+    },
+    {
+      "question": "¿Cuánto duran las resistencias de un horno de pizza económico?",
+      "answer": "Con un uso doméstico normal (1–2 veces por semana), duran varios años. Para alargar su vida útil, evita derramar queso o tomate sobre la resistencia superior y deja enfriar el horno con la tapa abierta tras terminar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-electricos-casa",
+    "mejores-hornos-pizza-sobremesa-calidad-precio",
+    "g3-ferrari-delizia-g10006-analisis",
+    "ariete-909-horno-pizza-analisis"
+  ]
+}

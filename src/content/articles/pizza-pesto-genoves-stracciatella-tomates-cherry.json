@@ -1,0 +1,204 @@
+{
+  "id": 121,
+  "slug": "pizza-pesto-genoves-stracciatella-tomates-cherry",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hornos-pizza-electricos",
+  "title": "Pizza de Pesto Genovés, Stracciatella y Cherrys Confitados",
+  "metaDescription": "Por qué el pesto de albahaca nunca debe hornearse desde el minuto cero (se oxida y amarga) y cómo montarlo en 2 tiempos.",
+  "primaryKeyword": "pizza pesto genoves y burrata receta",
+  "secondaryKeywords": [
+    "pizza pesto genoves y burrata receta guia",
+    "pizza pesto genoves y burrata receta tabla",
+    "consejos hornos pizza electricos"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"pizza pesto genoves y burrata receta\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Unold Luigi 68816",
+    "Ooni Pizza Topping Station"
+  ],
+  "specsBadge": {
+    "tempSpec": "Horno eléctrico 350–400 °C · Montaje en 2 tiempos",
+    "sizeSpec": "Bollo 250–260 g · Disco de 30–32 cm",
+    "fuelOrMaterialSpec": "Cherrys asados + Fior di latte en horno; Pesto y Stracciatella en frío",
+    "keyAlert": "Nunca hornees el pesto ni la stracciatella desde el inicio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1257,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El secreto de una buena <strong>pizza de pesto genovés, stracciatella y tomates cherry</strong> es el montaje en dos tiempos: hornea primero la base con mozzarella fior di latte y los cherrys, y añade el pesto y la stracciatella fría justo al sacar la pizza del horno para evitar que la albahaca se oxide y amargue.",
+  "products": [
+    {
+      "name": "Unold Luigi 68816",
+      "badge": "Horno eléctrico 400 °C preciso",
+      "bestFor": "Hornear pizzas gourmet en casa en 2–4 minutos con control digital separado de calor superior e inferior",
+      "tempSpec": "Hasta 400 °C (resistencia superior e inferior regulables)",
+      "sizeSpec": "Piedra de cordierita de 32 × 32 cm",
+      "fuelOrMaterialSpec": "Eléctrico 1700 W · Carcasa de acero inoxidable aislada",
+      "priceRange": "175–219 €",
+      "keySpecs": [
+        "Control digital independiente de resistencia superior e inferior",
+        "Programas preestablecidos para Napolitana, New York y Flammkuchen",
+        "Puerta frontal de doble cristal con luz interior"
+      ],
+      "pros": [
+        "Permite dorar los tomates cherry con calor superior sin quemar la base.",
+        "Piedra cuadrada de cordierita fácil de limpiar y con buen calor residual."
+      ],
+      "cons": [
+        "Cuesta más que un horno redondo básico tipo Ariete o G3 Ferrari."
+      ],
+      "analysis": "Para recetas blancas o gourmet con tomates cherry jugosos, el control térmico del <strong>Unold Luigi 68816</strong> marca una gran diferencia: puedes ajustar el calor superior e inferior por separado para caramelizar ligeramente los cherrys y dejar una base crujiente antes de terminar con el pesto y la stracciatella en frío.",
+      "queryES": "Unold Luigi 68816 horno pizza",
+      "queryUS": "Unold Luigi Electric Pizza Oven"
+    },
+    {
+      "name": "Ooni Pizza Topping Station",
+      "badge": "Orden en el montaje en 2 tiempos",
+      "bestFor": "Tener separados los ingredientes de horno (fior di latte, cherrys) de los acabados en frío (pesto, stracciatella, piñones)",
+      "tempSpec": "Contenedores de acero inoxidable con tapas herméticas",
+      "sizeSpec": "Incluye 2 cubetas de 1,6 L y 4 cubetas de 0,8 L",
+      "fuelOrMaterialSpec": "Acero inoxidable + marco metálico recubierto en polvo",
+      "priceRange": "95–119 €",
+      "keySpecs": [
+        "6 cubetas independientes lavables en lavavajillas",
+        "Tapas transparentes para conservar la stracciatella y el pesto fríos",
+        "Fácil de transportar de la nevera a la mesa de trabajo"
+      ],
+      "pros": [
+        "Mantiene la higiene y frescura de lácteos delicados como la burrata o stracciatella.",
+        "Evita tener seis platos desordenados en la encimera."
+      ],
+      "cons": [
+        "Precio elevado si solo haces 2 pizzas al mes."
+      ],
+      "analysis": "Cuando trabajas con ingredientes en dos tiempos (unos van al horno y otros al salir), la organización es clave para que la stracciatella no pierda frío ni el pesto se reseque. La <strong>Ooni Pizza Topping Station</strong> te permite tener todo tapado y listo junto al horno.",
+      "queryES": "Ooni Pizza Topping Station",
+      "queryUS": "Ooni Pizza Topping Station"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-hornear-el-pesto",
+      "heading": "Por qué el pesto genovés nunca debe hornearse desde el minuto cero",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los fallos más comunes al preparar una pizza de pesto y burrata es untar el pesto directamente sobre la masa cruda como si fuera salsa de tomate. A 250–400 °C dentro del horno, ocurren tres cosas indeseables casi al instante: la clorofila de la albahaca fresca se oxida volviéndose marrón negruzco, el aceite de oliva virgen extra se separa formando charcos grasientos y el ajo crudo se quema dejando un sabor amargo.",
+        "Del mismo modo, la <strong>stracciatella</strong> (el corazón cremoso y deshilachado de la burrata) contiene mucha nata fresca y suero. Si la sometes al calor intenso del horno, se corta, libera líquido sobre la masa y pierde su contraste frío-cremoso característico."
+      ]
+    },
+    {
+      "id": "tabla-montaje-dos-tiempos",
+      "heading": "Esquema exacto de montaje en dos tiempos (horno vs. salida)",
+      "level": 2,
+      "paragraphs": [
+        "La técnica profesional consiste en construir una base equilibrada que aguante el calor y reservar los ingredientes aromáticos y lácteos frescos para los últimos 10 segundos fuera del horno. En esta tabla tienes las cantidades exactas para una pizza de 30–32 cm (bollo de 250–260 g). Si vas a preparar varias para invitados, calcula el total de masa con nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ],
+      "table": {
+        "caption": "Distribución de ingredientes por fase para 1 pizza de 30–32 cm",
+        "headers": [
+          "Ingrediente",
+          "Cantidad exacta",
+          "Momento de añadir",
+          "Función en la pizza"
+        ],
+        "rows": [
+          [
+            "Mozzarella fior di latte (bien escurrida)",
+            "70–80 g",
+            "Tiempo 1 (Antes de hornear)",
+            "Base láctea fundida y dorada sin agua"
+          ],
+          [
+            "Tomates cherry (mitades o confitados)",
+            "80–100 g (8–10 uds)",
+            "Tiempo 1 (Antes de hornear)",
+            "Dulzor ácido caramelizado al calor"
+          ],
+          [
+            "Stracciatella fresca (a 12–15 °C)",
+            "80–100 g",
+            "Tiempo 2 (Al salir del horno)",
+            "Cremidad fresca en contraste térmico"
+          ],
+          [
+            "Pesto genovés artesanal",
+            "30–40 g (2 cucharadas)",
+            "Tiempo 2 (Al salir del horno)",
+            "Aroma intacto de albahaca verde vibrante"
+          ],
+          [
+            "Piñones tostados y albahaca fresca",
+            "10 g + 4 hojas",
+            "Tiempo 2 (Al servir)",
+            "Toque crujiente final y perfume"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-confitar-cherrys-sin-agua",
+      "heading": "Cómo preparar los tomates cherry para que no agüen la masa",
+      "level": 2,
+      "paragraphs": [
+        "Los tomates cherry crudos tienen un porcentaje altísimo de agua. Si los pones enteros o boca arriba tal cual en un horno doméstico de 250–400 °C, sueltan jugo en mitad del horneado y dejan el centro de la pizza blando.",
+        "Tienes dos opciones ganadoras: si horneas en un horno eléctrico rápido de 400 °C (como el <a href=\"/g3-ferrari-delizia-g10006-analisis/\">G3 Ferrari Delizia G10006</a> o el <a href=\"/ariete-909-horno-pizza-analisis/\">Ariete 909</a>), córtalos por la mitad, colócalos con la piel hacia abajo o dales un golpe de sartén de 3 minutos antes. Si horneas en horno convencional, confítalos 20 minutos a 160 °C con aceite de oliva, una pizca de sal, azúcar y tomillo antes de montar la pizza."
+      ],
+      "callout": {
+        "label": "El truco de la stracciatella templada",
+        "text": "Saca la stracciatella o burrata de la nevera 25 minutos antes de hornear. Si la pones recién salida a 4 °C sobre la pizza caliente, enfriará la porción demasiado rápido; a 14–16 °C se funde suavemente con el calor residual de la base."
+      }
+    },
+    {
+      "id": "ajustes-horno-electrico-sobremesa",
+      "heading": "Ajustes clave en hornos eléctricos de sobremesa y convencionales",
+      "level": 2,
+      "paragraphs": [
+        "Al no llevar salsa de tomate líquida en la base, esta pizza blanca tiende a inflar burbujas grandes en el centro si no pinchas ligeramente el disco o si la piedra está demasiado agresiva. Un truco infalible es repartir unas lascas finas de queso Parmigiano Reggiano junto a la fior di latte antes de hornear: aporta umami y frena el abombamiento excesivo.",
+        "En hornos de sobremesa a 380–400 °C estará lista en 3,5 a 4 minutos. Si estás buscando equipo para hornear este tipo de pizzas en cocina interior, consulta nuestras comparativas de <a href=\"/mejores-hornos-pizza-electricos-casa/\">mejores hornos de pizza eléctricos para casa</a> y <a href=\"/mejores-hornos-pizza-sobremesa-calidad-precio/\">mejores hornos de pizza de sobremesa calidad-precio</a>."
+      ]
+    },
+    {
+      "id": "pesto-casero-vs-bote-y-emplatado",
+      "heading": "Cómo emulsionar el pesto para repartirlo en hilos limpios",
+      "level": 2,
+      "paragraphs": [
+        "Tanto si haces pesto genovés casero en mortero como si usas uno refrigerado de buena calidad, su textura suele ser bastante espesa. Si lo pones a pegotes grandes, un bocado sabrá solo a pesto y el siguiente a nada.",
+        "Mézclalo en un cuenco con una cucharadita de aceite de oliva virgen extra o unas gotas de agua tibia hasta darle consistencia de salsa fluida. Nada más sacar la pizza del horno, reparte montoncitos de stracciatella entre los cherrys asados, dibuja hilos finos de pesto por encima con una cuchara o biberón de cocina y corona con piñones tostados. Explora más técnicas y hornos en el hub de <a href=\"/hornos-pizza-electricos/\">hornos de pizza eléctricos</a>."
+      ],
+      "bullets": [
+        "Usa pesto sin conservantes ácidos excesivos (el limón o ácido cítrico apaga el sabor del queso).",
+        "Corta la pizza ANTES de poner la stracciatella entera, o reparte la stracciatella por porciones para no arrastrarla con la rueda.",
+        "Un toque de ralladura de limón verde (lima) o pimienta negra recién molida al final realza muchísimo la albahaca."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar burrata entera en lugar de stracciatella?",
+      "answer": "Sí, pero ábrela con las manos sobre la pizza recién salida del horno para repartir su interior cremoso por todas las porciones; si la dejas entera en el centro, solo dos comensales disfrutarán del relleno."
+    },
+    {
+      "question": "¿Qué queso base funciona mejor debajo del pesto y la stracciatella?",
+      "answer": "La mozzarella fior di latte bien escurrida o una provola ahumada suave en poca cantidad (70–80 g). Evita quesos muy salados en exceso porque el pesto genovés ya lleva parmesano, pecorino y sal."
+    },
+    {
+      "question": "¿Se puede hacer esta pizza en un horno de cocina convencional a 250 °C?",
+      "answer": "Sí, horneando sobre piedra o acero precalentado en la balda superior durante 6–8 minutos la base con fior di latte y cherrys, y añadiendo el pesto y la stracciatella justo al sacarla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-electricos-casa",
+    "mejores-hornos-pizza-sobremesa-calidad-precio",
+    "g3-ferrari-delizia-g10006-analisis",
+    "ariete-909-horno-pizza-analisis"
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "id": 126,
+  "slug": "cuantas-pizzas-pedir-para-20-personas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eventos-y-servicio-pizza",
+  "title": "Cuántas Pizzas Pedir para 20 Personas (Casa o Local)",
+  "metaDescription": "Guía exacta para 20 asistentes: número óptimo de pizzas de 36 y 40 cm, reparto de gustos y cómo mantenerlas calientes en mesa.",
+  "primaryKeyword": "cuantas pizzas pedir para 20 personas",
+  "secondaryKeywords": [
+    "cuantas pizzas pedir para 20 personas guia",
+    "cuantas pizzas pedir para 20 personas tabla",
+    "consejos eventos y servicio pizza"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"cuantas pizzas pedir para 20 personas\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "New Star Foodservice Pizza Stand",
+    "Tapete Calentador Silicona"
+  ],
+  "specsBadge": {
+    "tempSpec": "Servicio en mesa a 60–65 °C con tapete o soportes",
+    "sizeSpec": "7–8 pizzas de 40 cm · 9–10 pizzas de 36 cm",
+    "fuelOrMaterialSpec": "Cálculo estándar: 3–4 porciones por adulto (60–80 porciones)",
+    "keyAlert": "Pide en dos tandas o guarda cajas calientes si es delivery"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1166,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para <strong>20 adultos</strong> como plato principal necesitas entre <strong>7 y 8 pizzas familiares (40 cm)</strong> o entre <strong>9 y 10 pizzas grandes (36 cm)</strong>, calculando unas 3 a 4 porciones por persona (60 a 80 porciones totales). Si hay niños pequeños o aperitivos previos, baja a 6–7 familiares; si son jóvenes con mucho apetito, sube a 9.",
+  "products": [
+    {
+      "name": "New Star Foodservice Pizza Stand",
+      "badge": "Ahorra espacio en mesas llenas",
+      "bestFor": "Colocar varias pizzas en altura sobre la mesa del salón o jardín sin quedarte sin sitio para bebidas y platos",
+      "tempSpec": "Acero cromado resistente al calor directo de bandejas",
+      "sizeSpec": "23 × 20 × 18 cm (soporta pizzas de 30 a 45 cm)",
+      "fuelOrMaterialSpec": "Alambre de acero cromado de grado restauración",
+      "priceRange": "14–22 €",
+      "keySpecs": [
+        "Eleva la pizza 18 cm liberando la superficie inferior para servilletas o salsas",
+        "Estructura estable antivuelco para bandejas metálicas o cartones",
+        "Apilable cuando no se usa"
+      ],
+      "pros": [
+        "Permite desplegar 6 u 8 pizzas al centro en una mesa normal.",
+        "Muy económico y duradero."
+      ],
+      "cons": [
+        "No aporta calor activo; es solo soporte de elevación."
+      ],
+      "analysis": "Cuando llegan 8 cajas de pizza a una mesa con 20 personas, no cabe ni un vaso. Los elevadores metálicos como el <strong>New Star Foodservice Pizza Stand</strong> permiten poner las pizzas en dos niveles y aprovechar el hueco inferior para platos y bebidas.",
+      "queryES": "soporte elevador pizza acero mesa restaurante",
+      "queryUS": "New Star Foodservice Chrome Pizza Stand"
+    },
+    {
+      "name": "Tapete Calentador Silicona",
+      "badge": "Mantiene las porciones calientes 2 horas",
+      "bestFor": "Reuniones tipo buffet donde los invitados se sirven poco a poco y no quieres que la pizza se quede fría y gomosa",
+      "tempSpec": "Regulable de 60 °C a 100 °C",
+      "sizeSpec": "60 × 40 cm (caben 2 pizzas juntas o 16 porciones)",
+      "fuelOrMaterialSpec": "Silicona alimentaria flexible enrollable con resistencia eléctrica",
+      "priceRange": "39–55 €",
+      "keySpecs": [
+        "Calentamiento rápido en 10 segundos en toda la superficie",
+        "3–5 niveles de temperatura (60–70 °C es ideal para pizza sin resecar)",
+        "Se enrolla tras enfriarse y ocupa muy poco en un cajón"
+      ],
+      "pros": [
+        "Mantiene el queso fundido y la base seca durante todo el evento.",
+        "Sirve también para empanadas, tequeños o guarniciones."
+      ],
+      "cons": [
+        "Necesita un enchufe cercano a la mesa buffet."
+      ],
+      "analysis": "El mayor problema de pedir o hacer pizza para 20 personas es que a los 20 minutos las últimas porciones están frías. Un <strong>tapete calentador de silicona</strong> ajustado a 65 °C mantiene las porciones calientes en la mesa sin recocer la masa como hace el microondas.",
+      "queryES": "tapete calentador alimentos silicona electrico",
+      "queryUS": "Silicone Electric Warming Tray Food Warmer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-pizzas-para-20-personas",
+      "heading": "Cuántas pizzas pedir para 20 personas según tamaño y tipo de grupo",
+      "level": 2,
+      "paragraphs": [
+        "No todas las pizzas «grandes» miden lo mismo: una pizza mediana estándar ronda los 30–32 cm (6 porciones pequeñas), una grande de cadena comercial suele medir 36 cm (8 porciones) y una familiar o XL alcanza los 40–42 cm (8–10 porciones generosas).",
+        "En esta tabla tienes el cálculo exacto para 20 asistentes según el perfil de tus invitados y el tamaño de pizza disponible en tu pizzería. Si quieres afinar todavía más mezclando adultos y niños o añadiendo entrantes, usa nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>."
+      ],
+      "table": {
+        "caption": "Número recomendado de pizzas para 20 personas según tamaño y apetito",
+        "headers": [
+          "Escenario (20 personas)",
+          "Pizzas Medianas (30–32 cm)",
+          "Pizzas Grandes (36 cm)",
+          "Pizzas Familiares (40 cm)",
+          "Porciones aprox."
+        ],
+        "rows": [
+          [
+            "Con picoteo previo o niños",
+            "10 pizzas",
+            "7–8 pizzas",
+            "6 pizzas",
+            "55–60 porciones"
+          ],
+          [
+            "Cena estándar adultos (plato único)",
+            "12–13 pizzas",
+            "9–10 pizzas",
+            "7–8 pizzas",
+            "70–80 porciones"
+          ],
+          [
+            "Grupo muy hambriento / deportistas",
+            "15 pizzas",
+            "11–12 pizzas",
+            "9 pizzas",
+            "85–95 porciones"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reparto-de-sabores-sin-errores",
+      "heading": "Cómo repartir los sabores para que no sobre medio pedido",
+      "level": 2,
+      "paragraphs": [
+        "Cuando pides 8 o 10 pizzas para un grupo de 20 personas, intentar preguntar el gusto individual a cada asistente acaba en un caos de 10 pizzas hiper-personalizadas donde sobran trozos raros y faltan clásicas.",
+        "La regla de oro en catering y eventos es el <strong>reparto 50 / 30 / 20</strong>: el 50 % del pedido deben ser clásicas universales (Margarita, Jamón y Queso, Pepperoni), el 30 % combinaciones populares con un toque extra (4 Quesos, Barbacoa o Champiñones) y el 20 % restante opciones específicas para vegetarianos, veganos o sin gluten si hay alguien con intolerancias."
+      ],
+      "bullets": [
+        "Ejemplo para 8 pizzas familiares: 2 Margarita, 2 Pepperoni, 1 Jamón y Queso, 1 Cuatro Quesos, 1 Barbacoa y 1 Vegetal.",
+        "Pide siempre las pizzas cortadas en 8 o 10 porciones desde la pizzería para facilitar el formato buffet.",
+        "Marca con rotulador en la tapa de las cajas la variedad (especialmente si hay una sin gluten o vegana, que debe abrirse aparte)."
+      ]
+    },
+    {
+      "id": "como-mantenerlas-calientes-y-crujientes",
+      "heading": "Cómo mantener 8–10 pizzas calientes sin que se ablanden",
+      "level": 2,
+      "paragraphs": [
+        "Si recoges las pizzas en coche o las pides a domicilio, el vapor atrapado dentro de la caja de cartón reblandece la base en cuestión de 15 minutos. Nunca apiles 8 cajas una encima de otra durante mucho rato: el peso aplasta las cajas inferiores y concentra la humedad.",
+        "Para trayectos en coche, usa <a href=\"/mejores-bolsas-termicas-transporte-pizza/\">bolsas térmicas de transporte para pizza</a> que evacúan el exceso de humedad. Al llegar a casa, si aún faltan invitados por llegar, precalienta el horno de la cocina a 80 °C, apágalo y mete las pizzas directamente sobre la rejilla metálica (sin caja) durante 5–10 minutos."
+      ],
+      "callout": {
+        "label": "Evita el microondas para recalentar sobras",
+        "text": "Si sobran porciones o alguna pizza se enfría, caliéntala 3 minutos en sartén tapada a fuego medio-bajo o en freidora de aire a 180 °C: el queso vuelve a fundirse y la base recupera el crujiente al instante."
+      }
+    },
+    {
+      "id": "hacerlas-en-casa-vs-pedirlas",
+      "heading": "¿Y si prefieres hornear para 20 personas en casa?",
+      "level": 2,
+      "paragraphs": [
+        "Hornear en casa para 20 invitados es totalmente viable si tienes un horno portátil de exterior rápido, aunque exige organización en cadena: necesitarás unos 20 bollos de 240 g o 10–12 pizzas grandes de 36 cm.",
+        "En ese caso, trabajar sobre una estación amplia como la que analizamos en <a href=\"/keter-unity-xl-mesa-exterior-horno-pizza/\">Keter Unity XL mesa exterior</a> o <a href=\"/mejores-mesas-exteriores-hornos-pizza/\">mejores mesas exteriores para hornos de pizza</a> y tener los ingredientes ordenados en una <a href=\"/ooni-pizza-topping-station-analisis/\">Ooni Pizza Topping Station</a> te ahorrará muchísimo tiempo entre tandas."
+      ]
+    },
+    {
+      "id": "presupuesto-y-logistica-pedido",
+      "heading": "Trucos de logística y ahorro al pedir 8 o 10 pizzas",
+      "level": 2,
+      "paragraphs": [
+        "Pedir 10 pizzas a última hora de un viernes o sábado a las 21:30 suele traducirse en retrasos de 45–60 minutos y pizzas tibias. Si ya sabes que sois 20, <strong>encarga el pedido con al menos 3 horas de antelación</strong> (o por la mañana) pactando la hora exacta de entrega.",
+        "Además, en pedidos de 8 o más unidades casi todas las pizzerías de barrio y cadenas tienen packs de evento o códigos de 2×1 mucho más baratos que pedir unidades sueltas en apps de reparto. Consulta más trucos de organización en el hub de <a href=\"/eventos-y-servicio-pizza/\">eventos y servicio de pizza</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas porciones come de media un adulto en una fiesta con 20 personas?",
+      "answer": "En una cena donde la pizza es el plato principal, la media real son 3,5 porciones de tamaño estándar (entre 3 y 4 trozos por adulto). Si hay entrantes previos como nachos, ensaladas o embutidos, baja a 2,5–3 porciones."
+    },
+    {
+      "question": "¿Es mejor pedir 10 pizzas medianas o 7 familiares?",
+      "answer": "A nivel económico y de reparto de sabores, suelen salir mejor 8 pizzas grandes o 7 familiares cortadas en 8–10 porciones: ocupan menos cajas, conservan mejor el calor y permiten probar varios sabores en trozos manejables."
+    },
+    {
+      "question": "¿Cuánta bebida calcular para acompañar pizzas para 20 personas?",
+      "answer": "La pizza da bastante sed por la sal del queso y el embutido. Calcula al menos 1 litro de bebida por adulto (entre agua, refrescos y cerveza), es decir, unos 20–24 litros totales bien fríos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-exteriores-hornos-pizza",
+    "mejores-bolsas-termicas-transporte-pizza",
+    "keter-unity-xl-mesa-exterior-horno-pizza",
+    "ooni-pizza-topping-station-analisis"
+  ]
+}

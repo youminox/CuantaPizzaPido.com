@@ -1,0 +1,195 @@
+{
+  "id": 265,
+  "slug": "como-saber-si-masa-pizza-esta-sobrefermentada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utensilios-masa-y-corte",
+  "title": "Masa Sobrefermentada: Cómo Detectarla y Salvarla en Focaccia",
+  "metaDescription": "Signos claros de colapso de gluten (olor ácido fuerte, burbujas que revientan, masa que no vuelve) y cómo rescatarla en una bandeja aceitada.",
+  "primaryKeyword": "como saber si la masa de pizza esta sobrefermentada",
+  "secondaryKeywords": [
+    "como saber si la masa de pizza esta sobrefermentada guia",
+    "como saber si la masa de pizza esta sobrefermentada tabla",
+    "consejos utensilios masa y corte"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"como saber si la masa de pizza esta sobrefermentada\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "De Buyer Acero Azul",
+    "Ooni Pizza Dough Proofing Trays"
+  ],
+  "specsBadge": {
+    "tempSpec": "Rescate en bandeja: 220–240 °C (15–18 min)",
+    "sizeSpec": "Signo clave: la huella del dedo no vuelve",
+    "fuelOrMaterialSpec": "Gluten degradado -> pasar de pala a molde aceitado",
+    "keyAlert": "Si se desinfla al tocarla y huele fuerte a alcohol/vinagre, NO intentes lanzarla con pala"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1229,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sabes que una <strong>masa de pizza está sobrefermentada</strong> cuando al presionar suavemente con un dedo la marca <strong>no rebota ni vuelve</strong>, la cúpula del bollo se ha hundido en el centro, presenta burbujas finas que revientan solas, está pegajosa al tacto y desprende un olor intenso a alcohol o ácido acético. Puedes salvarla horneándola como <strong>focaccia o pizza en bandeja aceitada</strong>.",
+  "products": [
+    {
+      "name": "De Buyer Acero Azul",
+      "badge": "Salvavidas para masas sobrefermentadas",
+      "bestFor": "Hornear masas pasadas de fermentación convertidas en focaccia o pizza romana en bandeja",
+      "tempSpec": "Soporta hasta 300 °C en horno doméstico",
+      "sizeSpec": "40 × 30 cm (formato rectangular clásico)",
+      "fuelOrMaterialSpec": "Chapa de acero azul de alta conductividad",
+      "priceRange": "22–32 €",
+      "keySpecs": [
+        "Transfiere calor mucho más rápido que bandejas antiadherentes finas",
+        "Genera una base frita y crujiente al combinarla con buen aceite de oliva",
+        "Ideal para rescatar bollos que ya no aguantan estirado en pala"
+      ],
+      "pros": [
+        "Convierte una masa colapsada en una focaccia espectacular con base dorada.",
+        "Dura toda la vida si se cura y seca bien tras cada uso."
+      ],
+      "cons": [
+        "No debe lavarse con jabón abrasivo ni meterse en lavavajillas."
+      ],
+      "analysis": "Cuando una masa se sobrefermenta, intentar lanzarla desde una pala suele acabar en agujeros y queso pegado en la piedra. Pasarla a una bandeja de <strong>De Buyer Acero Azul</strong> bien aceitada salva la cena por completo y logra una base crujiente.",
+      "queryES": "De Buyer bandeja acero azul pizza",
+      "queryUS": "De Buyer Blue Steel Baking Sheet"
+    },
+    {
+      "name": "Ooni Pizza Dough Proofing Trays",
+      "badge": "Prevención en tandas futuras",
+      "bestFor": "Controlar visualmente el crecimiento de cada bollo sin que se peguen ni se sequen",
+      "tempSpec": "Aptas para nevera y temperatura ambiente",
+      "sizeSpec": "Pack de 2 cajas apilables (para 6 bollos cada una)",
+      "fuelOrMaterialSpec": "Polipropileno alimentario hermético",
+      "priceRange": "49–65 €",
+      "keySpecs": [
+        "Tapa hermética transparente que permite vigilar el volumen sin abrir",
+        "Base plana y esquinas redondeadas para sacar bollos delicados con espátula",
+        "Caben fácilmente en la mayoría de frigoríficos domésticos"
+      ],
+      "pros": [
+        "Evita que los bollos se aplasten o fermenten desigual por corrientes de aire.",
+        "Facilita el paso a frío en cuanto ves que alcanzan su punto óptimo."
+      ],
+      "cons": [
+        "Ocupan más que los táperes individuales si haces solo 2 pizzas."
+      ],
+      "analysis": "Para no volver a pasarte de fermentación, vigilar el volumen de los bollos en cajas transparentes como las <strong>Ooni Pizza Dough Proofing Trays</strong> te avisa a tiempo para meterlas en la nevera.",
+      "queryES": "Ooni cajas fermentacion masa pizza",
+      "queryUS": "Ooni Pizza Dough Proofing Boxes"
+    }
+  ],
+  "sections": [
+    {
+      "id": "prueba-del-dedo-y-senales",
+      "heading": "La prueba del dedo y 4 señales visuales de sobrefermentación",
+      "level": 2,
+      "paragraphs": [
+        "La fermentación es una curva con un punto dulce: si horneas antes de tiempo, la masa está tenaz y pesada; si te pasas, las enzimas y ácidos han debilitado la malla de gluten hasta el punto de no poder retener el gas carbónico.",
+        "Antes de sacar tus bollos de la caja (recuerda calcular los justos en la <a href=\"/calculadora/\">calculadora de pizzas</a>), haz esta comprobación rápida:"
+      ],
+      "table": {
+        "caption": "Cómo distinguir masa en su punto frente a masa sobrefermentada",
+        "headers": [
+          "Indicador",
+          "En su punto (ideal)",
+          "Sobrefermentada (colapso)"
+        ],
+        "rows": [
+          [
+            "Prueba del dedo (presionar 1 cm)",
+            "Vuelve despacio y deja una leve huella",
+            "Se hunde y NO vuelve; a veces se desinfla entera"
+          ],
+          [
+            "Forma del bollo",
+            "Cúpula redondeada y tersa",
+            "Plana, desparramada o con el centro hundido"
+          ],
+          [
+            "Superficie y burbujas",
+            "Lisa, sedosa, burbujas bajo la piel",
+            "Húmeda, pegajosa, burbujas grandes que estallan"
+          ],
+          [
+            "Aroma al abrir la caja",
+            "Agradable a pan dulce, yogur o cereal",
+            "Olor punzante a alcohol, cerveza pasada o vinagre"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-se-sobrefermenta-la-masa",
+      "heading": "Por qué ocurre: calor en cocina, exceso de levadura o harina floja",
+      "level": 2,
+      "paragraphs": [
+        "El colapso casi siempre responde a una combinación de tiempo, temperatura y fuerza de harina. En verano, una masa pensada para 6 horas a 22 °C se pasa de rosca en apenas 3 horas si la cocina está a 29 °C. También ocurre cuando usas una harina todo uso de supermercado (fuerza W 160–180) para una fermentación larga de 24–48 horas: su red proteica se deshace antes de llegar al día siguiente.",
+        "Otro clásico es olvidar que la masa sigue fermentando dentro de la nevera durante las primeras horas hasta que el núcleo del bollo baja de temperatura, sobre todo si preparaste un bloque grande de 2 kilos en un solo bol."
+      ],
+      "callout": {
+        "label": "No confundas madura con pasada",
+        "text": "Un olor ligeramente láctico o a fruta madura en masas de 48 horas es normal y delicioso. Solo hay problema cuando la estructura pierde toda tensión y el bollo se rompe con solo mirarlo."
+      }
+    },
+    {
+      "id": "como-salvarla-en-focaccia",
+      "heading": "Plan de rescate: conviértela en focaccia o pizza en bandeja en 20 minutos",
+      "level": 2,
+      "paragraphs": [
+        "¡No la tires! Una masa sobrefermentada ha perdido fuerza para estirarse al aire o deslizarse por una pala sin romperse, pero sigue siendo comestible y tiene muchísimo sabor acumulado. El truco es darle paredes que la contengan: una bandeja rectangular aceitada.",
+        "Sigue estos cuatro pasos para transformarla en una focaccia crujiente:"
+      ],
+      "bullets": [
+        "<strong>1. Aceita con generosidad:</strong> Cubre el fondo de una bandeja metálica (como una chapa de acero azul) con 2–3 cucharadas de aceite de oliva virgen extra.",
+        "<strong>2. Vuelca sin desgasificar a la fuerza:</strong> Pasa la masa con suavidad a la bandeja y estírala despacio con las yemas de los dedos hacia las esquinas. Si se encoge, espera 10 minutos y termina de estirarla.",
+        "<strong>3. Emulsión de salmuera y toppings:</strong> Rocía por encima una mezcla de 2 cucharadas de agua y 2 de aceite, sal en escamas, romero y tomates cherry (o salsa de tomate y mozzarella si prefieres pizza al taglio).",
+        "<strong>4. Hornea a 230–240 °C:</strong> Hornea en la parte baja del horno doméstico durante 15–18 minutos hasta que la base esté frita y dorada."
+      ]
+    },
+    {
+      "id": "se-puede-rebolear-una-masa-pasada",
+      "heading": "¿Sirve de algo volver a amasar o rebolear una masa sobrefermentada?",
+      "level": 2,
+      "paragraphs": [
+        "Depende de cuán avanzada esté la degradación. Si notas que apenas empieza a aplanarse pero todavía conserva algo de elasticidad y falta más de una hora para cenar, puedes hacer un <strong>reboleado suave</strong> (darle un par de pliegues hacia el centro para recuperar tensión superficial), meterla 30 minutos en nevera y estirarla con cuidado usando abundante sémola.",
+        "Sin embargo, si la masa está completamente líquida, pegajosa y con olor muy ácido, rebolearla no restaurará el gluten roto y las levaduras ya habrán agotado buena parte de los azúcares disponibles. En ese caso, la vía de la bandeja aceitada es infinitamente más agradecida."
+      ]
+    },
+    {
+      "id": "como-evitarlo-en-proximas-tandas",
+      "heading": "Cómo evitar que vuelva a pasar en tu próxima noche de pizza",
+      "level": 2,
+      "paragraphs": [
+        "Para clavar el punto de fermentación sin estrés: pesa siempre la levadura con precisión, usa harinas de fuerza media-alta (W 260 o superior) para fermentaciones de más de 12 horas, y si ves que los bollos han doblado volumen antes de la hora de la cena, mételos inmediatamente en la parte más fría de la nevera para frenar la actividad.",
+        "Revisa nuestra guía de <a href=\"/mejores-cajas-fermentacion-masa-pizza/\">mejores cajas de fermentación</a> para conservar bollos de forma ordenada, y cuando saques tu focaccia rescatada o tus pizzas del horno, córtalas limpio con herramientas del hub de <a href=\"/utensilios-masa-y-corte/\">utensilios de masa y corte</a> como los <a href=\"/mejores-cortadores-de-pizza-profesionales/\">cortadores profesionales</a>, el <a href=\"/oxo-good-grips-cortador-pizza-4-pulgadas/\">OXO Good Grips de 4 pulgadas</a> o las tijeras <a href=\"/dreamfarm-scizza-tijeras-pizza-analisis/\">Dreamfarm Scizza</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es malo para el estómago comer masa de pizza sobrefermentada?",
+      "answer": "No es tóxica ni peligrosa mientras haya estado en condiciones higiénicas normales; de hecho, las fermentaciones largas son muy digestivas. El único inconveniente es que puede tener un sabor ligeramente más ácido y no subir en el horno como una masa joven."
+    },
+    {
+      "question": "¿Puedo congelar una masa que ya está sobrefermentada?",
+      "answer": "No conviene. Al descongelarla habrá perdido aún más fuerza y quedará completamente muerta. Es mejor hornearla hoy mismo en bandeja como focaccia o prebase y, si sobra, congelar la focaccia ya horneada."
+    },
+    {
+      "question": "¿Cuánto aguanta como máximo la masa de pizza en la nevera?",
+      "answer": "Con harina 00 estándar de pizzería (W 260–270) aguanta bien entre 24 y 48 horas a 4 °C. Con harinas de gran fuerza (W 300+, tipo Manitoba) puede llegar a 72–96 horas sin colapsar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cortadores-de-pizza-profesionales",
+    "mejores-cajas-fermentacion-masa-pizza",
+    "oxo-good-grips-cortador-pizza-4-pulgadas",
+    "dreamfarm-scizza-tijeras-pizza-analisis"
+  ]
+}

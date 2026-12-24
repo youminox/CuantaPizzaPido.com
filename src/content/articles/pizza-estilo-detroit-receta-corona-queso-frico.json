@@ -1,0 +1,196 @@
+{
+  "id": 46,
+  "slug": "pizza-estilo-detroit-receta-corona-queso-frico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bandejas-y-moldes-pizza",
+  "title": "Pizza Estilo Detroit: Cómo Lograr la Corona de Queso Frico",
+  "metaDescription": "Receta paso a paso de masa hidratada en molde rectangular, orden inverso (queso en bordes, salsa encima) y temperatura exacta.",
+  "primaryKeyword": "pizza estilo detroit receta molde",
+  "secondaryKeywords": [
+    "pizza estilo detroit receta molde guia",
+    "pizza estilo detroit receta molde tabla",
+    "consejos bandejas y moldes pizza"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"pizza estilo detroit receta molde\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "LloydPans Detroit 10x14 PSTK",
+    "Ooni Dual Platform Scales"
+  ],
+  "specsBadge": {
+    "tempSpec": "Horno doméstico: 245–260 °C durante 12–15 minutos",
+    "sizeSpec": "Molde rectangular 25 x 35 cm (10x14\") | Bollo: 500–550 g",
+    "fuelOrMaterialSpec": "70–74% agua | Aluminio anodizado oscuro para borde frico",
+    "keyAlert": "Presiona cubos de queso contra las paredes del molde antes de echar la salsa"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1306,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La <strong>pizza estilo Detroit</strong> usa una masa al <strong>70–74% de hidratación</strong> en molde rectangular oscuro de aluminio anodizado o acero azul. Su sello es la <strong>corona de queso frico</strong>: cubos de queso graso pegados a las paredes engrasadas y franjas de salsa espesa encima, horneando 12–15 minutos a <strong>250 °C</strong>.",
+  "products": [
+    {
+      "name": "LloydPans Detroit 10x14 PSTK",
+      "badge": "Estándar profesional Detroit",
+      "bestFor": "Lograr bordes de queso caramelizado (frico) que se desmoldan intactos sin raspar",
+      "tempSpec": "Aluminio anodizado duro con recubrimiento PSTK hasta 370 °C",
+      "sizeSpec": "25,4 x 35,5 x 6,3 cm (10 x 14 x 2,5\")",
+      "fuelOrMaterialSpec": "Aluminio grueso con acabado antiadherente permanente",
+      "priceRange": "42–55 €",
+      "keySpecs": [
+        "Acabado oscuro PSTK que absorbe calor radiante al instante",
+        "Paredes rectas con inclinación mínima de 76 grados",
+        "No requiere curado previo y resiste utensilios metálicos"
+      ],
+      "pros": [
+        "Desmoldado limpio incluso con queso fundido pegado a los laterales.",
+        "Base crujiente uniforme sin quemar las esquinas."
+      ],
+      "cons": [
+        "No debe meterse en el lavavajillas para conservar el recubrimiento."
+      ],
+      "analysis": "El <strong>LloydPans Detroit 10x14 PSTK</strong> es el molde de referencia en pizzerías estadounidenses porque su tono oscuro transfiere el calor mucho más rápido que el aluminio brillante, friendo el queso contra la pared sin que se pegue. Puedes ver nuestra prueba detallada en el análisis del <a href=\"/lloydpans-molde-pizza-detroit-10x14-analisis/\">molde LloydPans 10x14</a> o compararlo en <a href=\"/mejores-moldes-pizza-detroit-chicago/\">mejores moldes para pizza Detroit y Chicago</a>.",
+      "queryES": "LloydPans molde pizza Detroit 10x14",
+      "queryUS": "LloydPans 10x14 Detroit Style Pizza Pan"
+    },
+    {
+      "name": "Ooni Dual Platform Scales",
+      "badge": "Precisión para fermentación larga",
+      "bestFor": "Pesar exactamente 300 g de harina y 1,5 g de levadura en masas al 72%",
+      "tempSpec": "Doble plataforma (10 kg + 200 g precisión 0,1 g)",
+      "sizeSpec": "Compacta de acero inoxidable",
+      "fuelOrMaterialSpec": "Báscula digital dual con pantalla retroiluminada",
+      "priceRange": "45–59 €",
+      "keySpecs": [
+        "Microplataforma de 0,1 g para levadura y sal",
+        "Plataforma principal hasta 10 kg",
+        "Fácil limpieza con paño húmedo"
+      ],
+      "pros": [
+        "Evita errores al dosificar levadura seca en fermentaciones de 24 h.",
+        "Permite pesar en un solo paso harina, agua y queso."
+      ],
+      "cons": [
+        "Precio superior al de una báscula estándar."
+      ],
+      "analysis": "Una pizza estilo Detroit de 10x14 pulgadas rinde 8 porciones cuadradas muy contundentes. Usar una báscula de precisión como la <strong>Ooni Dual Platform Scales</strong> te asegura clavar la hidratación del 72% y el peso exacto de queso para los bordes.",
+      "queryES": "Ooni Dual Platform Scales bascula",
+      "queryUS": "Ooni Dual Platform Digital Scales"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-pizza-detroit-frico",
+      "heading": "Qué es la pizza estilo Detroit y por qué lleva orden inverso",
+      "level": 2,
+      "paragraphs": [
+        "Nacida en 1946 en Detroit usando bandejas industriales de acero para piezas de automóvil, esta pizza combina una miga ligera y alveolada parecida a una focaccia con una base frita en aceite y un perímetro crujiente de queso caramelizado conocido como <strong>frico</strong>.",
+        "Para que esa corona ocurra, el montaje se invierte respecto a una pizza clásica: primero se extiende el queso directamente sobre la masa desnuda hasta tapar los bordes contra la pared del molde, y solo después se aplican dos o tres líneas gruesas de salsa de tomate encima. Si pusieras la salsa debajo, su humedad impediría que el queso se funda directamente contra el metal caliente y se tueste."
+      ]
+    },
+    {
+      "id": "porcentajes-masa-detroit",
+      "heading": "Fórmula de la masa para un molde de 25 x 35 cm (10x14\")",
+      "level": 2,
+      "paragraphs": [
+        "Un molde estándar de 10 x 14 pulgadas (unos 875 cm²) requiere entre <strong>500 y 530 g de masa total</strong> para lograr un grosor de 2,5 cm tras la segunda fermentación. Si vas a hornear dos bandejas para una fiesta, calcula las porciones en nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>.",
+        "Para una sola bandeja (523 g de masa): mezcla <strong>300 g de harina de fuerza</strong> (100%, 12,5–13,5% proteína), <strong>216 g de agua tibia</strong> (72%), <strong>6,6 g de sal fina</strong> (2,2%) y <strong>1,5 g de levadura seca instantánea</strong> (0,5%) para fermentación de 24 h en frío (o 3 g si la haces en el mismo día en 4 horas). La masa NO lleva aceite dentro, porque la grasa va generosamente en el fondo del molde."
+      ],
+      "table": {
+        "caption": "Guía de proporciones por tamaño de molde rectangular",
+        "headers": [
+          "Tamaño del molde",
+          "Superficie (cm²)",
+          "Peso de masa (72% agua)",
+          "Queso total (cubos)",
+          "Salsa reducida"
+        ],
+        "rows": [
+          [
+            "20 x 25 cm (8x10\")",
+            "500 cm²",
+            "300–320 g",
+            "180–200 g",
+            "130 g"
+          ],
+          [
+            "25 x 35 cm (10x14\")",
+            "875 cm²",
+            "510–530 g",
+            "280–320 g",
+            "200 g"
+          ],
+          [
+            "30 x 40 cm (bandeja horno)",
+            "1.200 cm²",
+            "700–740 g",
+            "400–430 g",
+            "260 g"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "estirado-en-molde-y-fermentacion",
+      "heading": "Estirado en el molde en dos tiempos para llegar a las esquinas",
+      "level": 2,
+      "paragraphs": [
+        "Tras fermentar en bloque (24 h en nevera a 4 °C o 2 h a temperatura ambiente), saca la masa y engrasa generosamente el fondo y las paredes del molde con <strong>20–25 g de aceite de oliva o mantequilla clarificada</strong>. Coloca el bollo en el centro y presiónalo suavemente hacia las esquinas.",
+        "Es normal que la masa encoja y no llegue a los cuatro vértices en el primer intento. No la fuerces ni la desgarres: tápala con film y déjala reposar <strong>30 minutos</strong>. Cuando el gluten se relaje, estira de nuevo hasta cubrir las esquinas sin problema. Luego deja fermentar la masa ya estirada dentro del molde durante <strong>1,5 a 2 horas a 23–25 °C</strong> hasta que esté esponjosa y llena de burbujas."
+      ],
+      "callout": {
+        "label": "Sustituto del queso Wisconsin Brick",
+        "text": "La receta original usa queso Wisconsin Brick, difícil de hallar fuera de EE. UU. Puedes replicarlo a la perfección mezclando un 50% de mozzarella en bloque de baja humedad y un 50% de cheddar blanco suave (o gouda tierno/monterey jack), cortados en cubos de 1 cm."
+      }
+    },
+    {
+      "id": "montaje-frico-y-salsa-encima",
+      "heading": "Montaje del frico, pepperoni y salsa espesa por encima",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la masa esté lista, distribuye los <strong>cubos de queso de 1 cm</strong> por toda la superficie, concentrando un cordón generoso pegado directamente contra las cuatro paredes del molde. Al derretirse, ese queso bajará por el lateral engrasado y se freirá hasta crear una corona oscura, crujiente y llena de sabor.",
+        "La salsa de tomate estilo Detroit debe ser espesa y cocinada previamente 15 minutos con ajo picado, orégano, una pizca de azúcar y aceite de oliva para evaporar el agua libre. Aplícala con cuchara formando 2 o 3 franjas longitudinales sobre el queso (o en cucharadas repartidas), dejando que el queso respire entre ellas."
+      ],
+      "bullets": [
+        "<strong>Doble capa de pepperoni:</strong> coloca la mitad de las rodajas directamente sobre la masa antes del queso para que suelten su aceite en la miga, y la otra mitad encima para que queden crujientes.",
+        "<strong>Cortes en 8 cuadrados:</strong> usa una espátula metálica fina para despegar primero las esquinas de queso frico antes de deslizar la pizza a una tabla."
+      ]
+    },
+    {
+      "id": "horneado-y-desmoldado",
+      "heading": "Horneado a 250 °C y el truco de la rejilla final",
+      "level": 2,
+      "paragraphs": [
+        "Precalienta tu horno doméstico a <strong>250–260 °C</strong> (calor arriba y abajo) durante 25 minutos. Coloca el molde en la parte baja del horno (primer o segundo carril desde abajo) para que la base reciba calor intenso y quede bien frita. Hornea entre <strong>12 y 15 minutos</strong>: sabrás que está lista cuando el queso de los bordes burbujee con un color marrón caramelo oscuro (sin llegar a negro) y el centro alcance unos 94–96 °C internos.",
+        "Saca el molde, pasa una espátula plana por todo el perímetro para despegar la corona de queso y transfiere la pizza de inmediato a una <strong>rejilla metálica</strong> durante 3 minutos antes de cortarla. Si la dejas dentro del molde caliente, el vapor residual ablandará la base crujiente. Para otros estilos de molde profundo, revisa también nuestra guía de <a href=\"/mejores-bandejas-para-pizza-horno/\">mejores bandejas para pizza</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer pizza estilo Detroit en un molde Pyrex de cristal o cerámica?",
+      "answer": "No es lo ideal. El cristal y la cerámica transmiten el calor mucho más lento que el aluminio anodizado oscuro o el acero azul: el queso de arriba se quemará antes de que la base se fría y forme la corona de frico."
+    },
+    {
+      "question": "¿Por qué se cortan los quesos en cubos en lugar de rallarlos?",
+      "answer": "Los cubos de 1 cm se funden de manera más gradual durante 14 minutos sin quemarse, permiten que el calor escape entre huecos para que la masa suba y crean una corona de frico más gruesa y consistente en los bordes."
+    },
+    {
+      "question": "¿Cuánto aceite debo poner en el molde?",
+      "answer": "Entre 20 y 25 gramos (aproximadamente 2 cucharadas soperas) bien repartidos por el fondo y las esquinas para un molde de 25 x 35 cm. Es lo que fríe la base de la masa y evita que el queso se pegue."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bandejas-para-pizza-horno",
+    "mejores-moldes-pizza-detroit-chicago",
+    "lloydpans-molde-pizza-detroit-10x14-analisis",
+    "chicago-metallic-deep-dish-14-analisis"
+  ]
+}

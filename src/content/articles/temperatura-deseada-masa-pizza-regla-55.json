@@ -1,0 +1,204 @@
+{
+  "id": 212,
+  "slug": "temperatura-deseada-masa-pizza-regla-55",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utensilios-masa-y-corte",
+  "title": "Temperatura del Agua en la Masa de Pizza (Regla del 55)",
+  "metaDescription": "Fórmula profesional para calcular la temperatura exacta del agua en verano e invierno y terminar el amasado entre 23 y 25 °C.",
+  "primaryKeyword": "temperatura agua masa pizza regla del 55",
+  "secondaryKeywords": [
+    "temperatura agua masa pizza regla del 55 guia",
+    "temperatura agua masa pizza regla del 55 tabla",
+    "consejos utensilios masa y corte"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"temperatura agua masa pizza regla del 55\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "ThermoPro TP30",
+    "Ooni Dual Platform Scales"
+  ],
+  "specsBadge": {
+    "tempSpec": "Objetivo final de masa: 23–25 °C tras el amasado",
+    "sizeSpec": "Fórmula rápida: T° agua = 55 − (T° cocina + T° harina)",
+    "fuelOrMaterialSpec": "Ajuste amasadora planetaria: restar 5–8 °C por fricción",
+    "keyAlert": "Si superas los 26 °C al acabar el amasado, la masa sobrefermenta antes de tiempo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1340,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La <strong>regla del 55</strong> calcula la temperatura exacta del agua para que tu masa termine el amasado entre <strong>23 y 25 °C</strong>: multiplica o suma las variables según el método. En su forma práctica para amasado manual: <strong>Temperatura del agua = 55 − (Temperatura ambiente + Temperatura de la harina)</strong>. En amasadora eléctrica, resta además 5–8 °C extra por la fricción del gancho.",
+  "products": [
+    {
+      "name": "ThermoPro TP30",
+      "badge": "Control térmico en 1 segundo",
+      "bestFor": "Medir la temperatura de la harina, el agua, la masa recién amasada y la piedra del horno",
+      "tempSpec": "Rango -50 °C a 550 °C por infrarrojos",
+      "sizeSpec": "Pistola láser compacta con pantalla retroiluminada",
+      "fuelOrMaterialSpec": "Sensor infrarrojo con emisividad ajustable",
+      "priceRange": "22–30 €",
+      "keySpecs": [
+        "Lectura instantánea de la harina en el bol sin ensuciar sondas",
+        "Sirve tanto para la masa (24 °C) como para la piedra (400 °C)",
+        "Incluye pilas y apagado automático"
+      ],
+      "pros": [
+        "Te evita adivinar si la cocina está a 20 °C o 26 °C antes de mezclar.",
+        "Imprescindible también el día del horneado."
+      ],
+      "cons": [
+        "Para medir el agua dentro de una jarra transparente, apunta al chorro o usa sonda de pincho."
+      ],
+      "analysis": "Aplicar la regla del 55 a ojo no sirve de mucho si no sabes a qué temperatura está realmente tu harina en la despensa. Con el <strong>ThermoPro TP30</strong> lees la temperatura superficial de la harina y la encimera en medio segundo. Si además quieres organizar tus fermentaciones con precisión, revisa nuestras <a href=\"/mejores-cajas-fermentacion-masa-pizza/\">mejores cajas de fermentación para masa de pizza</a> y los <a href=\"/mejores-cortadores-de-pizza-profesionales/\">mejores cortadores de pizza profesionales</a> para el momento de servir.",
+      "queryES": "ThermoPro TP30 termometro infrarrojos",
+      "queryUS": "ThermoPro TP30 Infrared Thermometer"
+    },
+    {
+      "name": "Ooni Dual Platform Scales",
+      "badge": "Precisión al gramo en levadura y sal",
+      "bestFor": "Pesar harina, agua fría y décimas de gramo de levadura seca o fresca",
+      "tempSpec": "Doble plataforma LCD con precisión de 0,1 g y 1 g",
+      "sizeSpec": "Capacidad hasta 10 kg + microbalanza de 200 g",
+      "fuelOrMaterialSpec": "Acero inoxidable cepillado",
+      "priceRange": "45–59 €",
+      "keySpecs": [
+        "Plataforma pequeña de 0,1 g ideal para 0,5 g de levadura",
+        "Plataforma grande para harinas y agua en tandas grandes",
+        "Lectura simultánea en pantalla dual"
+      ],
+      "pros": [
+        "Controlar temperatura y levadura al 0,1 g hace que tus masas salgan idénticas todo el año.",
+        "Fácil de limpiar y muy estable."
+      ],
+      "cons": [
+        "Precio superior al de una báscula de cocina básica."
+      ],
+      "analysis": "De nada sirve clavar la temperatura del agua si luego echas el doble de levadura porque tu báscula no detecta menos de 2 gramos. La <strong>Ooni Dual Platform Scales</strong> combina pesaje de gran capacidad y microbáscula en un solo cuerpo. Para completar tu kit de mesa, puedes comparar accesorios como la <a href=\"/oxo-good-grips-cortador-pizza-4-pulgadas/\">rueda OXO Good Grips de 4 pulgadas</a> o las <a href=\"/dreamfarm-scizza-tijeras-pizza-analisis/\">tijeras Dreamfarm Scizza</a>.",
+      "queryES": "Ooni Dual Platform Scales bascula",
+      "queryUS": "Ooni Dual Platform Digital Scales"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-temperatura-final",
+      "heading": "Por qué importa tanto terminar el amasado entre 23 y 25 °C",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un pizzero habla de consistencia durante todo el año, no se refiere solo a la harina: se refiere a la <strong>Temperatura Deseada de la Masa (DDT, por sus siglas en inglés)</strong>. Si amasas en agosto con la cocina a 29 °C usando agua del grifo a 23 °C, la masa terminará por encima de 28 °C. A esa temperatura la levadura arranca demasiado rápido, consume los azúcares antes de tiempo y genera ácidos que debilitan el gluten.",
+        "Por el contrario, si amasas en enero con la cocina a 18 °C y agua fría a 12 °C, la masa quedará por debajo de 19 °C, apenas arrancará la fermentación y tendrás bollos tensos y difíciles de estirar. Mantener la masa final entre <strong>23 y 25 °C</strong> garantiza fermentación predecible y alveolado limpio."
+      ]
+    },
+    {
+      "id": "como-funciona-regla-55",
+      "heading": "Cómo calcular la Regla del 55 paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "La famosa regla simplificada parte de un número base (<strong>55</strong> en amasado a mano o <strong>50–52</strong> si usas amasadora de brazo o espiral). La fórmula es directa: suma la temperatura ambiente de tu cocina y la temperatura de la harina, y réstalo a 55. El resultado es la temperatura exacta a la que debes añadir el agua.",
+        "Por ejemplo, si tu cocina está a <strong>22 °C</strong> y la harina en el paquete está a <strong>21 °C</strong>, sumas 22 + 21 = 43. Ahora restas 55 − 43 = <strong>12 °C</strong>. Tendrás que usar agua de la nevera a 12 °C para compensar el calor de tus manos y del amasado."
+      ],
+      "table": {
+        "caption": "Ejemplos reales de la Regla del 55 en invierno, primavera y verano",
+        "headers": [
+          "Escenario",
+          "Temp. cocina",
+          "Temp. harina",
+          "Agua (a mano)",
+          "Agua (amasadora)"
+        ],
+        "rows": [
+          [
+            "Invierno frío",
+            "17 °C",
+            "17 °C",
+            "21 °C (templada)",
+            "15 °C (fría)"
+          ],
+          [
+            "Cocina templada",
+            "21 °C",
+            "21 °C",
+            "13 °C (fresca)",
+            "7 °C (nevera)"
+          ],
+          [
+            "Primavera cálida",
+            "24 °C",
+            "23 °C",
+            "8 °C (nevera)",
+            "2 °C (agua con hielo)"
+          ],
+          [
+            "Verano caluroso",
+            "28 °C",
+            "27 °C",
+            "0 °C (agua helada)",
+            "Hielo picado + enfriar harina"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "factor-friccion-amasadora",
+      "heading": "El factor de fricción: amasado a mano vs amasadora eléctrica",
+      "level": 2,
+      "paragraphs": [
+        "No todas las herramientas calientan igual la masa. Al amasar a mano durante 8–10 minutos, la masa sube apenas 1 o 2 grados por el contacto con las palmas. Sin embargo, una <strong>amasadora planetaria</strong> (como KitchenAid o Kenwood) transmite energía mecánica constante y puede elevar la temperatura de la masa entre <strong>6 y 9 °C</strong> en diez minutos de trabajo.",
+        "En días de verano donde el cálculo pida agua por debajo de 4 °C, mezcla agua de nevera con cubitos de hielo (pesando el hielo dentro del total de agua) y retira los restos sin derretir antes de verterla, o guarda la harina en la nevera 2 horas antes de amasar."
+      ],
+      "callout": {
+        "label": "No olvides la cantidad total de masa",
+        "text": "Antes de enfriar el agua y pesar la harina, calcula el peso total de los bollos según tus invitados con nuestra calculadora de pizzas para no quedarte corto ni pasarte de hidratación."
+      }
+    },
+    {
+      "id": "ajuste-segun-fermentacion",
+      "heading": "Cuándo romper la regla: masas rápidas vs fermentación en frío",
+      "level": 2,
+      "paragraphs": [
+        "La regla del 55 está pensada para fermentaciones estándar de 12 a 48 horas con fermentación controlada o en frío, donde quieres que la masa salga a <strong>23–25 °C</strong>. Si preparas una masa directa rápida de 2 horas para cenar el mismo día, necesitas acelerar la actividad de la levadura buscando una temperatura final algo más alta (26–27 °C), por lo que puedes usar una base de <strong>60</strong> en lugar de 55.",
+        "Para planificar tu próxima hornada, calcula primero el número de bolas en nuestra <a href=\"/calculadora/\">calculadora de pizzas</a> y anota siempre en una libreta la temperatura final con la que salió la masa de la encimera: en dos intentos tendrás calibrado el factor de fricción exacto de tu cocina."
+      ],
+      "bullets": [
+        "<strong>Masa larga en nevera (24–72 h):</strong> apunta a 22–24 °C al acabar el amasado.",
+        "<strong>Masa a temperatura ambiente (8–12 h):</strong> apunta a 23–25 °C.",
+        "<strong>Masa exprés (2 horas):</strong> apunta a 26–27 °C para activar la levadura."
+      ]
+    },
+    {
+      "id": "como-corregir-si-te-pasas-de-temperatura",
+      "heading": "Qué hacer si la masa sale por encima de 26 °C al terminar",
+      "level": 2,
+      "paragraphs": [
+        "Si al medir con el termómetro ves que tu masa ha acabado a 27 o 28 °C en un día caluroso, no la dejes en bloque sobre la encimera: aplástala suavemente formando un rectángulo plano y métela 20 minutos en la nevera dentro de un recipiente tapado para frenar el arranque térmico.",
+        "En cuanto baje hacia los 22–23 °C, ya puedes seguir tu pauta habitual de fermentación en bloque o boleado sin miedo a que pierda fuerza antes de tiempo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué a veces hablan de la Regla del 55 y otras veces de la Regla del 60 o 70?",
+      "answer": "El número base cambia según la temperatura objetivo final de la masa y el tipo de amasado. Para panadería de masa madre a mano se suele usar 60–65 (buscando 26–27 °C finales), mientras que en pizza napolitana o de larga fermentación se usa 55 para acabar más fresco, entre 23 y 25 °C."
+    },
+    {
+      "question": "¿Qué hago si en agosto la fórmula me da un resultado negativo?",
+      "answer": "Si tu cocina está a 30 °C y la harina a 29 °C (suma 59, resultado -4 °C), usa agua casi congelada a 1–2 °C (con hielo previamente derretido), mete el bol y el gancho de la amasadora 30 minutos en el congelador y enfría la harina en la nevera unas horas antes."
+    },
+    {
+      "question": "¿Puedo usar agua caliente del grifo en invierno para llegar a 25 °C?",
+      "answer": "Sí, agua templada a 25–30 °C funciona perfectamente en invierno, pero nunca superes los 40–42 °C al mezclarla directamente con la levadura fresca o seca porque podrías dañar las células de levadura antes de empezar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cortadores-de-pizza-profesionales",
+    "mejores-cajas-fermentacion-masa-pizza",
+    "oxo-good-grips-cortador-pizza-4-pulgadas",
+    "dreamfarm-scizza-tijeras-pizza-analisis"
+  ]
+}

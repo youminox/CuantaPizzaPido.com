@@ -1,0 +1,209 @@
+{
+  "id": 264,
+  "slug": "por-que-mi-masa-de-pizza-no-sube",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utensilios-masa-y-corte",
+  "title": "Por Qué Mi Masa de Pizza No Sube: Diagnóstico de 6 Fallos",
+  "metaDescription": "Cómo detectar levadura caducada, agua demasiado caliente (>45 °C), contacto directo con la sal o corriente fría en tu cocina.",
+  "primaryKeyword": "por que mi masa de pizza no sube solucion",
+  "secondaryKeywords": [
+    "por que mi masa de pizza no sube solucion guia",
+    "por que mi masa de pizza no sube solucion tabla",
+    "consejos utensilios masa y corte"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"por que mi masa de pizza no sube solucion\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Ooni Dual Platform Scales",
+    "ThermoPro TP30"
+  ],
+  "specsBadge": {
+    "tempSpec": "Temperatura ideal del agua: 20–30 °C (máx. 40 °C)",
+    "sizeSpec": "Fermentación ambiente: 22–26 °C",
+    "fuelOrMaterialSpec": "Sal 2,5–3 % · Levadura seca 0,15–0,5 %",
+    "keyAlert": "Por encima de 45–50 °C el agua mata la levadura al instante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1132,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu masa de pizza no sube, las causas más habituales son <strong>levadura caducada o mal conservada</strong>, <strong>agua demasiado caliente (>45 °C)</strong> que mata el fermento, <strong>contacto directo prolongado con la sal</strong>, una <strong>cocina demasiado fría (<18 °C)</strong> o falta de amasado para retener el gas. Revisa primero la actividad de la levadura en agua tibia.",
+  "products": [
+    {
+      "name": "Ooni Dual Platform Scales",
+      "badge": "Precisión de 0,1 g para levadura y sal",
+      "bestFor": "Pesar décimas de gramo de levadura seca y el porcentaje exacto de sal sin errores",
+      "tempSpec": "Plataforma 10 kg + microplataforma 0,1 g",
+      "sizeSpec": "Compacta de acero inoxidable",
+      "fuelOrMaterialSpec": "Báscula digital de doble sensor",
+      "priceRange": "45–59 €",
+      "keySpecs": [
+        "Mide desde 0,1 g de levadura hasta 10 kg de harina o agua",
+        "Evita subdosificaciones en recetas de fermentación lenta",
+        "Superficie higiénica de acero inoxidable"
+      ],
+      "pros": [
+        "Elimina el clásico fallo de echar «una pizca» de levadura que no alcanza para fermentar.",
+        "Permite escalar recetas con exactitud matemática."
+      ],
+      "cons": [
+        "Requiere superficie plana para lecturas de 0,1 g."
+      ],
+      "analysis": "Muchos problemas de fermentación nacen en la báscula: una báscula normal de cocina no detecta bien 1 o 2 gramos de levadura seca. La <strong>Ooni Dual Platform Scales</strong> resuelve esto con su microplataforma de 0,1 g.",
+      "queryES": "Ooni Dual Platform Scales bascula",
+      "queryUS": "Ooni Dual Platform Digital Scales"
+    },
+    {
+      "name": "ThermoPro TP30",
+      "badge": "Control térmico de agua, masa y piedra",
+      "bestFor": "Medir la temperatura del agua de amasado y comprobar la temperatura real de tu cocina o piedra",
+      "tempSpec": "Rango de -50 °C a 550 °C",
+      "sizeSpec": "Pistola láser IR ergonómica",
+      "fuelOrMaterialSpec": "Termómetro infrarrojo digital con emisividad ajustable",
+      "priceRange": "22–29 €",
+      "keySpecs": [
+        "Lectura instantánea en 0,5 segundos sin contacto",
+        "Sirve tanto para medir el agua del bol como la piedra del horno a 450 °C",
+        "Pantalla LCD retroiluminada"
+      ],
+      "pros": [
+        "Evita quemar la levadura con agua a más de 45 °C.",
+        "Imprescindible también el día del horneado."
+      ],
+      "cons": [
+        "Mide temperatura superficial; para el centro de la masa basta con medir el agua antes de mezclar."
+      ],
+      "analysis": "A ojo es fácil confundir agua «templada» con agua a 50 °C que mata la levadura. Con el termómetro <strong>ThermoPro TP30</strong> compruebas en medio segundo que tu agua está a 22–28 °C y luego lo usas para vigilar la piedra del horno.",
+      "queryES": "ThermoPro TP30 termometro infrarrojo",
+      "queryUS": "ThermoPro TP30 Infrared Thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-diagnostico-6-fallos",
+      "heading": "Diagnóstico rápido: los 6 motivos por los que la masa no leva",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una masa de pizza se queda densa, dura como una piedra tras pasar horas en el bol, casi siempre hay un fallo puntual de temperatura, dosificación o estado de la levadura. Antes de tirar el bollo a la basura, identifica cuál de estos seis escenarios coincide con lo que hiciste:"
+      ],
+      "table": {
+        "caption": "Guía de síntomas, causas y solución inmediata cuando la masa no sube",
+        "headers": [
+          "Fallo probable",
+          "Señal clara",
+          "Por qué ocurre",
+          "Tiene solución ahora?"
+        ],
+        "rows": [
+          [
+            "1. Levadura muerta o caducada",
+            "Cero burbujas tras 3 h a 24 °C",
+            "Sobre abierto hace meses o guardado junto al horno",
+            "Sí: disuelve levadura nueva en 20 ml agua y reamasa"
+          ],
+          [
+            "2. Agua demasiado caliente (>45 °C)",
+            "Masa blanda que nunca infla",
+            "El choque térmico mata las células de Saccharomyces",
+            "Sí: añade levadura nueva en un poco de agua tibia"
+          ],
+          [
+            "3. Sal directa sobre la levadura",
+            "Fermentación muy pobre o nula",
+            "La sal deshidrata por ósmosis la levadura si se tocan puras",
+            "Dale más tiempo (4–6 h) o refuerza con 1 g de levadura"
+          ],
+          [
+            "4. Cocina muy fría (<18 °C)",
+            "Masa firme sin apenas volumen",
+            "Por debajo de 16 °C la levadura entra casi en letargo",
+            "Sí: pásala a un sitio a 24–26 °C (horno apagado con luz)"
+          ],
+          [
+            "5. Error de báscula (poca levadura)",
+            "Sube poquísimo en 2 h",
+            "Recetas de 24 h usadas para hornear en 3 horas",
+            "Sí: deja fermentar más horas o sube temperatura"
+          ],
+          [
+            "6. Masa sin red de gluten",
+            "Huele a fermento pero está plana",
+            "Falta de amasado o harina muy floja que deja escapar el gas",
+            "Sí: haz 2–3 pliegues cada 20 min para dar tensión"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prueba-del-vaso-levadura",
+      "heading": "Cómo comprobar en 5 minutos si tu levadura sigue viva",
+      "level": 2,
+      "paragraphs": [
+        "La levadura fresca prensada dura apenas 2–3 semanas en nevera, y la levadura seca instantánea pierde fuerza si el sobre lleva meses abierto en un cajón húmedo o cerca de los fogones. Antes de estropear un kilo de harina (o varios kilos si estás preparando una fiesta calculada con nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>), haz la prueba del vaso.",
+        "Mezcla 50 ml de agua tibia (a unos 32–35 °C, agradable al dedo, nunca quemando) con media cucharadita de azúcar y la levadura que vas a usar. Remueve y espera 8–10 minutos. Si aparece una espuma cremosa y densa en la superficie, está activa; si el líquido sigue plano y sin burbujas, tira ese sobre y compra levadura nueva."
+      ],
+      "callout": {
+        "label": "Diferencia entre levadura seca activa e instantánea",
+        "text": "La levadura seca instantánea (gránulo muy fino) se mezcla directo con la harina. La levadura seca activa (bolitas más gruesas) necesita hidratarse previamente 10 minutos en agua tibia antes de tocar la harina."
+      }
+    },
+    {
+      "id": "temperatura-agua-y-sal",
+      "heading": "El orden de los ingredientes: agua, sal y harina sin dramas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la sal no «mata» instantáneamente toda la levadura si ya está diluida en mucha harina, echar un puñado de sal directamente encima de la levadura disuelta en un charquito de agua sí daña buena parte de las células por choque osmótico.",
+        "Adopta una rutina infalible: disuelve la sal en el agua, añade un 10–15 % de la harina para crear una papilla protectora, incorpora entonces la levadura y ve añadiendo el resto de la harina. Y si es invierno, recuerda que el agua del grifo puede salir a 10 °C: témplala a 25–30 °C para que la masa arranque con alegría."
+      ]
+    },
+    {
+      "id": "truco-horno-apagado-invierno",
+      "heading": "Qué hacer si hace frío en casa: crea una cámara de fermentación gratis",
+      "level": 2,
+      "paragraphs": [
+        "En invierno, muchas cocinas bajan a 16–17 °C. A esa temperatura una masa pensada para levar en 3 horas puede necesitar 8 o 10 horas para duplicar tamaño. En lugar de impacientarte y hornear una masa cruda y pesada, crea una cámara tibia controlada:"
+      ],
+      "bullets": [
+        "<strong>Horno apagado con la bombilla encendida:</strong> La luz interior mantiene el habitáculo entre 25 y 28 °C constantes.",
+        "<strong>Truco del vaso de agua caliente:</strong> Mete la masa tapada dentro del microondas apagado junto a una taza de agua muy caliente.",
+        "<strong>Cajas herméticas:</strong> Usa recipientes cerrados de nuestra selección de <a href=\"/mejores-cajas-fermentacion-masa-pizza/\">mejores cajas de fermentación</a> para evitar corrientes de aire que resequen la piel de la masa."
+      ]
+    },
+    {
+      "id": "rescate-de-masa-bloqueada",
+      "heading": "Cómo rescatar una masa que lleva horas sin moverse",
+      "level": 2,
+      "paragraphs": [
+        "Si ya amasaste hace 4 horas y la bola sigue igual de compacta que al principio, todavía puedes salvar la cena. Si sospechas que la levadura estaba muerta o usaste agua hirviendo, disuelve 3 g de levadura fresca (o 1 g de seca) en apenas 15 ml de agua tibia, incorpóralos amasando 4 minutos sobre la masa existente y deja reposar en un lugar templado a 25 °C durante 90 minutos.",
+        "Si el problema fue simplemente frío en la cocina, basta con pasar el recipiente a un entorno cálido y esperar. Cuando finalmente hornees y sirvas tus pizzas, remata el trabajo con herramientas cómodas del hub de <a href=\"/utensilios-masa-y-corte/\">utensilios de masa y corte</a>, como los modelos de <a href=\"/mejores-cortadores-de-pizza-profesionales/\">cortadores profesionales</a>, el <a href=\"/oxo-good-grips-cortador-pizza-4-pulgadas/\">OXO Good Grips de 4 pulgadas</a> o las tijeras <a href=\"/dreamfarm-scizza-tijeras-pizza-analisis/\">Dreamfarm Scizza</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi masa no sube en la nevera?",
+      "answer": "En la nevera (a 4 °C) la levadura casi detiene su actividad de crecimiento de volumen para dar paso a la maduración enzimática. Es normal que suba poco en frío; crecerá sobre todo al sacarla y dejarla atemperar 2–4 horas antes de hornear."
+    },
+    {
+      "question": "¿Cuánto tiempo tarda en subir una masa de pizza casera?",
+      "answer": "A temperatura ambiente (23–25 °C) con una dosis estándar de levadura (0,3–0,5 % seca), suele duplicar su volumen en unas 2 a 4 horas. Con fermentaciones lentas de 24 horas lleva menos levadura y sube mucho más despacio."
+    },
+    {
+      "question": "¿Puedo hornear una masa que no ha subido nada?",
+      "answer": "No es recomendable: quedará densa, dura como una galleta y pesada de digerir. Si no tienes tiempo de rescatarla con levadura nueva, estírala muy fina con rodillo y úsala como base crujiente tipo flammkuchen."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cortadores-de-pizza-profesionales",
+    "mejores-cajas-fermentacion-masa-pizza",
+    "oxo-good-grips-cortador-pizza-4-pulgadas",
+    "dreamfarm-scizza-tijeras-pizza-analisis"
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "id": 107,
+  "slug": "pizza-barbacoa-casera-sin-quemar-salsa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hornos-pizza-electricos",
+  "title": "Pizza Barbacoa Casera: Cómo No Quemar los Azúcares al Hornear",
+  "metaDescription": "Por qué la salsa BBQ se carboniza antes de cocer la masa y cómo aplicarla en base fina más remate en hilo al salir del horno.",
+  "primaryKeyword": "pizza barbacoa casera receta sin quemar salsa",
+  "secondaryKeywords": [
+    "pizza barbacoa casera receta sin quemar salsa guia",
+    "pizza barbacoa casera receta sin quemar salsa tabla",
+    "consejos hornos pizza electricos"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"pizza barbacoa casera receta sin quemar salsa\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Ariete 909",
+    "Wilton Perfect Results 14"
+  ],
+  "specsBadge": {
+    "tempSpec": "Horno eléctrico 300–380 °C o doméstico 250 °C",
+    "sizeSpec": "Base fina: 40 g tomate + 25 g BBQ (bajo el queso)",
+    "fuelOrMaterialSpec": "Salsa BBQ con azúcar/melaza caramelizable",
+    "keyAlert": "Nunca pongas la salsa BBQ pura arriba expuesta al grill a 400 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1193,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La salsa barbacoa se quema al hornear porque contiene entre un <strong>25 % y un 40 % de azúcares y melaza</strong> que caramelizan por encima de 165 °C y se carbonizan antes de que la masa termine de cocerse. Para evitarlo, mezcla <strong>2 partes de tomate triturado con 1 parte de salsa BBQ</strong> en la base, cúbrela con mozzarella protectora y aplica un hilo fino de BBQ pura solo al sacar la pizza del horno.",
+  "products": [
+    {
+      "name": "Ariete 909",
+      "badge": "Control de 5 niveles para BBQ",
+      "bestFor": "Hornear pizzas estilo americano con salsa barbacoa sin pasarse a 450 °C",
+      "tempSpec": "5 niveles graduables hasta 400 °C",
+      "sizeSpec": "Piedra antiadherente de 32 cm",
+      "fuelOrMaterialSpec": "Eléctrico 1200 W · Piedra fácil de limpiar",
+      "priceRange": "89–110 €",
+      "keySpecs": [
+        "Dial de 5 posiciones que permite hornear a 320–350 °C (nivel 3,5–4) en lugar de 450 °C",
+        "Piedra con recubrimiento antiadherente por si gotea salsa azucarada",
+        "Incluye dos palas de madera"
+      ],
+      "pros": [
+        "Limpiar azúcar caramelizado en una piedra antiadherente es infinitamente más fácil que en cordierita porosa.",
+        "Puedes modular la temperatura según el tipo de salsa."
+      ],
+      "cons": [
+        "Sin temporizador sonoro integrado."
+      ],
+      "analysis": "Si haces pizza barbacoa a menudo en casa, un horno eléctrico de sobremesa con dial regulable como el <a href=\"/ariete-909-horno-pizza-analisis/\">Ariete 909</a> te permite bajar un punto la temperatura respecto a una napolitana pura, logrando masa crujiente en 4–5 minutos sin carbonizar los azúcares de la salsa.",
+      "queryES": "Ariete 909 horno pizza electrico",
+      "queryUS": "Ariete 909 Electric Pizza Oven"
+    },
+    {
+      "name": "Wilton Perfect Results 14",
+      "badge": "Bandeja antiadherente para horno",
+      "bestFor": "Hornear pizzas barbacoa estilo americano o de masa gruesa en el horno convencional de cocina",
+      "tempSpec": "Apta hasta 260 °C en horno doméstico",
+      "sizeSpec": "35,5 cm (14 pulgadas)",
+      "fuelOrMaterialSpec": "Acero laminado con recubrimiento antiadherente",
+      "priceRange": "15–24 €",
+      "keySpecs": [
+        "Acero robusto que reparte el calor de forma homogénea",
+        "Recubrimiento antiadherente que evita que la salsa BBQ derramada se pegue",
+        "Fácil lavado tras el horneado"
+      ],
+      "pros": [
+        "Económica y perfecta para masas estilo Delivery o Pan Pizza.",
+        "Protege la base del horno frente a goteos de salsa."
+      ],
+      "cons": [
+        "No alcanza el crujido de un acero de 6 mm en horno doméstico."
+      ],
+      "analysis": "La <strong>Wilton Perfect Results de 14 pulgadas</strong> es muy práctica cuando preparas pizzas barbacoa cargadas con pollo, bacon y cebolla morada en un horno convencional, porque evita que los jugos azucarados ensucien la piedra o el suelo del horno.",
+      "queryES": "Wilton bandeja pizza 14 pulgadas antiadherente",
+      "queryUS": "Wilton Perfect Results 14 Inch Pizza Pan"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quimica-azucar-salsa-bbq",
+      "heading": "Por qué se quema la salsa barbacoa (y el tomate normal no)",
+      "level": 2,
+      "paragraphs": [
+        "El tomate triturado natural contiene apenas un 3–4 % de azúcares naturales y mucha agua, lo que mantiene su temperatura superficial controlada mientras el agua se evapora durante el horneado.",
+        "En cambio, la salsa barbacoa comercial lleva azúcar moreno, jarabe de glucosa, miel o melaza en proporciones que superan el 30 %. A partir de <strong>165–175 °C</strong> esos azúcares caramelizan rápido, y por encima de <strong>210 °C</strong> se tornan amargos y negros. En un horno de pizza eléctrico a 400 °C, la salsa BBQ expuesta al aire se quema en menos de 90 segundos."
+      ],
+      "table": {
+        "caption": "Cómo aplicar la salsa barbacoa según el tipo de horno",
+        "headers": [
+          "Tipo de horno",
+          "Temperatura recomendada",
+          "Mezcla en la base",
+          "Remate en hilo al salir"
+        ],
+        "rows": [
+          [
+            "Horno doméstico (250 °C)",
+            "240–250 °C (6–8 min)",
+            "50 % tomate + 50 % BBQ bajo el queso",
+            "Opcional (1 cucharada)"
+          ],
+          [
+            "Sobremesa eléctrico (Ariete / Delizia)",
+            "320–360 °C (nivel 3,5–4 · 4–5 min)",
+            "70 % tomate + 30 % BBQ bajo el queso",
+            "Recomendado (espiral al sacar)"
+          ],
+          [
+            "Horno 450 °C (Ooni / Volt / Cozze)",
+            "380–400 °C máx.",
+            "Solo tomate en base (o 80/20 muy fino)",
+            "Obligatorio: BBQ pura solo fuera del horno"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-doble-capa-bbq",
+      "heading": "La técnica de la doble capa: base protegida + espiral final",
+      "level": 2,
+      "paragraphs": [
+        "Las grandes cadenas y pizzerías artesanales resuelven este problema en dos pasos muy simples. Primero, rebajan la acidez y el azúcar de la base mezclando <strong>50 g de tomate triturado natural con 25 g de salsa barbacoa</strong>. Esa base húmeda se hornea mucho mejor y no empacha.",
+        "Segundo, colocan toda la mozzarella rallada (sin exceso de suero) cubriendo la salsa por completo para hacer de escudo térmico frente a la resistencia superior. Cuando la pizza sale caliente del horno, dibujan la clásica espiral fina de salsa barbacoa pura por encima: conserva todo su aroma ahumado y brillante sin una sola mota amarga."
+      ]
+    },
+    {
+      "id": "orden-ingredientes-pollo-bacon",
+      "heading": "Pollo, bacon y cebolla: el orden exacto para no resecar ni quemar",
+      "level": 2,
+      "paragraphs": [
+        "La pizza barbacoa suele llevar pollo desmechado o en tiras, bacon (tocineta) y cebolla morada. Si pones pechuga de pollo cruda sobre la pizza, soltará agua en hornos de 4 minutos o quedará seca. Cocínala antes en sartén a la plancha con sal, pimienta y una cucharadita de BBQ, y déjala enfriar antes de montar.",
+        "Coloca el pollo <strong>debajo o integrado en la capa de queso</strong> para que la grasa de la mozzarella lo mantenga jugoso. Deja la cebolla morada en pluma muy fina y el bacon precocinado en trozos pequeños por encima para que queden tostados y crujientes."
+      ],
+      "callout": {
+        "label": "Usa mozzarella baja en humedad",
+        "text": "Para pizza barbacoa funciona mejor la mozzarella seca en bloque rallada (estilo americano) que la bola fresca en suero, ya que mezcla mejor con los sabores intensos del bacon y la salsa."
+      }
+    },
+    {
+      "id": "ajustar-temperatura-horno-electrico",
+      "heading": "Cómo regular un horno eléctrico de sobremesa para pizza BBQ",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes un horno eléctrico tipo <a href=\"/g3-ferrari-delizia-g10006-analisis/\">G3 Ferrari Delizia G10006</a> o un Ariete 909, evita la tentación de ponerlo al máximo absoluto como harías con una margarita. A 330–350 °C la masa se cuece de forma pareja en unos 4 minutos y medio sin carbonizar el borde ni el queso.",
+        "Si estás eligiendo equipo para hacer pizzas caseras variadas dentro de casa, compara potencias y controles térmicos en nuestra guía de <a href=\"/mejores-hornos-pizza-electricos-casa/\">mejores hornos de pizza eléctricos para casa</a> y en el ranking de <a href=\"/mejores-hornos-pizza-sobremesa-calidad-precio/\">hornos de sobremesa calidad-precio</a>."
+      ],
+      "bullets": [
+        "<strong>Masa ideal:</strong> 60 % de hidratación con 2 % de aceite de oliva para una base tierna por dentro y crujiente por fuera.",
+        "<strong>Sin exceso de salsa:</strong> más de 80 g de salsa total en una pizza de 30 cm vuelve blando el centro.",
+        "<strong>Toque fresco:</strong> un poco de cilantro o cebollino picado al salir equilibra el dulzor de la BBQ."
+      ]
+    },
+    {
+      "id": "cuantas-pizzas-bbq-preparar",
+      "heading": "Equilibrio en la cena: cuántas pizzas barbacoa incluir",
+      "level": 2,
+      "paragraphs": [
+        "Al ser una pizza potente y ligeramente dulce, la barbacoa llena bastante más que una margarita o una cuatro quesos. En cenas de grupo, lo más inteligente es combinar un 30–40 % de pizzas barbacoa con opciones más ligeras para que los invitados no se saturen tras dos porciones.",
+        "Calcula cuántas bolas amasar según los comensales usando nuestra <a href=\"/calculadora/\">calculadora de pizzas</a> y explora más consejos de cocción en <a href=\"/hornos-pizza-electricos/\">hornos de pizza eléctricos</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar salsa barbacoa casera en lugar de industrial?",
+      "answer": "Sí, y de hecho es una gran ventaja: al prepararla en casa puedes reducir la cantidad de azúcar moreno o miel a la mitad, logrando una salsa menos propensa a quemarse en el horno."
+    },
+    {
+      "question": "¿Qué hago si ya se me ha caído salsa barbacoa y se ha quemado en la piedra?",
+      "answer": "No intentes fregarla con jabón. Espera a que el horno esté frío, raspa el azúcar carbonizado con una espátula plana en seco y, si queda mancha negra, realiza un ciclo de calor alto (pirólisis) para convertir los restos en ceniza fácil de barrer."
+    },
+    {
+      "question": "¿Lleva orégano la pizza barbacoa?",
+      "answer": "No es obligatorio, ya que la salsa barbacoa suele llevar pimentón, ajo en polvo, comino y humo. Si quieres añadir hierbas, queda mejor un toque de perejil, cebollino o cilantro fresco al sacarla del horno."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-electricos-casa",
+    "mejores-hornos-pizza-sobremesa-calidad-precio",
+    "g3-ferrari-delizia-g10006-analisis",
+    "ariete-909-horno-pizza-analisis"
+  ]
+}

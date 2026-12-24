@@ -1,0 +1,199 @@
+{
+  "id": 259,
+  "slug": "que-ingredientes-van-antes-y-despues-horno-pizza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utensilios-masa-y-corte",
+  "title": "Qué Ingredientes Van ANTES del Horno y Cuáles al Salir",
+  "metaDescription": "Lista práctica para no quemar jamón curado, rúcula, burrata, pistacho, albahaca fresca ni aceites aromáticos al hornear a alta temperatura.",
+  "primaryKeyword": "que ingredientes poner despues de hornear la pizza",
+  "secondaryKeywords": [
+    "que ingredientes poner despues de hornear la pizza guia",
+    "que ingredientes poner despues de hornear la pizza tabla",
+    "consejos utensilios masa y corte"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"que ingredientes poner despues de hornear la pizza\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Ooni Pizza Topping Station",
+    "Dreamfarm Scizza"
+  ],
+  "specsBadge": {
+    "tempSpec": "Crítico a 400–500 °C (60–90 s)",
+    "sizeSpec": "Regla: curados y delicados siempre en salida",
+    "fuelOrMaterialSpec": "Burrata, rúcula, prosciutto, mortadela y AOVE tras hornear",
+    "keyAlert": "El jamón curado se vuelve salado y correoso si se cocina a más de 300 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1284,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Antes de hornear van el tomate, la mozzarella, quesos curados duros, champiñones laminados, cebolla fina y embutidos cocidos o grasos como el pepperoni. <strong>Después de sacar la pizza del horno</strong> debes añadir siempre jamón curado, mortadela, burrata entera, rúcula, albahaca fresca, pistachos, ralladura de cítricos y aceites aromatizados.",
+  "products": [
+    {
+      "name": "Ooni Pizza Topping Station",
+      "badge": "Separa ingredientes de horno y de acabado",
+      "bestFor": "Organizar en cubetas distintas lo que entra al horno de lo que se coloca en la mesa de corte",
+      "tempSpec": "6 cubetas de acero con tapa",
+      "sizeSpec": "Modular de sobremesa",
+      "fuelOrMaterialSpec": "Acero inoxidable y aluminio con recubrimiento",
+      "priceRange": "79–99 €",
+      "keySpecs": [
+        "Permite tener a mano rúcula, burrata y jamón en el área de emplatado",
+        "Mantiene frescos los ingredientes delicados con tapas individuales",
+        "Fácil limpieza en lavavajillas para las cubetas"
+      ],
+      "pros": [
+        "Evita confusiones cuando cocinas con amigos y alguien intenta hornear la rúcula.",
+        "Agiliza el acabado final en los 15 segundos posteriores al horneado."
+      ],
+      "cons": [
+        "No refrigera de forma activa, por lo que conviene no dejarla al sol directo."
+      ],
+      "analysis": "El secreto de una pizza gourmet está en los 15 segundos posteriores a sacarla del horno. La <strong>Ooni Pizza Topping Station</strong> te permite tener ordenados en un lado el tomate y el queso, y en las cubetas pequeñas los acabados en frío como pistacho picado, albahaca o parmesano.",
+      "queryES": "Ooni Pizza Topping Station",
+      "queryUS": "Ooni Pizza Topping Station"
+    },
+    {
+      "name": "Dreamfarm Scizza",
+      "badge": "Corte limpio sin destrozar ingredientes frescos",
+      "bestFor": "Cortar pizzas coronadas con burrata, rúcula y jamón sin arrastrar todo en la rueda",
+      "tempSpec": "Base de nailon resistente hasta 205 °C",
+      "sizeSpec": "Hojas de acero inoxidable de 12 cm",
+      "fuelOrMaterialSpec": "Tijeras articuladas con patín protector",
+      "priceRange": "28–36 €",
+      "keySpecs": [
+        "Desliza por debajo de la masa sin aplastar bordes altos",
+        "Corta por encima de hojas de rúcula y lonchas de prosciutto sin engancharlas",
+        "No raya tablas de madera ni bandejas antiadherentes"
+      ],
+      "pros": [
+        "Mantiene intacta la presentación de burrata y embutidos colocados en crudo.",
+        "Desmontables para lavar fácilmente tras usar con salsas o miel."
+      ],
+      "cons": [
+        "Algo más lentas que una rueda grande si cortas 20 pizzas seguidas."
+      ],
+      "analysis": "Cuando colocas jamón curado o rúcula encima de una pizza recién horneada, pasar una rueda giratoria suele arrastrar las lonchas enteras. Las tijeras <a href=\"/dreamfarm-scizza-tijeras-pizza-analisis/\"><strong>Dreamfarm Scizza</strong></a> cortan de forma limpia sin desplazar ni un milímetro los toppings.",
+      "queryES": "Dreamfarm Scizza tijeras pizza",
+      "queryUS": "Dreamfarm Scizza Pizza Scissors"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-antes-vs-despues-horno",
+      "heading": "Guía rápida: qué entra al horno y qué se pone al salir",
+      "level": 2,
+      "paragraphs": [
+        "En un horno de pizza a 450 °C (o incluso bajo el grill de un horno doméstico a 250 °C), los ingredientes sufren una deshidratación violenta. La regla de oro es sencilla: todo lo que ya esté curado, sea muy fino o tenga hojas verdes delicadas se arruina con el calor directo y debe entrar en escena sobre la tabla de servir.",
+        "Usa esta tabla de referencia rápida antes de lanzar la pizza (y calcula las raciones totales con la <a href=\"/calculadora/\">calculadora de pizzas</a>):"
+      ],
+      "table": {
+        "caption": "Clasificación de ingredientes según el momento de aplicación",
+        "headers": [
+          "Categoría",
+          "ANTES del horno (se hornea)",
+          "DESPUÉS del horno (en salida)",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "Embutidos y carnes",
+            "Pepperoni, salchicha fresca, bacon, pollo cocinado, nduja",
+            "Jamón serrano/ibérico, prosciutto, bresaola, mortadela, speck",
+            "Los curados finos se secan, se encogen y multiplican su sabor salado al calor"
+          ],
+          [
+            "Quesos",
+            "Mozzarella, provolone, gorgonzola, cheddar, parmesano en base",
+            "Burrata entera, stracciatella, lascas de parmesano, queso fresco de cabra",
+            "La burrata suelta su crema fría sobre el tomate caliente sin cuajarse"
+          ],
+          [
+            "Verduras y hierbas",
+            "Champiñón laminado, pimiento fino, cebolla, aceitunas, orégano seco",
+            "Rúcula, canónigos, albahaca fresca*, espinaca baby, cebollino",
+            "Las hojas tiernas se carbonizan en segundos a alta temperatura"
+          ],
+          [
+            "Frutos secos y salsas",
+            "Tomate triturado, cremas base, piñones hidratados",
+            "Pistacho picado, nueces, miel picante (hot honey), AOVE, reducción balsámica",
+            "Los azúcares de la miel y los aceites de los frutos secos amargan si se queman"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-jamon-y-mortadela-al-salir",
+      "heading": "Por qué el jamón curado y la mortadela se estropean dentro del horno",
+      "level": 2,
+      "paragraphs": [
+        "Es uno de los fallos más habituales en casa: colocar lonchas de jamón serrano o prosciutto crudo antes de meter la pizza. A 300–450 °C, la grasa infiltrada se derrite de golpe y el agua restante se evapora en segundos. El resultado es una loncha dura, reseca y excesivamente salada que ha perdido toda su elegancia.",
+        "Si colocas el jamón o la mortadela de Bolonia justo al sacar la pizza humeante a la tabla, el calor residual de la mozzarella fundida templa ligeramente la grasa del embutido sin cocinarlo. Así consigues ese contraste perfecto entre masa crujiente y grasa sedosa que se deshace en la boca."
+      ]
+    },
+    {
+      "id": "el-dilema-de-la-albahaca",
+      "heading": "El caso especial de la albahaca fresca: ¿antes o después?",
+      "level": 2,
+      "paragraphs": [
+        "En la pizza Margarita clásica hay dos escuelas. Si horneas en un horno napolitano de 60 segundos, puedes poner las hojas de albahaca <strong>antes</strong> siempre que las hundas ligeramente en el tomate o las cubras con un trozo de mozzarella y un hilo de aceite de oliva: así quedan protegidas del fuego directo y perfuman la salsa.",
+        "Sin embargo, en un horno doméstico de 6–10 minutos o si las hojas quedan totalmente expuestas arriba, la albahaca se pondrá negra y quebradiza. En ese caso, añade las hojas frescas al salir del horno (o parte al inicio bajo el queso y el resto frescas al final)."
+      ],
+      "callout": {
+        "label": "Regla con la burrata",
+        "text": "Nunca hornees una burrata entera: por fuera se quemará la piel mientras el interior sigue frío, o explotará encharcando la masa. Hornea una marinara simple (tomate, ajo, orégano) y abre la burrata fresca justo en el centro al sacarla."
+      }
+    },
+    {
+      "id": "verduras-con-mucha-agua",
+      "heading": "Verduras que piden precocción antes de ir a la pizza",
+      "level": 2,
+      "paragraphs": [
+        "Hay un tercer grupo que no va en crudo al salir ni debe ir crudo al horno sin preparación: las verduras con alto contenido en agua como el calabacín, la berenjena, la espinaca fresca o las setas muy gruesas. En una cocción rápida de 90 segundos quedan crudas y sueltan agua en el centro.",
+        "Solución práctica: lamínalas muy finas con mandolina (en el caso de champiñón o calabacín) o saltéalas brevemente en sartén 2 minutos antes de montar la pizza para evaporar su exceso de humedad."
+      ],
+      "bullets": [
+        "<strong>Cebolla morada o dulce:</strong> Cortada en pluma extrafina (1–2 mm) puede ir cruda al horno; si es gruesa, póchala 5 minutos antes.",
+        "<strong>Pimientos:</strong> Asados en tiras o en brunoise muy pequeña se integran mucho mejor que en aros gruesos.",
+        "<strong>Ajo picado:</strong> Nunca lo dejes seco en la superficie; mézclalo con el tomate o añádelo en aceite infusionado tras hornear."
+      ]
+    },
+    {
+      "id": "acabado-y-corte-profesional",
+      "heading": "Los últimos 10 segundos: aceites, miel picante y corte sin arrastre",
+      "level": 2,
+      "paragraphs": [
+        "El remate final marca la diferencia entre una pizza casera correcta y una memorable. Los aceites aromáticos (ajo, guindilla, albahaca), la miel picante (hot honey), la ralladura de limón sobre pizzas blancas y la pimienta negra recién molida deben aplicarse siempre fuera del horno para que sus compuestos volátiles no se quemen.",
+        "Por último, elige bien tu herramienta de corte según el tipo de cobertura. Para pizzas clásicas de mozzarella fundida, una rueda pesada como el <a href=\"/oxo-good-grips-cortador-pizza-4-pulgadas/\">OXO Good Grips de 4 pulgadas</a> funciona de maravilla; para pizzas cargadas con burrata, rúcula y jamón en salida, unas tijeras de pizza evitan arrastrar los ingredientes. Descubre más trucos de organización en el hub de <a href=\"/utensilios-masa-y-corte/\">utensilios de masa y corte</a> y revisa nuestras guías de <a href=\"/mejores-cortadores-de-pizza-profesionales/\">mejores cortadores profesionales</a> y <a href=\"/mejores-cajas-fermentacion-masa-pizza/\">cajas de fermentación</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El jamón york o cocido se pone antes o después de hornear?",
+      "answer": "El jamón cocido (york o prosciutto cotto) sí puede ponerse antes del horno porque tiene más humedad que el curado, aunque queda aún más jugoso si lo proteges parcialmente bajo un poco de queso para que no se reseque en los bordes."
+    },
+    {
+      "question": "¿Puedo hornear la pizza con el orégano ya puesto?",
+      "answer": "Sí. A diferencia de la albahaca fresca, el orégano seco resiste muy bien el calor del horno (especialmente mezclado con el tomate) y libera mejor sus aceites esenciales durante la cocción."
+    },
+    {
+      "question": "¿Cuándo se pone el aceite de oliva en la pizza?",
+      "answer": "Un hilo ligero de aceite de oliva virgen extra antes de hornear ayuda a dorar el tomate en hornos rápidos, pero los aceites aromatizados (picante, trufa, ajo) deben añadirse siempre al salir para que no amarguen."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cortadores-de-pizza-profesionales",
+    "mejores-cajas-fermentacion-masa-pizza",
+    "oxo-good-grips-cortador-pizza-4-pulgadas",
+    "dreamfarm-scizza-tijeras-pizza-analisis"
+  ]
+}

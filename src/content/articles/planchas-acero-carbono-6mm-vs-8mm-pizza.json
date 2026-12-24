@@ -1,0 +1,225 @@
+{
+  "id": 199,
+  "slug": "planchas-acero-carbono-6mm-vs-8mm-pizza",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "piedras-y-aceros-pizza",
+  "title": "Acero para Pizza de 6 mm vs 8 mm: Mejores Planchas",
+  "metaDescription": "Qué grosor de acero al carbono elegir según cuántas pizzas seguidas horneas en fiestas y qué modelos destacan por acabado y precio en Amazon.",
+  "primaryKeyword": "plancha acero carbono 6mm 8mm pizza",
+  "secondaryKeywords": [
+    "plancha acero carbono 6mm 8mm pizza amazon",
+    "plancha acero carbono 6mm 8mm pizza espana",
+    "baking steel original opiniones",
+    "nerdchef steel stone"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar \"plancha acero carbono 6mm 8mm pizza\" con análisis técnico real en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Baking Steel Original",
+    "NerdChef Steel Stone",
+    "Chef Pomodoro Pizza Steel"
+  ],
+  "specsBadge": {
+    "tempSpec": "Conductividad 18x superior a la cordierita (horno 250–275 °C)",
+    "sizeSpec": "6 mm (7–8 kg) vs 8–9,5 mm (10–14 kg)",
+    "fuelOrMaterialSpec": "Acero al carbono A36 / S235JR pre-curado o crudo",
+    "keyAlert": "Verifica el peso máximo que aguantan las guías de tu horno antes de comprar una plancha de 8 mm o más"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "8 min de lectura",
+  "wordCount": 1457,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para la mayoría de cocinas domésticas, una <strong>plancha de acero al carbono de 6 mm</strong> (1/4 de pulgada) es la opción más equilibrada: precalienta en 40–45 minutos, pesa unos manejables 7–8 kg y hornea pizzas estilo New York o romana en 4–5 minutos. Solo necesitas dar el salto a <strong>8 mm o 9,5 mm</strong> si horneas 4 o más pizzas seguidas en reuniones y no quieres esperar entre tandas a que el acero recupere calor.",
+  "comparisonTable": {
+    "caption": "Comparativa de planchas de acero para pizza de 6 mm frente a 8–9,5 mm",
+    "headers": [
+      "Modelo",
+      "Grosor",
+      "Medidas",
+      "Peso aprox.",
+      "Acabado de fábrica",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Baking Steel Original",
+        "6 mm (1/4\")",
+        "40 x 35 cm",
+        "7,2 kg",
+        "Pre-curado con aceite de lino y cantos biselados",
+        "95–125 €"
+      ],
+      [
+        "NerdChef Steel Stone",
+        "6 mm o 9,5 mm (3/8\")",
+        "40 x 36 cm",
+        "7,3 kg / 10,8 kg",
+        "Granallado baja fricción + pre-curado",
+        "89–139 €"
+      ],
+      [
+        "Chef Pomodoro Pizza Steel",
+        "6 mm (1/4\")",
+        "40 x 35 cm",
+        "7,0 kg",
+        "Pre-curado con orificio lateral para colgar",
+        "65–89 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Baking Steel Original",
+      "badge": "El estándar de 6 mm mejor acabado",
+      "bestFor": "Quienes buscan una plancha de 6 mm duradera, con bordes perfectamente pulidos y curado impecable de serie",
+      "tempSpec": "Ideal a 250–275 °C con grill",
+      "sizeSpec": "40 x 35 x 0,6 cm",
+      "fuelOrMaterialSpec": "Acero al carbono A36 pre-curado",
+      "priceRange": "95–125 €",
+      "keySpecs": [
+        "Grosor de 6 mm (1/4\") óptimo para 2–3 pizzas seguidas",
+        "Cantos redondeados y lijados para no dañar la rejilla del horno",
+        "Pre-curado con aceite orgánico listo para usar",
+        "Uso dual: horno doméstico y plancha smash burger en inducción/gas"
+      ],
+      "pros": [
+        "Hornea pizzas en 4–5 minutos en un horno doméstico normal de 250 °C.",
+        "Peso de 7,2 kg manejable para sacarlo del horno y guardarlo.",
+        "Acabado muy superior al de chapas industriales sin tratar."
+      ],
+      "cons": [
+        "Precio elevado frente a planchas genéricas.",
+        "En tandas largas de 5+ pizzas conviene darle 5 minutos de pausa tras la tercera."
+      ],
+      "analysis": "El <strong>Baking Steel Original</strong> de 6 mm popularizó el uso del acero al carbono en hornos domésticos, y sigue siendo la referencia en acabado superficial. Frente a una piedra de cordierita, transfiere el calor <strong>18 veces más rápido</strong>: en lugar de 10–12 minutos, tu pizza sale en 4–5 minutos con leoparding real en el cornicione si activas el grill superior. Además, sus 7,2 kg no doblan las rejillas de un horno estándar y puedes lavarlo o re-curarlo con total facilidad. Es el rey indiscutible de nuestra guía de <a href=\"/mejores-aceros-para-pizza-baking-steel/\">mejores aceros para pizza (Baking Steel)</a>.",
+      "queryES": "Baking Steel Original plancha pizza 6mm",
+      "queryUS": "Baking Steel Original 1/4 Inch"
+    },
+    {
+      "name": "NerdChef Steel Stone",
+      "badge": "Disponible en 6 mm y versión gruesa",
+      "bestFor": "Anfitriones que hacen 4–8 pizzas seguidas en fiestas y buscan máxima masa térmica",
+      "tempSpec": "Máxima retención a 250–275 °C",
+      "sizeSpec": "40 x 36 cm (6 mm o 9,5 mm)",
+      "fuelOrMaterialSpec": "Acero al carbono granallado baja fricción",
+      "priceRange": "89–139 €",
+      "keySpecs": [
+        "Disponible en versión estándar (6 mm) y Pro (9,5 mm / 10,8 kg)",
+        "Superficie microtexturizada para que la pala deslice mejor",
+        "Agujeros de agarre para moverla con seguridad",
+        "Curado previo de fábrica"
+      ],
+      "pros": [
+        "La versión gruesa mantiene la temperatura constante pizza tras pizza sin esperas.",
+        "El granallado reduce el riesgo de que la masa se pegue al acero."
+      ],
+      "cons": [
+        "La versión gruesa supera los 10,5 kg: cuesta moverla y tarda 60 minutos en precalentar."
+      ],
+      "analysis": "El <strong>NerdChef Steel Stone</strong> es la gran alternativa cuando dudas entre 6 mm y un grosor superior (8–9,5 mm). Su gran acierto práctico son los dos orificios cortados a láser para poder agarrar la plancha con manoplas gruesas sin que se te escurra de las manos. Si sueles invitar a amigos y encadenas cuatro o cinco pizzas sin parar, elegir su formato grueso evita la caída térmica entre la tercera y la cuarta tanda.",
+      "queryES": "NerdChef Steel Stone plancha pizza",
+      "queryUS": "NerdChef Steel Stone Baking Steel"
+    },
+    {
+      "name": "Chef Pomodoro Pizza Steel",
+      "badge": "Mejor relación calidad-precio en 6 mm",
+      "bestFor": "Quienes quieren probar las ventajas del acero de 6 mm por menos de 90 €",
+      "tempSpec": "Apto hasta 500 °C en horno o barbacoa",
+      "sizeSpec": "40 x 35 x 0,6 cm",
+      "fuelOrMaterialSpec": "Acero al carbono pre-curado",
+      "priceRange": "65–89 €",
+      "keySpecs": [
+        "6 mm de espesor real (7 kg aprox.)",
+        "Pre-curado con aceite vegetal para evitar óxido inicial",
+        "Orificio superior para colgar en pared o despensa",
+        "Bordes cortados con precisión"
+      ],
+      "pros": [
+        "Ahorro de 25–35 € respecto al Baking Steel Original con rendimiento térmico casi idéntico.",
+        "Fácil de colgar gracias al orificio lateral."
+      ],
+      "cons": [
+        "El curado inicial de fábrica es algo más fino y conviene darle una capa extra de aceite."
+      ],
+      "analysis": "El <strong>Chef Pomodoro Pizza Steel</strong> demuestra que en el acero al carbono la física manda: dos planchas de 6 mm y medidas equivalentes almacenan prácticamente la misma energía térmica. Si buscas optimizar tu presupuesto sin bajar de los 6 mm recomendados, este modelo ofrece un excelente rendimiento para pizzas estilo <a href=\"/pizza-estilo-new-york-receta-horno-domestico/\">New York en horno doméstico</a> o <a href=\"/tonda-romana-scrocchiarella-masa-extrafina/\">tonda romana crujiente</a>.",
+      "queryES": "Chef Pomodoro plancha acero pizza 6mm",
+      "queryUS": "Chef Pomodoro Baking Steel 1/4 Inch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-termica-6mm-vs-8mm",
+      "heading": "Física práctica: qué cambia de 6 mm a 8 mm de espesor",
+      "level": 2,
+      "paragraphs": [
+        "Cuando comparas una plancha de 6 mm (unos 7 kg) con una de 8 mm (unos 9,5–10 kg), la conductividad instantánea del acero es exactamente la misma: ambas transfieren calor al fondo de la masa a la misma velocidad durante los primeros 90 segundos. La diferencia está en la <strong>capacidad calorífica total</strong> (cuánta energía almacenan).",
+        "En una sola pizza, o dos pizzas seguidas en pareja, una plancha de 6 mm y una de 8 mm producen exactamente el mismo resultado. La plancha de 8 mm solo muestra su ventaja a partir de la <strong>tercera o cuarta pizza consecutiva</strong>, porque su reserva extra de calor impide que la superficie baje de 240 °C cuando metes masas frías una detrás de otra."
+      ],
+      "callout": {
+        "label": "Tiempo de precalentamiento y factura eléctrica",
+        "text": "Una plancha de 6 mm alcanza el equilibrio térmico a 250–275 °C en unos 40–45 minutos. Una de 8–9,5 mm necesita entre 55 y 65 minutos de horno al máximo antes de lanzar la primera pizza."
+      }
+    },
+    {
+      "id": "peso-y-seguridad-en-rejillas",
+      "heading": "Peso en rejillas y manejo en la cocina: el factor olvidado",
+      "level": 2,
+      "paragraphs": [
+        "Muchas guías teóricas recomiendan comprar siempre el acero más grueso posible sin pensar en la ergonomía de una cocina real. Levantar 10 u 11 kilos de acero frío a la altura del pecho para meterlo en un horno de 60 cm —y luego sacarlo para guardar— resulta incómodo y puede doblar las varillas finas de algunas rejillas telescópicas.",
+        "Si eliges 8 mm o más, apoya la plancha sobre una <strong>rejilla fija robusta o bandeja reforzada</strong> en la segunda altura contando desde arriba, y considera dejarla guardada dentro del horno cuando no lo uses con otras bandejas. Para la gran mayoría de hogares, los 7 kg de una plancha de 6 mm son el punto dulce perfecto frente a opciones más frágiles de nuestra categoría de <a href=\"/mejores-piedras-refractarias-pizza-cordierita/\">piedras refractarias de cordierita</a>."
+      ]
+    },
+    {
+      "id": "metodo-grill-en-horno-domestico",
+      "heading": "Cómo usar el grill superior con tu plancha de acero",
+      "level": 2,
+      "paragraphs": [
+        "Para exprimir un acero de 6 mm u 8 mm en un horno doméstico de 250–275 °C, coloca la plancha en el <strong>segundo carril superior</strong> (a unos 12–15 cm de la resistencia del grill). Precalienta 45 minutos en modo calor arriba y abajo sin ventilador.",
+        "Cinco minutos antes de lanzar la pizza, cambia el selector a <strong>grill máximo</strong> para que la superficie del acero supere los 275–290 °C por radiación directa. Mete la pizza con la pala y deja el grill encendido: en 4–5 minutos tendrás base firme con burbujas tostadas arriba."
+      ]
+    },
+    {
+      "id": "curado-y-calculo-de-tandas",
+      "heading": "Mantenimiento antióxido y planificación de tandas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque tu plancha venga pre-curada, nunca la metas en el lavavajillas ni la dejes mojada. Cuando se enfríe, rasca restos secos con espátula, limpia con papel de cocina y aplica una gota de aceite vegetal extendida en capa invisible.",
+        "Si vas a organizar una fiesta con 6 u 8 amigos, calcula bien cuántas bolas preparar con nuestra <a href=\"/calculadora/\">calculadora de pizzas</a>; si pasas de 4 pizzas seguidas sobre acero de 6 mm, deja 4–5 minutos de recuperación con el grill encendido entre la tercera y cuarta tanda."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Comprar plancha de acero de 6 mm u 8 mm?",
+    "paragraphs": [
+      "Elige una plancha de <strong>6 mm</strong> (como la <strong>Baking Steel Original</strong> o la <strong>Chef Pomodoro Pizza Steel</strong>) si haces entre 1 y 3 pizzas por cena, quieres precalentar en 40–45 minutos y prefieres un peso de 7 kg fácil de manejar y limpiar.",
+      "Da el salto a una plancha de <strong>8–9,5 mm</strong> (como la versión gruesa del <strong>NerdChef Steel Stone</strong>) únicamente si sueles hornear 4 a 8 pizzas seguidas en reuniones y tu horno tiene guías metálicas resistentes para soportar más de 10 kg."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Una plancha de acero de 4 mm sirve para pizza?",
+      "answer": "Sirve mejor que una bandeja normal, pero pierde temperatura demasiado rápido al contacto con la masa fría y puede combarse ligeramente con el calor extremo. El mínimo recomendable para resultados de pizzería es 6 mm."
+    },
+    {
+      "question": "¿Puedo usar una plancha de acero de 6 mm encima de la placa de inducción?",
+      "answer": "Sí, muchos usuarios aprovechan el Baking Steel en la cocina de gas o inducción como plancha para smash burgers o carnes, aunque conviene vigilar no rayar el cristal de inducción al deslizarla."
+    },
+    {
+      "question": "¿Por qué mi acero para pizza tiene manchas de colores o marcas oscuras?",
+      "answer": "Es completamente normal: el curado de aceite polimerizado y los restos de harina tostada oscurecen el acero con el uso, creando una pátina natural antiadherente cada vez mejor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-piedras-refractarias-pizza-cordierita",
+    "mejores-aceros-para-pizza-baking-steel",
+    "pizza-estilo-new-york-receta-horno-domestico",
+    "tonda-romana-scrocchiarella-masa-extrafina"
+  ]
+}

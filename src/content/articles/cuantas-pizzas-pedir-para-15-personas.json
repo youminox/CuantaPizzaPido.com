@@ -1,0 +1,199 @@
+{
+  "id": 112,
+  "slug": "cuantas-pizzas-pedir-para-15-personas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "eventos-y-servicio-pizza",
+  "title": "Cuántas Pizzas Pedir para 15 Personas en Reunión Familiar",
+  "metaDescription": "Tabla práctica para 15 personas combinando pizzas familiares y medianas, cálculo de presupuesto y ahorro real frente a packs 2×1.",
+  "primaryKeyword": "cuantas pizzas pedir para 15 personas",
+  "secondaryKeywords": [
+    "cuantas pizzas pedir para 15 personas guia",
+    "cuantas pizzas pedir para 15 personas tabla",
+    "consejos eventos y servicio pizza"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"cuantas pizzas pedir para 15 personas\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Checkered Chef Mezzaluna",
+    "Tapete Calentador Silicona"
+  ],
+  "specsBadge": {
+    "tempSpec": "15 adultos: 6 familiares (40 cm) o 9 medianas (30 cm)",
+    "sizeSpec": "Total aprox. 48–54 porciones (3–3,5 por persona)",
+    "fuelOrMaterialSpec": "Con niños o entrantes: baja a 5 familiares o 7–8 medianas",
+    "keyAlert": "Evita pedir todo en medianas si las familiares salen más baratas por cm²"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1138,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para <strong>15 personas</strong> en una reunión familiar estándar (solo pizza como plato único) debes pedir <strong>6 pizzas familiares de 40 cm</strong> (48 porciones grandes) o <strong>9 pizzas medianas de 30 cm</strong> (54–72 porciones pequeñas). Si hay entrantes, ensalada o varios niños menores de 10 años en el grupo, ajusta a <strong>5 familiares</strong> o <strong>7–8 medianas</strong> para que no sobre demasiada comida.",
+  "products": [
+    {
+      "name": "Checkered Chef Mezzaluna",
+      "badge": "Raciones iguales al instante",
+      "bestFor": "Recortar pizzas familiares en 10 o 12 porciones iguales para que los 15 invitados prueben varios sabores",
+      "tempSpec": "Hoja de acero inoxidable de 35 cm",
+      "sizeSpec": "35 cm de largo con funda",
+      "fuelOrMaterialSpec": "Acero inoxidable apto para lavavajillas",
+      "priceRange": "18–26 €",
+      "keySpecs": [
+        "Corta toda la pizza en un solo movimiento de balanceo",
+        "Permite dividir fácilmente en 10 o 12 porciones o en cuadrícula",
+        "Incluye funda rígida para guardar en el cajón"
+      ],
+      "pros": [
+        "Acelera el reparto cuando llegan 6 cajas calientes a la mesa.",
+        "No arrastra el queso ni los ingredientes."
+      ],
+      "cons": [
+        "Necesita una tabla amplia o la propia base de cartón plana."
+      ],
+      "analysis": "Cuando pides 6 pizzas familiares para 15 personas, suelen venir cortadas en 8 porciones grandes. Con una cuchilla balancín como la <strong>Checkered Chef Mezzaluna</strong> puedes repasar cada pizza en segundos para sacar 12 o 16 porciones de degustación y que todo el mundo pruebe todos los sabores.",
+      "queryES": "Checkered Chef cortador pizza mezzaluna",
+      "queryUS": "Checkered Chef Pizza Cutter Rocker"
+    },
+    {
+      "name": "Tapete Calentador Silicona",
+      "badge": "Cero porciones frías",
+      "bestFor": "Mantener las cajas abiertas o bandejas templadas durante toda la reunión familiar",
+      "tempSpec": "3 niveles térmicos (60–100 °C)",
+      "sizeSpec": "60 × 40 cm enrollable",
+      "fuelOrMaterialSpec": "Silicona alimentaria flexible con apagado automático",
+      "priceRange": "35–55 €",
+      "keySpecs": [
+        "Calienta en 10 segundos y mantiene el queso elástico",
+        "Caben 2 cajas de pizza abiertas o varias fuentes a la vez",
+        "Se enrolla tras la fiesta ocupando mínimo espacio"
+      ],
+      "pros": [
+        "Evita que las últimas porciones se queden tiesas tras 30 minutos de charla.",
+        "Muy fácil de limpiar con un paño húmedo."
+      ],
+      "cons": [
+        "Requiere un enchufe cercano a la mesa del comedor."
+      ],
+      "analysis": "En reuniones de 15 personas la cena se alarga entre charlas y bebidas. Colocar un <strong>tapete calentador de silicona</strong> a 65 °C en el centro de la mesa mantiene el último tercio de las pizzas apetecible sin necesidad de encender el horno.",
+      "queryES": "tapete calentador silicona comida electrico",
+      "queryUS": "electric silicone food warming mat"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-pedido-15-personas",
+      "heading": "Tabla exacta según perfil de los 15 invitados",
+      "level": 2,
+      "paragraphs": [
+        "No comen igual 15 adultos tras un partido de pádel que una reunión familiar con 5 niños, 4 abuelos y 6 adultos. Por eso el cálculo profesional no se hace solo por cabezas, sino por <strong>superficie real de pizza en cm²</strong>: una pizza mediana de 30 cm tiene 707 cm², mientras que una familiar de 40 cm ofrece 1.257 cm² (casi un 78 % más de comida).",
+        "Si quieres personalizar el cálculo combinando edades exactas, estilo de masa y nivel de hambre, prueba nuestra <a href=\"/calculadora/\">calculadora de pizzas</a> en 10 segundos."
+      ],
+      "table": {
+        "caption": "Cuántas pizzas pedir para 15 personas según el tipo de reunión",
+        "headers": [
+          "Escenario de grupo (15 personas)",
+          "Opción en Familiares (40 cm)",
+          "Opción en Medianas (30 cm)",
+          "Combinación recomendada"
+        ],
+        "rows": [
+          [
+            "15 adultos (solo pizza, hambre normal)",
+            "6 familiares",
+            "9–10 medianas",
+            "5 familiares + 2 medianas (variedad)"
+          ],
+          [
+            "15 adultos (hambre alta / tras deporte)",
+            "7 familiares",
+            "11 medianas",
+            "6 familiares + 2 medianas"
+          ],
+          [
+            "10 adultos + 5 niños (4–10 años)",
+            "5 familiares",
+            "8 medianas",
+            "4 familiares + 2 medianas infantiles"
+          ],
+          [
+            "15 personas con picoteo y entrantes",
+            "4–5 familiares",
+            "7 medianas",
+            "4 familiares + 1 mediana"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "familiares-vs-medianas-ahorro",
+      "heading": "El truco del ahorro: familiares frente a ofertas 2×1 en medianas",
+      "level": 2,
+      "paragraphs": [
+        "Las pizzerías comerciales suelen promocionar packs de «3 medianas por X €» o 2×1 en medianas para que parezca más barato. Sin embargo, haz siempre la cuenta de superficie: <strong>3 pizzas medianas (30 cm) suman 2.121 cm²</strong>, mientras que <strong>2 familiares (40 cm) suman 2.514 cm²</strong>.",
+        "Salvo que el 2×1 en medianas sea extremadamente agresivo, pedir en formato familiar suele ahorrar entre un 15 % y un 25 % de presupuesto para alimentar exactamente a las mismas 15 personas. Solo elige medianas cuando necesites mucha variedad de sabores (por ejemplo, sin gluten, vegana o una muy picante aparte)."
+      ],
+      "callout": {
+        "label": "Regla del 60 / 40 en sabores",
+        "text": "En grupos de 15 personas, pide el 60 % de las pizzas en sabores universales (Margarita, Jamón y Queso, Cuatro Quesos, Pepperoni) y reserva el 40 % para especialidades (Barbacoa, Carbonara, Vegetal o Picante)."
+      }
+    },
+    {
+      "id": "logistica-horneado-en-casa",
+      "heading": "¿Y si haces tú las pizzas en casa para 15 personas?",
+      "level": 2,
+      "paragraphs": [
+        "Si en lugar de pedir a domicilio decides hornear en casa, hacer 9 o 10 pizzas medianas seguidas requiere organización previa: ten las bolas fermentadas en cajas y todos los ingredientes preparados en una barra tipo <a href=\"/ooni-pizza-topping-station-analisis/\">estación de toppings</a> para no colapsar la cocina.",
+        "Si cocinas en terraza o jardín con un horno portátil sobre una mesa auxiliar como la <a href=\"/keter-unity-xl-mesa-exterior-horno-pizza/\">Keter Unity XL</a> (o revisando nuestras <a href=\"/mejores-mesas-exteriores-hornos-pizza/\">mejores mesas exteriores para hornos</a>), ve sacando las pizzas al salón dentro de <a href=\"/mejores-bolsas-termicas-transporte-pizza/\">bolsas térmicas de transporte</a> para que lleguen todas calientes a la mesa."
+      ]
+    },
+    {
+      "id": "alergias-y-sobras",
+      "heading": "Cómo gestionar alergias, vegetarianos y sobras sin desperdicio",
+      "level": 2,
+      "paragraphs": [
+        "Antes de cerrar el pedido para 15 personas, pregunta siempre si hay algún celíaco, intolerante a la lactosa o vegetariano. Para esas personas conviene pedir 1 pizza mediana individual aparte (que rinde 6–8 porciones pequeñas) y mantenerla en su caja cerrada para evitar contaminación cruzada con el cortapizzas común.",
+        "Si sobran 6 u 8 porciones al final de la noche, guárdalas en frío envueltas en papel de aluminio o táper plano: al día siguiente recuperan su textura en 3 minutos sobre sartén tapada a fuego medio-bajo (nunca al microondas)."
+      ],
+      "bullets": [
+        "<strong>Bebida estimada para 15 personas:</strong> 1,5–2 latas o botellines por persona (24–30 bebidas en total) más 2 botellas grandes de agua.",
+        "<strong>Servilletero:</strong> calcula mínimo 3 servilletas por invitado (un paquete de 50).",
+        "<strong>Horario de pedido:</strong> si pides un viernes o sábado noche, encarga con 45–60 minutos de margen o programa la entrega."
+      ]
+    },
+    {
+      "id": "conclusion-rapida-15",
+      "heading": "Resumen rápido antes de llamar a la pizzería",
+      "level": 2,
+      "paragraphs": [
+        "Para 15 personas sin complicarte: pide <strong>5 pizzas familiares de sabores clásicos + 2 medianas especiales</strong> (o 6 familiares si sabes que comen fuerte). Tendrás variedad, margen suficiente para repetir y cero estrés.",
+        "Si quieres organizar más eventos de grupo sin fallar en cantidades ni temperatura de servicio, visita nuestro hub de <a href=\"/eventos-y-servicio-pizza/\">eventos y servicio de pizza</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas porciones trae una pizza familiar frente a una mediana?",
+      "answer": "En la mayoría de pizzerías de España y Latinoamérica, una mediana (30–32 cm) viene cortada en 6 u 8 porciones pequeñas, mientras que una familiar (38–42 cm) suele venir en 8 porciones grandes o 10–12 porciones medianas."
+    },
+    {
+      "question": "¿Cuánto suele costar pedir pizza para 15 personas?",
+      "answer": "Aprovechando ofertas 2×1 o packs familiares, pedir 6 familiares o 9 medianas suele rondar entre 75 € y 115 € en España (unos 5–7,5 € por persona), dependiendo de si es cadena comercial o pizzería artesanal."
+    },
+    {
+      "question": "¿Es mejor pedir todas las pizzas a la vez o en dos tandas?",
+      "answer": "Para 15 personas es mucho más práctico pedirlas todas a la vez para comer juntos. Si llegan muy calientes, mantén las cajas cerradas encima de un tapete térmico o dentro del horno apagado a 50 °C mientras se sirve la primera ronda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-exteriores-hornos-pizza",
+    "mejores-bolsas-termicas-transporte-pizza",
+    "keter-unity-xl-mesa-exterior-horno-pizza",
+    "ooni-pizza-topping-station-analisis"
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": 148,
+  "slug": "pizza-margarita-autentica-napolitana-proporciones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "hornos-pizza-exterior",
+  "title": "Pizza Margarita Auténtica: Proporciones Exactas y Orden",
+  "metaDescription": "Gramos exactos de tomate San Marzano, fior di latte, albahaca fresca, Parmigiano y el hilo de aceite virgen extra en espiral.",
+  "primaryKeyword": "pizza margarita autentica napolitana receta proporciones",
+  "secondaryKeywords": [
+    "pizza margarita autentica napolitana receta proporciones guia",
+    "pizza margarita autentica napolitana receta proporciones tabla",
+    "consejos hornos pizza exterior"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia Google Trends para responder \"pizza margarita autentica napolitana receta proporciones\" con tablas prácticas, cálculo real y recomendación contextual de Amazon.",
+  "amazonBrandsModels": [
+    "Ooni Koda 12",
+    "Caputo Pizzeria 00"
+  ],
+  "specsBadge": {
+    "tempSpec": "450–485 °C · 60–90 segundos",
+    "sizeSpec": "Bollo de 250–260 g · Disco 30–32 cm",
+    "fuelOrMaterialSpec": "80 g tomate + 90 g mozzarella + 5 g AOVE",
+    "keyAlert": "Escurrir el fior di latte 2 horas antes evita el charco de suero en el centro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1313,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para una pizza Margarita napolitana de 30–32 cm (bollo de 250 g), la proporción exacta de cobertura es: <strong>70–85 g de tomate San Marzano</strong> con sal, <strong>80–100 g de fior di latte escurrido</strong>, <strong>10 g de Parmigiano Reggiano</strong>, 4–5 hojas de albahaca fresca y <strong>5 g de aceite virgen extra</strong> en espiral.",
+  "products": [
+    {
+      "name": "Ooni Koda 12",
+      "badge": "Horno ideal para Margarita de 90 s",
+      "bestFor": "Alcanzar los 450–485 °C reales necesarios para hornear una Margarita napolitana en 60–90 segundos",
+      "tempSpec": "Hasta 500 °C",
+      "sizeSpec": "Piedra de 33,7 × 33,7 cm",
+      "fuelOrMaterialSpec": "Gas propano/butano con quemador en L",
+      "priceRange": "349–399 €",
+      "keySpecs": [
+        "Precalentamiento completo en 15–20 minutos",
+        "Piedra de cordierita de 10 mm de espesor",
+        "Patas plegables y peso compacto de 9,25 kg"
+      ],
+      "pros": [
+        "Logra el leopardo característico del cornicione sin secar la mozzarella.",
+        "Control de llama inmediato entre tandas."
+      ],
+      "cons": [
+        "Solo funciona en exterior."
+      ],
+      "analysis": "La sencillez de la Margarita no perdona un horno tibio: si tarda 8 minutos en cocerse, el tomate reseca y el queso se separa en grasa. El <strong>Ooni Koda 12</strong> aporta el golpe térmico de 450 °C necesario para sellar la masa en 75 segundos conservando el frescor lácteo del fior di latte.",
+      "queryES": "Ooni Koda 12 horno pizza gas",
+      "queryUS": "Ooni Koda 12 Gas Powered Pizza Oven"
+    },
+    {
+      "name": "Caputo Pizzeria 00",
+      "badge": "Harina napolitana de referencia",
+      "bestFor": "Conseguir un disco fino en el centro y borde esponjoso sin que la masa se rompa",
+      "tempSpec": "W 260–270",
+      "sizeSpec": "Formatos de 1 kg y 5 kg",
+      "fuelOrMaterialSpec": "Trigo blando tipo 00 · 12,5 % proteína",
+      "priceRange": "14–19 € (pack 5 kg)",
+      "keySpecs": [
+        "Fuerza equilibrada para 12–24 h de fermentación",
+        "Molienda fina sedosa al tacto",
+        "Estándar oficial de pizzería napolitana"
+      ],
+      "pros": [
+        "Se estira a mano con suavidad dejando un centro de 2–3 mm resistente al tomate.",
+        "Borde tierno por dentro y ligeramente crujiente por fuera."
+      ],
+      "cons": [
+        "En hornos caseros de 250 °C requiere añadir un 2 % de aceite para dorar bien."
+      ],
+      "analysis": "La <strong>Caputo Pizzeria 00</strong> garantiza la extensibilidad exacta para abrir un bollo de 250 g hasta los 31 cm sin rasgar la base al cargar el tomate. Combinada con un 62 % de hidratación, ofrece el equilibrio clásico de Nápoles.",
+      "queryES": "Harina Caputo Pizzeria 00",
+      "queryUS": "Caputo Pizzeria 00 Flour"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-proporciones-margarita-napolitana",
+      "heading": "Tabla de gramos exactos para 1 pizza Margarita de 30–32 cm",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al preparar una pizza Margarita en casa es excederse con la cantidad de tomate y queso. Cuando pones 150 gramos de mozzarella húmeda sobre un disco de 30 cm, la masa central no alcanza la temperatura necesaria para cocerse y acaba blanda y aguada.",
+        "La tradición napolitana codificada por la Associazione Verace Pizza Napoletana (AVPN) equilibra cada gramo para que la pizza salga ligera, plegable («a libretto») y con un sabor limpio donde se distinguen masa, acidez del tomate y dulzor lácteo."
+      ],
+      "table": {
+        "caption": "Proporciones exactas para 1 pizza Margarita auténtica (bollo de 250–260 g)",
+        "headers": [
+          "Ingrediente",
+          "Peso exacto",
+          "Notas técnicas clave"
+        ],
+        "rows": [
+          [
+            "Bollo de masa (62 % hidratación)",
+            "250–260 g",
+            "Harina tipo 00, centro de 2–3 mm y borde de 1–2 cm"
+          ],
+          [
+            "Tomate San Marzano pelado triturado",
+            "70–85 g",
+            "Crudo (sin cocinar antes), triturado a mano con 1 % de sal"
+          ],
+          [
+            "Mozzarella Fior di Latte (o Bufala)",
+            "80–100 g",
+            "Cortada en tiras y escurrida en colador 2–3 horas en nevera"
+          ],
+          [
+            "Parmigiano Reggiano / Grana Padano",
+            "8–10 g",
+            "Rallado fino para aportar umami y ligar tomate con queso"
+          ],
+          [
+            "Albahaca fresca",
+            "4–5 hojas",
+            "Hojas enteras limpias y secas (no picadas)"
+          ],
+          [
+            "Aceite de oliva virgen extra (AOVE)",
+            "4–5 g",
+            "En hilo fino en espiral del centro hacia fuera"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "orden-exacto-de-montaje-de-los-ingredientes",
+      "heading": "El orden de montaje paso a paso y por qué importa",
+      "level": 2,
+      "paragraphs": [
+        "En una Margarita auténtica el orden en que colocas los ingredientes cambia tanto el horneado como el sabor final. Tras estirar el bollo con las yemas dejando libre 1,5 cm de borde, el <strong>tomate</strong> va siempre primero en el centro y se reparte con el dorso de un cucharón en movimiento circular, sin llegar al cornicione.",
+        "Después se espolvorea una fina lluvia de <strong>Parmigiano Reggiano</strong> sobre el tomate, se colocan las hojas de <strong>albahaca</strong> (así el queso las protege parcialmente del calor extremo de la bóveda para que no se quemen y ennegrezcan), se distribuye la <strong>mozzarella en tiras</strong> y se remata con la espiral de <strong>AOVE</strong>."
+      ],
+      "bullets": [
+        "1. Masa estirada dejando aire en el borde.",
+        "2. Tomate crudo con sal repartido en espiral con cucharón.",
+        "3. Parmigiano Reggiano rallado (opcional pero tradicional).",
+        "4. Hojas de albahaca fresca debajo o entre el queso.",
+        "5. Fior di latte bien escurrido en bastones o dados.",
+        "6. Hilo de aceite virgen extra en forma de «6» o espiral antes de lanzar."
+      ]
+    },
+    {
+      "id": "secreto-del-tomate-crudo-y-fior-di-latte",
+      "heading": "Por qué el tomate no se cocina antes y cómo escurrir el queso",
+      "level": 2,
+      "paragraphs": [
+        "Cocinar la salsa de tomate en una cacerola durante media hora es un hábito común en pizzas americanas o de molde, pero arruina una Margarita napolitana. En un horno de 450 °C, el tomate San Marzano crudo (aplastado a mano o pasado por pasapurés, nunca batido a alta velocidad para no meter aire ni triturar semillas) se concentra y carameliza directamente sobre la masa en 75 segundos conservando su aroma fresco.",
+        "Respecto al queso, la mozzarella fresca comercial viene sumergida en líquido. Si la cortas y la pones al instante, soltará agua en el horno. Córtala en tiras de unos 0,5 cm dos o tres horas antes y déjala reposar en un colador dentro de la nevera. Si quieres explorar cómo varía el tiempo de cocción según el equipo, consulta nuestra guía de <a href=\"/mejores-hornos-pizza-exterior/\">mejores hornos de pizza de exterior</a> y <a href=\"/mejores-hornos-pizza-gas-portatiles/\">hornos de pizza a gas portátiles</a>."
+      ],
+      "callout": {
+        "label": "Si horneas en horno doméstico a 250 °C",
+        "text": "Como la cocción durará 6–8 minutos en lugar de 90 segundos, pon solo el tomate durante los primeros 4 minutos y añade la mozzarella escurrida en los últimos 3 minutos para que funda cremosa sin hervir ni soltar grasa."
+      }
+    },
+    {
+      "id": "temperatura-horno-y-tiempos-de-coccion",
+      "heading": "Temperatura ideal de la piedra y giro dentro del horno",
+      "level": 2,
+      "paragraphs": [
+        "Para hornear una Margarita napolitana en 60–90 segundos necesitas que la piedra de cordierita o biscotto marque entre <strong>420 y 460 °C</strong> en el centro, medidos con termómetro infrarrojo. Si el suelo está por debajo de 350 °C, el borde subirá poco y la base tardará demasiado en sellar.",
+        "A los 20–25 segundos de entrar en el horno, cuando la base haya tomado firmeza, gira la pizza 180 grados (o en cuartos) para alejar el lado que miraba al quemador. Puedes ver análisis detallados de equipos capaces de mantener este ritmo en nuestras reseñas del <a href=\"/ooni-koda-16-analisis-opiniones/\">Ooni Koda 16</a> y del <a href=\"/gozney-roccbox-analisis-opiniones/\">Gozney Roccbox</a>, además de más guías en el hub de <a href=\"/hornos-pizza-exterior/\">hornos de pizza de exterior</a>."
+      ]
+    },
+    {
+      "id": "escalar-la-receta-para-grupos",
+      "heading": "Cómo escalar ingredientes si haces Margaritas para varios invitados",
+      "level": 2,
+      "paragraphs": [
+        "La ventaja de trabajar por gramos fijos (80 g de tomate y 90 g de queso por pizza) es que la compra del supermercado sale exacta sin desperdicios. Para 6 pizzas Margarita necesitarás una lata grande de 800 g de tomate pelado (escurrido el exceso de agua del fondo te dará unos 500 g útiles), 550–600 g de fior di latte escurrido y un manojo de albahaca.",
+        "Si vas a organizar una cena con más comensales y quieres calcular el número exacto de bollos según apetito y acompañamientos, utiliza nuestra <a href=\"/calculadora/\">calculadora de pizzas</a> interactiva antes de preparar el amasado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar mozzarella rallada de bolsa para una Margarita napolitana?",
+      "answer": "Se puede en un apuro, pero cambia el resultado: la mozzarella rallada industrial lleva antiapelmazantes (almidón) y tiene menos humedad, por lo que dora rápido y queda más elástica. Para el sabor y la textura auténtica conviene usar fior di latte fresco en bola o barra bien escurrido."
+    },
+    {
+      "question": "¿La albahaca se pone antes o después de hornear?",
+      "answer": "En la tradición napolitana se coloca antes de hornear, protegida ligeramente bajo el queso y el hilo de aceite para que infusione su aroma en el tomate sin quemarse. Si tu horno tiene una llama muy agresiva arriba, también puedes añadir unas hojas frescas justo al sacarla."
+    },
+    {
+      "question": "¿Cuánto peso de tomate necesita una pizza si me gusta con mucha salsa?",
+      "answer": "No conviene superar los 95–100 g en una pizza de 30–32 cm. Por encima de esa cantidad el exceso de líquido impide que la base quede firme y provoca que la pizza se rompa al levantar una porción."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-hornos-pizza-exterior",
+    "mejores-hornos-pizza-gas-portatiles",
+    "ooni-koda-16-analisis-opiniones",
+    "gozney-roccbox-analisis-opiniones"
+  ]
+}
