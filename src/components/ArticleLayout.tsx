@@ -1,10 +1,25 @@
 import Link from "next/link";
 import ReadingProgress from "@/components/ReadingProgress";
-import AmazonButton from "@/components/AmazonButton";
-import AmazonProductCard from "@/components/AmazonProductCard";
+import AmazonLiveComparisonBlock from "@/components/AmazonLiveComparisonBlock";
 import { FEATURED_AMAZON_CATALOG } from "@/lib/amazon";
 import { getClusterById, LEGAL_OWNER, SITE_DOMAIN, SITE_URL } from "@/lib/site";
-import { SUBTYPE_LABELS, type ArticleCardDTO, type ArticleData } from "@/lib/types";
+import { SUBTYPE_LABELS, type ArticleCardDTO, type ArticleData, type ArticleTable } from "@/lib/types";
+
+const STATIC_PRICE_COL_RE = /\b(precio|price)\b/i;
+
+function stripStaticPriceColumns(table: ArticleTable): ArticleTable {
+  const keepIndices = table.headers
+    .map((h, idx) => (STATIC_PRICE_COL_RE.test(h) ? -1 : idx))
+    .filter((idx) => idx >= 0);
+  if (keepIndices.length === table.headers.length || keepIndices.length === 0) {
+    return table;
+  }
+  return {
+    ...table,
+    headers: keepIndices.map((idx) => table.headers[idx]),
+    rows: table.rows.map((row) => keepIndices.map((idx) => row[idx] ?? "")),
+  };
+}
 
 function slugifyHeading(text: string, idx: number): string {
   const clean = text
@@ -298,135 +313,57 @@ export default function ArticleLayout({
               </nav>
             )}
 
-            {/* Above-the-fold Comparison Table */}
-            {article.comparisonTable && (
-              <section id="tabla-comparativa" className="scroll-mt-24 space-y-3">
-                <h2 className="font-display text-2xl font-black text-[#4A2618]">
-                  {article.comparisonTable.caption || "Tabla comparativa rápida"}
-                </h2>
-                <div className="overflow-x-auto rounded-3xl border border-[#E4D2C3] bg-white shadow-sm">
-                  <table className="w-full min-w-[540px] border-collapse text-left text-sm">
-                    <thead className="bg-[#4A2618] text-white">
-                      <tr>
-                        {article.comparisonTable.headers.map((h) => (
-                          <th key={h} className="px-4 py-3 font-display text-xs font-extrabold uppercase tracking-wider">
-                            {h}
-                          </th>
-                        ))}
-                      </tr>
-                    </thead>
-                    <tbody className="divide-y divide-[#EFE1D4]">
-                      {article.comparisonTable.rows.map((row, rIdx) => (
-                        <tr
-                          key={rIdx}
-                          className={rIdx % 2 === 0 ? "bg-white" : "bg-[#FAF2EA]/65"}
-                        >
-                          {row.map((cell, cIdx) => (
-                            <td
-                              key={cIdx}
-                              className={`px-4 py-3 ${
-                                cIdx === 0 ? "font-bold text-[#4A2618]" : "text-[#5A3E2E]"
-                              }`}
-                            >
-                              {cell}
-                            </td>
+            {/* Above-the-fold Comparison Table (static price columns stripped for strict Amazon compliance) */}
+            {article.comparisonTable && (() => {
+              const cleanTable = stripStaticPriceColumns(article.comparisonTable);
+              return (
+                <section id="tabla-comparativa" className="scroll-mt-24 space-y-3">
+                  <h2 className="font-display text-2xl font-black text-[#4A2618]">
+                    {cleanTable.caption || "Tabla comparativa rápida"}
+                  </h2>
+                  <div className="overflow-x-auto rounded-3xl border border-[#E4D2C3] bg-white shadow-sm">
+                    <table className="w-full min-w-[540px] border-collapse text-left text-sm">
+                      <thead className="bg-[#4A2618] text-white">
+                        <tr>
+                          {cleanTable.headers.map((h) => (
+                            <th key={h} className="px-4 py-3 font-display text-xs font-extrabold uppercase tracking-wider">
+                              {h}
+                            </th>
                           ))}
                         </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-              </section>
-            )}
+                      </thead>
+                      <tbody className="divide-y divide-[#EFE1D4]">
+                        {cleanTable.rows.map((row, rIdx) => (
+                          <tr
+                            key={rIdx}
+                            className={rIdx % 2 === 0 ? "bg-white" : "bg-[#FAF2EA]/65"}
+                          >
+                            {row.map((cell, cIdx) => (
+                              <td
+                                key={cIdx}
+                                className={`px-4 py-3 ${
+                                  cIdx === 0 ? "font-bold text-[#4A2618]" : "text-[#5A3E2E]"
+                                }`}
+                              >
+                                {cell}
+                              </td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </section>
+              );
+            })()}
 
-            {/* Transactional Product Reviews Block */}
+            {/* Transactional Product Reviews Block (Live Amazon Creators API ES + Strict Hybrid Mode) */}
             {article.type === "transactional" && article.products && article.products.length > 0 && (
-              <section id="analisis-modelos" className="scroll-mt-24 space-y-6">
-                <h2 className="font-display text-2xl font-black text-[#4A2618] sm:text-3xl">
-                  {article.transactionalSubtype === "single-product"
-                    ? "Análisis detallado y modelos alternativos en Amazon"
-                    : "Los mejores modelos reales analizados en Amazon"}
-                </h2>
-
-                <div className="space-y-6">
-                  {article.products.map((prod, idx) => (
-                    <div
-                      key={prod.name}
-                      className="rounded-3xl border border-[#E4D2C3] bg-white p-6 shadow-sm"
-                    >
-                      <div className="flex flex-wrap items-center justify-between gap-2">
-                        <span className="rounded-full bg-[#F6ECE4] px-3 py-1 font-mono text-xs font-bold text-[#4A2618]">
-                          #{idx + 1} · {prod.badge || "Recomendado"}
-                        </span>
-                        {prod.priceRange && (
-                          <span className="font-mono text-xs font-bold text-[#D94E34]">
-                            Rango orientativo: {prod.priceRange}
-                          </span>
-                        )}
-                      </div>
-
-                      <h3 className="mt-3 font-display text-xl font-black text-[#4A2618] sm:text-2xl">
-                        {prod.name}
-                      </h3>
-                      <p className="mt-1 text-sm font-semibold text-[#7C5B48]">
-                        Ideal para: {prod.bestFor}
-                      </p>
-
-                      {prod.keySpecs?.length > 0 && (
-                        <div className="mt-4 flex flex-wrap gap-2">
-                          {prod.keySpecs.map((sp) => (
-                            <span
-                              key={sp}
-                              className="rounded-full border border-[#E4D2C3] bg-[#FAF2EA] px-3 py-1 font-mono text-[11px] font-semibold text-[#4A2618]"
-                            >
-                              {sp}
-                            </span>
-                          ))}
-                        </div>
-                      )}
-
-                      <div
-                        className="article-prose mt-4"
-                        dangerouslySetInnerHTML={{ __html: prod.analysis }}
-                      />
-
-                      <div className="mt-4 grid gap-3 sm:grid-cols-2">
-                        <div className="rounded-2xl bg-[#EEF5EE] p-4">
-                          <p className="font-mono text-[11px] font-bold uppercase text-[#2F5B34]">
-                            ✓ Puntos fuertes
-                          </p>
-                          <ul className="mt-2 space-y-1.5 text-xs text-[#28452C]">
-                            {(prod.pros || []).map((p) => (
-                              <li key={p}>• {p}</li>
-                            ))}
-                          </ul>
-                        </div>
-                        <div className="rounded-2xl bg-[#FDF0EC] p-4">
-                          <p className="font-mono text-[11px] font-bold uppercase text-[#A4321E]">
-                            ✕ Aspectos mejorables
-                          </p>
-                          <ul className="mt-2 space-y-1.5 text-xs text-[#6B261A]">
-                            {(prod.cons || []).map((c) => (
-                              <li key={c}>• {c}</li>
-                            ))}
-                          </ul>
-                        </div>
-                      </div>
-
-                      <div className="mt-5 border-t border-[#EFE1D4] pt-4">
-                        <AmazonButton
-                          queryES={prod.queryES}
-                          queryUS={prod.queryUS}
-                          asinES={prod.asinES}
-                          asinUS={prod.asinUS}
-                          label={`Ver ${prod.name.split("—")[0].trim()} en Amazon`}
-                          showRegionToggle
-                        />
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </section>
+              <AmazonLiveComparisonBlock
+                products={article.products}
+                subtype={article.transactionalSubtype}
+                variant="full"
+              />
             )}
 
             {/* Main Editorial Sections */}
@@ -520,41 +457,11 @@ export default function ArticleLayout({
                     Utensilios y productos recomendados en Amazon
                   </h2>
                 </div>
-                {article.products && article.products.length > 0 ? (
-                  <div className="grid gap-4 sm:grid-cols-2">
-                    {article.products.slice(0, 2).map((p) => (
-                      <div key={p.name} className="juno-card flex flex-col justify-between p-5">
-                        <div>
-                          <span className="rounded-full bg-[#F6ECE4] px-3 py-1 font-mono text-[11px] font-bold text-[#4A2618]">
-                            {p.badge || "Selección editorial"}
-                          </span>
-                          <h3 className="mt-3 font-display text-lg font-extrabold text-[#4A2618]">
-                            {p.name}
-                          </h3>
-                          <p className="mt-1.5 text-xs leading-relaxed text-[#5A3E2E]">
-                            {p.analysis}
-                          </p>
-                        </div>
-                        <div className="mt-4 pt-3">
-                          <AmazonButton
-                            queryES={p.queryES}
-                            queryUS={p.queryUS}
-                            asinES={p.asinES}
-                            asinUS={p.asinUS}
-                            label="Ver precio en Amazon"
-                            compact
-                          />
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                ) : (
-                  <div className="grid gap-4 sm:grid-cols-2">
-                    {fallbackClusterProducts.slice(0, 2).map((prod) => (
-                      <AmazonProductCard key={prod.id} product={prod} compact />
-                    ))}
-                  </div>
-                )}
+                <AmazonLiveComparisonBlock
+                  products={article.products || []}
+                  fallbackProducts={fallbackClusterProducts}
+                  variant="compact"
+                />
               </section>
             )}
 

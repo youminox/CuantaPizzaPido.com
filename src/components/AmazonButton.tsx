@@ -14,6 +14,10 @@ interface AmazonButtonProps extends AmazonLinkSpec {
   className?: string;
   showRegionToggle?: boolean;
   compact?: boolean;
+  /** Verified Amazon.es detail URL returned by Creators API (only used when region === "ES") */
+  liveUrl?: string | null;
+  /** Verified EUR price display from Creators API (only rendered when region === "ES") */
+  livePrice?: string | null;
 }
 
 export default function AmazonButton({
@@ -25,6 +29,8 @@ export default function AmazonButton({
   className = "",
   showRegionToggle = false,
   compact = false,
+  liveUrl = null,
+  livePrice = null,
 }: AmazonButtonProps) {
   const [region, setRegion] = useState<AmazonStoreRegion>("ES");
 
@@ -40,7 +46,10 @@ export default function AmazonButton({
     return () => window.removeEventListener("cpp-region-change", onRegionChange);
   }, []);
 
-  const href = buildAmazonUrl({ queryES, queryUS, asinES, asinUS }, region);
+  const href =
+    region === "ES" && liveUrl
+      ? liveUrl
+      : buildAmazonUrl({ queryES, queryUS, asinES, asinUS }, region);
 
   const toggleRegion = (next: AmazonStoreRegion) => {
     setRegion(next);
@@ -59,6 +68,11 @@ export default function AmazonButton({
         } ${className}`}
       >
         <span>{label}</span>
+        {region === "ES" && livePrice && (
+          <span className="rounded-full bg-white px-2 py-0.5 font-mono text-[11px] font-black text-[#4A2618]">
+            {livePrice}
+          </span>
+        )}
         <span className="rounded-full bg-white/20 px-2 py-0.5 font-mono text-[10px] font-bold uppercase tracking-wider">
           {region === "ES" ? "Amazon.es" : "Amazon.com"}
         </span>

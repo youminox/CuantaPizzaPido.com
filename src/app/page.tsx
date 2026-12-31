@@ -3,8 +3,7 @@ import Link from "next/link";
 import JunoPizzaHero from "@/components/home/JunoPizzaHero";
 import JunoScrollSections from "@/components/home/JunoScrollSections";
 import PizzaCalculatorSuite from "@/components/PizzaCalculatorSuite";
-import AmazonProductCard from "@/components/AmazonProductCard";
-import { FEATURED_AMAZON_CATALOG } from "@/lib/amazon";
+import AmazonHomeShowcase from "@/components/AmazonHomeShowcase";
 import {
   getFeaturedTransactionalArticlesWithImages,
   getPublishedArticleIndex,
@@ -35,7 +34,7 @@ const HOME_FAQS = [
   },
   {
     q: "¿Qué horno de pizza conviene comprar si vivo en un piso sin terraza?",
-    a: "Para interior necesitas un horno eléctrico de alta temperatura sin humo. En gama económica (100–130 €) destacan el G3 Ferrari Delizia G10006 y el Ariete 909 (400 °C con piedra refractaria); si buscas nivel profesional de 450 °C en la encimera, los referentes son el Ooni Volt 12, el Unold Luigi y el Sage Smart Oven Pizzaiolo.",
+    a: "Para interior necesitas un horno eléctrico de alta temperatura sin humo. En gama económica destacan el G3 Ferrari Delizia G10006 y el Ariete 909 (400 °C con piedra refractaria); si buscas nivel profesional de 450 °C en la encimera, los referentes son el Ooni Volt 12, el Unold Luigi y el Sage Smart Oven Pizzaiolo.",
   },
   {
     q: "¿Los enlaces de Amazon sirven tanto en España como en Estados Unidos y Latinoamérica?",
@@ -52,12 +51,6 @@ export default function HomePage() {
   for (const a of published) {
     clusterCounts.set(a.cluster, (clusterCounts.get(a.cluster) || 0) + 1);
   }
-
-  const topHomeAmazonPicks = [
-    FEATURED_AMAZON_CATALOG["hornos-pizza-exterior"][0],
-    FEATURED_AMAZON_CATALOG["hornos-pizza-electricos"][0],
-    FEATURED_AMAZON_CATALOG["piedras-y-aceros-pizza"][0],
-  ];
 
   const websiteSchema = {
     "@context": "https://schema.org",
@@ -262,20 +255,8 @@ export default function HomePage() {
         </section>
       )}
 
-      {/* 7. Quick Amazon Conversion Picks */}
-      <section className="border-t border-[#E4D2C3] bg-[#FBF4EC] py-16">
-        <div className="wrap">
-          <span className="eyebrow">Selección Directa Amazon ES &amp; USA/Latam</span>
-          <h2 className="mt-1 font-display text-3xl font-black text-[#4A2618] sm:text-4xl">
-            Tres imprescindibles para subir de nivel tus pizzas
-          </h2>
-          <div className="mt-8 grid gap-6 md:grid-cols-3">
-            {topHomeAmazonPicks.map((prod) => (
-              <AmazonProductCard key={prod.id} product={prod} />
-            ))}
-          </div>
-        </div>
-      </section>
+      {/* 7. Live Amazon Creators API Showcase (4 Flagship Homemade & Party Pizza Picks) */}
+      <AmazonHomeShowcase />
 
       {/* 8. Home FAQs */}
       <section className="wrap py-16">
