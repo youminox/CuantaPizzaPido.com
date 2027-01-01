@@ -155,7 +155,7 @@ export default function ArticleLayout({
           </nav>
 
           <div className={`mt-6 grid gap-8 ${hasPhoto ? "lg:grid-cols-12 lg:items-center" : "max-w-4xl"}`}>
-            <div className={hasPhoto ? "lg:col-span-7" : ""}>
+            <div className={hasPhoto ? "min-w-0 lg:col-span-7" : ""}>
               <div className="flex flex-wrap items-center gap-2">
                 <span
                   className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 font-mono text-[11px] font-bold uppercase tracking-wider ${
@@ -246,7 +246,7 @@ export default function ArticleLayout({
             </div>
 
             {hasPhoto && article.image && (
-              <div className="lg:col-span-5">
+              <div className="min-w-0 lg:col-span-5">
                 <figure className="overflow-hidden rounded-[2rem] border-4 border-white bg-[#FAF2EA] shadow-[0_24px_50px_-20px_rgba(74,38,24,0.38)]">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
@@ -267,7 +267,7 @@ export default function ArticleLayout({
       <div className="wrap py-10 sm:py-14">
         <div className="grid gap-10 lg:grid-cols-12">
           {/* MAIN EDITORIAL COLUMN */}
-          <article className="space-y-9 lg:col-span-8">
+          <article className="min-w-0 space-y-9 lg:col-span-8">
             {/* Affiliate Disclosure (Google & Amazon compliance near top) */}
             <div className="rounded-2xl border border-[#E4D2C3] bg-[#F6ECE4] px-4 py-3 text-xs leading-relaxed text-[#5A3E2E]">
               <strong>Transparencia editorial:</strong> En {SITE_DOMAIN} analizamos productos reales
@@ -528,7 +528,7 @@ export default function ArticleLayout({
           </article>
 
           {/* STICKY SIDEBAR (Desktop TOC + Calculator CTA + Dynamic Published Cluster Links) */}
-          <aside className="space-y-6 lg:col-span-4">
+          <aside className="min-w-0 space-y-6 lg:col-span-4">
             <div className="sticky top-22 space-y-6">
               {tocItems.length > 0 && (
                 <nav

@@ -538,7 +538,7 @@ export default function AmazonLiveComparisonBlock({
 
                 <div className={`mt-4 grid gap-5 ${imageUrl && !brokenImages[key] ? "sm:grid-cols-12 sm:items-start" : ""}`}>
                   {imageUrl && !brokenImages[key] && (
-                    <div className="sm:col-span-4">
+                    <div className="min-w-0 sm:col-span-4">
                       <a
                         href={
                           liveUrl ||
@@ -570,7 +570,7 @@ export default function AmazonLiveComparisonBlock({
                     </div>
                   )}
 
-                  <div className={imageUrl && !brokenImages[key] ? "sm:col-span-8" : ""}>
+                  <div className={imageUrl && !brokenImages[key] ? "min-w-0 sm:col-span-8" : ""}>
                     <h3 className="font-display text-xl font-black text-[#4A2618] sm:text-2xl">
                       {prod.name}
                     </h3>
