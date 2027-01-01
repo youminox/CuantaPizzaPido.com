@@ -35,37 +35,20 @@ export function buildAmazonUrl(spec: AmazonLinkSpec, region: AmazonStoreRegion):
 }
 
 export function detectUserAmazonRegion(): AmazonStoreRegion {
-  if (typeof window === "undefined") {
-    return "ES";
-  }
+  if (typeof window === "undefined") return "ES";
   try {
-    const saved = window.localStorage.getItem("cpp_amazon_region");
+    const saved = window.localStorage.getItem("cpp_amazon_region_v2");
     if (saved === "ES" || saved === "US") return saved;
   } catch {
-    // ignore storage restrictions
+    // ignore storage errors
   }
-  try {
-    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
-    const lang = (navigator.language || "").toLowerCase();
-    if (
-      tz === "Europe/Madrid" ||
-      tz === "Atlantic/Canary" ||
-      tz === "Europe/Ceuta" ||
-      lang === "es-es" ||
-      tz.startsWith("Europe/")
-    ) {
-      return "ES";
-    }
-    return "US";
-  } catch {
-    return "ES";
-  }
+  return "ES";
 }
 
 export function saveUserAmazonRegion(region: AmazonStoreRegion) {
   if (typeof window === "undefined") return;
   try {
-    window.localStorage.setItem("cpp_amazon_region", region);
+    window.localStorage.setItem("cpp_amazon_region_v2", region);
   } catch {
     // ignore
   }
